@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CARDEX - 宝可梦卡牌图鉴</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Noto+Serif+SC:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="site-brand">
+          <h1 class="site-title">CARDEX</h1>
+          <span class="site-subtitle">卡牌图鉴</span>
+        </div>
+        <div class="header-stats">
+          <span id="card-count">0</span>
+          <span class="stats-label">张卡牌</span>
+        </div>
+      </div>
+    </div>
+    <div class="header-border"></div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <section id="view-grid" class="view active">
+        <div class="filters-bar">
+          <div class="search-box">
+            <input type="text" id="search-input" placeholder="搜索卡牌名称、描述..." autocomplete="off">
+          </div>
+          <div class="filters-group" id="filters-group"></div>
+          <button class="reset-btn" id="reset-btn">重置筛选</button>
+        </div>
+
+        <div class="grid-toolbar">
+          <div class="result-count">
+            显示 <span id="result-count">0</span> / <span id="total-count">0</span> 张
+            <span class="filter-tags" id="filter-tags"></span>
+          </div>
+          <div class="toolbar-right">
+            <label class="collapse-toggle">
+              <input type="checkbox" id="collapse-toggle">
+              <span class="collapse-toggle-label">折叠同名卡</span>
+            </label>
+            <div class="view-sort">
+              <label>排序：</label>
+              <div class="sort-rules" id="sort-rules"></div>
+              <button class="add-sort-btn" id="add-sort-btn" title="添加排序规则">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="cards-grid"></div>
+
+        <div class="empty-state" id="empty-state" style="display:none;">
+          <p>没有找到匹配的卡牌</p>
+        </div>
+      </section>
+
+      <section id="view-detail" class="view">
+        <button class="back-btn" id="back-btn">&larr; 返回图鉴</button>
+        <div class="detail-container" id="detail-container"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span>CARDEX</span>
+        <span>编辑 data/cards.json 添加更多卡牌</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

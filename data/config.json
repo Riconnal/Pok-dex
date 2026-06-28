@@ -1,0 +1,18 @@
+{
+  "siteTitle": "CARDEX",
+  "siteSubtitle": "宝可梦卡牌图鉴",
+  "filterCategories": [
+    { "key": "子类别", "label": "属性" },
+    { "key": "稀有度", "label": "稀有度" },
+    { "key": "商品序号", "label": "卡包" },
+    { "key": "等级", "label": "等级" },
+    { "key": "ex类型", "label": "ex类型" }
+  ],
+  "gridDisplayFields": [
+    { "key": "子类别", "label": "属性" },
+    { "key": "HP", "label": "HP" }
+  ],
+  "detailDisplayFields": [
+    { "key": "HP", "label": "生命值" }
+  ]
+}
