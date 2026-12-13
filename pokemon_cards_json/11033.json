@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11033,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/27CC15A33FAE43F190CC8D3BAF967E63.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/27CC15A33FAE43F190CC8D3BAF967E63.png",
+        "evolveText": "2阶进化",
+        "cardName": "狡猾天狗",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "004/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "1",
+        "yorenCode": "P275",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "团扇龙卷风",
+                "abilityText": "若希望，可将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "1",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "毁坏阵风",
+                "abilityText": "将这只宝可梦，以及放于其身上的所有卡牌，放于放逐区。",
+                "abilityCost": "1",
+                "abilityDamage": "210"
+            }
+        ],
+        "pokemonCategory": "邪恶宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "275",
+        "pokedexText": "过去被敬畏为森林之神的宝可梦。有着读取对手想法并抢先一步行动的能力。",
+        "height": 1.3,
+        "weight": 59.6,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

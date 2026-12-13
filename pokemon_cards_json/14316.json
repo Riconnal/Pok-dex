@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14316,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D727F0B64CF14F02BCF0CF8659A2CE4D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D727F0B64CF14F02BCF0CF8659A2CE4D.png",
+        "evolveText": "2阶进化",
+        "cardName": "班基拉斯",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "077/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "7",
+        "yorenCode": "P248",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢散",
+                "abilityText": "追加造成对手备战宝可梦数量×30伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "恐怖山岳",
+                "abilityText": "将自己牌库上方4张卡牌放于弃牌区。",
+                "abilityCost": "7,7",
+                "abilityDamage": "230"
+            }
+        ],
+        "pokemonCategory": "铠甲宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0248",
+        "pokedexText": "力气之大，就连改变自己周围的地形也是小菜一碟。个性狂妄，不顾周遭的感受。",
+        "height": 2.0,
+        "weight": 202.0,
+        "illustratorName": [
+            "hncl"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20374,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5119566EEDD482B8736330FB0389584.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5119566EEDD482B8736330FB0389584.png",
+        "evolveText": "基础",
+        "cardName": "N的齿轮儿",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "156/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P0599",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重旋转",
+                "abilityText": "抛掷2次硬币，造成正面次数×10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0599",
+        "pokedexText": "２个身体比双胞胎还要亲近。要是换成别的齿轮儿。就没有办法好好咬合。",
+        "height": 0.3,
+        "weight": 21.0,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

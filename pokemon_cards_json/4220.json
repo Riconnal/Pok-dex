@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4220,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0F06881E6B6E42699D01F72A7C896F87.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0F06881E6B6E42699D01F72A7C896F87.png",
+        "evolveText": "基础",
+        "cardName": "喷嚏熊",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "054/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P613",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "劈击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "冰柱",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "结冰宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "613",
+        "pokedexText": "健康时鼻涕的粘度会变强。只要遇到自己讨厌的对手，就会把鼻涕擦到对方身上。",
+        "height": 0.5,
+        "weight": 8.5,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

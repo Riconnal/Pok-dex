@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 439,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/49C34446163B42278B39FB0BEBC9F173.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/49C34446163B42278B39FB0BEBC9F173.png",
+        "evolveText": "1阶进化",
+        "cardName": "月桂叶",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "008/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P153",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "芳香催眠",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "飞叶快刀",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "叶子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "153",
+        "pokedexText": "从脖子周围的花苞中散发出的像香辛料一样的香味，会让闻到的人焕发活力。",
+        "height": 1.2,
+        "weight": 15.8,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

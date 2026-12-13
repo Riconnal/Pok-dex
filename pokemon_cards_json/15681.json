@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15681,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/655C9BB99F4748BDB77AD06CBAB5FEA3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/655C9BB99F4748BDB77AD06CBAB5FEA3.png",
+        "evolveText": "1阶进化",
+        "cardName": "烈腿蝗",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "094/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P0920",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "弹跳",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "惩罚踢",
+                "abilityText": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×40伤害。",
+                "abilityCost": "7,7",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "蝗虫宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0920",
+        "pokedexText": "认真起来时会靠折起的脚站起来进入决战模式。会在短时间内压制敌人。",
+        "height": 1.0,
+        "weight": 17.5,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

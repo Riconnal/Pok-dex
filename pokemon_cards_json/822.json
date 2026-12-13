@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 822,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/12F844DFC8CF46828DA781945A284E20.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/12F844DFC8CF46828DA781945A284E20.png",
+        "evolveText": "1阶进化",
+        "cardName": "皮可西",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "067/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "9",
+        "yorenCode": "P036",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摇篮曲",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "彗星拳",
+                "abilityText": "在下一个自己的回合，这只宝可梦使用的「彗星拳」的伤害「+60」。",
+                "abilityCost": "9,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "妖精宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "036",
+        "pokedexText": "不喜欢在人面前现身。喜欢群居在深山里静静地生活。",
+        "height": 1.3,
+        "weight": 40.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

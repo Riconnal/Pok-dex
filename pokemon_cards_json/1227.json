@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1227,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4397325675604FCB85ED7E9C157A3927.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4397325675604FCB85ED7E9C157A3927.png",
+        "evolveText": "基础",
+        "cardName": "小碎钻",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "140/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P703",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "钻石之门",
+                "abilityText": "将自己牌库中的支援者和竞技场各1张，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-20」。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "宝石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "703",
+        "pokedexText": "虽然并不是那么的稀有，但闪闪发光的宝石身体在女性中很受欢迎。",
+        "height": 0.3,
+        "weight": 5.7,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4486,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DFDBF6CD0ED54A948E942C3A9BB9686D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DFDBF6CD0ED54A948E942C3A9BB9686D.png",
+        "evolveText": "1阶进化",
+        "cardName": "大王铜象",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "098/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 190,
+        "attribute": "8",
+        "yorenCode": "P879",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "挖掘吸取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "8,8",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "强劲之鼻",
+                "abilityText": "如果这只宝可梦身上放置有8个以上（包含8个）伤害指示物的话，则这个招式失败。",
+                "abilityCost": "8,8,8",
+                "abilityDamage": "220"
+            }
+        ],
+        "pokemonCategory": "像铜宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "879",
+        "pokedexText": "群居的宝可梦。鼻子的握力十分强劲，甚至能把大石头弄得粉碎。",
+        "height": 3.0,
+        "weight": 650.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

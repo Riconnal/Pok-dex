@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15946,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C64F7CE703F3448B970CE8BB97794A46.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C64F7CE703F3448B970CE8BB97794A46.png",
+        "evolveText": "基础",
+        "cardName": "扒手猫",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "090/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P509",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "猫猫踢",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "坏心眼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0509",
+        "pokedexText": "会用可爱的动作让对手放下戒心，趁对方靠过来时冷不防地用爪子猛抓，然后得意地大笑。",
+        "height": 0.4,
+        "weight": 10.1,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

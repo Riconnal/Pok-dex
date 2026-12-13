@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12175,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/88718825149E4D4BA7D7111C36DA3617.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/88718825149E4D4BA7D7111C36DA3617.png",
+        "evolveText": "基础",
+        "cardName": "黑眼鳄",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "076/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P551",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啃咬",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "沙漠鳄鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0551",
+        "pokedexText": "潜藏在沙中像游泳一样移动。是为了不被敌人发现和不让体温下降而采取的机智行为。",
+        "height": 0.7,
+        "weight": 15.2,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

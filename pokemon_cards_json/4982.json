@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4982,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/05C18283A7704AB79F5181300430013A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/05C18283A7704AB79F5181300430013A.png",
+        "evolveText": "2阶进化",
+        "cardName": "多龙巴鲁托",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "078/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "5",
+        "yorenCode": "P887",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "穿透",
+                "featureDesc": "当这只宝可梦受到招式的伤害时，自己抛掷1次硬币。如果为正面，则这只宝可梦不受到该伤害影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "潜灵奇袭",
+                "abilityText": "将3个伤害指示物，以任意方式放置于对手的备战宝可梦身上。",
+                "abilityCost": "5,5",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "隐形宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "887",
+        "pokedexText": "让多龙梅西亚住在自己角上的洞里。战斗开始后会用音速将多龙梅西亚发射出去。",
+        "height": 3.0,
+        "weight": 50.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

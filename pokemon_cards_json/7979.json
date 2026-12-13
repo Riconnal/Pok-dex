@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7979,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2C68E58C839A49F2A112F301CD2AF070.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2C68E58C839A49F2A112F301CD2AF070.png",
+        "evolveText": "基础",
+        "cardName": "拉帝亚斯",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "095/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P380",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "红色辅助",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中的1张【超】能量，附着于自己的「拉帝欧斯」身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "动力屏障",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到「宝可梦VMAX」的招式的伤害。",
+                "abilityCost": "2,5,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "无限宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "380",
+        "pokedexText": "通过心灵感应和人类交流情感。用能令光发生折射的羽毛变成其他的样子。",
+        "height": 1.4,
+        "weight": 40.0,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

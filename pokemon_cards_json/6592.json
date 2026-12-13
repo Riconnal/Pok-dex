@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6592,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/51405BC31F4A489A8F32106AA39B62D8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/51405BC31F4A489A8F32106AA39B62D8.png",
+        "evolveText": "2阶进化",
+        "cardName": "庞岩怪",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "076/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 180,
+        "attribute": "6",
+        "yorenCode": "P526",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-50」。",
+                "abilityCost": "6",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "高压缩弹",
+                "abilityText": "给这只宝可梦，也造成放置于这只宝可梦身上的伤害指示物数量×10点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "高压宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "526",
+        "pokedexText": "它射出的能量弹具有可以击飞翻斗车的破坏力。不过只有在晴天才能射击。",
+        "height": 1.7,
+        "weight": 260.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

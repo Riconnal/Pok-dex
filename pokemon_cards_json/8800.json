@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8800,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EA65A2B359B34699ADD736DFC7548971.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EA65A2B359B34699ADD736DFC7548971.png",
+        "evolveText": "基础",
+        "cardName": "懒人獭",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "344/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P287",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "困意一击",
+                "abilityText": "使这只宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "懒人宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "287",
+        "pokedexText": "每天只要能吃上３片叶子就满足了。除此之外，它还能睡上２０个小时。",
+        "height": 0.8,
+        "weight": 24.0,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

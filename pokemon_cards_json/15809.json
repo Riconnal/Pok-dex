@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15809,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6FC7386C37C2479D99CEFFF81174A366.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6FC7386C37C2479D99CEFFF81174A366.png",
+        "evolveText": "基础",
+        "cardName": "吼叫尾",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "065/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P0985",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "巴掌",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "凶暴吼叫",
+                "abilityText": "给对手的1只宝可梦，造成这只宝可梦身上放置的伤害指示物数量×20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0985",
+        "pokedexText": "过去只有１次目击纪录。这只宝可梦与古老的探险记所记载的神秘生物长得很像。",
+        "height": 1.2,
+        "weight": 8.0,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

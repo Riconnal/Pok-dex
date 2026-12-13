@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21809,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/83B60BDEA108421DA9CABFEEDBEFDBBB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/83B60BDEA108421DA9CABFEEDBEFDBBB.png",
+        "evolveText": "1阶进化",
+        "cardName": "樱花儿",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "003/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/08/aI50fjjI2zH4y7b1LaBYuK0wow001OVK.png",
+        "commodityCode": "30thDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P421",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量馈赠",
+                "abilityText": "选择自己牌库中最多2张基本能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "树叶",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "樱花宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0421",
+        "pokedexText": "充分沐浴到阳光后活力满满的样子。会一直活泼到日落。",
+        "height": 0.5,
+        "weight": 9.3,
+        "illustratorName": [
+            "takashi shiraishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30 周年庆典 豪华卡组套装",
+                "commodityCode": "30thDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

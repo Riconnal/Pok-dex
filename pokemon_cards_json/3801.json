@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3801,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0CBB07C0F655479CBCE054CFE98EB616.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0CBB07C0F655479CBCE054CFE98EB616.png",
+        "evolveText": "基础",
+        "cardName": "洛托姆",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "006/021",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/lC1cSmTHAZqr2tjvrYHFDU07Fe1jronv.png",
+        "commodityCode": "CSMPeC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P479",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "循环抽取",
+                "abilityText": "将自己的1张手牌放于弃牌区。然后，从牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "能量辅助",
+                "abilityText": "将自己弃牌区中的2张基本能量，以任意方式附着于自己的备战宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "等离子宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "479",
+        "pokedexText": "作为驱动特殊马达的动力能源而被长期研究的宝可梦。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 超",
+                "commodityCode": "CSMPeC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

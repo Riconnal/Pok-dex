@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7051,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/814F7644BB4440BFBEDA3F0F42907AE7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/814F7644BB4440BFBEDA3F0F42907AE7.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌鸦头头",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "080/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P430",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "不眠",
+                "featureDesc": "这只宝可梦不会陷入【睡眠】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高压俯冲",
+                "abilityText": "如果对手的战斗宝可梦身上附有特殊能量的话，则追加造成80点伤害。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "大头目宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "430",
+        "pokedexText": "和敌人战斗的基本都是跟班。只有在最后刺入对手的致命一击才会弄脏自己的手。",
+        "height": 0.9,
+        "weight": 27.3,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

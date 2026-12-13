@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7129,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/570AC698A50D4310862F5868FC2A0077.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/570AC698A50D4310862F5868FC2A0077.png",
+        "evolveText": "1阶进化",
+        "cardName": "朽木妖",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "002/053",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/16/17/jq5CI4weRzGsQMFdkHM9pWbY3CDtLRZH.png",
+        "commodityCode": "CS2DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P709",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "木槌",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "老树宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "709",
+        "pokedexText": "脚尖伸出来的根须能连结森林中的树木，并且自由自在地加以操纵。",
+        "height": 1.5,
+        "weight": 71.0,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌 家庭组合",
+                "commodityCode": "CS2DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

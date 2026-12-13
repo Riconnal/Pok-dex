@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1090,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/735C047F14BD429691A5395817691A5C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/735C047F14BD429691A5395817691A5C.png",
+        "evolveText": "2阶进化",
+        "cardName": "妙蛙花",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "003/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "1",
+        "yorenCode": "P003",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "密林霸主",
+                "featureDesc": "只要这只宝可梦在场上，附着于自己场上宝可梦身上的所有基本【草】能量，各被视作2个【草】能量。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "种子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "003",
+        "pokedexText": "展开大片的花瓣沐浴阳光时，身体就会变得充满活力。",
+        "height": 2.0,
+        "weight": 100.0,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

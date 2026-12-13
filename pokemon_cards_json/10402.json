@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10402,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6C2A700810464CD3ADF88E88134295F0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6C2A700810464CD3ADF88E88134295F0.png",
+        "evolveText": "基础",
+        "cardName": "胡帕",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "099/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P720",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "魔神手掌",
+                "abilityText": "选择自己牌库中的1张【恶】能量，附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暴君之洞",
+                "abilityText": "none",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "魔神宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "720",
+        "pokedexText": "会使用圆环把自己喜欢的东西收集到秘密的住所中。会钻入环里瞬间移动。",
+        "height": 6.5,
+        "weight": 490.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

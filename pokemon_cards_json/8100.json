@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8100,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EC8A45692BE54F6AB0F372469DF967B0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EC8A45692BE54F6AB0F372469DF967B0.png",
+        "evolveText": "1阶进化",
+        "cardName": "颤弦蝾螈",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "047/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P849",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "极度沮丧",
+                "featureDesc": "如果自己场上所有的宝可梦都是「汇流」宝可梦的话则能生效。只要这只宝可梦在场上，对手场上所有的「宝可梦【VMAX】」的最大HP，各减少「30」点。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "伏特头击",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "庞克宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "849",
+        "pokedexText": "发电器官长在胸部。当它制造出电力的时候，会发出贝斯般的声音。",
+        "height": 1.6,
+        "weight": 40.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

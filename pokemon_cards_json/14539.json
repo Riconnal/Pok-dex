@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14539,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C4B10912C915444E91AB79A7DB43AF6D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C4B10912C915444E91AB79A7DB43AF6D.png",
+        "evolveText": "基础",
+        "cardName": "泳圈鼬",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "020/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P418",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泼水",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "鳍之利刃",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "海鼬宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0418",
+        "pokedexText": "像螺旋桨一样旋转着尾巴，不仅能让它在水里游泳，还能切断缠住自己的海草。",
+        "height": 0.7,
+        "weight": 29.5,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

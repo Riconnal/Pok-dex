@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19980,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F0A174F839A74728880FED378BBF8DDD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F0A174F839A74728880FED378BBF8DDD.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿响的火岩鼠",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "029/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "2",
+        "yorenCode": "P0156",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "旅途牵绊",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的1张「阿响的冒险」，在给对手看过之后加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "火山宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0156",
+        "pokedexText": "战斗前会背过身去向对手展示自己的火焰有多么厉害。",
+        "height": 0.9,
+        "weight": 19.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

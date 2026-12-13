@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 826,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/088C1CDA06FB46DE8AE20D4C4D1180AA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/088C1CDA06FB46DE8AE20D4C4D1180AA.png",
+        "evolveText": "基础",
+        "cardName": "布鲁",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "071/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "9",
+        "yorenCode": "P209",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱扔",
+                "abilityText": "将自己手牌中最多2张训练家放于弃牌区，造成其张数×20点伤害。",
+                "abilityCost": "9",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "妖精宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "209",
+        "pokedexText": "呜呜声让对手不安。平时是很悠闲的家伙，１天中有一半时间都在睡觉哦。",
+        "height": 0.6,
+        "weight": 7.8,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

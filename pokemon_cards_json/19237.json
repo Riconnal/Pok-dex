@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19237,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0CC5EDF7AA234085A47B29731D3DD26D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0CC5EDF7AA234085A47B29731D3DD26D.png",
+        "evolveText": "2阶进化",
+        "cardName": "刺龙王ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "260/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 310,
+        "attribute": "3",
+        "yorenCode": "Y1445",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "王之号令",
+                "abilityText": "选择自己弃牌区中最多3张【水】宝可梦，放于备战区。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附着的【水】能量数量×50伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "toriyufu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

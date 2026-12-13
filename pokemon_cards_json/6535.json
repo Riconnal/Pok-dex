@@ -1,0 +1,47 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6535,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/01BA269238054E50BEF3878E0596AE40.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/01BA269238054E50BEF3878E0596AE40.png",
+        "evolveText": "V进化",
+        "cardName": "苹裹龙VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "019/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 320,
+        "attribute": "1",
+        "yorenCode": "Y705",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨滚滚袭来",
+                "abilityText": "这个招式的伤害，会被减少相当于放置于这只宝可梦身上伤害指示物的数量×10点伤害的数值。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "250-"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

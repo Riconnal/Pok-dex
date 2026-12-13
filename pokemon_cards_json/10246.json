@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10246,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C74104AB7B2640059CF04DECA481F4F1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C74104AB7B2640059CF04DECA481F4F1.png",
+        "evolveText": "基础",
+        "cardName": "火焰鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "008/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P146",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "闪焰象征",
+                "featureDesc": "只要这只宝可梦在场上，自己【火】属性的【基础】宝可梦（除「火焰鸟」外）使用的招式，给对手战斗宝可梦造成的伤害「+10」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火焰之翼",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "146",
+        "pokedexText": "只要拍动翅膀，羽毛就会闪现出红色的火焰，非常美丽。传说的鸟宝可梦中的１只。",
+        "height": 2.0,
+        "weight": 60.0,
+        "illustratorName": [
+            "danciao"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

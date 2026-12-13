@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20704,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EE1C146F7DBD4080995190FE7012B605.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EE1C146F7DBD4080995190FE7012B605.png",
+        "evolveText": "基础",
+        "cardName": "索财灵",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "004/032",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/10/nRhmunKJaWBzjsom1jU2Y14lHJOkrHWZ.png",
+        "commodityCode": "CSVM2cC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P0999",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小使者",
+                "abilityText": "选择自己牌库中最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "宝箱宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0999",
+        "pokedexText": "栖息在老旧的宝箱中。有时会因没人注意到自己是宝可梦，而被搁置在道具店的角落。",
+        "height": 0.3,
+        "weight": 5.0,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 赛富豪ex",
+                "commodityCode": "CSVM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

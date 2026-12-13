@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19862,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D78528C860F84641B911E8564B5581ED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D78528C860F84641B911E8564B5581ED.png",
+        "evolveText": "1阶进化",
+        "cardName": "金属怪",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "118/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "8",
+        "yorenCode": "P375",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "金属制造者",
+                "featureDesc": "在自己的回合可以使用1次。查看自己牌库上方4张卡牌，选择其中任意数量的「基本【钢】能量」，以任意方式附着于自己的宝可梦身上。将剩余的卡牌全部翻到反面重洗，放回牌库下方。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "铁爪宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0375",
+        "pokedexText": "２只铁哑铃因磁力结合起来了。因为有了２个大脑，精神力量也强化到了２倍。",
+        "height": 1.2,
+        "weight": 202.5,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

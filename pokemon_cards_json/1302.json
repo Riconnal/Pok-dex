@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1302,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/536CE8E28600457BBEF2629DAE153370.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/536CE8E28600457BBEF2629DAE153370.png",
+        "evolveText": "基础",
+        "cardName": "爆炸头水牛",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "215/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P626",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "爆炸头击",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "击溃",
+                "abilityText": "若希望，可将场上的竞技场放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "头锤牛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "626",
+        "pokedexText": "一往无前地猛冲，使出头锤。拥有让奔跑的列车脱轨的破坏力。",
+        "height": 1.6,
+        "weight": 94.6,
+        "illustratorName": [
+            "TOKIYA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13528,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/924BAD6F1523440B84B0CEFA750B817A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/924BAD6F1523440B84B0CEFA750B817A.png",
+        "evolveText": "1阶进化",
+        "cardName": "奇麒麟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "097/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "11",
+        "yorenCode": "P0981",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "任一面",
+                "abilityText": "选择自己或对手，被选择的玩家，将所有手牌放回牌库并重洗牌库。然后，被选择的玩家从牌库上方抽取4张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "力量光束",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "长颈宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0981",
+        "pokedexText": "通过同步头部和尾巴的脑波，来让自己的超能力提升到了麒麟奇的１０倍之高。",
+        "height": 3.2,
+        "weight": 160.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

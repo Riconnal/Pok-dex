@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4216,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4E0CC9A715FE459A9E44006D80B31A13.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4E0CC9A715FE459A9E44006D80B31A13.png",
+        "evolveText": "基础",
+        "cardName": "吼鲸王V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "050/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 280,
+        "attribute": "3",
+        "yorenCode": "Y497",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "汲水",
+                "abilityText": "选择自己弃牌区中最多3张【水】能量，附着于这只宝可梦身上。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "洋流",
+                "abilityText": "抛掷3次硬币，造成正面次数×120点伤害。",
+                "abilityCost": "3,3,3,3",
+                "abilityDamage": "120×"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexText": "",
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

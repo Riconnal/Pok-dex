@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 680,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D5D6D038F13444BA3C2755617BA88E2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D5D6D038F13444BA3C2755617BA88E2.png",
+        "evolveText": "基础",
+        "cardName": "雷公",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "056/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P243",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "放逐电压",
+                "abilityText": "如果自己的放逐区中有【雷】能量的话，则追加造成90点伤害。",
+                "abilityCost": "4,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "天雷宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "243",
+        "pokedexText": "会一边以雷击的形式释放体内激荡的力量，一边在大地上四处奔跑的凶猛宝可梦。",
+        "height": 1.9,
+        "weight": 178.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

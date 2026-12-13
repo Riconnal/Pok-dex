@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21718,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D69E9CA1E725417C9FB2C1A8B7C6B02F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D69E9CA1E725417C9FB2C1A8B7C6B02F.png",
+        "evolveText": "1阶进化",
+        "cardName": "赛富豪",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "087/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P1000",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "欢庆",
+                "abilityText": "如果自己的手牌为30张的话，则拿取自己的2张奖赏卡。然后，将自己的手牌全部放回牌库并重洗牌库。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "三重粉碎",
+                "abilityText": "抛掷3次硬币，造成正面次数×50伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "宝者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "1000",
+        "pokedexText": "硬币堆叠起来而形成的身体非常结实。会连续发射硬币来压制敌人。",
+        "height": 1.2,
+        "weight": 30.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

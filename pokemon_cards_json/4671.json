@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4671,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CD967003906243ED894D3571A8A18F16.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CD967003906243ED894D3571A8A18F16.png",
+        "evolveText": "基础",
+        "cardName": "铝钢龙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "101/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P884",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "金属研磨者",
+                "abilityText": "选择自己弃牌区中的1张【钢】能量，附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "力量光束",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "合金宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "884",
+        "pokedexText": "身体犹如打磨过的金属，虽然轻而坚硬，却有着容易生锈的弱点。",
+        "height": 1.8,
+        "weight": 40.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

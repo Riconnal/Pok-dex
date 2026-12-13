@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5083,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5E5560962F2240F598E4A6E1015F4D4B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5E5560962F2240F598E4A6E1015F4D4B.png",
+        "evolveText": "基础",
+        "cardName": "狡小狐",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "022/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P827",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "骗取",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "尾巴敲打",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "827",
+        "pokedexText": "靠抢夺其他宝可梦找到的食物为生。脚上长着软乎乎的肉球，走路时不会发出丝毫声响。",
+        "height": 0.6,
+        "weight": 8.9,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19985,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3687B4F14C1740999E0970AE71B284D7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3687B4F14C1740999E0970AE71B284D7.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的黑鲁加",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "034/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P0229",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶之火种",
+                "abilityText": "令对手的战斗宝可梦陷入【灼伤】和【混乱】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "燃烧驱逐",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "阴暗宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0229",
+        "pokedexText": "如果被它口中喷出的火焰所灼伤，那伤口无论过多久都会疼痛。",
+        "height": 1.4,
+        "weight": 35.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

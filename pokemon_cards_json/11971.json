@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11971,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F3071EB7FB248ADB9DD70C685B27886.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F3071EB7FB248ADB9DD70C685B27886.png",
+        "evolveText": "1阶进化",
+        "cardName": "毒骷蛙ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "144/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 250,
+        "attribute": "7",
+        "yorenCode": "Y1203",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "诡计",
+                "abilityText": "选择自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "剧毒撕裂",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为6个。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Hiiragi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

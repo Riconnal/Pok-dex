@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19259,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D3E7D9CA6E245748015455D0991340E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D3E7D9CA6E245748015455D0991340E.png",
+        "evolveText": "基础",
+        "cardName": "摩托蜥ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "282/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "11",
+        "yorenCode": "Y1205",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突破",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "锆石之路",
+                "abilityText": "若希望，可从自己牌库上方抽取5张卡牌。",
+                "abilityCost": "1,2,5",
+                "abilityDamage": "180"
+            }
+        ],
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

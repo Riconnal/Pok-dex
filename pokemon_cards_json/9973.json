@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9973,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/35FBF85B6F934DBA8D11CC65B437133E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/35FBF85B6F934DBA8D11CC65B437133E.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷丘",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "018/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P026",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电击",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "王牌电光",
+                "abilityText": "如果自己已经使用了VSTAR力量的话，则追加造成120点伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "026",
+        "pokedexText": "长长的尾巴能够像接地线一样保护自己，因此即使是高压电也不会让它麻痹。",
+        "height": 0.8,
+        "weight": 30.0,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

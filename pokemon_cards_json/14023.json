@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14023,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6306B15E5072494FBBD69393C16E6987.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6306B15E5072494FBBD69393C16E6987.png",
+        "evolveText": "1阶进化",
+        "cardName": "菊石兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "096/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P138",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "触手返还",
+                "abilityText": "选择对手战斗宝可梦身上附着的1个能量，放回对手的手牌。",
+                "abilityCost": "3,3",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "漩涡宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0138",
+        "pokedexText": "已经灭绝的古代宝可梦。依靠１０只脚来划水，在水中轻盈地游曳。",
+        "height": 0.4,
+        "weight": 7.5,
+        "illustratorName": [
+            "Yano Keiji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

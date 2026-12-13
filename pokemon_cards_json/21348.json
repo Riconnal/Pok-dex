@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21348,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4F0385923B2045B59546016FA1DAC9AC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4F0385923B2045B59546016FA1DAC9AC.png",
+        "evolveText": "基础",
+        "cardName": "溶食兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "08 01/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P316",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "口水",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "毒液气息",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "胃袋宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0316",
+        "pokedexText": "心脏和大脑都很小，身体的大部分是胃。会分泌出什么都能溶解的胃液。",
+        "height": 0.4,
+        "weight": 10.3,
+        "illustratorName": [
+            "Shimaris Yukichi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

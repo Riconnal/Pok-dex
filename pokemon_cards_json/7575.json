@@ -1,0 +1,73 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7575,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B6E09AD2D5994FFC844D4119A4380B82.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B6E09AD2D5994FFC844D4119A4380B82.png",
+        "evolveText": "V-UNION",
+        "cardName": "超梦V-UNION",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "010/020",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/01/09/14/of2vnoxRi7i5UNFEf1MDvJ7gIMnl4pTK.png",
+        "commodityCode": "CSEC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 310,
+        "attribute": "5",
+        "yorenCode": "Y800",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "光子屏障",
+                "featureDesc": "这只宝可梦，不会受到对手宝可梦所使用招式的效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "同盟增辉",
+                "abilityText": "选择自己弃牌区中最多2张【超】能量，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "超再生",
+                "abilityText": "回复这只宝可梦「200」点HP。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神爆发",
+                "abilityText": "将16个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "最终燃烧",
+                "abilityText": "none",
+                "abilityCost": "5,5,5,11",
+                "abilityDamage": "300"
+            }
+        ],
+        "ruleText": "对战中有1次机会，在自己的回合，可将自己弃牌区中的4种超梦V-UNION组合起来，放于备战区。|当宝可梦V-UNION【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "四方联结礼盒：超梦V-UNION",
+                "commodityCode": "CSEC"
+            }
+        ],
+        "pokemonType": "1|8",
+        "collectionFlag": 0
+    }
+}

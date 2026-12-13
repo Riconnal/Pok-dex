@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5220,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F03D46927B5A44689B848BC6112CD4C0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F03D46927B5A44689B848BC6112CD4C0.png",
+        "evolveText": "基础",
+        "cardName": "稚山雀",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "037/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P821",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啄食",
+                "abilityText": "在造成伤害前，将放于对手战斗宝可梦身上的「宝可梦道具」放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "小鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "821",
+        "pokedexText": "性格勇敢，无论多强的敌人都勇于挑战。即使在敌人的反击中被打败，也能从中得到锻炼。",
+        "height": 0.2,
+        "weight": 1.8,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

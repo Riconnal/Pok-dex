@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11112,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4B2F5A9E47284ED38A3E5FB0EF669AA9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4B2F5A9E47284ED38A3E5FB0EF669AA9.png",
+        "evolveText": "2阶进化",
+        "cardName": "始祖大鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "025/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/15/09/8YtXN9qIqxbZKlInneidlD2RlyFhekFp.png",
+        "commodityCode": "CSZC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P567",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "原始涡轮",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中最多2张特殊能量，附着于自己的1只宝可梦身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高速之翼",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "远古鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "567",
+        "pokedexText": "会为了飞翔而助跑。助跑的距离大约为４公里，跑步的速度为每小时４０公里。",
+        "height": 1.4,
+        "weight": 32.0,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收藏周边礼盒 百变宝盒",
+                "commodityCode": "CSZC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12708,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF656DF1813643BEA4E9B21203D64CF3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF656DF1813643BEA4E9B21203D64CF3.png",
+        "evolveText": "基础",
+        "cardName": "密勒顿ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "050/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "4",
+        "yorenCode": "Y1196",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速抽取",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "高科技涡轮",
+                "abilityText": "选择自己弃牌区中的1张「基本【雷】能量」，附着于备战宝可梦身上。",
+                "abilityCost": "4,4,4",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

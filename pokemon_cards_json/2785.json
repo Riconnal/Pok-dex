@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2785,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FDF2DBBE134345599298FB6BBDD8F04C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FDF2DBBE134345599298FB6BBDD8F04C.png",
+        "evolveText": "基础",
+        "cardName": "洛托姆",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "065/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P479",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "循环抽取",
+                "abilityText": "将自己的1张手牌放于弃牌区。然后，从牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "能量辅助",
+                "abilityText": "将自己弃牌区中的2张基本能量，以任意方式附着于自己的备战宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "等离子宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "479",
+        "pokedexText": "作为驱动特殊马达的动力能源而被长期研究的宝可梦。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8286,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/67A2E2D1967B441AB519997F69D122C4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/67A2E2D1967B441AB519997F69D122C4.png",
+        "evolveText": "基础",
+        "cardName": "托戈德玛尔",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "037/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "8",
+        "yorenCode": "P777",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "一同滚动",
+                "abilityText": "造成自己备战区中，拥有招式「一同滚动」的宝可梦数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "滚球攻击",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "蜷缩宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "777",
+        "pokedexText": "在危急时刻会把身体卷成一团，倒竖起背上的尖刺，不分青红皂白地发出电击。",
+        "height": 0.3,
+        "weight": 3.3,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

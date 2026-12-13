@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16733,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7E92EF612FF042D19A54D52AD67DAFA7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7E92EF612FF042D19A54D52AD67DAFA7.png",
+        "evolveText": "1阶进化",
+        "cardName": "大舌舔",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "156/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P463",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泰山压顶",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "舌舔飓风",
+                "abilityText": "抛掷4次硬币，造成正面次数×70伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "70×"
+            }
+        ],
+        "pokemonCategory": "舔舔宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0463",
+        "pokedexText": "拥有不可思议的舌头，全伸出来能有身体的数倍之长。其不可思议之谜至今仍未解开。",
+        "height": 1.7,
+        "weight": 140.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

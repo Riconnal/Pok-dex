@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21109,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3FA07EB6086444AFB240F9414FAF9E02.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3FA07EB6086444AFB240F9414FAF9E02.png",
+        "evolveText": "1阶进化",
+        "cardName": "焚焰蚣",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "012/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P851",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "燃烧热波",
+                "abilityText": "给自己所有的备战宝可梦，也各造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "2",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "发热宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0851",
+        "pokedexText": "发热时的体温大约有８００度。会像鞭子那样弯曲身体朝着敌人弹跳过去。",
+        "height": 3.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Aliya Chen"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

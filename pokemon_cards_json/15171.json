@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15171,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/54E5BB00AD604E23843BB875FE3DBC9D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/54E5BB00AD604E23843BB875FE3DBC9D.png",
+        "evolveText": "1阶进化",
+        "cardName": "藏饱栗鼠",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "030/064",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/q5utefB9qM85RM0OD1z4H0gvcTJ1JlML.png",
+        "commodityCode": "CSVH3C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P820",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "倾倒一空",
+                "abilityText": "将自己的手牌全部放于弃牌区，如果将5张以上（包含5张）卡牌放于弃牌区的话，则追加造成150点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "贪欲宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "820",
+        "pokedexText": "在尾巴里囤积树果。虽然囤过头了就会掉出来，但是迟钝的它不会发现。",
+        "height": 0.6,
+        "weight": 6.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠",
+                "commodityCode": "CSVH3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

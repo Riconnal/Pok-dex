@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1010,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E6F6CF7B16B544B8B7D1B7C181FD5E64.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E6F6CF7B16B544B8B7D1B7C181FD5E64.png",
+        "evolveText": "基础",
+        "cardName": "好胜蟹",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "056/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P739",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "殴打",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "拳斗宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "739",
+        "pokedexText": "用钳子保护自己的弱点，同时伺机出拳。输了的话会吐泡泡倒下。",
+        "height": 0.6,
+        "weight": 7.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

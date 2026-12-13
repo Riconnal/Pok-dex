@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2973,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/67BCD30AA3734AF2A739F92F3F9893A1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/67BCD30AA3734AF2A739F92F3F9893A1.png",
+        "evolveText": "1阶进化",
+        "cardName": "泥偶巨人",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "070/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P623",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩石坠落",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "5",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "古代重拳",
+                "abilityText": "如果自己的弃牌区中有支援者的话，则这个招式失败。",
+                "abilityCost": "11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "魔像宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "623",
+        "pokedexText": "据说，古代人发明了泥偶巨人作为他们的劳动力。它很忠实于主人的命令。",
+        "height": 2.8,
+        "weight": 330.0,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

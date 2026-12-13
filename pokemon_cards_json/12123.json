@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12123,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0E577635DF3C40FABA11912B5B32A13F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0E577635DF3C40FABA11912B5B32A13F.png",
+        "evolveText": "1阶进化",
+        "cardName": "陆地水母",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "018/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P0949",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥触手",
+                "abilityText": "若希望，可选择对手战斗宝可梦身上附着的1个能量，转附于对手的备战宝可梦身上。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "三重粉碎",
+                "abilityText": "抛掷3次硬币，造成正面次数×80伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "80×"
+            }
+        ],
+        "pokemonCategory": "木耳宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0949",
+        "pokedexText": "会用１０根触手缠住敌人并吸取养分来折磨对方。下摆的褶皱是很受欢迎的珍味佳肴。",
+        "height": 1.9,
+        "weight": 58.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

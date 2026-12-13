@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4170,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DE47A35A39B042118A7272B85EC1906A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DE47A35A39B042118A7272B85EC1906A.png",
+        "evolveText": "基础",
+        "cardName": "独角虫",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "004/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P013",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "毛毛虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "013",
+        "pokedexText": "毒针十分的厉害。醒目的体色是用来警告对手的。",
+        "height": 0.3,
+        "weight": 3.2,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

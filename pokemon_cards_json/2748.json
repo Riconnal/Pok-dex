@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2748,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF1A8C2D1932487F8FEFE9CBDFC5DFFF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF1A8C2D1932487F8FEFE9CBDFC5DFFF.png",
+        "evolveText": "基础",
+        "cardName": "爆肌蚊",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "028/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P794",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "异兽提升",
+                "featureDesc": "这只宝可梦所使用的招式，给对手战斗宝可梦造成的伤害，会因为每张自己已获取的奖赏卡而「+20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "达阵",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "膨胀宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "794",
+        "pokedexText": "在这个世界是异类，很危险，但在它原本栖息的世界，好像只是寻常能见的生物。",
+        "height": 2.4,
+        "weight": 333.6,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11595,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D0AEFD6271D848FAA17A5DAB223D7901.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D0AEFD6271D848FAA17A5DAB223D7901.png",
+        "evolveText": "1阶进化",
+        "cardName": "猫老大",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "053/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "Y398",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "火箭呼唤",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的1张「坂木的领导力」，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "暹罗猫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0053",
+        "pokedexText": "有着漂亮的毛色，很多人想把它当宠物养，但它很爱乱抓，所以很难养熟。",
+        "height": 1.0,
+        "weight": 32.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

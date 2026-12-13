@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9560,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F545BB86164E4F18828047326FA40B91.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F545BB86164E4F18828047326FA40B91.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 冰岩怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "056/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "Y975",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "特厚冰",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冰山风",
+                "abilityText": "如果场上有竞技场的话，则追加造成120点伤害。然后，将该竞技场放于弃牌区。",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "冰山宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "713",
+        "pokedexText": "包覆下颚的冰块装甲硬度更胜钢铁，能轻易地击碎岩石。冰岩怪借此铲开厚重积雪，在险峻的山路上猛冲。",
+        "height": 1.4,
+        "weight": 262.4,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "10",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

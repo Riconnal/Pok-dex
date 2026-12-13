@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16403,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2F63A1EFB9344BD8892C256BDAA5321.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2F63A1EFB9344BD8892C256BDAA5321.png",
+        "evolveText": "基础",
+        "cardName": "铁斑叶ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "237/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 220,
+        "attribute": "1",
+        "yorenCode": "Y1383",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "快速游标",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将这只宝可梦与战斗宝可梦互换。如果成功执行互换了的话，则选择任意数量的自己场上宝可梦身上附着的能量，转附于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "棱镜利刃",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

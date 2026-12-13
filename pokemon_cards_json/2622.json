@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2622,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CB55C05BD2194DB2817E2CCC85A2AB21.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CB55C05BD2194DB2817E2CCC85A2AB21.png",
+        "evolveText": "基础",
+        "cardName": "野蛮鲈鱼",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "041/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P550",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "群起攻击",
+                "abilityText": "给对手的1只备战宝可梦，造成自己场上「野蛮鲈鱼」数量×20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "粗暴宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "550",
+        "pokedexText": "是性格粗暴又凶猛的宝可梦。红色和蓝色的野蛮鲈鱼总是为了领地问题打架。",
+        "height": 1.0,
+        "weight": 18.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

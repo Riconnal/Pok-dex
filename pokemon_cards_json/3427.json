@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3427,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7085FF2527A4494BBF5CB3DAF6C66739.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7085FF2527A4494BBF5CB3DAF6C66739.png",
+        "evolveText": "基础",
+        "cardName": "花舞鸟GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "021/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 170,
+        "attribute": "5",
+        "yorenCode": "Y418",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "供奉之舞",
+                "featureDesc": "在上一个对手的回合，如果自己的宝可梦【昏厥】的话，则在自己的回合可以使用1次。从自己的牌库上方抽取3张卡牌。如果在这个回合，已经使用了其他的「供奉之舞」了的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之羽",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "折返瞬击GX",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

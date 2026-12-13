@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10490,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E92D6C527F914153A7F276DB7DA3AF8C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E92D6C527F914153A7F276DB7DA3AF8C.png",
+        "evolveText": "基础",
+        "cardName": "荧光鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "016/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "3",
+        "yorenCode": "P456",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "海之伴奏",
+                "featureDesc": "在自己的回合可以使用任意次。选择自己手牌中的1张【水】能量，附着于自己场上的1只拥有招式「随心游动」的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "飞翅鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "456",
+        "pokedexText": "用发光的尾鳍引诱猎物。白天会在海面附近，到了夜里就向海的深处移动。",
+        "height": 0.4,
+        "weight": 7.0,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

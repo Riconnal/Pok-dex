@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3399,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1FBA7D9E3E71415795CB4DD1460EF1C3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1FBA7D9E3E71415795CB4DD1460EF1C3.png",
+        "evolveText": "基础",
+        "cardName": "闪耀洛奇亚",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "008/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/1VhamQKpG01wsr5I9pu35ZEkamXlFY8L.png",
+        "commodityCode": "CSMJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "Y411",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "银翼",
+                "abilityText": "如果对手的战斗宝可梦拥有特性的话，则追加造成60点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "气旋之力",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "潜水宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "249",
+        "pokedexText": "沉睡在很深的海沟底部。据说洛奇亚挥动翅膀的话，就会引起长达４０天的暴风雨。",
+        "height": 5.2,
+        "weight": 216.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒：闪耀宝可梦",
+                "commodityCode": "CSMJC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

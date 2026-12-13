@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10060,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FB423E4933E746B2AD6EF38AA6F4A844.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FB423E4933E746B2AD6EF38AA6F4A844.png",
+        "evolveText": "基础",
+        "cardName": "烈焰猴V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "145/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "2",
+        "yorenCode": "Y1027",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "流星拳",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×30点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "红莲火焰",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "‌当宝可梦【V】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

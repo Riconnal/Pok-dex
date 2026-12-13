@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3133,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/07109DAF4A40424D85561D0FB31EB08F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/07109DAF4A40424D85561D0FB31EB08F.png",
+        "evolveText": "基础",
+        "cardName": "花蓓蓓",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "086/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "9",
+        "yorenCode": "P669",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "落英缤纷",
+                "abilityText": "给对手的所有宝可梦，各造成10点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "9",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "单朵宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "669",
+        "pokedexText": "如果没有花的力量，就会很危险。但是在找到喜爱的颜色和形状之前，会不断地旅行。",
+        "height": 0.1,
+        "weight": 0.1,
+        "illustratorName": [
+            "Atsuko Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

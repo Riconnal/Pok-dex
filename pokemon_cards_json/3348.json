@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3348,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/97EDF5E583A44664B951C6FA6CD44342.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/97EDF5E583A44664B951C6FA6CD44342.png",
+        "evolveText": "基础",
+        "cardName": "属性：空",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "124/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P772",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "空气之刃",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "人工宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "772",
+        "pokedexText": "是为了某个任务而被开发出来的宝可梦武器。因为在试验中暴走而被冻结了。",
+        "height": 1.9,
+        "weight": 120.5,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

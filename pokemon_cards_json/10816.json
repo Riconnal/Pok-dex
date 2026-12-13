@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10816,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E4AFF799F9634669833B1C91E5787977.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E4AFF799F9634669833B1C91E5787977.png",
+        "evolveText": "基础",
+        "cardName": "捷拉奥拉",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "073/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P807",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "战斗利爪",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成30点伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "音速伏特",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "奔雷宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "807",
+        "pokedexText": "用与雷落下相同的速度急速接近敌人。会用锐利的爪子将对方撕得粉碎。",
+        "height": 1.5,
+        "weight": 44.5,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

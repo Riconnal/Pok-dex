@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5521,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3BFB008858524F3BA59882860D898E66.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3BFB008858524F3BA59882860D898E66.png",
+        "evolveText": "基础",
+        "cardName": "暴飞龙V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "091/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "11",
+        "yorenCode": "Y612",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "横穿飞行",
+                "abilityText": "给对手的所有宝可梦，各造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重磅风暴",
+                "abilityText": "none",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Saki Hayashiro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

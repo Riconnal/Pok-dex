@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12137,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/30F4EDA56B3C494EB7369E3D394098C2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/30F4EDA56B3C494EB7369E3D394098C2.png",
+        "evolveText": "1阶进化",
+        "cardName": "钢炮臂虾",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "033/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P693",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "水流加农炮",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "发射器宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0693",
+        "pokedexText": "从它的钳子发射出的海水炮弹威力之强，足以贯穿油轮的船体。",
+        "height": 1.3,
+        "weight": 35.3,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

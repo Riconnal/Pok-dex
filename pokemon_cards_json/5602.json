@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5602,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6842B056E78D410FAE92426C758DAC7D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6842B056E78D410FAE92426C758DAC7D.png",
+        "evolveText": "基础",
+        "cardName": "爆香猴",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "035/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P513",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火种",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "高温宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "513",
+        "pokedexText": "生活在火山的洞穴里。头上的那丛毛发熊熊燃烧着，温度高达３００度。",
+        "height": 0.6,
+        "weight": 11.0,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

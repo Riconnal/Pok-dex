@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22258,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5D57C2E3308C437BB8ACB2534F8D163B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5D57C2E3308C437BB8ACB2534F8D163B.png",
+        "evolveText": "1阶进化",
+        "cardName": "大王燕",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "039/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P277",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "叼",
+                "abilityText": "从自己牌库上方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "高速之翼",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "燕子宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0277",
+        "pokedexText": "发现居住在森林里的猎物后，就会从高空俯冲而下。会用锋利的爪子捕捉猎物。",
+        "height": 0.7,
+        "weight": 19.8,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

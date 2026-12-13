@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1652,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/884093541BB64F22AC613BE2D2ADD7E4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/884093541BB64F22AC613BE2D2ADD7E4.png",
+        "evolveText": "基础",
+        "cardName": "雷吉艾斯",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "067/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P378",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "冰之结界",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手就无法从手牌使出竞技场。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冰冻之风",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "冰山宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "378",
+        "pokedexText": "身体是用冰河时期形成的冰制作而成。能操控零下２００度的冷气。",
+        "height": 1.8,
+        "weight": 175.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

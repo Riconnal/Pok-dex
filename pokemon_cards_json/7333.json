@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7333,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CDDCD35F8515411FA58E30BDBB5DCF78.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CDDCD35F8515411FA58E30BDBB5DCF78.png",
+        "evolveText": "基础",
+        "cardName": "毕力吉翁GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "004/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/bQdIPs3viMOqHytETHd1jQPEyyThPCLv.png",
+        "commodityCode": "CSMPjC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "1",
+        "yorenCode": "Y177",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重抽取",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "传感利刃",
+                "abilityText": "在这个回合，如果从手牌使出了支援者的话，则追加造成80点伤害。",
+                "abilityCost": "1,1",
+                "abilityDamage": "50+"
+            },
+            {
+                "abilityName": "微风拂过GX",
+                "abilityText": "选择任意数量的自己场上的宝可梦，将被选择的宝可梦，以及放于其身上的所有卡牌，放回手牌。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦【GX】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 草",
+                "commodityCode": "CSMPjC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

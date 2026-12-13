@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3141,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/86D420AE7E45423EB8DCB62F9156B02A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/86D420AE7E45423EB8DCB62F9156B02A.png",
+        "evolveText": "基础",
+        "cardName": "莱希拉姆&捷克罗姆GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "094/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 270,
+        "attribute": "10",
+        "yorenCode": "Y371",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "雷炎无双",
+                "abilityText": "将最多3张附着于自己备战宝可梦身上的【火】和【雷】属性的基本能量放于弃牌区，造成其张数×90点伤害。",
+                "abilityCost": "2,4",
+                "abilityDamage": "90×"
+            },
+            {
+                "abilityName": "交错破坏GX",
+                "abilityText": "给对手的1只备战宝可梦，造成170点伤害。如果在这个回合，已经从手牌使出了「N的觉悟」的话，也给对手1只其他备战宝可梦，造成170点伤害。[备战宝可梦不计算弱点、抗性。][对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2,2,4,4,12",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

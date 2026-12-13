@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9874,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/320681A47A514E19A233F98EAF4A6542.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/320681A47A514E19A233F98EAF4A6542.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈咬陆鲨",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "090/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "10",
+        "yorenCode": "P445",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "音速回避",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。在下一个对手的回合结束前，这只宝可梦，不会受到对手宝可梦招式的伤害和效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "龙之利刃",
+                "abilityText": "将自己牌库上方2张卡牌放于弃牌区。",
+                "abilityCost": "3,6",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "音速宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "445",
+        "pokedexText": "在火山区的山上栖息。会以不输给喷气式飞机的速度飞到天空中寻找猎物。",
+        "height": 1.9,
+        "weight": 95.0,
+        "illustratorName": [
+            "Nurikabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

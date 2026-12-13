@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6999,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D001B512EB5044AABE2EE47BDB1F316F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D001B512EB5044AABE2EE47BDB1F316F.png",
+        "evolveText": "1阶进化",
+        "cardName": "焰后蜥",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "020/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P758",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "迷惑",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "欺凌燃烧",
+                "abilityText": "造成对手战斗宝可梦所处于的特殊状态数量×90点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "90×"
+            }
+        ],
+        "pokemonCategory": "毒蜥宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "758",
+        "pokedexText": "据说焰后蜥之间在争斗时，是通过比拼谁带着更多只雄性夜盗火蜥来定胜负的。",
+        "height": 1.2,
+        "weight": 22.2,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

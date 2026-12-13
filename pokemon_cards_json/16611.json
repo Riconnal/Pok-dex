@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16611,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/741D3C26F2B643189F5EF85BEBAB5962.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/741D3C26F2B643189F5EF85BEBAB5962.png",
+        "evolveText": "基础",
+        "cardName": "蘑蘑菇",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "013/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P285",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "二连头锤",
+                "abilityText": "抛掷2次硬币，造成正面次数×10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            },
+            {
+                "abilityName": "种子炸弹",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0285",
+        "pokedexText": "只要感知到了危险，就会从头顶撒出毒孢子来保护自身安全的宝可梦。",
+        "height": 0.4,
+        "weight": 4.5,
+        "illustratorName": [
+            "Yoriyuki Ikegami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

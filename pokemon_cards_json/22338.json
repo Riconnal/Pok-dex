@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22338,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DD31C0C10E1243638DD7D859EF1360A1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DD31C0C10E1243638DD7D859EF1360A1.png",
+        "evolveText": "1阶进化",
+        "cardName": "霜奶仙ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "003/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/PPQ40prR8aj01A5J35teb3ByOAH5tg4s.png",
+        "commodityCode": "CSVH6pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 250,
+        "attribute": "5",
+        "yorenCode": "Y1670",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "甜点赠礼",
+                "featureDesc": "在自己的回合可以使用1次。回复自己1只宝可梦「30」HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "仙奶射击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 奖赏包",
+                "commodityCode": "CSVH6pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

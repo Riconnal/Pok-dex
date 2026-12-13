@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7032,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DCE60B22451C48D2972CE4A77FC43A4A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DCE60B22451C48D2972CE4A77FC43A4A.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 大葱鸭",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "058/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "Y566",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "贯穿",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "黄嘴鸭宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "083",
+        "pokedexText": "在不断活用又粗又长的伽勒尔大葱的过程中，大葱鸭演化成了独特的样子。",
+        "height": 0.8,
+        "weight": 42.0,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

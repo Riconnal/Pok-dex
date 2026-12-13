@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17818,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF7C0E4654404EC4804A76DACC20E38F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF7C0E4654404EC4804A76DACC20E38F.png",
+        "evolveText": "基础",
+        "cardName": "蛋蛋",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "001/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P102",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸取",
+                "abilityText": "回复这只宝可梦「10」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0102",
+        "pokedexText": "因为会互相发出仅能在蛋蛋之间传递的心灵感应，所以无论何时都能集齐６只。",
+        "height": 0.4,
+        "weight": 2.5,
+        "illustratorName": [
+            "OKUBO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

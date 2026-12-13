@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 165,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F0ECF45A680747608E1DC8BDC1DAD1C7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F0ECF45A680747608E1DC8BDC1DAD1C7.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 地鼠",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "065/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "8",
+        "yorenCode": "P050",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "洞穴探险",
+                "abilityText": "查看自己牌库上方3张卡牌，以任意顺序重新排列，放回牌库上方。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "掷泥",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "鼹鼠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "050",
+        "pokedexText": "从头上长出的金属物体是由胡子变化而来的。通过摆动跟伙伴进行交流。",
+        "height": 0.2,
+        "weight": 1.0,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

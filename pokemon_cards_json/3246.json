@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3246,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/04EB49488F09455DA1ACDFE921551B0D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/04EB49488F09455DA1ACDFE921551B0D.png",
+        "evolveText": "1阶进化",
+        "cardName": "风速狗",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "009/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P059",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "宏伟火焰",
+                "abilityText": "将自己弃牌区中的2张【火】能量，附着于自己的1只备战宝可梦身上。",
+                "abilityCost": "2,2,2",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "高温冲撞",
+                "abilityText": "给这只宝可梦也造成50点伤害。",
+                "abilityCost": "2,2,2,2",
+                "abilityDamage": "190"
+            }
+        ],
+        "pokemonCategory": "传说宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "059",
+        "pokedexText": "流传着这样一个传说。很久以前，它曾经和某位武将一起并肩战斗并治理国家。",
+        "height": 1.9,
+        "weight": 155.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

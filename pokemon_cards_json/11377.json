@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11377,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/128881D987004F17BF131A125EB1360E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/128881D987004F17BF131A125EB1360E.png",
+        "evolveText": "1阶进化",
+        "cardName": "铁壳蛹",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "014/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P014",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "虫蛹防守",
+                "featureDesc": "这只宝可梦，不受到对手宝可梦所使用招式的效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "刺痛",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "蛹宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0014",
+        "pokedexText": "为了不被天敌发现，会躲在叶子的背后或树枝的间隙中，等待进化时刻的到来。",
+        "height": 0.6,
+        "weight": 10.0,
+        "illustratorName": [
+            "nisimono"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

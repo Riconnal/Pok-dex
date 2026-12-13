@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13423,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/94C20532CB604BCEBEBF47EA81F1B9E7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/94C20532CB604BCEBEBF47EA81F1B9E7.png",
+        "evolveText": "1阶进化",
+        "cardName": "猫鼬探长",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "108/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P735",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "甩头猛撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "咬碎",
+                "abilityText": "选择对手战斗宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "蹲守宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0735",
+        "pokedexText": "只要发现猎物的踪迹，就会充满耐心地蹲守在该地点直到日落。",
+        "height": 0.7,
+        "weight": 14.2,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

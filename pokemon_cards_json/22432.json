@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22432,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9C2405149A7B4F6586D382DC0B15741A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9C2405149A7B4F6586D382DC0B15741A.png",
+        "evolveText": "1阶进化",
+        "cardName": "吼鲸王",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "460/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/hvkuiau2uv2pAdhAwaINluT6MtVvexUx.png",
+        "commodityCode": "PROMOSVEVENT06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 240,
+        "attribute": "3",
+        "yorenCode": "P321",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附着的【水】能量数量×50伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "浮鲸宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0321",
+        "pokedexText": "总之，因为超级巨大而受欢迎。观看吼鲸王在各地都是非常受欢迎的游览项目。",
+        "height": 14.5,
+        "weight": 398.0,
+        "illustratorName": [
+            "Takeshi Nakamura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第六弹",
+                "commodityCode": "PROMOSVEVENT06"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

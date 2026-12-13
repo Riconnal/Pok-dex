@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22829,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/12D036FF7F2D43A5AE40274170EFB18D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/12D036FF7F2D43A5AE40274170EFB18D.png",
+        "evolveText": "2阶进化",
+        "cardName": "哥德小姐",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "040/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "5",
+        "yorenCode": "P576",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "扭曲未来",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。对手将其手牌全部放回牌库并重洗牌库。然后，对手从牌库上方抽取3张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "同步射击",
+                "abilityText": "如果自己的手牌张数与对手的手牌张数相同的话，则追加造成90伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "天体宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0576",
+        "pokedexText": "受强大的精神力量的影响，哥德小姐周围的空间会扭曲，数万光年之外的星空也能映照出来。",
+        "height": 1.5,
+        "weight": 44.0,
+        "illustratorName": [
+            "Mousho"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

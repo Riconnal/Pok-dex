@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18376,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6B0EBCB1A11C438BAA0FB3D7F1F3F84D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6B0EBCB1A11C438BAA0FB3D7F1F3F84D.png",
+        "evolveText": "基础",
+        "cardName": "洗翠 卡蒂狗",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "02 03/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/17/15/pvwRPUhsrX1mH92Sqsv4E2bLSFIfQ2FN.png",
+        "commodityCode": "CBB5C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "Y976",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烧光",
+                "abilityText": "将场上的竞技场放于弃牌区。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "猛撞",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "放哨宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0058",
+        "pokedexText": "两只一组共同负责地盘的警卫工作。体毛中混有火成岩的成分，可以推想这是受到火山活动的影响。",
+        "height": 0.8,
+        "weight": 22.7,
+        "illustratorName": [
+            "Whisker"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.5",
+                "commodityCode": "CBB5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

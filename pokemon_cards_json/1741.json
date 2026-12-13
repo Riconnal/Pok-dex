@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1741,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5367785C66464EDA9C56BE89674EABDE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5367785C66464EDA9C56BE89674EABDE.png",
+        "evolveText": "1阶进化",
+        "cardName": "霸道熊猫",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "156/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P675",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "殴打",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "增量拳",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "恶颜宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "675",
+        "pokedexText": "以腕力为傲的野性的宝可梦。性格豪爽，因此迷恋它的训练家也很多。",
+        "height": 2.1,
+        "weight": 136.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3698,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/842D941C19AE4540B5C38721FD353E22.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/842D941C19AE4540B5C38721FD353E22.png",
+        "evolveText": "基础",
+        "cardName": "幼基拉斯",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "001/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/OFlP5R4juWXFLKTfvq4X7Uqoan6gZf7n.png",
+        "commodityCode": "CSMPgC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P246",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "再揭伤疤",
+                "abilityText": "如果对手的战斗宝可梦身上放置有3个以上（包含3个）伤害指示物的话，则追加造成70点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "岩石肤宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "246",
+        "pokedexText": "诞生于地底深处。把周围的土都吃光后，就会出现在地上变成蛹。",
+        "height": 0.6,
+        "weight": 72.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 恶",
+                "commodityCode": "CSMPgC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3296,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/47CB6C64F7C04D63BAEFCE2CB10CB7B9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/47CB6C64F7C04D63BAEFCE2CB10CB7B9.png",
+        "evolveText": "1阶进化",
+        "cardName": "劈斩司令",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "065/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P625",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "穷追不舍",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "斩落",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「斩落」。",
+                "abilityCost": "7,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "刀刃宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "625",
+        "pokedexText": "据说，无论是多么强大的劈斩司令，一旦头部的刀刃有损伤，就会从首领的位置上引退。",
+        "height": 1.6,
+        "weight": 70.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

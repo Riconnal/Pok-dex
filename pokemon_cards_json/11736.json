@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11736,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/617F026BAF594E60BC73A6B42A34DD1D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/617F026BAF594E60BC73A6B42A34DD1D.png",
+        "evolveText": "1阶进化",
+        "cardName": "哥达鸭",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "055/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P055",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水难救助",
+                "abilityText": "选择自己弃牌区中最多4张宝可梦，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "超级飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "鸭宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0055",
+        "pokedexText": "当它靠着带有蹼的修长手脚全力游泳时，不知为何额头会闪闪发光。",
+        "height": 1.7,
+        "weight": 76.6,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

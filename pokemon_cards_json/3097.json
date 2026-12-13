@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3097,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/12B5DC45941747659FE96EBA6121BAD5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/12B5DC45941747659FE96EBA6121BAD5.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌鸦头头GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "050/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "7",
+        "yorenCode": "Y282",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "夜之支配者",
+                "featureDesc": "只要这只宝可梦在战斗场上，对方就无法从手牌使出「宝可梦道具」「特殊能量」也无法放置「竞技场」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "羽毛风暴",
+                "abilityText": "给对手处于备战区的2只「宝可梦GX・EX」，也各造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "不公GX",
+                "abilityText": "查看对手的手牌，将其中2张卡牌，放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "sadaji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

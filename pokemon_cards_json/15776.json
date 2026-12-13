@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15776,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5E2C7AE5D0CA4EA3960644847FB6F5B3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5E2C7AE5D0CA4EA3960644847FB6F5B3.png",
+        "evolveText": "2阶进化",
+        "cardName": "刺龙王",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "028/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P230",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "漩涡潮",
+                "abilityText": "将自己牌库上方6张卡牌翻到正面，给对手的1只宝可梦造成其中的能量张数×60伤害。将翻到正面的能量放于弃牌区，剩余的卡牌放回牌库并重洗牌库。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水炮飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0230",
+        "pokedexText": "身上掉下的鳞片闪耀着高雅而有深度的光泽，甚至会被拿去进献给王族。",
+        "height": 1.8,
+        "weight": 152.0,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

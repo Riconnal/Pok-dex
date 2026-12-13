@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5871,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/90A4F7EB906445E2BC0D369C3B713D50.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/90A4F7EB906445E2BC0D369C3B713D50.png",
+        "evolveText": "基础",
+        "cardName": "蒂安希",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "066/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P719",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "闪耀护幕",
+                "featureDesc": "只要这只宝可梦在战斗场上，自己所有的宝可梦，受到对手宝可梦的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "感应射线",
+                "abilityText": "在这个回合，如果从手牌使出了支援者的话，则追加造成70点伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "宝石宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "719",
+        "pokedexText": "将空气中的碳元素压缩在两手之间，一瞬间制造出许多的钻石。",
+        "height": 0.7,
+        "weight": 8.8,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,66 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11814,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3D771D5491794C31BC1D0BDA0A0CA38F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3D771D5491794C31BC1D0BDA0A0CA38F.png",
+        "evolveText": "基础",
+        "cardName": "多边兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "137/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P137",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "纹理4",
+                "abilityText": "从【草】【火】【水】【雷】【超】【斗】【恶】【钢】【龙】中选择1种属性。受到这个招式影响的宝可梦的弱点，变为被选择的属性。这个效果，一直持续到受到这个招式影响的宝可梦离开战斗场。［弱点按「×2」进行伤害计算。］",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0137",
+        "pokedexText": "近年来十分活跃于电脑空间。到处检查有没有可疑的数据。",
+        "height": 0.8,
+        "weight": 36.5,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

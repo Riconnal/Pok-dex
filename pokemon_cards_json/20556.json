@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20556,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/940E58400507409E80DF5CC97F8A151B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/940E58400507409E80DF5CC97F8A151B.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的狃拉",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "136/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P0215",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "暗算",
+                "abilityText": "给对手的1只备战宝可梦造成其身上放置的伤害指示物数量×20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "7,7",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "钩爪宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0215",
+        "pokedexText": "潜藏在黑暗中让自己不显眼，然后对猎物展开袭击，是非常狡猾的宝可梦。",
+        "height": 0.9,
+        "weight": 28.0,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

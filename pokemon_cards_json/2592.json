@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2592,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2730104662F4E0C9F88D04670C5F275.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2730104662F4E0C9F88D04670C5F275.png",
+        "evolveText": "基础",
+        "cardName": "可达鸭",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "011/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P054",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头痛",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，对手无法从手牌使出训练家。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "鸭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "054",
+        "pokedexText": "使用念力会头痛，所以平时会尽量不做任何事，就在发呆中度过哦。",
+        "height": 0.8,
+        "weight": 19.6,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18422,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2438FFBC1F2D47B0A19FBD0D2F2FA2CB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2438FFBC1F2D47B0A19FBD0D2F2FA2CB.png",
+        "evolveText": "1阶进化",
+        "cardName": "黑鲁加",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "08 07/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/17/15/pvwRPUhsrX1mH92Sqsv4E2bLSFIfQ2FN.png",
+        "commodityCode": "CBB5C",
+        "rarity": "21",
+        "rarityText": "★★★",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P229",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "大声咆哮",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用招式的伤害「-100」。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "阴暗宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0229",
+        "pokedexText": "听到它恐怖的长嚎后，宝可梦会浑身发抖，一溜烟地回到自己的巢里。",
+        "height": 1.4,
+        "weight": 35.0,
+        "illustratorName": [
+            "Taiga Kasai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.5",
+                "commodityCode": "CBB5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

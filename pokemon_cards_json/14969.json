@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14969,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A81BF933B5884252AA8142BB3BDCC07C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A81BF933B5884252AA8142BB3BDCC07C.png",
+        "evolveText": "基础",
+        "cardName": "吃吼霸",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "038/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P0977",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "整吞补给",
+                "abilityText": "查看自己牌库上方5张卡牌，选择其中任意数量的基本能量，附着于这只宝可梦身上。将剩余的卡牌放回牌库并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水炮飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11,11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "大鲶宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0977",
+        "pokedexText": "虽然是个大胃王，却不怎么擅长捕食。会和米立龙联手捕捉猎物。",
+        "height": 12.0,
+        "weight": 220.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

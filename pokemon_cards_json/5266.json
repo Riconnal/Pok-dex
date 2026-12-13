@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5266,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DCDD1CE239194379A568BFDFA151E4D7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DCDD1CE239194379A568BFDFA151E4D7.png",
+        "evolveText": "基础",
+        "cardName": "白蓬蓬V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "083/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "9",
+        "rarityText": "SSR",
+        "hp": 180,
+        "attribute": "1",
+        "yorenCode": "Y577",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "幸福配对",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。选择自己弃牌区中的1张支援者，在给对手看过之后，加入手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "飘飘扬",
+                "abilityText": "若希望，可将这只宝可梦，以及放于其身上的所有卡牌，放回自己的牌库并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

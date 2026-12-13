@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14979,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CF4DF3359FC4477795660786D91FDB4C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CF4DF3359FC4477795660786D91FDB4C.png",
+        "evolveText": "基础",
+        "cardName": "捷克罗姆",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "049/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P644",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "粉碎短路",
+                "abilityText": "在造成伤害前，将放于对手战斗宝可梦身上的「宝可梦道具」放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "落雷",
+                "abilityText": "给自己的1只备战宝可梦，也造成40伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "黑阴宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0644",
+        "pokedexText": "用尾巴制造出电。把全身隐藏在雷云里，在合众地区的空中飞行。",
+        "height": 2.9,
+        "weight": 345.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10910,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9FBCBCEFA2944BBD9BC50613C371D7B6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9FBCBCEFA2944BBD9BC50613C371D7B6.png",
+        "evolveText": "基础",
+        "cardName": "金属怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "185/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "8",
+        "yorenCode": "P375",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "子弹拳",
+                "abilityText": "抛掷2次硬币，追加造成正面次数×30点伤害。",
+                "abilityCost": "8,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "铁爪宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "375",
+        "pokedexText": "２只铁哑铃因磁力结合起来了。因为有了２个大脑，精神力量也强化到了２倍。",
+        "height": 1.2,
+        "weight": 202.5,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16078,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CCA7A66FD645449F977C472FB982F654.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CCA7A66FD645449F977C472FB982F654.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨钳螳螂",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "085/052",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/05/10/xRZYQ7OO2OAPAog4T609qIqvD3zQxN15.png",
+        "commodityCode": "CSVL2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P212",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "惩罚巨钳",
+                "abilityText": "追加造成对手场上拥有特性的宝可梦数量×50伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "居合劈",
+                "abilityText": "none",
+                "abilityCost": "8,8",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "钳子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0212",
+        "pokedexText": "不管抓到的东西有多坚硬，都能用含有钢铁成分的钳子将其夹得粉碎。",
+        "height": 1.8,
+        "weight": 118.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "游历专题包",
+                "commodityCode": "CSVL2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

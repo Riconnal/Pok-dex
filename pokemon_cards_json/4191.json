@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4191,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF936ADBF23B44ECAD97EFE0D2D0B9AB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF936ADBF23B44ECAD97EFE0D2D0B9AB.png",
+        "evolveText": "1阶进化",
+        "cardName": "九尾",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "025/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "Y394",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰缠身",
+                "abilityText": "选择自己弃牌区中的1张【火】能量，附着于这只宝可梦身上。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "火焰鬃毛",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "038",
+        "pokedexText": "每一根尾巴里都蕴含着神通力。据说它的寿命长达１０００年。",
+        "height": 1.1,
+        "weight": 19.9,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

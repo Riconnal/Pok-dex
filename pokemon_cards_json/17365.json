@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17365,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A1F1285B2A244D398287F9E1C451D913.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A1F1285B2A244D398287F9E1C451D913.png",
+        "evolveText": "1阶进化",
+        "cardName": "龙头地鼠",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "228/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/WU8e0mr4r1VKzdJXVTtuUPmWIJ2aM1Fy.png",
+        "commodityCode": "MISSION07",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P530",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泥巴射击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成50伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "地底宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0530",
+        "pokedexText": "有许多看似自然形成的洞窟其实都是龙头地鼠一阵乱钻之后留下来的。",
+        "height": 0.7,
+        "weight": 40.4,
+        "illustratorName": [
+            "Bun Toujo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第七弹",
+                "commodityCode": "MISSION07"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

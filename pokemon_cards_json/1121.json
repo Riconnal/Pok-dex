@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1121,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7163C935905E46FF950786D625AC29EF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7163C935905E46FF950786D625AC29EF.png",
+        "evolveText": "1阶进化",
+        "cardName": "黑鲁加",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "034/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "2",
+        "yorenCode": "P229",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "诡计",
+                "abilityText": "从自己牌库中抽出任意1张卡牌，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "群战攻击",
+                "abilityText": "如果自己的手牌张数比对手多的话，追加造成80点伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "阴暗宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "229",
+        "pokedexText": "愤怒时从嘴里喷出的火焰中还混合着毒素，被灼伤的话，就会疼痛不止。",
+        "height": 1.4,
+        "weight": 35.0,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6715,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C6A929F8E4EF46E695051D6F516A786F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C6A929F8E4EF46E695051D6F516A786F.png",
+        "evolveText": "1阶进化",
+        "cardName": "火炎狮",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "024/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P668",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "破坏之爪",
+                "abilityText": "选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "王者宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "668",
+        "pokedexText": "会吐出摄氏６０００度的气息，但不会用于猎物。因为更喜欢吃生的肉。",
+        "height": 1.5,
+        "weight": 81.5,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

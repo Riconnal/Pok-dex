@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22560,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9C709FC5A3D84DC080EC19B8264D3346.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9C709FC5A3D84DC080EC19B8264D3346.png",
+        "evolveText": "基础",
+        "cardName": "冷水猴",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "105/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P515",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "泼水宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0515",
+        "pokedexText": "头上的毛发丛里储藏的水充满了营养。如果给植物浇了，就会茁壮成长。",
+        "height": 0.6,
+        "weight": 13.5,
+        "illustratorName": [
+            "Hoshino KURO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

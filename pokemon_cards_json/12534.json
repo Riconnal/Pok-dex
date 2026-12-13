@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12534,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/749FAE5B9DD646D490E562DCB0181789.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/749FAE5B9DD646D490E562DCB0181789.png",
+        "evolveText": "1阶进化",
+        "cardName": "顽皮雷弹",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "043/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P101",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "雷弹连锁",
+                "abilityText": "在造成伤害前，将任意数量的放于自己场上宝可梦身上的「宝可梦道具」放于弃牌区，追加造成其张数×40伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "电球",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0101",
+        "pokedexText": "虽然存储的电能越多就越是能够高速移动，但同时也会更容易爆炸。",
+        "height": 1.2,
+        "weight": 66.6,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

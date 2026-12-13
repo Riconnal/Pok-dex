@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2946,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/45DB5B5BA49F4F18B9AC8695EF880377.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/45DB5B5BA49F4F18B9AC8695EF880377.png",
+        "evolveText": "基础",
+        "cardName": "尼多朗",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "042/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P032",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "角撞",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "毒针宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "032",
+        "pokedexText": "会躲在草丛里只露出耳朵来探察周围的情况。能用有剧毒的角来保护自己。",
+        "height": 0.5,
+        "weight": 9.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

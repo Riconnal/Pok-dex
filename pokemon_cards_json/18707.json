@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18707,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/135DB747FEAB44E588363DDDCF04BBDB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/135DB747FEAB44E588363DDDCF04BBDB.png",
+        "evolveText": "1阶进化",
+        "cardName": "铝钢桥龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "137/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "8",
+        "yorenCode": "P1018",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "钢之栈桥",
+                "featureDesc": "只要这只宝可梦在场上，身上附着了【钢】能量的自己所有宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "钢铁引爆",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "合金宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "1018",
+        "pokedexText": "会在山里挖洞寻找食物。身体坚硬，即使遇到塌方也毫无问题。",
+        "height": 2.0,
+        "weight": 60.0,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

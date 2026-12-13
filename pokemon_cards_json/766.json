@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 766,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BF8A470A000E4FA49E06E9A34726B307.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BF8A470A000E4FA49E06E9A34726B307.png",
+        "evolveText": "1阶进化",
+        "cardName": "呆呆王",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "011/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P199",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "记忆消散",
+                "abilityText": "查看对手的手牌，将其中1张卡牌，放于放逐区。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "王者宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "199",
+        "pokedexText": "迷路就问呆呆王，也有地区流传着这样的俗语，可见它因聪明而广为人知。",
+        "height": 2.0,
+        "weight": 79.5,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

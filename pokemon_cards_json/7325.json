@@ -1,0 +1,49 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7325,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A3E6E3B5E6FA44F7B5022DCCE3A69731.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A3E6E3B5E6FA44F7B5022DCCE3A69731.png",
+        "evolveText": "V进化",
+        "cardName": "飞翔皮卡丘VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "024/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 310,
+        "attribute": "4",
+        "yorenCode": "Y772",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极巨气球",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到【基础】宝可梦的招式的伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13809,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5F078B2600F241658F2C32B11EABF6F0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5F078B2600F241658F2C32B11EABF6F0.png",
+        "evolveText": "基础",
+        "cardName": "雷伊布V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "03 13/14",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/09/mf87r3dhJuXKiyGGiM6kuKveiNBYoNnZ.png",
+        "commodityCode": "CBB2C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 190,
+        "attribute": "4",
+        "yorenCode": "Y813",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闪电之矢",
+                "abilityText": "给对手的1只宝可梦，造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "飞弹针",
+                "abilityText": "抛掷4次硬币，造成正面次数×60点伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "ruleText": "当宝可梦【V】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.2",
+                "commodityCode": "CBB2C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

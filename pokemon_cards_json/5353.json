@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5353,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0F61CB05090D4B469FBC29F8C4FFE266.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0F61CB05090D4B469FBC29F8C4FFE266.png",
+        "evolveText": "1阶进化",
+        "cardName": "茸茸羊",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "036/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P180",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "麻痹拳",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "冲击伏特",
+                "abilityText": "将附着于这只宝可梦身上的【雷】能量，全部放于弃牌区。",
+                "abilityCost": "4,4",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "绵毛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "180",
+        "pokedexText": "体毛中蓄满电力后，尾巴就会发光。会射出碰到就会被电麻的体毛。",
+        "height": 0.8,
+        "weight": 13.3,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

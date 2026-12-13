@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1765,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0B13A77E6C714B94B16FD66D3EF58249.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0B13A77E6C714B94B16FD66D3EF58249.png",
+        "evolveText": "基础",
+        "cardName": "伊裴尔塔尔",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "180/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P717",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "穿堂风",
+                "abilityText": "如果场上有竞技场的话，则追加造成20点伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "暗影冲击",
+                "abilityText": "给自己的1只宝可梦身上，放置3个伤害指示物。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "破坏宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "717",
+        "pokedexText": "展开翅膀和尾羽，闪着红色光芒时，就会吸取生物的生命，是传说的宝可梦。",
+        "height": 5.8,
+        "weight": 203.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

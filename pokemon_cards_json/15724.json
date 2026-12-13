@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15724,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0499278E358A41C2A691C71775329461.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0499278E358A41C2A691C71775329461.png",
+        "evolveText": "1阶进化",
+        "cardName": "雪妖女ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "137/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 250,
+        "attribute": "1",
+        "yorenCode": "Y1362",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "镜花水月",
+                "featureDesc": "当这只宝可梦，在战斗场上【昏厥】时，自己抛掷1次硬币。如果为正面，则对手拿取的奖赏卡将减少1张。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冰霜子弹",
+                "abilityText": "给对手的1只备战宝可梦，也造成20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

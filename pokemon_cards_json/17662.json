@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17662,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/45B3118B4526457C95178205164CFD72.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/45B3118B4526457C95178205164CFD72.png",
+        "evolveText": "2阶进化",
+        "cardName": "轰擂金刚猩",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "022/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 180,
+        "attribute": "1",
+        "yorenCode": "P812",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "鼓击",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，使用招式所需能量和【撤退】所需能量，各增加1个【无】能量。",
+                "abilityCost": "1",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "木槌",
+                "abilityText": "给这只宝可梦也造成50伤害。",
+                "abilityCost": "1,1",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "鼓手宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0812",
+        "pokedexText": "能够通过打鼓来控制特别的树桩中的力量，操纵树根进行战斗。",
+        "height": 2.1,
+        "weight": 90.0,
+        "illustratorName": [
+            "toriyufu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

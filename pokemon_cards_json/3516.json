@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3516,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8E8A202AA756417DABC891EEC55D2397.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8E8A202AA756417DABC891EEC55D2397.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "013/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摆尾拍击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "雷电球",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "025",
+        "pokedexText": "有积存电力的特质。在皮卡丘群居的森林里会落雷不断，十分危险。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

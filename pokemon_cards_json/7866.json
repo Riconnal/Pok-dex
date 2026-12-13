@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7866,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7AF0DF6B83A94E13848CEE5F22BF1D46.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7AF0DF6B83A94E13848CEE5F22BF1D46.png",
+        "evolveText": "基础",
+        "cardName": "图图犬",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "114/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P235",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "现场绘画",
+                "abilityText": "将自己手牌中任意数量的基本能量给对手查看，追加造成给对手查看过的基本能量的属性种类数量×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "画画宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "235",
+        "pokedexText": "会用尾巴前端渗出的体液画下标记。对于有些标记，爱好者会以高价买卖。",
+        "height": 1.2,
+        "weight": 58.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

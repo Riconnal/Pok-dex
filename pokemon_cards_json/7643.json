@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7643,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/34FABB8CE5B1421AB7F63560CB749780.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/34FABB8CE5B1421AB7F63560CB749780.png",
+        "evolveText": "2阶进化",
+        "cardName": "锹农炮虫",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "054/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "4",
+        "yorenCode": "P738",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "电气引爆",
+                "abilityText": "将附着于这只宝可梦身上的2个【雷】能量放于弃牌区，给对手的1只宝可梦，造成200点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "锹形虫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "738",
+        "pokedexText": "如果它在飞翔时把虫电宝抱住当作备用电池，就能连续发射电力超高的电磁光束。",
+        "height": 1.5,
+        "weight": 45.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4057,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2439D4BCFA2C49BCBD32D6A956DFD16D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2439D4BCFA2C49BCBD32D6A956DFD16D.png",
+        "evolveText": "基础",
+        "cardName": "木木枭",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "050/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P722",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "捉迷藏",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "草羽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "722",
+        "pokedexText": "射出像刀刃般锐利的羽毛进行攻击。\n脚上的力量也很强，脚踢也不可小觑。",
+        "height": 0.3,
+        "weight": 1.5,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

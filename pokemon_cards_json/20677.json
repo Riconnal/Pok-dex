@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20677,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF9E75D42E8A4B9A945B32C3C3FAA4E0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF9E75D42E8A4B9A945B32C3C3FAA4E0.png",
+        "evolveText": "基础",
+        "cardName": "猛雷鼓ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "008/031",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/10/p7ihSAWk74Y7wZtGWXFSpxbWYav5bXLV.png",
+        "commodityCode": "CSVM2aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 240,
+        "attribute": "10",
+        "yorenCode": "Y1399",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞溅咆哮",
+                "abilityText": "将自己的手牌全部放于弃牌区，从牌库上方抽取6张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "极雷轰",
+                "abilityText": "将自己场上宝可梦身上附着的任意数量的基本能量放于弃牌区，造成其张数×70伤害。",
+                "abilityCost": "4,6",
+                "abilityDamage": "70×"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 3,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 猛雷鼓ex",
+                "commodityCode": "CSVM2aC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21176,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8A57B1A0AD94477D884D2E3FADD683D4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8A57B1A0AD94477D884D2E3FADD683D4.png",
+        "evolveText": "2阶进化",
+        "cardName": "巨金怪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "030/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "5",
+        "yorenCode": "P376",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摔碎",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "联合光束",
+                "abilityText": "如果自己的备战区中有「铁哑铃」「金属怪」的话，则追加造成150伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "130+"
+            }
+        ],
+        "pokemonCategory": "铁足宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0376",
+        "pokedexText": "能收起４条腿飞行。它的４个头脑据说比超级计算机还优秀。",
+        "height": 1.6,
+        "weight": 550.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

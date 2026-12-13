@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6058,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9C2E3FEF5991418B8D8EB6AE573EDA74.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9C2E3FEF5991418B8D8EB6AE573EDA74.png",
+        "evolveText": "2阶进化",
+        "cardName": "黑夜魔灵",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "019/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "5",
+        "yorenCode": "P477",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "灵魂漂白",
+                "featureDesc": "只要这只宝可梦在场上，双方场上宝可梦身上附有的特殊能量的效果全部消除，被视作1个【无】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "幽魂射击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "抓握宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "477",
+        "pokedexText": "没人知道它是否拥有意识。会从来自灵界的电波中接受指示，将人和宝可梦带走。",
+        "height": 2.2,
+        "weight": 106.6,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22913,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7C72BE5E82D6473FA061DD3F208490AA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7C72BE5E82D6473FA061DD3F208490AA.png",
+        "evolveText": "基础",
+        "cardName": "轻飘飘",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "124/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P592",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大海之影",
+                "abilityText": "在下一个对手的回合，对手无法从手牌使出物品。",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "漂浮宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0592",
+        "pokedexText": "会用薄纱般的手臂缠住对手的身体不放，将其拖向海底。",
+        "height": 1.2,
+        "weight": 33.0,
+        "illustratorName": [
+            "Shinya Komatsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

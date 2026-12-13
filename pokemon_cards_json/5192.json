@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5192,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E29F9446821E40AD85E37FC2DBC86679.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E29F9446821E40AD85E37FC2DBC86679.png",
+        "evolveText": "1阶进化",
+        "cardName": "丰蜜龙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "009/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P842",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "美味香气",
+                "featureDesc": "在自己的回合可以使用1次。抛掷1次硬币如果为正面，则选择对手备战区的1只【基础】宝可梦，将其与战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "苹果汁宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "842",
+        "pokedexText": "啃果虫吃了甜苹果后进化而成。以虫宝可梦为食，会从体内发出甜甜的香味引诱它们上钩。",
+        "height": 0.4,
+        "weight": 13.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

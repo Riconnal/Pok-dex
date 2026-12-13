@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2666,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A89D29734D9A4D0BB75E3550581CCDF6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A89D29734D9A4D0BB75E3550581CCDF6.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 穿山鼠",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "091/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P027",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "欢闹",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "金属爪",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "027",
+        "pokedexText": "在逃离火山喷发的途中移居到了雪山上。冰甲壳硬如钢铁。",
+        "height": 0.7,
+        "weight": 40.0,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

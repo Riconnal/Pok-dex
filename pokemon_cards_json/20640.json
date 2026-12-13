@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20640,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/66FFE1A158CA45079624C1D77A95728F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/66FFE1A158CA45079624C1D77A95728F.png",
+        "evolveText": "基础",
+        "cardName": "多龙梅西亚",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "005/034",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/10/MD4uEItqJfoPaEdNqFuo8FXxcLhlteHz.png",
+        "commodityCode": "CSVM2bC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "10",
+        "yorenCode": "P885",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小哀怨",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "2,5",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "哀怨宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "0885",
+        "pokedexText": "明明不吃却又会咬住铁臂枪虾不放。听说这是它生前遗留下来的活动习性。",
+        "height": 0.5,
+        "weight": 2.0,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 多龙巴鲁托ex",
+                "commodityCode": "CSVM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

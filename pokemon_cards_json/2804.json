@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2804,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1FE79D84F79647DEBE937B4E386F64BA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1FE79D84F79647DEBE937B4E386F64BA.png",
+        "evolveText": "基础",
+        "cardName": "飞腿郎",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "084/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P106",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "特殊组合技",
+                "abilityText": "这个招式，只有在上一个自己的回合「快拳郎」使用了「击中脱离」的情况下才可以使用。给对手的1只备战宝可梦，造成90点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "百万吨重踢",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "踢腿宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "106",
+        "pokedexText": "腿能自由地伸缩，即使离得很远，也能把对手踢飞。",
+        "height": 1.5,
+        "weight": 49.8,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

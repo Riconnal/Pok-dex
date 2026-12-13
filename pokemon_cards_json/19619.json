@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19619,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C585312C5AFA452A9FAD8C41EB63F24F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C585312C5AFA452A9FAD8C41EB63F24F.png",
+        "evolveText": "基础",
+        "cardName": "铁毒蛾",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "027/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P0994",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "高热反应堆",
+                "featureDesc": "在自己的回合，当这只宝可梦从备战区被放入战斗场时，可使用1次。选择任意数量的自己场上宝可梦身上附着的【火】能量，转附于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高温光线",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「高温光线」。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0994",
+        "pokedexText": "没有捕获记录。资料不足。其特征与古老的书籍里所记载的物体一致。",
+        "height": 1.2,
+        "weight": 36.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

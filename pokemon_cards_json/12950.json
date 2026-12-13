@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12950,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/008A87496BEC470B8EE73472638A8739.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/008A87496BEC470B8EE73472638A8739.png",
+        "evolveText": "基础",
+        "cardName": "帕底亚 肯泰罗",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "015/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "Y1245",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愤怒之角",
+                "abilityText": "追加造成这只宝可梦身上放置的伤害指示物数量×10伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "火焰突进",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "暴牛宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0128",
+        "pokedexText": "会喷出高温的鼻息，因此被命名为火炽种。３根尾巴总是拧在一起。",
+        "height": 1.4,
+        "weight": 85.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

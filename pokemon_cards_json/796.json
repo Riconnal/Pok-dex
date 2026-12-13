@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 796,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7120F55EDC434079A85548FF55AF2DEC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7120F55EDC434079A85548FF55AF2DEC.png",
+        "evolveText": "1阶进化",
+        "cardName": "念力土偶",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "041/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P344",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "念力",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "奇迹旋转",
+                "abilityText": "造成自己弃牌区中「大吾的决断」张数×40点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "40×"
+            }
+        ],
+        "pokemonCategory": "泥偶宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "344",
+        "pokedexText": "据说是２万年前的古代人用泥土做的泥偶附有了生命。",
+        "height": 1.5,
+        "weight": 108.0,
+        "illustratorName": [
+            "Yumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

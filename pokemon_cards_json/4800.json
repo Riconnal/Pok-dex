@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4800,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F21F88B90164D51A73AC09543E40111.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F21F88B90164D51A73AC09543E40111.png",
+        "evolveText": "1阶进化",
+        "cardName": "掘地兔",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "097/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P660",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "大地粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,6,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "挖洞宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "660",
+        "pokedexText": "力量不亚于挖掘机，连坚硬的岩盘也能挖掘。在隧道建设工程中十分活跃。",
+        "height": 1.0,
+        "weight": 42.4,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

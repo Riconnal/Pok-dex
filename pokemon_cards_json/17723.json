@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17723,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/04A6917187804930B485434736EF32DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/04A6917187804930B485434736EF32DE.png",
+        "evolveText": "1阶进化",
+        "cardName": "超能艳鸵",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "093/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P0956",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "神秘之眼",
+                "abilityText": "选择对手1只已经进化的宝可梦，移除其身上的1张「进化卡」使其退化。将被移除的卡牌，放回对手的手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "螺旋吸取",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "5,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "鸵鸟宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0956",
+        "pokedexText": "会从彩色的褶边的缝隙间释放出精神力量，借此以时速２００公里的速度狂奔。",
+        "height": 1.9,
+        "weight": 90.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

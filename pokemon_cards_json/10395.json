@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10395,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/486038337CB4407BB82FB57ECE7FA570.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/486038337CB4407BB82FB57ECE7FA570.png",
+        "evolveText": "1阶进化",
+        "cardName": "酷豹",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "092/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P510",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱抓",
+                "abilityText": "抛掷3次硬币，造成正面次数×40点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40×"
+            },
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "冷酷宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "510",
+        "pokedexText": "虽然人们容易被它美丽的毛发和身姿所迷惑，但它其实是一种善变而凶暴的宝可梦。",
+        "height": 1.1,
+        "weight": 37.5,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

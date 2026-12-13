@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13913,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/429567D3486F4828B9A5D1554D276F69.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/429567D3486F4828B9A5D1554D276F69.png",
+        "evolveText": "基础",
+        "cardName": "小锻匠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "043/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/14/13/YIfIMGvoFEXE1TccQx6Qa7WhJkfsEMrT.png",
+        "commodityCode": "MISSION02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P0957",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "潜力",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "5",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "锤炼宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0957",
+        "pokedexText": "敲打铁屑来制作锤子。直到做出满意的作品前，会一遍又一遍地重做。",
+        "height": 0.4,
+        "weight": 8.9,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第二弹",
+                "commodityCode": "MISSION02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

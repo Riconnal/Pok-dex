@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10549,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8B2CC8E068544E6E892C328E8A8D55BB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8B2CC8E068544E6E892C328E8A8D55BB.png",
+        "evolveText": "基础",
+        "cardName": "巨石丁",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "083/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P874",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "力量之石",
+                "abilityText": "选择自己手牌中最多2张【斗】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "放逐射击",
+                "abilityText": "将对手牌库上方的1张卡牌，放于放逐区。",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "巨石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "874",
+        "pokedexText": "伫立在大草原里，每天眺望着日升日落。擅长强而有力的踢技。",
+        "height": 2.5,
+        "weight": 520.0,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

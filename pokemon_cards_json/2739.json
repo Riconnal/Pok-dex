@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2739,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7CB6BB4EBE414CC285E2B5623B346457.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7CB6BB4EBE414CC285E2B5623B346457.png",
+        "evolveText": "2阶进化",
+        "cardName": "摇篮百合",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "019/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P346",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "摇晃束缚",
+                "featureDesc": "只要这只宝可梦在场上，对手处于特殊状态的宝可梦，无法撤退。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毒触手",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "藤壶宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "346",
+        "pokedexText": "平常栖息在海的浅滩底部，退潮的时候就爬到陆地上，四处寻找猎物。",
+        "height": 1.5,
+        "weight": 60.4,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

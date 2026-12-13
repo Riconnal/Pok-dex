@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3268,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F09FC341433E4AE1A644410F47899AAA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F09FC341433E4AE1A644410F47899AAA.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭雀",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "033/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P662",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蓄能焰袭",
+                "abilityText": "将自己牌库中的1张【火】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "火花宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "662",
+        "pokedexText": "向草丛挥撒火花。然后大口吞食被火焰吓到从草丛跳出来的虫宝可梦。",
+        "height": 0.7,
+        "weight": 16.0,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19621,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/039471D1B0EA4CDAB6D406F9042395D8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/039471D1B0EA4CDAB6D406F9042395D8.png",
+        "evolveText": "基础",
+        "cardName": "呆呆兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "031/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P079",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "摆尾拍击",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "憨憨宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0079",
+        "pokedexText": "总是在发呆，不知道它在想些什么。很擅长用尾巴来钓食物。",
+        "height": 1.2,
+        "weight": 36.0,
+        "illustratorName": [
+            "Natsumi Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

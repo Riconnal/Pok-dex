@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5304,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9A8AC1CC83364D87860C537E4FEF2549.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9A8AC1CC83364D87860C537E4FEF2549.png",
+        "evolveText": "1阶进化",
+        "cardName": "猫头夜鹰",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "033/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P164",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "翅膀攻击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "山劫",
+                "abilityText": "选择这只宝可梦，和对手的1只备战宝可梦，将宝可梦，及放于其身上的所有卡牌，各放回牌库并重洗牌库。如果对手备战区没有宝可梦的话，则这个招式失败。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "猫头鹰宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "164",
+        "pokedexText": "开始思考事情时，会将脖子旋转１８０度，以此提高大脑的工作效率。",
+        "height": 1.6,
+        "weight": 40.8,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

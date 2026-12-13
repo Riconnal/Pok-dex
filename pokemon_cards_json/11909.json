@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11909,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FA5F2648D3304DE6BAB44E10A2210C6A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FA5F2648D3304DE6BAB44E10A2210C6A.png",
+        "evolveText": "基础",
+        "cardName": "巨石丁",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "082/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P874",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "坚硬身躯",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "百万吨重踢",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "巨石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0874",
+        "pokedexText": "在距离它生息地很远的地方，有岩盘和它身体的岩石成分是一致的。",
+        "height": 2.5,
+        "weight": 520.0,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

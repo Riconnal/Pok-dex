@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1102,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/01A22BFE8E134243A2F3EC7408B19564.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/01A22BFE8E134243A2F3EC7408B19564.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴雪王",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "015/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P460",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "树冰之恩",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。将自己弃牌区中的1张【草】能量，附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "催眠重锤",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "1,11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "树冰宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "460",
+        "pokedexText": "静静地生活在万年积雪的山脉。会引发暴风雪来隐藏自己。",
+        "height": 2.2,
+        "weight": 135.5,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

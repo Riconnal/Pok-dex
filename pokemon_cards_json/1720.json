@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1720,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3138EBB7AD5D4536AB715B9A2231B7A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3138EBB7AD5D4536AB715B9A2231B7A8.png",
+        "evolveText": "基础",
+        "cardName": "大岩蛇",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "135/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P095",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩盘压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-20」。",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "岩蛇宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "095",
+        "pokedexText": "以惊人之势钻地觅食。在它通过之后形成的洞穴会被地鼠们当作自己的住处。",
+        "height": 8.8,
+        "weight": 210.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

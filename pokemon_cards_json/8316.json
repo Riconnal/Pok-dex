@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8316,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CE1556E88999402A982F4F9BEB5A5B48.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CE1556E88999402A982F4F9BEB5A5B48.png",
+        "evolveText": "基础",
+        "cardName": "灰尘山V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "067/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "7",
+        "yorenCode": "Y892",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "垃圾臭气",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "7,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "污泥炸弹",
+                "abilityText": "none",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

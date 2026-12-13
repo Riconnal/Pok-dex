@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6700,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3505C53854C846C4B9C01E63B2DD4601.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3505C53854C846C4B9C01E63B2DD4601.png",
+        "evolveText": "1阶进化",
+        "cardName": "裙儿小姐",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "005/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P549",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摇晃花朵",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【睡眠】状态。如果为反面，则使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "1,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "花饰宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "549",
+        "pokedexText": "因为美丽而受其他宝可梦喜爱。头上的花如果疏于照料，很快就会腐烂枯萎。",
+        "height": 1.1,
+        "weight": 16.3,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

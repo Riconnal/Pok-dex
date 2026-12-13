@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4294,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/04CDBD2580724D54859557FEAAA8D11C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/04CDBD2580724D54859557FEAAA8D11C.png",
+        "evolveText": "基础",
+        "cardName": "长毛巨魔V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "128/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "7",
+        "yorenCode": "Y476",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "尖峰拳斗",
+                "abilityText": "选择附着于这只宝可梦身上的2个【恶】能量，放回手牌。",
+                "abilityCost": "7,7,7",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

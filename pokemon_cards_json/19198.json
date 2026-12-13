@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19198,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4ABC09A3810448398924E34A363717AC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4ABC09A3810448398924E34A363717AC.png",
+        "evolveText": "1阶进化",
+        "cardName": "来悲粗茶ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "008/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/ZTYtkmFEbLThafqWmJ9UJs8RhEyKTFOw.png",
+        "commodityCode": "CSVNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 240,
+        "attribute": "1",
+        "yorenCode": "Y1501",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "再煮悲茶",
+                "abilityText": "将自己弃牌区中所有「基本【草】能量」给对手查看，将其张数×2个伤害指示物，放置于对手的1只宝可梦身上。然后，将给对手查看过的能量放回牌库并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "抹茶飞溅",
+                "abilityText": "将自己所有宝可梦的HP，各回复「30」。",
+                "abilityCost": "1,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "北上乡专题包（5张装）",
+                "commodityCode": "CSVNC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

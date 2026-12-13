@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14670,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3B0C7DF2D0F1497ABFCAC0C6519E35B3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3B0C7DF2D0F1497ABFCAC0C6519E35B3.png",
+        "evolveText": "基础",
+        "cardName": "古简蜗",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "013/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P1001",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "绿叶生成",
+                "abilityText": "选择自己弃牌区中最多2张「基本【草】能量」，附着于自己的1只宝可梦身上。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "贪欲制约",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，使用招式所需能量，增加2个【无】能量。",
+                "abilityCost": "1,1,1,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "灾厄宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "1001",
+        "pokedexText": "吸取草木的能量，使周围的森林瞬间干枯，田地的农作物歉收。",
+        "height": 1.5,
+        "weight": 74.2,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

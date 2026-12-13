@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4639,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C0D782BB36AB4B1798504CBDA36AB72F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C0D782BB36AB4B1798504CBDA36AB72F.png",
+        "evolveText": "基础",
+        "cardName": "花岩怪",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "063/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P442",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "分担怨恨",
+                "abilityText": "双方各自将牌库上方1张卡牌放于弃牌区。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "懊悔水滴",
+                "abilityText": "将与自己弃牌区中的宝可梦张数相同数量的伤害指示物，放置于对手的战斗宝可梦身上。",
+                "abilityCost": "7,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "封印宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "442",
+        "pokedexText": "因为５００年前作恶多端，而导致身体被绑缚在楔石的裂缝里。",
+        "height": 1.0,
+        "weight": 108.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

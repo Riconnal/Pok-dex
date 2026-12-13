@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7109,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A9ACCEC3192644F6B27F860CE6BF1962.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A9ACCEC3192644F6B27F860CE6BF1962.png",
+        "evolveText": "基础",
+        "cardName": "苹裹龙V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "001/019",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/16/17/hyhw1aZA7i7tpofHatR7nPnJePpkeuUZ.png",
+        "commodityCode": "CSCC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "1",
+        "yorenCode": "Y704",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "酸酸唾液",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，使用招式所需能量，增加2个【无】能量。",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "翅膀攻击",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "卡组构筑礼盒 洪荒演武 激",
+                "commodityCode": "CSCC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

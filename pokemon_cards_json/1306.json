@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1306,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1A916C433D134067B16F9A125D3CCBC0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1A916C433D134067B16F9A125D3CCBC0.png",
+        "evolveText": "基础",
+        "cardName": "猫鼬少",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "219/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P734",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "巡回宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "734",
+        "pokedexText": "无论什么都能用锐利的牙齿咬住。原本并不住在阿罗拉，是从其他地区被带过来的。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "match"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

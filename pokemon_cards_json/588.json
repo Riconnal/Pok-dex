@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 588,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BB6D1D2A4200483B96FBAA726A9F06CF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BB6D1D2A4200483B96FBAA726A9F06CF.png",
+        "evolveText": "基础",
+        "cardName": "电束木",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "157/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P796",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闪光弹",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "外来电缆",
+                "abilityText": "如果自己的剩余奖赏卡张数为3张的话，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "灯饰宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "796",
+        "pokedexText": "从究极之洞出现。因为袭击了发电厂，所以被认为电力就是它的能量。",
+        "height": 3.8,
+        "weight": 100.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15930,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FBEFDB49418F493486DCB246A103335B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FBEFDB49418F493486DCB246A103335B.png",
+        "evolveText": "1阶进化",
+        "cardName": "掘地兔",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "072/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P660",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "掷泥",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "敲打重锤",
+                "abilityText": "将对手牌库上方1张卡牌放于弃牌区。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "挖洞宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0660",
+        "pokedexText": "肚子上的体毛保温性能优秀。在过去，人们会用它的落毛来制作保暖服装。",
+        "height": 1.0,
+        "weight": 42.4,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

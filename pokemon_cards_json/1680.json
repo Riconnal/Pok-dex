@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1680,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E5D50401CC924882A1A0E05C0CEDB728.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E5D50401CC924882A1A0E05C0CEDB728.png",
+        "evolveText": "基础",
+        "cardName": "电电虫",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "095/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P595",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小型冲击",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "吸附宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "595",
+        "pokedexText": "因为自己不能制造电，所以会附在其它大型宝可梦身上吸取静电。",
+        "height": 0.1,
+        "weight": 0.6,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

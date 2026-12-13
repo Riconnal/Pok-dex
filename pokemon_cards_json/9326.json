@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9326,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/909494F1969F45B5B73C8BF2D53A4BB3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/909494F1969F45B5B73C8BF2D53A4BB3.png",
+        "evolveText": "基础",
+        "cardName": "超梦",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "051/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P150",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "生命汲取者",
+                "abilityText": "回复这只宝可梦「20」点HP。",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "精神燃烧",
+                "abilityText": "none",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "基因宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "150",
+        "pokedexText": "因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。",
+        "height": 2.0,
+        "weight": 122.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

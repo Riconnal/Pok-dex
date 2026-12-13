@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12833,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E828B37626FD4C36B1EFD48E222D34AC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E828B37626FD4C36B1EFD48E222D34AC.png",
+        "evolveText": "基础",
+        "cardName": "豆蟋蟀",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "013/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P0919",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踹",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "蝗虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0919",
+        "pokedexText": "总是将第３双脚折起来。拥有陷入危机时能够跳跃１０米以上的脚力。",
+        "height": 0.2,
+        "weight": 1.0,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

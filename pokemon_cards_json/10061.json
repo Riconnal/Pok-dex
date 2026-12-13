@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10061,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D3967AECD73E474F9320ED591D8E2C4D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D3967AECD73E474F9320ED591D8E2C4D.png",
+        "evolveText": "基础",
+        "cardName": "玛纳霏",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "146/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P490",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "牵引海流",
+                "abilityText": "查看对手的手牌，选择其中最多2张【基础】宝可梦，放于对手的备战区。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水流子弹",
+                "abilityText": "给对手的1只备战宝可梦，也造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "回游宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "490",
+        "pokedexText": "拥有神奇的能力，能与任何宝可梦心意相通。",
+        "height": 0.3,
+        "weight": 1.4,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20674,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D9C817B14B6F484385E7A4D9630C943D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D9C817B14B6F484385E7A4D9630C943D.png",
+        "evolveText": "基础",
+        "cardName": "故勒顿",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "005/031",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/10/p7ihSAWk74Y7wZtGWXFSpxbWYav5bXLV.png",
+        "commodityCode": "CSVM2aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P1007",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "波状猛攻",
+                "abilityText": "在上一个自己的回合，如果这只宝可梦以外的「古代」宝可梦使用了招式的话，则追加造成150伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "1007",
+        "pokedexText": "它似乎就是古老的探险记所提到的翼大王本尊。据记载，它曾用拳头击裂大地。",
+        "height": 2.5,
+        "weight": 303.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 猛雷鼓ex",
+                "commodityCode": "CSVM2aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

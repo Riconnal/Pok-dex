@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20099,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8BBAC9F1C93E451AA0801219CEADBEB7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8BBAC9F1C93E451AA0801219CEADBEB7.png",
+        "evolveText": "2阶进化",
+        "cardName": "玛俐的长毛巨魔ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "148/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 320,
+        "attribute": "7",
+        "yorenCode": "Y1594",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "庞克泵感",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可以使用1次。选择自己牌库中最多5张「基本【恶】能量」，以任意方式附着于自己的「玛俐的宝可梦」身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗影子弹",
+                "abilityText": "给对手的1只备战宝可梦也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "7,7",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

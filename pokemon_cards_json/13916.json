@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13916,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FD5472A62EA44AFEACA8335FB17309F2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FD5472A62EA44AFEACA8335FB17309F2.png",
+        "evolveText": "基础",
+        "cardName": "噗隆隆",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "046/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/14/13/YIfIMGvoFEXE1TccQx6Qa7WhJkfsEMrT.png",
+        "commodityCode": "MISSION02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P0965",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速转动",
+                "abilityText": "选择自己弃牌区中最多2张基本能量，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "单汽缸宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "0965",
+        "pokedexText": "据说是神秘的毒宝可梦钻进了放置于废弃工厂的引擎里，从而诞生了它。",
+        "height": 1.0,
+        "weight": 35.0,
+        "illustratorName": [
+            "Tetsu Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第二弹",
+                "commodityCode": "MISSION02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

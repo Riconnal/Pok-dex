@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2660,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/382631B68CB44A24827ED7BDD3BF3B05.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/382631B68CB44A24827ED7BDD3BF3B05.png",
+        "evolveText": "2阶进化",
+        "cardName": "露奈雅拉",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "084/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "P792",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "月轮之恩",
+                "featureDesc": "如果自己场上有「索尔迦雷欧」的话，则在自己的回合可以使用1次。将自己牌库中最多2张能量，以任意方式附着于自己场上的「索尔迦雷欧」或者「露奈雅拉」身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "月光爆破",
+                "abilityText": "none",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "月轮宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "792",
+        "pokedexText": "在遥远过去的文献里，以邀引月亮之兽为名留下了记录。",
+        "height": 4.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

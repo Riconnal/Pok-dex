@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10356,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C0FE67E902134225953EC1B46096862A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C0FE67E902134225953EC1B46096862A.png",
+        "evolveText": "基础",
+        "cardName": "谜拟丘",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "053/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P778",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "迷惑",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "极恶赠礼",
+                "abilityText": "造成对手场上宝可梦身上放置的伤害指示物数量×10点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "画皮宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "778",
+        "pokedexText": "为了让别人不要害怕自己，特意穿上了看似皮卡丘的破布，结果却变得更加令人毛骨悚然。",
+        "height": 0.2,
+        "weight": 0.7,
+        "illustratorName": [
+            "Ligton"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

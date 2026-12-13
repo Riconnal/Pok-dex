@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10865,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/58BB0A34C7154AFAB6E0B43179F96D63.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/58BB0A34C7154AFAB6E0B43179F96D63.png",
+        "evolveText": "基础",
+        "cardName": "伊布",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "003/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/19/16/dyXqOTlWIVqu4onatPhBvLY082Lw2z6y.png",
+        "commodityCode": "CS6.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P133",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "准备",
+                "abilityText": "选择自己手牌中的1张基本能量，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "进化宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "133",
+        "pokedexText": "由于不稳定的遗传基因，蕴含着各种各样进化可能性的特殊宝可梦。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第三弹",
+                "commodityCode": "CS6.1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17415,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9E2EF908E89C4032A307EA5CECA65694.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9E2EF908E89C4032A307EA5CECA65694.png",
+        "evolveText": "基础",
+        "cardName": "莱希拉姆ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "038/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "2",
+        "yorenCode": "Y1443",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰之翼",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "燃烧驱逐",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

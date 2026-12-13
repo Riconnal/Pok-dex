@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10462,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B7867B52C795428F98AE126776C79E59.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B7867B52C795428F98AE126776C79E59.png",
+        "evolveText": "V进化",
+        "cardName": "酋雷姆VMAX",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "159/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 330,
+        "attribute": "3",
+        "yorenCode": "Y1087",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "白银世界",
+                "featureDesc": "在自己的回合可以使用1次。将自己牌库上方的1张卡牌放于弃牌区，如果该卡牌是【水】能量的话，则附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "极巨冰霜",
+                "abilityText": "将附着于这只宝可梦身上的任意数量的【水】能量放于弃牌区，追加造成其张数×50点伤害。",
+                "abilityCost": "3,3,3",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

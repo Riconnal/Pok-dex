@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6746,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3398B606E0BB41BB855ADAA5B4F3C784.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3398B606E0BB41BB855ADAA5B4F3C784.png",
+        "evolveText": "2阶进化",
+        "cardName": "沙奈朵",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "061/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P282",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "秘术闪耀",
+                "featureDesc": "在自己的回合可以使用1次。查看自己牌库上方2张卡牌，选择其中任意数量的基本能量，以任意方式附着于自己的宝可梦身上。将剩余的卡牌加入手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "脑电波",
+                "abilityText": "追加造成这只宝可梦身上附有的【超】能量数量×30点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "包容宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "282",
+        "pokedexText": "如果是为了保护训练家，它就会用尽自己的精神力量制造出小型黑洞。",
+        "height": 1.6,
+        "weight": 48.4,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

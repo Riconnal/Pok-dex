@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2765,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/78466E28B5984E0C8B2406279B2C153B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/78466E28B5984E0C8B2406279B2C153B.png",
+        "evolveText": "基础",
+        "cardName": "鬼斯",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "045/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "5",
+        "yorenCode": "P092",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "怨恨增长",
+                "featureDesc": "当这只宝可梦【昏厥】时，将自己牌库中最多2张「鬼斯通」，放于备战区。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "磷火",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "气体状宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "092",
+        "pokedexText": "据说是怨念寄宿在了墓地散发出的气体中，并最终变成了宝可梦。",
+        "height": 1.3,
+        "weight": 0.1,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3069,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/034FE9BD3CAA46C2AF8998B5FC3CB602.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/034FE9BD3CAA46C2AF8998B5FC3CB602.png",
+        "evolveText": "基础",
+        "cardName": "比克提尼",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "022/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P494",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "胜利标志",
+                "abilityText": "将自己牌库中，最多2张属性各不同的基本能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "胜利宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "494",
+        "pokedexText": "是会带来胜利的宝可梦。据说带着比克提尼的训练家会赢得任何对战。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6837,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0ADD077BAABA4325B8532980EFDD0CD5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0ADD077BAABA4325B8532980EFDD0CD5.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 烈焰马V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "038/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "5",
+        "yorenCode": "Y731",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "天秤角击",
+                "abilityText": "在对手的1只宝可梦身上放置伤害指示物，直到其剩余HP变为「100」点为止。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "60+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Saki Hayashiro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

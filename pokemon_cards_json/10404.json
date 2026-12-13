@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10404,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A4E22410AD68498B931F7C0F3AB51D03.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A4E22410AD68498B931F7C0F3AB51D03.png",
+        "evolveText": "1阶进化",
+        "cardName": "超坏星",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "101/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P748",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液冲击",
+                "abilityText": "如果对手的战斗宝可梦处于【中毒】状态的话，则追加造成120点伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "尖刺射击",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "非星宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "748",
+        "pokedexText": "为了能承受住伽勒尔地区冰凉的水温，它用脚搭起圆顶，借助体温保持内部的温暖。",
+        "height": 0.7,
+        "weight": 14.5,
+        "illustratorName": [
+            "Ligton"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

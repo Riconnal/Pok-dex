@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12659,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2E31091D06654EC9B17FD3EF021E47D9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2E31091D06654EC9B17FD3EF021E47D9.png",
+        "evolveText": "基础",
+        "cardName": "赫拉克罗斯",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "001/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P214",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "1,1",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "粉碎角击",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "1,1,1",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "独角宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0214",
+        "pokedexText": "非常喜爱甜甜蜜，为了全部占为己有，会用引以为豪的角扔飞对手。",
+        "height": 1.5,
+        "weight": 54.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

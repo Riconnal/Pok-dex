@@ -1,0 +1,37 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BE7775B2CB92434C853D5317432CA729.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BE7775B2CB92434C853D5317432CA729.png",
+        "cardName": "基本恶能量",
+        "collectionNumber": "DAR",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "attribute": "7",
+        "yorenCode": "Y463",
+        "cardType": "3",
+        "cardTypeText": "能量",
+        "featureFlag": "2",
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 恶",
+                "commodityCode": "CSMPgC"
+            },
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            },
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "energyType": "1",
+        "energyTypeText": "基本能量",
+        "collectionFlag": 0
+    }
+}

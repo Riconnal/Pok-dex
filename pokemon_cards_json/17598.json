@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17598,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7B949B04883F43FEAC52B25DE4967777.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7B949B04883F43FEAC52B25DE4967777.png",
+        "evolveText": "1阶进化",
+        "cardName": "普隆隆姆ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "221/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 280,
+        "attribute": "4",
+        "yorenCode": "Y1312",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "加速闪光",
+                "abilityText": "在这个回合，如果这只宝可梦从备战区被放于战斗场上的话，则追加造成120伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "高速破坏",
+                "abilityText": "将这只宝可梦，以及放于其身上的所有卡牌，放于弃牌区。",
+                "abilityCost": "8,8,8",
+                "abilityDamage": "250"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

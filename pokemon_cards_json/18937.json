@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18937,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A4187F2583F046C5A66AEAC02FEA2825.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A4187F2583F046C5A66AEAC02FEA2825.png",
+        "evolveText": "1阶进化",
+        "cardName": "吞食兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "114/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P317",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大嘴吞食",
+                "abilityText": "如果这只宝可梦身上附着的能量数量比对手战斗宝可梦身上附着的能量数量多的话，则追加造成160伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "毒液一击",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "毒袋宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0317",
+        "pokedexText": "即使是轮胎也能整个吞掉。会从身上的毛孔分泌出带有剧毒的体液。",
+        "height": 1.7,
+        "weight": 80.0,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

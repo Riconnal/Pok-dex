@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20886,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/616E66E08CAA416DB60F74750D0C123C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/616E66E08CAA416DB60F74750D0C123C.png",
+        "evolveText": "基础",
+        "cardName": "伊布",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "025/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/SzX0m6oyd6s6tpfnITA1JQtfDOcXq94x.png",
+        "commodityCode": "CSVH5C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P133",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "应援",
+                "abilityText": "选择自己手牌中的1张能量，附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重踢",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "进化宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0133",
+        "pokedexText": "为了能立刻适应环境的变化，这种宝可梦蕴含着多种进化的可能性。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 快龙&超梦&喷火驼&来悲粗茶",
+                "commodityCode": "CSVH5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5723,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8C5FA78E16194F51996F9B9652DF65D3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8C5FA78E16194F51996F9B9652DF65D3.png",
+        "evolveText": "基础",
+        "cardName": "怨影娃娃",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "052/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P353",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "施咒",
+                "abilityText": "给对手的战斗宝可梦身上，放置1个伤害指示物。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "人偶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "353",
+        "pokedexText": "流传着这样的古老俗语，日暮时分，不要去排列着怨影娃娃的房子。",
+        "height": 0.6,
+        "weight": 2.3,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

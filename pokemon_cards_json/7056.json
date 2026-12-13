@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7056,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/50368B94DC6248E6AD17C49755D26008.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/50368B94DC6248E6AD17C49755D26008.png",
+        "evolveText": "2阶进化",
+        "cardName": "狡猾天狗",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "088/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "7",
+        "yorenCode": "P275",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "天狗拜",
+                "abilityText": "将身上放置有伤害指示物的对手的战斗宝可梦，以及放于其身上的所有卡牌，放回对手的手牌。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "枯叶旋风",
+                "abilityText": "在不看对手手牌正面的前提下，选择其中1张放于弃牌区。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "邪恶宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "275",
+        "pokedexText": "在森林深处静静地生活。据说当它扇动大大的团扇，就会刮起冬日寒风。",
+        "height": 1.3,
+        "weight": 59.6,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

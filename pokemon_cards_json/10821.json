@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10821,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1B7232D4FE6149B79BEBEDF0C2495C11.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1B7232D4FE6149B79BEBEDF0C2495C11.png",
+        "evolveText": "1阶进化",
+        "cardName": "可多拉",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "081/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P305",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "正面对决",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "乱暴",
+                "abilityText": "抛掷硬币直到出现反面，从对手的牌库上方将与出现正面次数相同数量的卡牌放于弃牌区。",
+                "abilityCost": "8,8,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "铁铠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "305",
+        "pokedexText": "由于可多拉所栖息的山上有着丰富的泉水和铁矿石，因此经常会与人类发生争端。",
+        "height": 0.9,
+        "weight": 120.0,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4994,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EE9D6B2CD59345C6AD020BCE35216A37.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EE9D6B2CD59345C6AD020BCE35216A37.png",
+        "evolveText": "基础",
+        "cardName": "太阳岩",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "090/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P338",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "抗性遮蔽",
+                "featureDesc": "如果自己场上有「月石」的话，则对手所有宝可梦的抗性，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "陨石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "338",
+        "pokedexText": "当它旋转自己的身体时，会发出太阳般的光芒，让敌人的眼睛暂时失明。",
+        "height": 1.2,
+        "weight": 154.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

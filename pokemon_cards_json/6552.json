@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6552,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D7D7E868388A4711BE6D577EB6A5FAFD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D7D7E868388A4711BE6D577EB6A5FAFD.png",
+        "evolveText": "1阶进化",
+        "cardName": "章鱼桶",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "036/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P224",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "连击搜索",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的1张「连击」卡，在给对手看过之后，加入手牌。并重洗牌库。在这个回合，如果已经使用了其他的「连击搜索」的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "攀瀑",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "喷射宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "224",
+        "pokedexText": "有着结实的坚硬脑袋。会用带吸盘的脚缠住对手，然后再一个劲地用头猛撞。",
+        "height": 0.9,
+        "weight": 28.5,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

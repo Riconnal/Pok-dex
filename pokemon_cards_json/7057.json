@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7057,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DCCDEB7B96224604BBA9CAA07BFADA27.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DCCDEB7B96224604BBA9CAA07BFADA27.png",
+        "evolveText": "基础",
+        "cardName": "饭匙蛇",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "089/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P336",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怪力之尾",
+                "abilityText": "在这个回合，如果从手牌使出了「一击」支援者的话，则追加造成90点伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "牙蛇宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "336",
+        "pokedexText": "因为一直在用岩石打磨尾巴上的刀刃，所以异常锋利。和猫鼬斩是死对头。",
+        "height": 2.7,
+        "weight": 52.5,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

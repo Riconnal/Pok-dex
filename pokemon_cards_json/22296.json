@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22296,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/48D6E04136E54D82B21EC2FC3A77D688.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/48D6E04136E54D82B21EC2FC3A77D688.png",
+        "evolveText": "基础",
+        "cardName": "穿山鼠",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "028/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "Y890",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "双重抓",
+                "abilityText": "抛掷2次硬币，造成正面次数×20伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0027",
+        "pokedexText": "无论从多高的地方掉下来，只要将身体蜷成一团便能反弹起来得救。",
+        "height": 0.6,
+        "weight": 12.0,
+        "illustratorName": [
+            "Tetsu Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

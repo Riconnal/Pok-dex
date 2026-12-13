@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12867,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7713CA69060B4F2A8F0D00F5A6442120.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7713CA69060B4F2A8F0D00F5A6442120.png",
+        "evolveText": "基础",
+        "cardName": "梦妖",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "051/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P200",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "催眠波动",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "夜啼宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0200",
+        "pokedexText": "在深夜里惊吓人类，然后把收集到的恐惧之心转化为自己的能量的宝可梦。",
+        "height": 0.7,
+        "weight": 1.0,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

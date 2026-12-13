@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13303,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F1C192B5AAEC40CD914C22E1A38347C8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F1C192B5AAEC40CD914C22E1A38347C8.png",
+        "evolveText": "基础",
+        "cardName": "古简蜗ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "140/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 230,
+        "attribute": "1",
+        "yorenCode": "Y1273",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "贪欲藤蔓",
+                "abilityText": "给对手的1只备战宝可梦，造成对手已经获得的奖赏卡张数×60伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "森林燃烧",
+                "abilityText": "none",
+                "abilityCost": "1,1,1,11",
+                "abilityDamage": "220"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10102,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A16ADD722CD04DDB953EF2AF75B90FD5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A16ADD722CD04DDB953EF2AF75B90FD5.png",
+        "evolveText": "基础",
+        "cardName": "梦幻V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "002/019",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/08/14/SVtnAMca8HDGy6SDPnIlBy3Ols2dfr69.png",
+        "commodityCode": "CSOC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "5",
+        "yorenCode": "Y503",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量混合",
+                "abilityText": "选择自己牌库中的1张能量，附着于自己的「汇流」宝可梦身上。并重洗牌库。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神跳跃",
+                "abilityText": "若希望，可将这只宝可梦，以及放于其身上的所有卡牌，放回自己的牌库并重洗牌库。",
+                "abilityCost": "5,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "illustratorName": [
+            "PLANETA Yamashita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "汇流卡组构筑进阶礼盒",
+                "commodityCode": "CSOC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

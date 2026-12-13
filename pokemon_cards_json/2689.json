@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2689,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A9797E65520A456CA8F4B6E8F2A1D891.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A9797E65520A456CA8F4B6E8F2A1D891.png",
+        "evolveText": "1阶进化",
+        "cardName": "比比鸟",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "117/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P017",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "航空邮件",
+                "featureDesc": "在自己的回合可以使用1次。查看自己牌库上方2张卡牌，将其中1张加入手牌。将剩余的卡牌，放回牌库下方。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "起风",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "017",
+        "pokedexText": "脚爪非常发达。会一把抓起猎物蛋蛋，带回１００公里外的巢穴。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

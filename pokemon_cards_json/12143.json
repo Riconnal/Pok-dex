@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12143,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F3D11EF8078040CD8A92FA99EC9D509E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F3D11EF8078040CD8A92FA99EC9D509E.png",
+        "evolveText": "1阶进化",
+        "cardName": "三海地鼠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "039/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P0961",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "掘海隧道",
+                "abilityText": "抛掷3次硬币，从对手牌库上方将出现正面次数×3张卡牌放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "糯鳗宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0961",
+        "pokedexText": "不同于外表，它性格很粗暴。会用长长的身体勒住猎物，然后将其拖进自己的巢穴里。",
+        "height": 1.2,
+        "weight": 5.4,
+        "illustratorName": [
+            "KIYOTAKA OSHIYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21757,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F52F7C27CC1E4E47834C5318485143B1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F52F7C27CC1E4E47834C5318485143B1.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘ex",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "127/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 190,
+        "attribute": "4",
+        "yorenCode": "Y1223",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "麻麻狂热",
+                "abilityText": "选择自己手牌中任意数量的基本能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "打雷",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexText": "",
+        "illustratorName": [
+            "kantaro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

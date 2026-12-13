@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6536,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AA76DCE7C2634F6B8B4F72CB208527EA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AA76DCE7C2634F6B8B4F72CB208527EA.png",
+        "evolveText": "基础",
+        "cardName": "火焰鸡V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "020/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "2",
+        "yorenCode": "Y706",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "飞膝踢",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "火焰旋涡",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "2,2,11,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7945,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4E182BC0B520452E985DC13607625BD6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4E182BC0B520452E985DC13607625BD6.png",
+        "evolveText": "基础",
+        "cardName": "快拳郎",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "061/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P107",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "利落一击",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成50点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "精准直拳",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "拳击宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "107",
+        "pokedexText": "打出的拳击甚至能劈开空气。但攻击３分钟后，它似乎就会想休息一下。",
+        "height": 1.4,
+        "weight": 50.2,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

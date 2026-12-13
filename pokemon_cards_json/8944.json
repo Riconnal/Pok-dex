@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8944,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/88579671CFF54D339336A81A7CCFA86A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/88579671CFF54D339336A81A7CCFA86A.png",
+        "evolveText": "基础",
+        "cardName": "咬咬龟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "120/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P833",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "咬住宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "833",
+        "pokedexText": "会用头上硬如岩石的角攻击敌人。趁其不备之时大口咬住对方，一旦咬住便再也不会松口。",
+        "height": 0.3,
+        "weight": 8.5,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

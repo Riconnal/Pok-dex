@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7042,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/71D4B4B18C1247E18C9EFE8FB95AD582.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/71D4B4B18C1247E18C9EFE8FB95AD582.png",
+        "evolveText": "1阶进化",
+        "cardName": "八爪武师",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "069/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P853",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "绞技达人",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手战斗宝可梦【撤退】所需能量，就会增加2个。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "同步爆破",
+                "abilityText": "如果自己的手牌张数与对手的手牌张数相同的话，则追加造成80点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "柔术宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "853",
+        "pokedexText": "会为了试自己的身手而登上陆地寻找对手。战斗结束后就会回到海里。",
+        "height": 1.6,
+        "weight": 39.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

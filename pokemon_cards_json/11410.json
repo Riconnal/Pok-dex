@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11410,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E79BECF8A70241B68DD7B17D8325807B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E79BECF8A70241B68DD7B17D8325807B.png",
+        "evolveText": "1阶进化",
+        "cardName": "派拉斯特",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "047/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P047",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "散播菌丝",
+                "abilityText": "抛掷2次硬币，选择自己牌库中最多与出现正面次数相同数量的【草】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0047",
+        "pokedexText": "底下的虫子基本上死了，真正的本体是背上的蘑菇。如果蘑菇掉下来，它就不会动了。",
+        "height": 1.0,
+        "weight": 29.5,
+        "illustratorName": [
+            "Yoriyuki Ikegami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

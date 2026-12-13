@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13595,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CC1C307668FC44F990E86D6CE0D8777C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CC1C307668FC44F990E86D6CE0D8777C.png",
+        "evolveText": "基础",
+        "cardName": "图图犬",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "035/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/BF26VcCOoSRchOKfkBasEFswQRW1gtEi.png",
+        "commodityCode": "CSVH2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P235",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "多彩调色盘",
+                "abilityText": "查看自己牌库上方5张卡牌，选择其中任意数量的基本能量，附着于自己的1只宝可梦身上。将剩余的卡牌放回牌库并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "画画宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "235",
+        "pokedexText": "会用尾巴前端渗出的体液画下标记。对于有些标记，爱好者会以高价买卖。",
+        "height": 1.2,
+        "weight": 58.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 路卡利欧&甲贺忍蛙&藏玛然特&獒教父",
+                "commodityCode": "CSVH2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

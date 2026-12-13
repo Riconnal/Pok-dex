@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3147,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4C926A70C36D46A5A0950E7E149CA574.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4C926A70C36D46A5A0950E7E149CA574.png",
+        "evolveText": "基础",
+        "cardName": "嗡蝠",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "100/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "10",
+        "yorenCode": "P714",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "空气之刃",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "5,7",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "音波宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "714",
+        "pokedexText": "喜欢吃水果。会用超音波击中水果，然后只挑选出已成熟的来食用，是个美食家。",
+        "height": 0.5,
+        "weight": 8.0,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

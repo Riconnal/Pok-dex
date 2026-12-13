@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16538,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0D5AD4E8C0D54DE2AFFA191A74DEE064.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0D5AD4E8C0D54DE2AFFA191A74DEE064.png",
+        "evolveText": "2阶进化",
+        "cardName": "巨炭山",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "129/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 180,
+        "attribute": "6",
+        "yorenCode": "P839",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沥青连射",
+                "abilityText": "追加造成这只宝可梦身上附着的【火】能量数量×80伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "40+"
+            },
+            {
+                "abilityName": "山崩",
+                "abilityText": "将对手牌库上方2张卡牌放于弃牌区。",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0839",
+        "pokedexText": "大幅晃动身体，让煤炭从它那熊熊燃烧的背上向四周喷洒，以此来威吓对手。",
+        "height": 2.8,
+        "weight": 310.5,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

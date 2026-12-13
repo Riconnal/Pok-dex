@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21100,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6E9B82769A954C679FA0172225284818.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6E9B82769A954C679FA0172225284818.png",
+        "evolveText": "2阶进化",
+        "cardName": "巴大蝶",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "003/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P012",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "鳞粉飓风",
+                "abilityText": "抛掷4次硬币，造成正面次数×60伤害。如果出现2次及以上正面的话，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "蝴蝶宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0012",
+        "pokedexText": "每天都忙着采集花蜜。习惯往腿部的细毛上涂满花蜜，然后带回巢穴里。",
+        "height": 1.1,
+        "weight": 32.0,
+        "illustratorName": [
+            "satoma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3301,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9B93D5C0163D40389A15BBC62AE87313.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9B93D5C0163D40389A15BBC62AE87313.png",
+        "evolveText": "基础",
+        "cardName": "恶食大王",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "070/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "7",
+        "yorenCode": "P799",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啃食山野",
+                "abilityText": "将对手牌库上方的1张卡牌放于弃牌区。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "腥红盛宴",
+                "abilityText": "如果因为这个招式的伤害，对手的宝可梦【昏厥】的话，则多拿取1张奖赏卡。",
+                "abilityCost": "7,7,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "异食宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "799",
+        "pokedexText": "在这个世界是异类，很危险，但在它原本栖息的世界，好像只是寻常能见的生物。",
+        "height": 5.5,
+        "weight": 888.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

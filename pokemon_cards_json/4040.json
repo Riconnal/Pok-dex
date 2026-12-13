@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4040,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/64DA0A62C38842C38D0A4AF43B9960EA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/64DA0A62C38842C38D0A4AF43B9960EA.png",
+        "evolveText": "1阶进化",
+        "cardName": "麻麻鳗",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "043/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P603",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小胃口",
+                "abilityText": "如果对手的战斗宝可梦的最大HP在「100」点以上（包含100）的话，这个招式失败。",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "603",
+        "pokedexText": "缠住对手，从圆圆的斑点放出电流通过对方身体，使其麻痹后啃食。",
+        "height": 1.2,
+        "weight": 22.0,
+        "illustratorName": [
+            "OOYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

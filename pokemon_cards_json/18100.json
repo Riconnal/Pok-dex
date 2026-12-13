@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18100,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CC23113C4D6F41B8BD0652D510150CCE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CC23113C4D6F41B8BD0652D510150CCE.png",
+        "evolveText": "基础",
+        "cardName": "龙卷云",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "035/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P641",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "握紧拳头",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "暴风障壁",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-50」。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "旋风宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0641",
+        "pokedexText": "下半身被云一样的能量体包裹着。以３００公里的时速在空中飞行。",
+        "height": 1.5,
+        "weight": 63.0,
+        "illustratorName": [
+            "Uninori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

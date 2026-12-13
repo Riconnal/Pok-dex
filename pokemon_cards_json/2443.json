@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2443,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F48FD153C5A146E4BB51AD1648001EF9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F48FD153C5A146E4BB51AD1648001EF9.png",
+        "evolveText": "1阶进化",
+        "cardName": "具甲武者",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "051/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P768",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "危险回避",
+                "featureDesc": "如果这只宝可梦身上附有的能量在2个以下（包含2个）的话，则这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "迎头一击",
+                "abilityText": "在这个回合，如果这只宝可梦从备战区被放于战斗场上的话，则追加造成60点伤害。",
+                "abilityCost": "3,11,11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "装甲宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "768",
+        "pokedexText": "覆盖着身体的坚硬外壳拥有媲美钻石的强度。为了胜利会不择手段。",
+        "height": 2.0,
+        "weight": 108.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

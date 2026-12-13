@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10152,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4939D47D69654B4F9A6172A55B56DAEF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4939D47D69654B4F9A6172A55B56DAEF.png",
+        "evolveText": "基础",
+        "cardName": "班基拉斯V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "212/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "7",
+        "yorenCode": "Y735",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "山崩",
+                "abilityText": "将对手牌库上方4张手牌放于弃牌区。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "一击粉碎",
+                "abilityText": "将自己牌库上方4张卡牌放于弃牌区。",
+                "abilityCost": "7,7,11,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "skills": [],
+        "specialCard": "1"
+    }
+}

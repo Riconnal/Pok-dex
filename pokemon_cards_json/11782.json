@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11782,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0A8290338E934CE8AD0A9CF4B406DBF8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0A8290338E934CE8AD0A9CF4B406DBF8.png",
+        "evolveText": "1阶进化",
+        "cardName": "椰蛋树",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "103/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "Y402",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附着的能量数量×30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "椰子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0103",
+        "pokedexText": "３个脑袋联合起来能使出强大的精神力量。天气变阴时动作会变得迟钝。",
+        "height": 2.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

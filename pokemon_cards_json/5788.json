@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5788,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/69528AD961564CFD80F60D063B55EB6B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/69528AD961564CFD80F60D063B55EB6B.png",
+        "evolveText": "1阶进化",
+        "cardName": "鳃鱼龙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "117/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P882",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "原始法则",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手就无法从手牌使出宝可梦进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "化石宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "882",
+        "pokedexText": "超乎寻常的脚力和颚力让它在古代所向无敌。但由于捕尽猎物，导致它们自己也灭绝了。",
+        "height": 2.3,
+        "weight": 215.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

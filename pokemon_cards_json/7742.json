@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7742,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B492703B203A444E962CCB5A1EF2AD4D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B492703B203A444E962CCB5A1EF2AD4D.png",
+        "evolveText": "基础",
+        "cardName": "铝钢龙V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "153/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 220,
+        "attribute": "10",
+        "yorenCode": "Y510",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "金属爪",
+                "abilityText": "none",
+                "abilityCost": "6,8",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "广域破坏",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用的招式的伤害「-30」。",
+                "abilityCost": "6,8,8",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20816,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9BE4662A8503422B8B746B68253E2ED7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9BE4662A8503422B8B746B68253E2ED7.png",
+        "evolveText": "基础",
+        "cardName": "瓦斯弹",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "332/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/13/hiqDAeUcxCXm24GhjeKlEMSqkcMGGMex.png",
+        "commodityCode": "PROMOSVEVENT04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P109",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "瓦斯包围",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "毒气宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0109",
+        "pokedexText": "薄薄的气球状身体里贮满了剧毒的瓦斯，因此有时会发生大爆炸。",
+        "height": 0.6,
+        "weight": 1.0,
+        "illustratorName": [
+            "Rond"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第四弹",
+                "commodityCode": "PROMOSVEVENT04"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

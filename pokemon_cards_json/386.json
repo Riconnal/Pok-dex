@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 386,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A32B34EC20CD4293A5B96EC243367B7E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A32B34EC20CD4293A5B96EC243367B7E.png",
+        "evolveText": "2阶进化",
+        "cardName": "黏美龙",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "102/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "10",
+        "yorenCode": "P706",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力鞭打",
+                "abilityText": "给对手的1只宝可梦，造成这只宝可梦身上附有的能量数量×20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "外旋击打",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "3,9,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "706",
+        "pokedexText": "和人非常亲近的宝可梦。不管它的话，就会很寂寞，流着黏糊糊的眼泪鸣叫。",
+        "height": 2.0,
+        "weight": 150.5,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

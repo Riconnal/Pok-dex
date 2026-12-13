@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7303,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9A85C084CBCB460BAF1E16F71C517A4D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9A85C084CBCB460BAF1E16F71C517A4D.png",
+        "evolveText": "基础",
+        "cardName": "梦幻",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "002/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P151",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "神奇尾巴",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。查看自己牌库上方6张卡牌。选择其中1张物品，在给对手看过之后，加入手牌。将剩余的卡牌放回牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神射击",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "新种宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "151",
+        "pokedexText": "遗传基因中含有所有宝可梦的信息，因此据说它能使用所有的招式。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

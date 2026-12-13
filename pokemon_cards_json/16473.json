@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16473,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/40D147F440814F4087D9A86C868C33F8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/40D147F440814F4087D9A86C868C33F8.png",
+        "evolveText": "2阶进化",
+        "cardName": "大力鳄",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "054/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "3",
+        "yorenCode": "P160",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "奔流之心",
+                "featureDesc": "在自己的回合可以使用1次。给这只宝可梦身上放置5个伤害指示物。在这种情况下，在这个回合，这只宝可梦所使用的招式，给对手战斗宝可梦造成的伤害「+120」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "骇浪",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「骇浪」。",
+                "abilityCost": "3,3",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "大颚宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0160",
+        "pokedexText": "虽然平时动作慢慢悠悠，但在扑咬猎物的时候，速度却快得无法看清。",
+        "height": 2.3,
+        "weight": 88.8,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12117,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A27AFCE827C9455F9C9F68D7FBEE2CB9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A27AFCE827C9455F9C9F68D7FBEE2CB9.png",
+        "evolveText": "2阶进化",
+        "cardName": "魔幻假面喵",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "011/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "1",
+        "yorenCode": "P0908",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "戏法斗篷",
+                "abilityText": "若希望，可选择对手战斗宝可梦身上附着的1个能量，放回对手的手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "鲜花炸弹",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "魔术师宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0908",
+        "pokedexText": "花看似浮在空中，其实它是通过斗篷内的毛的反射来隐藏住了茎。",
+        "height": 1.5,
+        "weight": 31.2,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

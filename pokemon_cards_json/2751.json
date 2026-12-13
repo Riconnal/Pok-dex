@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2751,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/72F3EC0A9D184E579A5FCB3DC9A12148.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/72F3EC0A9D184E579A5FCB3DC9A12148.png",
+        "evolveText": "2阶进化",
+        "cardName": "肋骨海龟",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "031/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P565",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "古代习俗",
+                "featureDesc": "只要这只宝可梦在场上，对手场上的「宝可梦道具」的效果，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水流冲击",
+                "abilityText": "追加造成对手战斗宝可梦的【撤退】所需能量数量×20点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "古代龟宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "565",
+        "pokedexText": "颚部的力量非常惊人。连多刺菊石兽和菊石兽的壳也能轻轻松松地整个吃掉。",
+        "height": 1.2,
+        "weight": 81.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

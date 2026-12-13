@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21645,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/283EC6AC6DFE4CB1A7296A25B109F19E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/283EC6AC6DFE4CB1A7296A25B109F19E.png",
+        "evolveText": "基础",
+        "cardName": "帕路奇亚",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "014/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P484",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "虫洞",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。然后，对手将其战斗宝可梦与备战宝可梦互换。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "空间宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0484",
+        "pokedexText": "据说居住在平行排列的空间狭缝中，是出现在神话中的宝可梦。",
+        "height": 4.2,
+        "weight": 336.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

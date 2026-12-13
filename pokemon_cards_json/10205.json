@@ -1,0 +1,45 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10205,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E807D880AAEB4D4D809B4C547AF559B4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E807D880AAEB4D4D809B4C547AF559B4.png",
+        "evolveText": "V进化",
+        "cardName": "洗翠 黏美龙VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "053/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 270,
+        "attribute": "10",
+        "yorenCode": "Y1073",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "钢铁滚动",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-80」。",
+                "abilityCost": "3,8,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "pokemonType": "1|3|10",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9436,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A99B75575C9340718BDED6A460E62D4D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A99B75575C9340718BDED6A460E62D4D.png",
+        "evolveText": "V进化",
+        "cardName": "代欧奇希斯VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "161/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 270,
+        "attribute": "5",
+        "yorenCode": "Y940",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神标枪",
+                "abilityText": "给对手备战区的1只「宝可梦V」，也造成60点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "星耀战力",
+                "desc": "造成双方战斗宝可梦身上附有的能量数量×60点伤害。[对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "5",
+                "damage": "60×"
+            }
+        ]
+    }
+}

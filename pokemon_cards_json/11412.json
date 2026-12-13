@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11412,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/258F5E26B42A4E9C94B9B4E2A6D71429.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/258F5E26B42A4E9C94B9B4E2A6D71429.png",
+        "evolveText": "1阶进化",
+        "cardName": "摩鲁蛾",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "049/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P049",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "错乱粉末",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。在下一个对手的回合，对手无法从手牌使出物品。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "高速之翼",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "毒蛾宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0049",
+        "pokedexText": "翅膀上附着着鳞粉，每次翩翩扇动翅膀，就会播撒剧毒的粉末。",
+        "height": 1.5,
+        "weight": 12.5,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

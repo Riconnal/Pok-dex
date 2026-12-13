@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22073,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F6C66DF4263042C3AA677A4FCDF58DF5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F6C66DF4263042C3AA677A4FCDF58DF5.png",
+        "evolveText": "1阶进化",
+        "cardName": "小霞的暴鲤龙",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "013/054",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/sRMfzARySQ9SwEoCCrtzT2qzdHa0lazZ.png",
+        "commodityCode": "CSVH6C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "3",
+        "yorenCode": "P0130",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "哗啦恐慌",
+                "abilityText": "将自己牌库上方7张卡牌放于弃牌区，造成其中「小霞的宝可梦」张数×70伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "70×"
+            },
+            {
+                "abilityName": "攀瀑",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "凶恶宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0130",
+        "pokedexText": "据说暴鲤龙一旦现身，不把周围的一切都燃烧殆尽，它的怒火就不会平息。",
+        "height": 6.5,
+        "weight": 235.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦",
+                "commodityCode": "CSVH6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

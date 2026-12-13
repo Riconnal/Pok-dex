@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14726,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CF2ED615292B4EB391E885AA18D558CC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CF2ED615292B4EB391E885AA18D558CC.png",
+        "evolveText": "基础",
+        "cardName": "胡帕ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "069/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "6",
+        "yorenCode": "Y1337",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量粉碎",
+                "abilityText": "造成对手所有宝可梦身上附着的能量数量×50伤害。",
+                "abilityCost": "7,7",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "狂徒拳",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「狂徒拳」。",
+                "abilityCost": "7,7,7",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

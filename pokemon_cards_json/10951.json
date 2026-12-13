@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10951,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3F96A79D0862495AA77B9A8E21D0B242.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3F96A79D0862495AA77B9A8E21D0B242.png",
+        "evolveText": "1阶进化",
+        "cardName": "美纳斯",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "017/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P350",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水之矢",
+                "abilityText": "给对手的1只宝可梦，造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "诱眠波",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "3,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "慈爱宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "350",
+        "pokedexText": "也被称为最美的宝可梦，一直给予许多艺术家灵感。",
+        "height": 6.2,
+        "weight": 162.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

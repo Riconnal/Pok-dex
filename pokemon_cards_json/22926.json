@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22926,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CBD186C9FDF74E56A792549A16276549.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CBD186C9FDF74E56A792549A16276549.png",
+        "evolveText": "1阶进化",
+        "cardName": "头巾混混",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "137/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P560",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "无赖攻击",
+                "abilityText": "抛掷与自己场上的【恶】宝可梦数量相同次数的硬币，造成正面次数×60伤害。",
+                "abilityCost": "7,7",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "恶党宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0560",
+        "pokedexText": "会成群结队地打倒进入自己地盘的对手。能从口中喷出酸性的体液。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Tetsu Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

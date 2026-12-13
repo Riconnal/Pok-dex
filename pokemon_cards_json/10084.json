@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10084,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/19FAB5B194F24918B88B131482701D04.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/19FAB5B194F24918B88B131482701D04.png",
+        "evolveText": "基础",
+        "cardName": "捷克罗姆",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "003/012",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/18/15/NuPfC3IQWgPsaczO9EWxymM1733sErFo.png",
+        "commodityCode": "CSMC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P644",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "疯狂冲击",
+                "abilityText": "给这只宝可梦也造成60点伤害。使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "黑阴宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "644",
+        "pokedexText": "当尾巴的内部像马达那样旋转起来，就能制造出好几道闪电，穿透周围的一切。",
+        "height": 2.9,
+        "weight": 345.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌展示套礼盒",
+                "commodityCode": "CSMC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14455,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D245DEBD17E24243AC2B3E2CDBF19287.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D245DEBD17E24243AC2B3E2CDBF19287.png",
+        "evolveText": "基础",
+        "cardName": "木棉球",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "055/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P546",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "随性攻击",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "棉球宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0546",
+        "pokedexText": "将木棉球和白蓬蓬的棉花混合后编织出的布料极其精致，因此常被高级品牌选用。",
+        "height": 0.3,
+        "weight": 0.6,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

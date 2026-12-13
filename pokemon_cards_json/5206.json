@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5206,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2D8865425F5448AB0AE24B1209F4F27.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2D8865425F5448AB0AE24B1209F4F27.png",
+        "evolveText": "基础",
+        "cardName": "来悲茶",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "023/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "5",
+        "yorenCode": "P854",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "悄悄放置",
+                "abilityText": "给对手的战斗宝可梦身上，放置2个伤害指示物。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "红茶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "854",
+        "pokedexText": "据说这只宝可梦是因为害怕寂寞的灵魂住进了凉透的喝剩红茶而诞生的。",
+        "height": 0.1,
+        "weight": 0.2,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

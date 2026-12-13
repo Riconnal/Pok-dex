@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13063,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/49733E2CA8C34261A90CAF3BF652C713.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/49733E2CA8C34261A90CAF3BF652C713.png",
+        "evolveText": "1阶进化",
+        "cardName": "大电海燕",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "010/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/24/14/TiHbB436RtFxQghuIQJMHEGNS1QFclQ9.png",
+        "commodityCode": "MISSION01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P0941",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "团结闪电",
+                "abilityText": "给对手的1只备战宝可梦，造成自己弃牌区中，拥有招式「团结之翼」的宝可梦张数×10伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "高速之翼",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "军舰鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0941",
+        "pokedexText": "通过膨胀喉囊来增强电力。乘着风可以在１天内就飞上７００公里。",
+        "height": 1.4,
+        "weight": 38.6,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第一弹",
+                "commodityCode": "MISSION01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

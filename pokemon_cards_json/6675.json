@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6675,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/065BE9DAFF124319B290EC0636788060.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/065BE9DAFF124319B290EC0636788060.png",
+        "evolveText": "V进化",
+        "cardName": "火焰鸡VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "159/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 320,
+        "attribute": "2",
+        "yorenCode": "Y707",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "紧抓",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "2",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "极巨火焰",
+                "abilityText": "选择自己备战区中最多2只「连击」宝可梦，各附着1张自己弃牌区中的能量。",
+                "abilityCost": "11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

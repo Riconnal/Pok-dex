@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1168,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/07336383A74341C18A2C8DCA188C9A54.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/07336383A74341C18A2C8DCA188C9A54.png",
+        "evolveText": "1阶进化",
+        "cardName": "顽皮雷弹",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "081/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P101",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高速星星",
+                "abilityText": "这个招式的伤害，不计算弱点、抗性以及对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "4",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "101",
+        "pokedexText": "稍微受点刺激就会爆炸。有着炸弹球的外号而令人恐惧。",
+        "height": 1.2,
+        "weight": 66.6,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2591,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/85845BE404754CD3B053CB617A6621EA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/85845BE404754CD3B053CB617A6621EA.png",
+        "evolveText": "2阶进化",
+        "cardName": "水箭龟",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "008/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P009",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "强力骤雨",
+                "featureDesc": "在自己的回合可以使用1次。查看自己牌库上方6张卡牌，将其中任意数量的【水】能量，以任意方式附着于自己的宝可梦身上。将剩余的卡牌放回牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水炮冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "3,3,3",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "甲壳宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "009",
+        "pokedexText": "身体很重，压住对手后就能让对手昏厥。遇到危险时会躲进壳里。",
+        "height": 1.6,
+        "weight": 85.5,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

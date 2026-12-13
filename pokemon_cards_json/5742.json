@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5742,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8046A9D57674435DB749AF0E46CF377F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8046A9D57674435DB749AF0E46CF377F.png",
+        "evolveText": "基础",
+        "cardName": "苍响",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "071/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "12",
+        "rarityText": "A",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P888",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "金属武器",
+                "abilityText": "选择自己弃牌区中的1张基本能量，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "奇幻之剑",
+                "abilityText": "如果对手场上有「宝可梦VMAX」的话，则追加造成150点伤害。",
+                "abilityCost": "1,5,8",
+                "abilityDamage": "150+"
+            }
+        ],
+        "pokemonCategory": "强者宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "888",
+        "pokedexText": "用过去使用的兵器武装自己。即使是超极巨化宝可梦，也能以一剑将之拿下。",
+        "height": 2.8,
+        "weight": 355.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

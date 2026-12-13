@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17357,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/82B6DC8F27714F8A83A674FB0D295668.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/82B6DC8F27714F8A83A674FB0D295668.png",
+        "evolveText": "基础",
+        "cardName": "甜竹竹",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "220/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/WU8e0mr4r1VKzdJXVTtuUPmWIJ2aM1Fy.png",
+        "commodityCode": "MISSION07",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P761",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速攻击",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0761",
+        "pokedexText": "它的汗水像是煮干的水果甜味，在甜食较少的过去颇受重视。",
+        "height": 0.3,
+        "weight": 3.2,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第七弹",
+                "commodityCode": "MISSION07"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

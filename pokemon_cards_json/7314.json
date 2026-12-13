@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7314,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3FF6B443EA49487C91103C54A73785A0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3FF6B443EA49487C91103C54A73785A0.png",
+        "evolveText": "基础",
+        "cardName": "科斯莫古",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "013/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P789",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "星之守护",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "星云宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "789",
+        "pokedexText": "是否是这个世界的宝可梦尚且是个谜。在遇到危机的时候会使用空间跳跃，隐身去安全的地方。",
+        "height": 0.2,
+        "weight": 0.1,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

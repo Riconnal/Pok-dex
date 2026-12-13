@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7652,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8EA8590644244E1999CA35F986280D10.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8EA8590644244E1999CA35F986280D10.png",
+        "evolveText": "基础",
+        "cardName": "大嘴娃",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "063/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P303",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬咬掌控",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，使用招式所需能量和【撤退】所需能量，各增加1个【无】能量。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "欺骗宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "303",
+        "pokedexText": "大嘴娃能用自己那由钢角变化而成的巨大颚部将对手一口紧紧咬住。",
+        "height": 0.6,
+        "weight": 11.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

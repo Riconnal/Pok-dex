@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 120,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/37B541C048FD42D588A1A91D0127E4C2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/37B541C048FD42D588A1A91D0127E4C2.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈焰猴",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "020/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P392",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "炽热斗志",
+                "featureDesc": "只要这只宝可梦在场上，对手的战斗宝可梦，因【灼伤】而放置的伤害指示物数量变为6个。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "爆破拳",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "392",
+        "pokedexText": "用速度玩弄对手。会使用手脚并用的独特战斗方式。",
+        "height": 1.2,
+        "weight": 55.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

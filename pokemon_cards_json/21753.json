@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21753,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/63C04135B4A24B3DB4AC8532C9BC0AE8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/63C04135B4A24B3DB4AC8532C9BC0AE8.png",
+        "evolveText": "1阶进化",
+        "cardName": "一家鼠",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "123/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P0925",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "一同啃住",
+                "abilityText": "抛掷与自己场上的「一家鼠」数量相同次数的硬币，从对手牌库上方将出现正面次数×2张卡牌放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "拍击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "家族宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0925",
+        "pokedexText": "身型大的２只会一边保护孩子一边战斗。对抗强大的对手时会集体出阵。",
+        "height": 0.3,
+        "weight": 2.8,
+        "illustratorName": [
+            "osare"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

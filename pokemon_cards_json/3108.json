@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3108,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1C3C90844E5A43B49783F59005AD2A9F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1C3C90844E5A43B49783F59005AD2A9F.png",
+        "evolveText": "2阶进化",
+        "cardName": "流氓鳄",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "061/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "7",
+        "yorenCode": "P553",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬咬恐慌",
+                "abilityText": "造成对手战斗宝可梦的【撤退】所需能量数量×50点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "咬碎",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "7,11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "威吓宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "553",
+        "pokedexText": "如果发现前方５０公里处的猎物，就会像游泳一样在沙漠里移动，扑过去咬住。",
+        "height": 1.5,
+        "weight": 96.3,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

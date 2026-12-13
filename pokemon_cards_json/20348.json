@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20348,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4FA735F2415442C399A4366C5AFC916A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4FA735F2415442C399A4366C5AFC916A.png",
+        "evolveText": "2阶进化",
+        "cardName": "火箭队的尼多后",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "124/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "7",
+        "yorenCode": "P0031",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "爱之冲击",
+                "abilityText": "如果自己的备战区中有名字中带有「尼多王」的宝可梦的话，则追加造成120伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "百万吨重踢",
+                "abilityText": "none",
+                "abilityCost": "7,7",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "钻锥宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0031",
+        "pokedexText": "把孩子放在背上刺与刺的空隙里来哄它们。在这时绝对不会释放毒素。",
+        "height": 1.3,
+        "weight": 60.0,
+        "illustratorName": [
+            "hncl"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 761,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/25F991CDCE2C479FA1CBEB10554B1C7A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/25F991CDCE2C479FA1CBEB10554B1C7A.png",
+        "evolveText": "基础",
+        "cardName": "蚊香蝌蚪",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "006/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P060",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附有的【水】能量数量×10点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "蝌蚪宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "060",
+        "pokedexText": "走路还是很不利索。成为它的训练家后，要每天都给它做走路训练。",
+        "height": 0.6,
+        "weight": 12.4,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

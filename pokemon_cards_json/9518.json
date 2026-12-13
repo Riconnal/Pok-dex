@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9518,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8D5F12D937A84F00BC47A312F1614DCA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8D5F12D937A84F00BC47A312F1614DCA.png",
+        "evolveText": "1阶进化",
+        "cardName": "甲壳茧",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "014/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P266",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "缠绕丝线",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，受到这个招式影响的宝可梦，无法使用招式。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "蛹宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "266",
+        "pokedexText": "会喝丝线上挂着的朝露，持续等待进化的那一刻。坚硬的茧能够防御攻击。",
+        "height": 0.6,
+        "weight": 10.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

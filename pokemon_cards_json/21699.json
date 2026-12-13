@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21699,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3AA0B300A5B44A14A8BB99C33630BDD2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3AA0B300A5B44A14A8BB99C33630BDD2.png",
+        "evolveText": "基础",
+        "cardName": "固拉多",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "068/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P383",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大地破坏",
+                "abilityText": "给自己所有备战宝可梦也各造成20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,6,6,6,6",
+                "abilityDamage": "250"
+            }
+        ],
+        "pokemonCategory": "大陆宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0383",
+        "pokedexText": "据说能用高温蒸发水分扩张大地。曾与盖欧卡激烈交战。",
+        "height": 3.5,
+        "weight": 950.0,
+        "illustratorName": [
+            "Takumi Wada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

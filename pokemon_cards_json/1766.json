@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1766,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8A4BA49DDE85427FA87B8867ABB3D6B3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8A4BA49DDE85427FA87B8867ABB3D6B3.png",
+        "evolveText": "基础",
+        "cardName": "胡帕",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "181/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P720",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "狂徒防守",
+                "featureDesc": "这只宝可梦，不会受到对手「宝可梦GX・EX」的招式的伤害和效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超念力",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "魔神宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "720",
+        "pokedexText": "真正的样子拥有着巨大的力量。传说，因为对财宝的欲望，曾将藏着财宝的整个城堡连根拔起夺走。",
+        "height": 6.5,
+        "weight": 490.0,
+        "illustratorName": [
+            "TOKIYA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

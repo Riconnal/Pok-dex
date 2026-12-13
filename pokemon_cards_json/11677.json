@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11677,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6F9A9691DE4D499CBD979FF5355832D2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6F9A9691DE4D499CBD979FF5355832D2.png",
+        "evolveText": "2阶进化",
+        "cardName": "多刺菊石兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "139/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "Y1219",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "原始触手",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手的战斗宝可梦，无法撤退。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水流分裂",
+                "abilityText": "给对手的2只备战宝可梦，也各造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "漩涡宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0139",
+        "pokedexText": "拥有足以咬碎岩石的锋利牙齿，但是能够袭击的猎物仅限触手可以伸展的范围之内。",
+        "height": 1.0,
+        "weight": 35.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

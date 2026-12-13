@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22574,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B88402AF07D2474691FC29BB14E5DAEB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B88402AF07D2474691FC29BB14E5DAEB.png",
+        "evolveText": "2阶进化",
+        "cardName": "麻麻鳗鱼王",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "119/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 160,
+        "attribute": "4",
+        "yorenCode": "P604",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "雷电牙",
+                "abilityText": "抛掷1次硬币，如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "麻麻利利回转",
+                "abilityText": "抛掷4次硬币，造成正面次数×100伤害。",
+                "abilityCost": "4,4,4,11",
+                "abilityDamage": "100×"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0604",
+        "pokedexText": "用手臂的力量从海里爬出，袭击水边的猎物。在一瞬间将对方拖入海中。",
+        "height": 2.1,
+        "weight": 80.5,
+        "illustratorName": [
+            "Yukiko Baba"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

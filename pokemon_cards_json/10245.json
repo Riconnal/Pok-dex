@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10245,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9A07E2CF98BC40428816075A5ADD4453.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9A07E2CF98BC40428816075A5ADD4453.png",
+        "evolveText": "1阶进化",
+        "cardName": "音箱蟀",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "005/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P402",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "弥漫旋律",
+                "featureDesc": "只要这只宝可梦在场上，自己场上的所有【草】宝可梦（除「音箱蟀」外）的最大HP，各增加「40」点。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "蟋蟀宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "402",
+        "pokedexText": "用短刀般的手臂发出声音。所奏出的旋律随个体不同而异，从中寻找自己喜爱的旋律也是一大乐事。",
+        "height": 1.0,
+        "weight": 25.5,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

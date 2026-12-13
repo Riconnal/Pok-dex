@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1193,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5742FA818AC3465EB57400313EF5A9DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5742FA818AC3465EB57400313EF5A9DE.png",
+        "evolveText": "基础",
+        "cardName": "代欧奇希斯",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "106/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P386",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "力量爆破",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "ＤＮＡ宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "386",
+        "pokedexText": "宇宙病毒发生突变后变成了宝可梦。出现在极光的附近。",
+        "height": 1.7,
+        "weight": 60.8,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

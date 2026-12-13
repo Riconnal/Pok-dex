@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17363,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F58295ACAE09482E89268B59CB42B731.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F58295ACAE09482E89268B59CB42B731.png",
+        "evolveText": "基础",
+        "cardName": "风铃铃",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "226/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/WU8e0mr4r1VKzdJXVTtuUPmWIJ2aM1Fy.png",
+        "commodityCode": "MISSION07",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P358",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "巨声",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "归家铃声",
+                "abilityText": "选择自己的1只备战宝可梦，将那只宝可梦，以及放于其身上的所有卡牌，放回牌库并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "风铃宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0358",
+        "pokedexText": "叫声会在身体的空洞中回响并化为美丽的音色，它会以此将敌人吓跑。",
+        "height": 0.6,
+        "weight": 1.0,
+        "illustratorName": [
+            "Mousho"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第七弹",
+                "commodityCode": "MISSION07"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

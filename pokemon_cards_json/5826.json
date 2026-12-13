@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5826,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C2C566EA20B943EDA14CB4D39E8FADAF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C2C566EA20B943EDA14CB4D39E8FADAF.png",
+        "evolveText": "基础",
+        "cardName": "好坏星",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "015/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P747",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "再生",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "毒触手",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "3,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "非星宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "747",
+        "pokedexText": "要是被它的毒刺给刺中，首先会发麻，接着会奇痒无比，让人恨不得把皮都给抓烂。",
+        "height": 0.4,
+        "weight": 8.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

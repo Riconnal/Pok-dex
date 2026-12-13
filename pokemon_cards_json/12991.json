@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12991,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/977D798256BC49C2A8FBEF7FE114EA18.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/977D798256BC49C2A8FBEF7FE114EA18.png",
+        "evolveText": "1阶进化",
+        "cardName": "随风球",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "061/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P426",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "起风",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "散播咒术",
+                "abilityText": "将8个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "热气球宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0426",
+        "pokedexText": "会在体内制造或是吐出气体，以此来调节飞在空中的高度。",
+        "height": 1.2,
+        "weight": 15.0,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

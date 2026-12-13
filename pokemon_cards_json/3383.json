@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3383,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/54E1A768DD214FE3A1636D7DBE53C508.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/54E1A768DD214FE3A1636D7DBE53C508.png",
+        "evolveText": "基础",
+        "cardName": "玛夏多",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "028/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P802",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "影子模仿",
+                "abilityText": "选择对手战斗宝可梦所拥有的1个招式（除GX招式外），作为这个招式使用。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "栖影宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "802",
+        "pokedexText": "能潜入对方的影子，模仿对方的动作和力量。在模仿的过程中会变得比本尊更强。",
+        "height": 0.7,
+        "weight": 22.2,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

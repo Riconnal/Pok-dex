@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1094,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6866BE390E6F44CEA3EAC563870CDB03.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6866BE390E6F44CEA3EAC563870CDB03.png",
+        "evolveText": "基础",
+        "cardName": "蔓藤怪",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "007/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P114",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "束缚",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "藤蔓状宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "114",
+        "pokedexText": "覆盖有很多蠕动着的藤蔓，因此无法看清它的真面目。蓝色的藤蔓一生都会生长。",
+        "height": 1.0,
+        "weight": 35.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

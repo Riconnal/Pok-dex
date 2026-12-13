@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13587,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/86372E323EA54E5482C0F7DE62035830.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/86372E323EA54E5482C0F7DE62035830.png",
+        "evolveText": "基础",
+        "cardName": "勾帕路翁",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "027/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/BF26VcCOoSRchOKfkBasEFswQRW1gtEi.png",
+        "commodityCode": "CSVH2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P638",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "正义法则",
+                "featureDesc": "只要这只宝可梦在场上，自己的【基础】宝可梦使用的招式，给对手战斗场上的【恶】宝可梦造成的伤害「+30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "跟进",
+                "abilityText": "选择自己最多2只备战宝可梦，各附着1张牌库中的基本能量。并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "铁心宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "638",
+        "pokedexText": "传说它曾经与代拉基翁和毕力吉翁一起，为了保护合众地区的宝可梦而与人类作战。",
+        "height": 2.1,
+        "weight": 250.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 路卡利欧&甲贺忍蛙&藏玛然特&獒教父",
+                "commodityCode": "CSVH2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

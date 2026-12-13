@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10248,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2D13532103DD4FAA8EE043398E400187.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2D13532103DD4FAA8EE043398E400187.png",
+        "evolveText": "1阶进化",
+        "cardName": "灯火幽灵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "010/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P608",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "灯影绰绰",
+                "abilityText": "抛掷1次硬币如果为正面，则选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "油灯宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "608",
+        "pokedexText": "由于它会在人类临终时出现，人们认为它是死神的使者，对它畏惧不已。",
+        "height": 0.6,
+        "weight": 13.0,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

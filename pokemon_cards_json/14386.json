@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14386,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1B8EB07D9B35497ABA1B0B8573BF28DF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1B8EB07D9B35497ABA1B0B8573BF28DF.png",
+        "evolveText": "1阶进化",
+        "cardName": "一家鼠ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "147/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 230,
+        "attribute": "11",
+        "yorenCode": "Y1316",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "团结一致",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，将自己场上「一对鼠」和「一家鼠（包含『宝可梦【ex】』）」的数量×3个伤害指示物，放置于使用了招式的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "贪婪门牙",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

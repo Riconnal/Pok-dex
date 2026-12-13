@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10198,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6BB525A1691645C296AFE0800E4B5F48.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6BB525A1691645C296AFE0800E4B5F48.png",
+        "evolveText": "基础",
+        "cardName": "树才怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "046/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P185",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "狙落",
+                "abilityText": "在造成伤害前，将放于对手战斗宝可梦身上的「宝可梦道具」放于弃牌区。",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "包围",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "6,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "模仿宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "185",
+        "pokedexText": "伪装成树木，却连幼童也难以骗过。体表并非树皮，触感仿若岩石。值得一提的是，此宝可梦极其怕水。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

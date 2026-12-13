@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1478,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DEF9741B3FFE4288A75F85782D7EFE3A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DEF9741B3FFE4288A75F85782D7EFE3A.png",
+        "evolveText": "基础",
+        "cardName": "奈克洛兹玛 黄昏之鬃GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "035/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 190,
+        "attribute": "8",
+        "yorenCode": "Y242",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "流星风暴",
+                "abilityText": "将附着于这只宝可梦身上的3个能量，放于弃牌区。",
+                "abilityCost": "8,8,8,11",
+                "abilityDamage": "220"
+            },
+            {
+                "abilityName": "日食GX",
+                "abilityText": "这个招式，只有在自己的剩余奖赏卡张数，比对手多的时候才可使用。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "8,8,8",
+                "abilityDamage": "250"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0
+    }
+}

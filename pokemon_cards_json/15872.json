@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15872,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A0C9688D8E5144939ECF73A55FAC596E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A0C9688D8E5144939ECF73A55FAC596E.png",
+        "evolveText": "1阶进化",
+        "cardName": "岩殿居蟹",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "008/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P558",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "正面对决",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "岩壁猛击",
+                "abilityText": "在下一个对手的回合，这只宝可梦受到进化宝可梦的招式的伤害「-100」。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "岩居宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0558",
+        "pokedexText": "厚实的钳子是它最大的武器。硬度高到甚至能让超甲狂犀的护具裂开。",
+        "height": 1.4,
+        "weight": 200.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

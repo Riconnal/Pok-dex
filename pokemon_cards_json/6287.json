@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6287,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/11EBF36F187E4726BE7267B2E039777F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/11EBF36F187E4726BE7267B2E039777F.png",
+        "evolveText": "基础",
+        "cardName": "大嘴娃",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "103/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P303",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "虎钳剪切",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "8",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "击穿",
+                "abilityText": "这个招式的伤害，不计算弱点、抗性以及对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "欺骗宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "303",
+        "pokedexText": "大嘴娃能用自己那由钢角变化而成的巨大颚部将对手一口紧紧咬住。",
+        "height": 0.6,
+        "weight": 11.5,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

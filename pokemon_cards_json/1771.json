@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1771,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/813FA71428F848EE9155398D9CB41608.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/813FA71428F848EE9155398D9CB41608.png",
+        "evolveText": "基础",
+        "cardName": "席多蓝恩",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "186/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P485",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "炼钢厂",
+                "abilityText": "查看自己牌库上方4张卡牌，将其中任意数量的【钢】能量，附着于自己的1只宝可梦身上。将剩余的卡牌放回牌库并重洗牌库。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "钢铁冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "8,11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "火山口宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "485",
+        "pokedexText": "像熔岩般沸腾的血液在体内流动着。栖息在火山的洞穴里。",
+        "height": 1.7,
+        "weight": 430.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16372,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9FA280FED9954CDAADDF6C5F4C492381.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9FA280FED9954CDAADDF6C5F4C492381.png",
+        "evolveText": "基础",
+        "cardName": "铁荆棘",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "206/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 140,
+        "attribute": "4",
+        "yorenCode": "P0995",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "致命碾压",
+                "abilityText": "将自己牌库上方5张卡牌翻到正面，造成其中「未来」卡牌张数×70伤害。将正面朝上的「未来」卡牌放于弃牌区，剩余的卡牌放回牌库并重洗牌库。",
+                "abilityCost": "4,11",
+                "abilityDamage": "70×"
+            },
+            {
+                "abilityName": "百万吨金钩臂",
+                "abilityText": "none",
+                "abilityCost": "4,4,4,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0995",
+        "pokedexText": "它有一部分特征与某本探险记中介绍的名为铁荆棘的物体一致。",
+        "height": 1.6,
+        "weight": 303.0,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

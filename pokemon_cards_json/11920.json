@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11920,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/33D3C53154874DCCB0E740332C368C2B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/33D3C53154874DCCB0E740332C368C2B.png",
+        "evolveText": "1阶进化",
+        "cardName": "涂标客",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "093/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P0945",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "多彩涂鸦",
+                "abilityText": "将自己手牌中任意数量的基本能量放于弃牌区，造成放于弃牌区的基本能量的属性种类数量×40伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "40×"
+            }
+        ],
+        "pokemonCategory": "毒猴宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0945",
+        "pokedexText": "它会把随着自己所吃食物而变色的毒唾液涂在指头上，然后在森林的树木上画图案。",
+        "height": 0.7,
+        "weight": 27.2,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

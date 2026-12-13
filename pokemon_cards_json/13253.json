@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13253,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/45546746B6644BEE8982E6DE3F22B1FA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/45546746B6644BEE8982E6DE3F22B1FA.png",
+        "evolveText": "1阶进化",
+        "cardName": "青铜钟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "090/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P437",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "神谕压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦不受到对手宝可梦所使用招式的效果影响。",
+                "abilityCost": "8",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "神通力",
+                "abilityText": "如果自己的手牌张数与对手的手牌张数相同的话，则追加造成90伤害。",
+                "abilityCost": "8,8",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "铜钟宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0437",
+        "pokedexText": "从遥远的过去开始就作为能召唤雨云的宝可梦被供奉着。时不时会被埋入地下。",
+        "height": 1.3,
+        "weight": 187.0,
+        "illustratorName": [
+            "Nobuhiro Imagawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

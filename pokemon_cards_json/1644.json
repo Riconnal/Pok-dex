@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1644,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AAF324A0C5B24BEDAE28211271EC7158.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AAF324A0C5B24BEDAE28211271EC7158.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴鲤龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "059/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P130",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "大暴乱",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，给自己的所有备战宝可梦身上，各放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "疯狂之尾",
+                "abilityText": "若希望，可将场上的竞技场放于弃牌区。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "凶恶宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "130",
+        "pokedexText": "暴鲤龙出现的地方肯定会遭到破坏，相信这个说法的人也是有的。",
+        "height": 6.5,
+        "weight": 235.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

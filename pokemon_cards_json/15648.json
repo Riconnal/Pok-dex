@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15648,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FC5296DC68F847C2B1AA32ABED77F018.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FC5296DC68F847C2B1AA32ABED77F018.png",
+        "evolveText": "1阶进化",
+        "cardName": "超能艳鸵",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "061/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P0956",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "看清",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。在下一个对手的回合结束前，这只宝可梦，不受到对手宝可梦招式的伤害和效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "辉煌之眼",
+                "abilityText": "如果自己的弃牌区中有「莉普」的话，则追加造成70伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "鸵鸟宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0956",
+        "pokedexText": "会从彩色的褶边的缝隙间释放出精神力量，借此以时速２００公里的速度狂奔。",
+        "height": 1.9,
+        "weight": 90.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10389,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D021239F02214D2C9361D42171969D2B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D021239F02214D2C9361D42171969D2B.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 万针鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "086/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P904",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "肮脏压制",
+                "abilityText": "如果自己场上有3个以上（包含3个）【恶】能量的话，则追加造成90点伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "剑山宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "904",
+        "pokedexText": "身上如同枪尖般的针以及凶暴的性情使这种宝可梦得到了海鬼的外号。会吞下毒物作为自身粮食。",
+        "height": 2.5,
+        "weight": 60.5,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4186,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A1BF3CFA7646476AA4424FD6B7627F08.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A1BF3CFA7646476AA4424FD6B7627F08.png",
+        "evolveText": "2阶进化",
+        "cardName": "轰擂金刚猩",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "020/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "1",
+        "yorenCode": "P812",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "奏响",
+                "abilityText": "给对手的所有备战宝可梦，也各造成10点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "轰擂攻击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「轰擂攻击」。",
+                "abilityCost": "1,1,1,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "鼓手宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "812",
+        "pokedexText": "能够通过打鼓来控制特别的树桩中的力量，操纵树根进行战斗。",
+        "height": 2.1,
+        "weight": 90.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

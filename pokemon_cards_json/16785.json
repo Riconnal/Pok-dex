@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16785,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/18F16034625C41A89AD681EF6DABBD96.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/18F16034625C41A89AD681EF6DABBD96.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛力露丽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "014/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P184",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泡沫光线",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "水兔宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0184",
+        "pokedexText": "长长的耳朵是灵敏的感应器。能够听出生物在河底移动的声音。",
+        "height": 0.8,
+        "weight": 28.5,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

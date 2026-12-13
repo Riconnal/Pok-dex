@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19205,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/608136AA7A1340FDB010129F9BA9FBE6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/608136AA7A1340FDB010129F9BA9FBE6.png",
+        "evolveText": "1阶进化",
+        "cardName": "金鱼王",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "015/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/ZTYtkmFEbLThafqWmJ9UJs8RhEyKTFOw.png",
+        "commodityCode": "CSVNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P119",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "祭典乐舞",
+                "featureDesc": "如果场上有「祭典会场」的话，则这只宝可梦，可以连续使用2次拥有的招式。（如果第1次的招式令对手的战斗宝可梦【昏厥】的话，则在下一只对手的宝可梦被放于战斗场后，继续使用第2次招式。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "快速抽取",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "金鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0119",
+        "pokedexText": "到了秋天，体内的脂肪会因为要去求偶而增加，颜色也会变得非常漂亮。",
+        "height": 1.3,
+        "weight": 39.0,
+        "illustratorName": [
+            "Nelnal"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "北上乡专题包（5张装）",
+                "commodityCode": "CSVNC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

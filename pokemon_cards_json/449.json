@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 449,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/96E18D95034340DABC2B29627A9F5427.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/96E18D95034340DABC2B29627A9F5427.png",
+        "evolveText": "2阶进化",
+        "cardName": "蜥蜴王GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "018/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 230,
+        "attribute": "1",
+        "yorenCode": "Y60",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "音速斩",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个特殊能量，放于弃牌区。",
+                "abilityCost": "1",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "绿叶旋风",
+                "abilityText": "将1个附着于这只宝可梦身上的【草】能量，转附于备战宝可梦身上。",
+                "abilityCost": "1,1",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "丛林治疗GX",
+                "abilityText": "将身上附有【草】能量的所有自己宝可梦的HP，全部回复。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Yoshinobu Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

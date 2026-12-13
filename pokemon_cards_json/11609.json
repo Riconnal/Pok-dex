@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11609,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CECAD7E390A24FF0992D30D1CD6B62C9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CECAD7E390A24FF0992D30D1CD6B62C9.png",
+        "evolveText": "2阶进化",
+        "cardName": "怪力",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "068/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "6",
+        "yorenCode": "P068",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毅力",
+                "featureDesc": "当这只宝可梦，受到招式的伤害而【昏厥】时，自己抛掷1次硬币。如果为正面，则这只宝可梦不会【昏厥】，而是以剩余HP为「10」的状态留在场上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "劈山断岳",
+                "abilityText": "将对手牌库上方2张卡牌放于弃牌区。",
+                "abilityCost": "6,6",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "怪力宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0068",
+        "pokedexText": "４只手臂在思考之前就会反射性地行动，使出多发拳击。",
+        "height": 1.6,
+        "weight": 130.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

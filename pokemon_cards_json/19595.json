@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19595,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8AB153E6607B42018C892E72D0771D76.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8AB153E6607B42018C892E72D0771D76.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "258/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "99",
+        "rarityText": "UR",
+        "hp": 200,
+        "attribute": "4",
+        "yorenCode": "Y1223",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "顽强之心",
+                "featureDesc": "当这只宝可梦的HP为全满的状态下，这只宝可梦受到招式的伤害而【昏厥】时，这只宝可梦不会【昏厥】，而是以剩余HP为「10」的状态留在场上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "黄晶伏特",
+                "abilityText": "选择这只宝可梦身上附着的3个能量，放于弃牌区。",
+                "abilityCost": "1,4,8",
+                "abilityDamage": "300"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

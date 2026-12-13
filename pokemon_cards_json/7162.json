@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7162,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E061464E4E054131B4BF8C3C42BD860F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E061464E4E054131B4BF8C3C42BD860F.png",
+        "evolveText": "基础",
+        "cardName": "班基拉斯V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "031/053",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/16/17/jq5CI4weRzGsQMFdkHM9pWbY3CDtLRZH.png",
+        "commodityCode": "CS2DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "7",
+        "yorenCode": "Y735",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "大地粉碎",
+                "abilityText": "none",
+                "abilityCost": "7,7,7,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌 家庭组合",
+                "commodityCode": "CS2DaC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

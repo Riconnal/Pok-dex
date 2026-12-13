@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20575,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/66844A90D713479287C9759C8C5BFC39.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/66844A90D713479287C9759C8C5BFC39.png",
+        "evolveText": "基础",
+        "cardName": "玛机雅娜",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "159/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P801",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "自动治愈",
+                "featureDesc": "只要这只宝可梦在战斗场上，每当自己从手牌给宝可梦附着能量时，就回复那只宝可梦「90」HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "决胜抽取",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "人造宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0801",
+        "pokedexText": "大约５００年前由科学家制作而成。被称为魂心的部分是它的本体。",
+        "height": 1.0,
+        "weight": 80.5,
+        "illustratorName": [
+            "rika"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

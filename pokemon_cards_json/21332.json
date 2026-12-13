@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21332,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B352D6039D2B43F289F717A4F0CA53D6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B352D6039D2B43F289F717A4F0CA53D6.png",
+        "evolveText": "基础",
+        "cardName": "懒人獭",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "05 06/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "20",
+        "rarityText": "★★",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P287",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "懒洋洋",
+                "abilityText": "回复这只宝可梦「60」HP。在下一个自己的回合，这只宝可梦无法撤退。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "懒人宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0287",
+        "pokedexText": "懒人獭慵懒的样子会深深地刺激看着它的人的懒惰之心。",
+        "height": 0.8,
+        "weight": 24.0,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

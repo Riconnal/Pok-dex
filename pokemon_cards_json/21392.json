@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21392,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/445B519AFCAC4213885FBDF4F424483F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/445B519AFCAC4213885FBDF4F424483F.png",
+        "evolveText": "1阶进化",
+        "cardName": "好胜毛蟹",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "14 03/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P740",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "准备工作",
+                "featureDesc": "这只宝可梦使用招式所需能量会减少与自己弃牌区中的「海岱」张数相同数量的【无】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "大幅挥拳",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「大幅挥拳」。",
+                "abilityCost": "3,11,11,11,11",
+                "abilityDamage": "250"
+            }
+        ],
+        "pokemonCategory": "毛蟹宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0740",
+        "pokedexText": "拳击虽强，动作却慢。会从口里喷出结冰的泡沫来封住对手的行动。",
+        "height": 1.7,
+        "weight": 180.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

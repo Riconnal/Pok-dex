@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3149,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1FD892FF0259418F89E773362B0E1DC9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1FD892FF0259418F89E773362B0E1DC9.png",
+        "evolveText": "基础",
+        "cardName": "究极奈克洛兹玛",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "102/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "10",
+        "yorenCode": "P800",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "究极爆破",
+                "featureDesc": "如果对手的剩余奖赏卡张数在2张以上（不包含2张）的话，这只宝可梦无法使用招式。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "终焉光辉",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "5,8",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "棱镜宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "800",
+        "pokedexText": "吸收压倒性的光能量后变化而成的样子。从全身发射出激光。",
+        "height": 7.5,
+        "weight": 230.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10329,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/67B9ECA329294C49A8475EECA3DB3B1E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/67B9ECA329294C49A8475EECA3DB3B1E.png",
+        "evolveText": "基础",
+        "cardName": "古月鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "026/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P845",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "放逐供应",
+                "featureDesc": "如果自己放逐区有4张以上（包含4张）卡牌的话，则这只宝可梦使用招式所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "稀里鹕吐",
+                "abilityText": "这个招式的伤害不计算弱点。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "一口吞宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "845",
+        "pokedexText": "虽然拥有一击定胜负的威力，由于记性实在太差，对战还没结束就会忘记对手是谁。",
+        "height": 0.8,
+        "weight": 18.0,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

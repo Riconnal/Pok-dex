@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3938,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F5D4A6B637024A939B4C5A0355C46A0C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F5D4A6B637024A939B4C5A0355C46A0C.png",
+        "evolveText": "基础",
+        "cardName": "炎帝",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "006/025",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/TanBgv6ByNKZiYFeOlGPIs7NwtBB3fyK.png",
+        "commodityCode": "CSMPbC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P244",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "卷土重来",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成90点伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "火焰鬃毛",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "火山宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "244",
+        "pokedexText": "据传是每次新火山形成时都会出生的，会在大地上四处奔跑的宝可梦。",
+        "height": 2.1,
+        "weight": 198.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 火",
+                "commodityCode": "CSMPbC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5732,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DA5E1F76717545CF9374A57BD8327013.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DA5E1F76717545CF9374A57BD8327013.png",
+        "evolveText": "2阶进化",
+        "cardName": "哥德小姐",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "061/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P576",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神幻觉",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "歪曲",
+                "abilityText": "在不看正面的前提下选择对手2张手牌，在查看过该卡牌的正面之后，放回对手牌库并重洗牌库。",
+                "abilityCost": "5,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "天体宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "576",
+        "pokedexText": "根据星星的动向预知未来。虽然拥有强大的精神力量，但生性并不喜好纷争。",
+        "height": 1.5,
+        "weight": 44.0,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

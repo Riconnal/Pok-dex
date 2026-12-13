@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5567,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/17619A1CC6834A1C9FD5F8C1F8B30150.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/17619A1CC6834A1C9FD5F8C1F8B30150.png",
+        "evolveText": "V进化",
+        "cardName": "巨钳螳螂VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "137/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 320,
+        "attribute": "8",
+        "yorenCode": "Y611",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "坚硬巨钳",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "8,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "极巨钢铁",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

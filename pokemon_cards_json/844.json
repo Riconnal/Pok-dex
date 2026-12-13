@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 844,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CAD5F0C090D44588B2B2FCAB93D05729.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CAD5F0C090D44588B2B2FCAB93D05729.png",
+        "evolveText": "基础",
+        "cardName": "睡睡菇",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "089/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "9",
+        "yorenCode": "P755",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摇曳孢子",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "9",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "发光宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "755",
+        "pokedexText": "在周围到处撒播一闪一闪发着光的孢子。看到这个光的都会陷入沉睡中。",
+        "height": 0.2,
+        "weight": 1.5,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

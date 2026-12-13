@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1136,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/93C3A79ED38C4A8793E2E25ADE7CE239.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/93C3A79ED38C4A8793E2E25ADE7CE239.png",
+        "evolveText": "1阶进化",
+        "cardName": "焰后蜥GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "049/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "2",
+        "yorenCode": "Y179",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "魔性之爪",
+                "abilityText": "造成自己已经获得的奖赏卡张数×50点伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "2,2",
+                "abilityDamage": "110"
+            },
+            {
+                "abilityName": "女王迷雾GX",
+                "abilityText": "将附着于对手战斗宝可梦身上的能量，全部放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2,2",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

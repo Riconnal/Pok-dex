@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17283,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C69BC0B8C7F147B0B118BE238ED36FAA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C69BC0B8C7F147B0B118BE238ED36FAA.png",
+        "evolveText": "2阶进化",
+        "cardName": "炽焰咆哮虎ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "177/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "2",
+        "yorenCode": "Y1386",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "活力竞技",
+                "featureDesc": "这只宝可梦使用招式所需能量会减少与对手备战宝可梦数量相同数量的【无】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰炸弹",
+                "abilityText": "令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11,11,11,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

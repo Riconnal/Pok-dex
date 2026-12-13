@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4223,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9A90938C1C884C7580F64CEF18318734.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9A90938C1C884C7580F64CEF18318734.png",
+        "evolveText": "基础",
+        "cardName": "泪眼蜥",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "057/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P816",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "拍击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "水蜥宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "816",
+        "pokedexText": "害怕时流下的泪水中含有相当于１００颗洋葱的催泪成分，能让对手泪流不止。",
+        "height": 0.3,
+        "weight": 4.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

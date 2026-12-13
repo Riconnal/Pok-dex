@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15841,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A380B808387B4C43A24536F4F7266ED0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A380B808387B4C43A24536F4F7266ED0.png",
+        "evolveText": "2阶进化",
+        "cardName": "多边兽乙型",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "103/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P474",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "漏洞涡轮",
+                "featureDesc": "在自己的回合可以使用1次。抛掷1次硬币如果为正面，则选择自己弃牌区中最多4张基本能量，附着于这只宝可梦身上。如果为反面，则选择这只宝可梦身上附着的1个能量，放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "能量攻击",
+                "abilityText": "造成这只宝可梦身上附着的能量数量×40伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "40×"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0474",
+        "pokedexText": "有人说它是通过追加程序进化的，但关于它的改变是否真是进化，在学会中也存在着意见分歧。",
+        "height": 0.9,
+        "weight": 34.0,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

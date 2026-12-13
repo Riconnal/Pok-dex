@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4673,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8C75006A16564DE39B654DF529E91EEE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8C75006A16564DE39B654DF529E91EEE.png",
+        "evolveText": "基础",
+        "cardName": "藏玛然特",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "104/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P889",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "刚强之盾",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "甩头猛撞",
+                "abilityText": "none",
+                "abilityCost": "8,8,8,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "强者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "889",
+        "pokedexText": "能够反弹一切的攻击，因此被称为格斗王之盾，受到人们的畏惧与尊崇。",
+        "height": 2.9,
+        "weight": 785.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18413,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/19BA45A94F6545ABA4033023ED11759B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/19BA45A94F6545ABA4033023ED11759B.png",
+        "evolveText": "基础",
+        "cardName": "盔甲鸟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "07 05/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/17/15/pvwRPUhsrX1mH92Sqsv4E2bLSFIfQ2FN.png",
+        "commodityCode": "CBB5C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 110,
+        "attribute": "8",
+        "yorenCode": "P227",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "钢翼",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "8,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "钢甲鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0227",
+        "pokedexText": "掉落的羽毛又薄又锐利，据说曾经还被当成刀来使用。",
+        "height": 1.7,
+        "weight": 50.5,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.5",
+                "commodityCode": "CBB5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

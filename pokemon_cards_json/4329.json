@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4329,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/540AD68F612341368B73DBD44C562E28.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/540AD68F612341368B73DBD44C562E28.png",
+        "evolveText": "基础",
+        "cardName": "爱管侍",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "163/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P876",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "帮助",
+                "abilityText": "选择自己牌库中的1张基本能量，附着于备战宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "感情宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "876",
+        "pokedexText": "会用头上的角读取对方的心情。雄性就像管家一样，在主人的身边打理一切。",
+        "height": 0.9,
+        "weight": 28.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

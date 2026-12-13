@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10970,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CDD82D0703214D05B4FB6A7EEEA89976.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CDD82D0703214D05B4FB6A7EEEA89976.png",
+        "evolveText": "基础",
+        "cardName": "咚咚鼠",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "036/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P702",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "尾巴敲打",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "咚咚短路",
+                "abilityText": "这个招式，只有在上一个自己的回合「托戈德玛尔」使用了「托戈冲刺」的情况下才可以使用。使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "天线宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "702",
+        "pokedexText": "用胡子来感知伙伴发出的电波。它们通过这种方式告诉彼此哪里有食物和电。",
+        "height": 0.2,
+        "weight": 2.2,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21697,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/41F9C5B2D3E44BC58A20EBABD27DC250.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/41F9C5B2D3E44BC58A20EBABD27DC250.png",
+        "evolveText": "2阶进化",
+        "cardName": "露奈雅拉",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "066/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "P792",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "午夜射线",
+                "abilityText": "追加造成自己弃牌区中能量张数×20伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "月光爆破",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "月轮宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0792",
+        "pokedexText": "被称为邀引月亮之兽。通过将一切的光转化为能量来维持生命。",
+        "height": 4.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Bun Toujo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

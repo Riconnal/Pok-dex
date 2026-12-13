@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2943,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/ED9D093D2E5541ABB3268DA232319C41.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/ED9D093D2E5541ABB3268DA232319C41.png",
+        "evolveText": "基础",
+        "cardName": "尼多兰",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "039/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P029",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "将自己牌库中1张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "毒针宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "029",
+        "pokedexText": "它体型虽小但有毒针，需要多加注意。雌性的角比较小。",
+        "height": 0.4,
+        "weight": 7.0,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

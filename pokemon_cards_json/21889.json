@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21889,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/283B9D4DF6B04E7EAEC32609F4D8A583.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/283B9D4DF6B04E7EAEC32609F4D8A583.png",
+        "evolveText": "2阶进化",
+        "cardName": "大吾的巨金怪ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "400/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/5jzmpowgK8i3zXKwqvteHNnHizsrchhT.png",
+        "commodityCode": "PROMOSVEVENT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 340,
+        "attribute": "8",
+        "yorenCode": "Y1597",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "X启动",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的「基本【超】能量」和「基本【钢】能量」各最多1张，以任意方式附着于自己的【超】或【钢】宝可梦身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "金属重压",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0376",
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第五弹",
+                "commodityCode": "PROMOSVEVENT05"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

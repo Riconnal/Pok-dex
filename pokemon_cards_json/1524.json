@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1524,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E26F0AA2B81A462F827B3C55D1AA7A5E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E26F0AA2B81A462F827B3C55D1AA7A5E.png",
+        "evolveText": "2阶进化",
+        "cardName": "索尔迦雷欧GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "081/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "99",
+        "rarityText": "UR",
+        "hp": 250,
+        "attribute": "8",
+        "yorenCode": "Y21",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "辉煌之鬃",
+                "featureDesc": "只要这只宝可梦在场上，自己所有宝可梦的弱点，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "涡轮打击",
+                "abilityText": "将自己弃牌区中2张基本能量，附着于1只备战宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "杰出GX",
+                "abilityText": "将自己所有宝可梦的HP，全部回复。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

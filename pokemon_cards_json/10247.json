@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10247,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7297B8A9ADC64B28B8F2BAEC43C83E9E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7297B8A9ADC64B28B8F2BAEC43C83E9E.png",
+        "evolveText": "基础",
+        "cardName": "烛光灵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "009/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P607",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "失火",
+                "abilityText": "将对手牌库上方的1张卡牌放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "蜡烛宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "607",
+        "pokedexText": "头上燃烧着的烛光让它的身体保持微热。会拉着迷路孩子的手，将他们带向灵界。",
+        "height": 0.3,
+        "weight": 3.1,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

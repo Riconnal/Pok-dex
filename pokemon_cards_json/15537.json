@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15537,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D0BC38CBF754D6ABC354CECE33CC2CE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D0BC38CBF754D6ABC354CECE33CC2CE.png",
+        "evolveText": "基础",
+        "cardName": "苍响",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "113/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P888",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "铁之咆哮",
+                "abilityText": "选择自己弃牌区中的1张「基本【钢】能量」，附着于备战宝可梦身上。",
+                "abilityCost": "8",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "英勇之剑",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "强者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0888",
+        "pokedexText": "能斩断世间万物，因此被称为妖精王之剑，让敌友都对其敬畏不已。",
+        "height": 2.8,
+        "weight": 355.0,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

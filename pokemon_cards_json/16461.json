@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16461,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F5FD852E0AE94938B71B7F86A4218709.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F5FD852E0AE94938B71B7F86A4218709.png",
+        "evolveText": "基础",
+        "cardName": "小火焰猴",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "040/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P390",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吹火",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "小猴宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0390",
+        "pokedexText": "屁屁的火焰以腹部产生的瓦斯为燃料。即使被雨淋到也不会熄灭。",
+        "height": 0.5,
+        "weight": 6.2,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

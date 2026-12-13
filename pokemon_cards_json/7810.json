@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7810,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EEE427CC247B48D989F68BF1F4B3534D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EEE427CC247B48D989F68BF1F4B3534D.png",
+        "evolveText": "1阶进化",
+        "cardName": "顽皮雷弹",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "047/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P101",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "音爆",
+                "abilityText": "这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "大爆炸",
+                "abilityText": "给这只宝可梦也造成90点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "101",
+        "pokedexText": "因为体内储存着多到快要溢出的电能，所以稍微受点刺激便会爆炸。",
+        "height": 1.2,
+        "weight": 66.6,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

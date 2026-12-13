@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20872,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/271FBBE93EAD4AF4BAEDF622D32071EA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/271FBBE93EAD4AF4BAEDF622D32071EA.png",
+        "evolveText": "基础",
+        "cardName": "炭小侍",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "007/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/SzX0m6oyd6s6tpfnITA1JQtfDOcXq94x.png",
+        "commodityCode": "CSVH5C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P0935",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "守住",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不会受到招式的伤害和效果影响。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "熔岩拳",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "小火星宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0935",
+        "pokedexText": "生命寄宿在燃烧的木炭上，变成了宝可梦。即使面对强敌，也会以燃烧的斗志来迎战。",
+        "height": 0.6,
+        "weight": 10.5,
+        "illustratorName": [
+            "kantaro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 快龙&超梦&喷火驼&来悲粗茶",
+                "commodityCode": "CSVH5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

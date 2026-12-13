@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22908,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/013C692356D94A148D083F3D6B9EEE28.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/013C692356D94A148D083F3D6B9EEE28.png",
+        "evolveText": "基础",
+        "cardName": "哭哭面具",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "119/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P562",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "祈求",
+                "abilityText": "抛掷1次硬币，如果为正面，则追加造成20伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "魂宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0562",
+        "pokedexText": "拿着的面具是哭哭面具还是人类时的脸。偶尔会注视着面具哭泣。",
+        "height": 0.5,
+        "weight": 1.5,
+        "illustratorName": [
+            "YASHIRO Nanaco"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

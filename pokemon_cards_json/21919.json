@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21919,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EFA8BB0B5CAF45E1AD0061ABB4154FC6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EFA8BB0B5CAF45E1AD0061ABB4154FC6.png",
+        "evolveText": "基础",
+        "cardName": "赤面龙",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "405/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/5jzmpowgK8i3zXKwqvteHNnHizsrchhT.png",
+        "commodityCode": "PROMOSVEVENT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P621",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙之猛暴",
+                "abilityText": "选择自己弃牌区中的1张「基本【火】能量」，附着于自己的【龙】宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "利爪挥砍",
+                "abilityText": "none",
+                "abilityCost": "2,3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "洞穴宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0621",
+        "pokedexText": "性情凶暴而狡猾。会把其他宝可梦挖出的巢穴抢来当做自己的住处。",
+        "height": 1.6,
+        "weight": 139.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第五弹",
+                "commodityCode": "PROMOSVEVENT05"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

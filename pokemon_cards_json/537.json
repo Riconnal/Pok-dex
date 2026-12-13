@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 537,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A7458464E1394AF8AD71554EC0B4C984.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A7458464E1394AF8AD71554EC0B4C984.png",
+        "evolveText": "基础",
+        "cardName": "烈雀",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "106/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P021",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啄食昆虫",
+                "abilityText": "如果对手的战斗宝可梦为【草】宝可梦的话，则追加造成30点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "小鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "021",
+        "pokedexText": "食欲旺盛而吃得很多。因虫宝可梦而烦恼的农户对烈雀非常重视。",
+        "height": 0.3,
+        "weight": 2.0,
+        "illustratorName": [
+            "Yukiko Baba"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

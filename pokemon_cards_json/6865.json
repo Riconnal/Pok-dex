@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6865,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7477D8A3F11D433CA89A932D0CD564DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7477D8A3F11D433CA89A932D0CD564DE.png",
+        "evolveText": "1阶进化",
+        "cardName": "大炭车",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "066/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P838",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "838",
+        "pokedexText": "能通过高速旋转自己的脚，以３０公里的时速奔跑。能喷出１０００度的火焰。",
+        "height": 1.1,
+        "weight": 78.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

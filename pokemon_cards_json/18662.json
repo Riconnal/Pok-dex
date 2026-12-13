@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18662,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B64C77A14127408E819248E461E4B1BF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B64C77A14127408E819248E461E4B1BF.png",
+        "evolveText": "基础",
+        "cardName": "花舞鸟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "092/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P741",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量辅助",
+                "abilityText": "选择自己弃牌区中最多2张基本能量，附着于1只备战宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幻惑之舞",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0741",
+        "pokedexText": "吸食了桃粉色花蜜的样子。会踏着缓慢的舞步来集中精神，然后释放精神力量。",
+        "height": 0.6,
+        "weight": 3.4,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

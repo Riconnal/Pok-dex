@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11918,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/09024A5E06474C14A7E883DBC4443E5F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/09024A5E06474C14A7E883DBC4443E5F.png",
+        "evolveText": "2阶进化",
+        "cardName": "仆刀将军",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "091/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "7",
+        "yorenCode": "P0983",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "统率力",
+                "featureDesc": "只要这只宝可梦在场上，自己【基础】宝可梦所使用的招式，给对手战斗宝可梦造成的伤害「+30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "猛斩",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "大刀宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0983",
+        "pokedexText": "在气势磅礴的军团中，只有站上顶点的那只劈斩司令才能进化成仆刀将军。",
+        "height": 2.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

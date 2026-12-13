@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19327,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A3B479EA2E8D4DB68B280A1A12CE2DE1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A3B479EA2E8D4DB68B280A1A12CE2DE1.png",
+        "evolveText": "基础",
+        "cardName": "轻身鳕ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "288/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/xJoTFBNTIoQa5ANPMfL693s6PmqUzJ1R.png",
+        "commodityCode": "PROMOGIFT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "3",
+        "yorenCode": "Y1554",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "鳍之利刃",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "轻量化打击",
+                "abilityText": "若希望，可以将自己的手牌全部放于弃牌区。如果成功放于弃牌区的话，则追加造成120伤害。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动奖赏包 第三弹",
+                "commodityCode": "PROMOGIFT03"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

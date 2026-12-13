@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4500,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1035D9FDFFF44992856BC2E61EC9C347.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1035D9FDFFF44992856BC2E61EC9C347.png",
+        "evolveText": "1阶进化",
+        "cardName": "奇诺栗鼠",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "112/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P573",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "筹措",
+                "featureDesc": "在自己的回合，如果将自己的1张手牌放于弃牌区的话，则可使用1次。从自己的牌库上方抽取2张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "能量辅助",
+                "abilityText": "选择自己弃牌区中的1张基本能量，附着于备战宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "围巾宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "573",
+        "pokedexText": "洁癖使它连一丝灰尘都无法容忍，会把自己身上渗出的油涂在巢上保持清洁。",
+        "height": 0.5,
+        "weight": 7.5,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

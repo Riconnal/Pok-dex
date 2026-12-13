@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4606,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A95FD463ED28474CABFB9C71274B6B1F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A95FD463ED28474CABFB9C71274B6B1F.png",
+        "evolveText": "1阶进化",
+        "cardName": "朽木妖",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "021/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P709",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "种子炸弹",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "暗影小屋",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "老树宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "709",
+        "pokedexText": "人们惧怕它，因为它据说会吃掉砍倒森林里树木的人。但它对住在森林里的宝可梦很亲切。",
+        "height": 1.5,
+        "weight": 71.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1162,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/09792C9FA2B04D6FB7459087295E8229.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/09792C9FA2B04D6FB7459087295E8229.png",
+        "evolveText": "1阶进化",
+        "cardName": "花漾海狮",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "075/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P729",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "魅惑之声",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "偶像宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "729",
+        "pokedexText": "擅长跳舞，能够边跳舞，边一个接一个地制作水做的气球扔向敌人。",
+        "height": 0.6,
+        "weight": 17.5,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

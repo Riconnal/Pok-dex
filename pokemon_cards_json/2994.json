@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2994,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3866CA8443A34255BEB6C85C1E3CB268.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3866CA8443A34255BEB6C85C1E3CB268.png",
+        "evolveText": "1阶进化",
+        "cardName": "化石盔",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "092/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P140",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "甲壳冲撞",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-20」。",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "甲壳宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "140",
+        "pokedexText": "３亿年前繁衍兴旺的宝可梦。据说在某些地区，至今仍能偶尔看见活着的化石盔。",
+        "height": 0.5,
+        "weight": 11.5,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

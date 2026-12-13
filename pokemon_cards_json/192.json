@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 192,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0F65DD7B542247C981745A862F3280B5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0F65DD7B542247C981745A862F3280B5.png",
+        "evolveText": "基础",
+        "cardName": "纸御剑",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "092/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P798",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "神风",
+                "abilityText": "如果对手的剩余奖赏卡张数为6张的话，则追加造成90点伤害。",
+                "abilityCost": "8,8",
+                "abilityDamage": "40+"
+            }
+        ],
+        "pokemonCategory": "拔刀宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "798",
+        "pokedexText": "有人目击到了它一刀将巨大的铁塔切掉的样子。是究极异兽的一种。",
+        "height": 0.3,
+        "weight": 0.1,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

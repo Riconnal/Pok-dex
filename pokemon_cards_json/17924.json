@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17924,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A10562573342485F82FF83064199A1AF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A10562573342485F82FF83064199A1AF.png",
+        "evolveText": "基础",
+        "cardName": "爬地翅",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "119/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P0988",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "碎铁",
+                "abilityText": "如果对手场上有「未来」宝可梦的话，则追加造成120伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "粉碎之翼",
+                "abilityText": "选择这只宝可梦身上附着的2个能量，放于弃牌区。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0988",
+        "pokedexText": "这只神秘的宝可梦与古老的书中介绍的名为爬地翅的生物有相似点。",
+        "height": 3.2,
+        "weight": 92.0,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

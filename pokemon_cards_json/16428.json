@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16428,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0186DFD7251E4DD88341C97E46238579.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0186DFD7251E4DD88341C97E46238579.png",
+        "evolveText": "基础",
+        "cardName": "飞天螳螂",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "003/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P123",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "切开",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "斩落",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「斩落」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "螳螂宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0123",
+        "pokedexText": "双手的镰刀锋利无比，砍断越多坚硬的东西，锋利的程度就越能得到提升。",
+        "height": 1.5,
+        "weight": 56.0,
+        "illustratorName": [
+            "Dsuke"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

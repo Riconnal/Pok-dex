@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12309,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2BFD64185FC548E5BA8CFD6D276F91EB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2BFD64185FC548E5BA8CFD6D276F91EB.png",
+        "evolveText": "1阶进化",
+        "cardName": "赛富豪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "029/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/VYopYv5BiOChVowKpFrNR0lXcV1TkjO2.png",
+        "commodityCode": "CSVH1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P1000",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "盛宴",
+                "abilityText": "选择自己手牌中任意数量的「基本【钢】能量」，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "华丽冲浪",
+                "abilityText": "抛掷与这只宝可梦身上附着的【钢】能量数量相同次数的硬币，造成正面次数×80伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "80×"
+            }
+        ],
+        "pokemonCategory": "宝者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "1000",
+        "pokedexText": "据说它的身体是由１０００枚硬币组成的。喜欢与人亲近，不管与谁都能立刻处好关系。",
+        "height": 1.2,
+        "weight": 30.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 皮卡丘&皮皮&草苗龟&索财灵",
+                "commodityCode": "CSVH1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

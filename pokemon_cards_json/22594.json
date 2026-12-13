@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22594,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/385C85E3F40F4A12B027F751170D65F4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/385C85E3F40F4A12B027F751170D65F4.png",
+        "evolveText": "1阶进化",
+        "cardName": "车轮球",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "139/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P544",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液冲击",
+                "abilityText": "如果对手的战斗宝可梦处于【中毒】状态的话，则追加造成60伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "茧蜈蚣宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0544",
+        "pokedexText": "被坚硬的壳保护着。像轮胎那样地旋转，猛烈地撞击敌人。",
+        "height": 1.2,
+        "weight": 58.5,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

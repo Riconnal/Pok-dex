@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17489,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BF8E56F9C08844098C16A7FA97A9D099.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BF8E56F9C08844098C16A7FA97A9D099.png",
+        "evolveText": "2阶进化",
+        "cardName": "修建老匠",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "112/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 180,
+        "attribute": "6",
+        "yorenCode": "P0534",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暴走",
+                "abilityText": "令这只宝可梦陷入【混乱】状态。",
+                "abilityCost": "6",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "坚毅挥打",
+                "abilityText": "这个招式，如果这只宝可梦处于特殊状态的话，则即使这只宝可梦身上没有附着满足使用这个招式所需能量，依然可以使用。",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "250"
+            }
+        ],
+        "pokemonCategory": "筋骨宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0534",
+        "pokedexText": "熟练掌握了不依赖力量，灵活运用离心力挥舞混凝土的招式。",
+        "height": 1.4,
+        "weight": 87.0,
+        "illustratorName": [
+            "Takeshi Nakamura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

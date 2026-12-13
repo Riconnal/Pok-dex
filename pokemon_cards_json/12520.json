@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12520,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/53573D522400431E9D168D81C1F70841.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/53573D522400431E9D168D81C1F70841.png",
+        "evolveText": "基础",
+        "cardName": "小海狮",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "027/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P086",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "泼水",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "海狮宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "086",
+        "pokedexText": "因为有着厚厚的脂肪，所以在寒冷的海里它也毫不在意，但在温暖的海里却有点容易疲劳。",
+        "height": 1.1,
+        "weight": 90.0,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1013,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/25EC983D844E47F18D63417EE0C7528E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/25EC983D844E47F18D63417EE0C7528E.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬃岩狼人",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "059/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P745",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "凶神恶煞",
+                "abilityText": "追加造成对手备战宝可梦数量×20点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "冲岩",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "狼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "745",
+        "pokedexText": "沐浴着夕阳而发生了特殊进化的鬃岩狼人。很安静，却蕴藏着强烈的斗志。",
+        "height": 0.8,
+        "weight": 25.0,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

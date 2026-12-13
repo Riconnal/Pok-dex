@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21417,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/10C55630ADE64D33A4F3213364D02F8D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/10C55630ADE64D33A4F3213364D02F8D.png",
+        "evolveText": "基础",
+        "cardName": "磨牙彩皮鱼",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "17 07/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "21",
+        "rarityText": "★★★",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P779",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "反击",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，将3个伤害指示物放置于使用了招式的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "啃住",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "3,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "磨牙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0779",
+        "pokedexText": "磨牙时会泛起波纹。当阳光反射在上面，周围的水会闪起令人目眩的亮光。",
+        "height": 0.9,
+        "weight": 19.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

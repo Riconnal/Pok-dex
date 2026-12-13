@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2639,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/864012E1643841BB9396A4444991979A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/864012E1643841BB9396A4444991979A.png",
+        "evolveText": "1阶进化",
+        "cardName": "三合一磁怪",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "062/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P082",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "召集信号",
+                "featureDesc": "在自己的回合可以使用1次，如果使用了，则使这只宝可梦【昏厥】。将自己牌库中最多3张支援者，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "磁力爆破",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "磁铁宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "082",
+        "pokedexText": "会发出神秘的电波，在三合一磁怪栖息的地方，精密机器会发生故障。",
+        "height": 1.0,
+        "weight": 60.0,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

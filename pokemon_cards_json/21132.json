@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21132,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4E96C942E9004F5C90CC5F82C10FD727.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4E96C942E9004F5C90CC5F82C10FD727.png",
+        "evolveText": "1阶进化",
+        "cardName": "霸道熊猫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "035/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "7",
+        "yorenCode": "P675",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "无理取闹",
+                "abilityText": "选择对手战斗宝可梦所拥有的1个招式。在下一个对手的回合，受到这个招式影响的宝可梦将无法使用被选择的招式。",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "力量冲撞",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "恶颜宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0675",
+        "pokedexText": "通过叶子来洞悉敌人的动向。只要使出一记拳击就能让大型翻斗车变成废铁。",
+        "height": 2.1,
+        "weight": 136.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18954,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D1D7D7EDAC834A62A7B71EC85A50EDCE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D1D7D7EDAC834A62A7B71EC85A50EDCE.png",
+        "evolveText": "1阶进化",
+        "cardName": "青铜钟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "132/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P437",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "双重冲击",
+                "abilityText": "抛掷2次硬币，造成正面次数×100伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "100×"
+            }
+        ],
+        "pokemonCategory": "铜钟宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0437",
+        "pokedexText": "打开通往其他世界的洞，然后就会从那里降下雨来。因此被叫做丰收之神。",
+        "height": 1.3,
+        "weight": 187.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

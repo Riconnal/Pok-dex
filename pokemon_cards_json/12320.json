@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12320,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/522615D1A4E244F4B472CBC4B3DE9495.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/522615D1A4E244F4B472CBC4B3DE9495.png",
+        "evolveText": "2阶进化",
+        "cardName": "帝王拿波",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "007/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/VYopYv5BiOChVowKpFrNR0lXcV1TkjO2.png",
+        "commodityCode": "CSVH1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P395",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "紧急上浮",
+                "featureDesc": "在自己的回合，如果这张卡牌在弃牌区，且自己没有手牌的话，则可使用1次。将这张卡牌放于备战区。然后，从自己的牌库上方抽取3张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水之矢",
+                "abilityText": "给对手的1只宝可梦，造成60点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "皇帝宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "395",
+        "pokedexText": "从嘴部延伸出的３只角是实力的象征。领袖的角是最大的。",
+        "height": 1.7,
+        "weight": 84.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 皮卡丘&皮皮&草苗龟&索财灵",
+                "commodityCode": "CSVH1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

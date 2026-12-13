@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20009,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BC7DE5BDE04C4B659925766298C0644A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BC7DE5BDE04C4B659925766298C0644A.png",
+        "evolveText": "1阶进化",
+        "cardName": "猎斑鱼",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "058/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P367",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "潜者捕捉",
+                "featureDesc": "每当自己的【水】宝可梦受到对手宝可梦的招式的伤害而【昏厥】时，可以使用1次。不将【昏厥】了的宝可梦身上附着的「基本【水】能量」放于弃牌区，而是全部放回手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "深海宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0367",
+        "pokedexText": "栖息在深海中。传说，如果猎斑鱼被冲上沙滩，就会有不祥的事情发生。",
+        "height": 1.7,
+        "weight": 27.0,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

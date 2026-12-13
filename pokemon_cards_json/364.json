@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 364,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/73BF98EF4B724C49965D3FCF280533A0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/73BF98EF4B724C49965D3FCF280533A0.png",
+        "evolveText": "基础",
+        "cardName": "盔甲鸟",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "071/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "8",
+        "yorenCode": "P227",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "金属声",
+                "abilityText": "将附着于双方场上宝可梦身上的特殊能量，全部放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "燕返",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "钢甲鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "227",
+        "pokedexText": "每次成长都会脱落的羽毛又薄又锐利。过去的战士将之当做刀来使用。",
+        "height": 1.7,
+        "weight": 50.5,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

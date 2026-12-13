@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3325,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7AA78012CCF24BFFA678102CDCF41546.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7AA78012CCF24BFFA678102CDCF41546.png",
+        "evolveText": "基础",
+        "cardName": "拉帝亚斯",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "098/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P380",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量箭",
+                "abilityText": "给对手的1只宝可梦，造成其身上附有的能量数量×20点伤害。这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "5",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "高速之翼",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "无限宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "380",
+        "pokedexText": "通过心灵感应交流情感。用能令光发生折射的羽毛包裹身体来让自己隐形。",
+        "height": 1.4,
+        "weight": 40.0,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20114,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C6FA4F215FEF4940BAF705D2066045C0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C6FA4F215FEF4940BAF705D2066045C0.png",
+        "evolveText": "基础",
+        "cardName": "宝贝龙",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "163/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "10",
+        "yorenCode": "P371",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "2,3",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "坚硬脑袋宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0371",
+        "pokedexText": "如钢铁般坚硬的脑袋连岩石也能撞得粉碎。一直在等待长出翅膀的那一刻。",
+        "height": 0.6,
+        "weight": 42.1,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

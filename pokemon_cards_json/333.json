@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 333,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0933A3EE367C4284AD242227E7DED313.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0933A3EE367C4284AD242227E7DED313.png",
+        "evolveText": "1阶进化",
+        "cardName": "火炎狮",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "029/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P668",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "紧张感",
+                "featureDesc": "这只宝可梦，当对手从手牌使出物品或者支援者时，不受其效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "支配獠牙",
+                "abilityText": "如果场上有「弗拉达利研究所」的话，则追加造成60点伤害。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "王者宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "668",
+        "pokedexText": "吐出摄氏６０００度的气息猛烈地威吓对手。雌性会保护群体中的孩子。",
+        "height": 1.5,
+        "weight": 81.5,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

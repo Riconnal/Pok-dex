@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12036,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/127CEA13B83B43C79B4B749CC8E46ED1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/127CEA13B83B43C79B4B749CC8E46ED1.png",
+        "evolveText": "基础",
+        "cardName": "洛托姆",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "046/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P479",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "寻找弃品",
+                "abilityText": "选择自己弃牌区中的1张物品，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "电击",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "等离子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0479",
+        "pokedexText": "作为驱动特殊马达的动力能源而被长期研究的宝可梦。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

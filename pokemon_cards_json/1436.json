@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1436,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6C1BB3F78DDC463EB85C6F9B9E117E81.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6C1BB3F78DDC463EB85C6F9B9E117E81.png",
+        "evolveText": "基础",
+        "cardName": "科斯莫古",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "001/005",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/11/03/11/PPhtHsCNmlgPeVxoEEtwcY7IMf0A8e5c.png",
+        "commodityCode": "CSMLC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P789",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瞬间移动",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "星云宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "789",
+        "pokedexText": "容易消逝的气体状身体。一边收集大气的尘埃，一边慢慢地成长着。",
+        "height": 0.2,
+        "weight": 0.1,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "莉莉艾的声援专属礼盒",
+                "commodityCode": "CSMLC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

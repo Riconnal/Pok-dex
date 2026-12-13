@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1700,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1B7E3E4F24DE4BB2922FAA92D7B94780.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1B7E3E4F24DE4BB2922FAA92D7B94780.png",
+        "evolveText": "基础",
+        "cardName": "超梦",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "115/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P150",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "意志传达",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将自己弃牌区中的1张支援者，在给对手看过之后，放回牌库上方。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神冲击",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "基因宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "150",
+        "pokedexText": "它是某位科学家长年累月持续进行可怕的遗传基因研究实验所诞生的成果。",
+        "height": 2.0,
+        "weight": 122.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

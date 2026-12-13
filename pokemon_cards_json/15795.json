@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15795,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C0FFE50DBBF3403B80E5743D30CAE302.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C0FFE50DBBF3403B80E5743D30CAE302.png",
+        "evolveText": "基础",
+        "cardName": "光蚪仔",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "049/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P0938",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飘落放电",
+                "abilityText": "给对手的1只备战宝可梦，也造成10伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "电蝌蚪宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0938",
+        "pokedexText": "通过摇晃尾巴来发电。若感知到有危险，会闪烁头部来通知伙伴。",
+        "height": 0.3,
+        "weight": 0.4,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

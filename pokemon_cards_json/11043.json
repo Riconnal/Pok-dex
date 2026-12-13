@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11043,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/92F800272C95455C9438BDDB8DEEC3DC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/92F800272C95455C9438BDDB8DEEC3DC.png",
+        "evolveText": "基础",
+        "cardName": "盖欧卡",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "018/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P382",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "潮漩呼唤",
+                "abilityText": "选择自己牌库中的1张【水】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "强劲波",
+                "abilityText": "将附着于这只宝可梦身上的3个能量放回手牌，给对手的1只宝可梦，造成180点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3,3,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "海底宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "382",
+        "pokedexText": "据说能用下大雨的能力扩张海洋。一直沉睡在海沟的底部。",
+        "height": 4.5,
+        "weight": 352.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

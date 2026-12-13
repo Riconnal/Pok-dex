@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14528,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4276A627EB424511A43AAE7787032649.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4276A627EB424511A43AAE7787032649.png",
+        "evolveText": "基础",
+        "cardName": "纳噬草",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "009/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P0946",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小口吸取",
+                "abilityText": "回复这只宝可梦「10」HP。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "滚草宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0946",
+        "pokedexText": "无法升天的灵魂在风的吹拂下被卷进枯草里，变成了宝可梦。",
+        "height": 0.6,
+        "weight": 0.6,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

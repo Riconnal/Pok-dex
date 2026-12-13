@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2944,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DD67E04074CA453781490BB83B5434EC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DD67E04074CA453781490BB83B5434EC.png",
+        "evolveText": "1阶进化",
+        "cardName": "尼多娜",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "040/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P030",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "家人救援",
+                "abilityText": "将自己弃牌区中的5张【超】宝可梦，在给对手看过之后，放回牌库并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "毒针宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "030",
+        "pokedexText": "由于是雌性，所以性情温和。嘴里发出的超音波有迷惑对手的力量。",
+        "height": 0.8,
+        "weight": 20.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7354,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8361981A932F40BEAD802B61AD3FE0DB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8361981A932F40BEAD802B61AD3FE0DB.png",
+        "evolveText": "基础",
+        "cardName": "基格尔德GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "005/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/OpmOtXphznhXnidzJVq7Ik4IuRbXeNIu.png",
+        "commodityCode": "CSMPoC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "6",
+        "yorenCode": "Y129",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "细胞连接",
+                "abilityText": "将自己弃牌区中的2张【斗】能量，附着于这只宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "大地神力",
+                "abilityText": "none",
+                "abilityCost": "6,6,11,11",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "审判GX",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到「宝可梦GX・EX」的招式的伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "6,6,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦【GX】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 斗",
+                "commodityCode": "CSMPoC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

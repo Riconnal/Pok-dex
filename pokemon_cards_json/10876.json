@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10876,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/03E3C6C0CBD64EC0B171F126C500B11F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/03E3C6C0CBD64EC0B171F126C500B11F.png",
+        "evolveText": "基础",
+        "cardName": "大嘴娃V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "014/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/19/16/dyXqOTlWIVqu4onatPhBvLY082Lw2z6y.png",
+        "commodityCode": "CS6.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "5",
+        "yorenCode": "Y1009",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抱怨掌掴",
+                "abilityText": "抛掷1次硬币如果为正面，则选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "咬下",
+                "abilityText": "在不看对手手牌正面的前提下，选择其中1张放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第三弹",
+                "commodityCode": "CS6.1C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

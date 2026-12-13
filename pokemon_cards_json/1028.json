@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1028,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D709F3700E4E49B683266513C9F38753.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D709F3700E4E49B683266513C9F38753.png",
+        "evolveText": "基础",
+        "cardName": "花蓓蓓",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "079/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "9",
+        "yorenCode": "P669",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "抢先进化",
+                "featureDesc": "这只宝可梦，如果是后攻玩家的最初回合的话，哪怕刚刚出场也可进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "9",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "单朵宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "669",
+        "pokedexText": "如果发现了中意的花，就会一辈子和那朵花生活在一起。乘着风随心所欲地飘着。",
+        "height": 0.1,
+        "weight": 0.1,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

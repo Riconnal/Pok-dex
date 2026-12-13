@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 362,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3E9B212330204300B10041320010D551.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3E9B212330204300B10041320010D551.png",
+        "evolveText": "1阶进化",
+        "cardName": "三合一磁怪",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "068/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P082",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "电磁炮",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「电磁炮」。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "磁铁宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "082",
+        "pokedexText": "大约有小磁怪３倍的电力。不知为何会在太阳黑子多的时候大量出现。",
+        "height": 1.0,
+        "weight": 60.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

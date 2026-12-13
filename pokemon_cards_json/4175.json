@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4175,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4BC51110E8FB478D8CB91E2B99C2BA85.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4BC51110E8FB478D8CB91E2B99C2BA85.png",
+        "evolveText": "基础",
+        "cardName": "毒蔷薇",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "009/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P315",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "吸取",
+                "abilityText": "回复这只宝可梦「10」点HP。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "荆棘宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "315",
+        "pokedexText": "只要闻到它的花香，就能放松心情。浓郁的香味是毒蔷薇有活力的证明。",
+        "height": 0.3,
+        "weight": 2.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

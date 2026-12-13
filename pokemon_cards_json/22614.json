@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22614,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/32EBE0E54E63492CA380981DFB391B73.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/32EBE0E54E63492CA380981DFB391B73.png",
+        "evolveText": "2阶进化",
+        "cardName": "君主蛇ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "159/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 320,
+        "attribute": "1",
+        "yorenCode": "Y1674",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "皇家声援",
+                "featureDesc": "只要这只宝可梦在场上，自己宝可梦所使用的招式给对手战斗宝可梦造成的伤害「+20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "青草点单",
+                "abilityText": "若希望，可以选择自己牌库中任意卡牌最多3张，加入手牌。并重洗牌库。",
+                "abilityCost": "1,11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

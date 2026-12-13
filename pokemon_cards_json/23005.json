@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23005,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5719989AF2D74275AE065EBF3F94D462.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5719989AF2D74275AE065EBF3F94D462.png",
+        "evolveText": "基础",
+        "cardName": "打击鬼",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "046/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P539",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "肘击",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "上升劈",
+                "abilityText": "如果对手的战斗宝可梦不是「宝可梦【ex】」的话，则这个招式失败。这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "6",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "空手道宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0539",
+        "pokedexText": "从打击鬼修行的山上会传来用拳头击打巨石和大树的声音。",
+        "height": 1.4,
+        "weight": 51.0,
+        "illustratorName": [
+            "Dsuke"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

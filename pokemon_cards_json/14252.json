@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14252,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9DB9A5381317414BA41C49454AD12A09.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9DB9A5381317414BA41C49454AD12A09.png",
+        "evolveText": "基础",
+        "cardName": "虫滚泥",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "013/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P0953",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚球",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "滚动宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0953",
+        "pokedexText": "将超能力混进泥土和沙子里制作泥球。泥球比自己的命还重要。",
+        "height": 0.2,
+        "weight": 1.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15544,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C16EF459FC58423CBAF0F391F6417091.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C16EF459FC58423CBAF0F391F6417091.png",
+        "evolveText": "基础",
+        "cardName": "图图犬",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "123/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P235",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "现场绘画",
+                "abilityText": "将自己手牌中任意数量的基本能量给对手查看，追加造成给对手查看过的基本能量的属性种类数量×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "画画宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "235",
+        "pokedexText": "会用尾巴前端渗出的体液画下标记。对于有些标记，爱好者会以高价买卖。",
+        "height": 1.2,
+        "weight": 58.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12070,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FA9179834B974CD39370408B743E685F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FA9179834B974CD39370408B743E685F.png",
+        "evolveText": "基础",
+        "cardName": "不良蛙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "087/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P453",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "打倒",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "毒击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0453",
+        "pokedexText": "鼓起毒囊鸣叫，让周围响起诡异的声音，如果对手畏缩了，便施以毒击。",
+        "height": 0.7,
+        "weight": 23.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

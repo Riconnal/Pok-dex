@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11896,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/247595F72EAB435FB29212FD02DE3FAF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/247595F72EAB435FB29212FD02DE3FAF.png",
+        "evolveText": "基础",
+        "cardName": "猴怪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "069/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P056",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猿猴殴打",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "猪猴宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0056",
+        "pokedexText": "平时就算心情再怎么好，也会因为一点小事就突然暴怒，十分可怕。",
+        "height": 0.5,
+        "weight": 28.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

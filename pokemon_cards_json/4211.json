@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4211,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0B323E5C1A4341FA8F97F97ADB67BCE8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0B323E5C1A4341FA8F97F97ADB67BCE8.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴鲤龙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "045/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "3",
+        "yorenCode": "P130",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "摔碎",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "狂风暴雨",
+                "abilityText": "将场上的竞技场放于弃牌区。",
+                "abilityCost": "3,3,11,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "凶恶宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "130",
+        "pokedexText": "性格非常凶暴。从嘴里发出的破坏光线能够将一切燃烧殆尽。",
+        "height": 6.5,
+        "weight": 235.0,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

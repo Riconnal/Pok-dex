@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9544,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E8B132B0820644FE9784123A04280CA7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E8B132B0820644FE9784123A04280CA7.png",
+        "evolveText": "1阶进化",
+        "cardName": "呆壳兽",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "040/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P080",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "转转冲撞",
+                "abilityText": "使双方的战斗宝可梦各陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "黄昏灵感",
+                "abilityText": "这个招式，只有在对手的剩余奖赏卡张数为1张时才可使用。拿取2张自己的奖赏卡。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "寄居蟹宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "080",
+        "pokedexText": "被大舌贝咬住尾巴而进化。尾巴里渗出的甜味让大舌贝心醉神迷。",
+        "height": 1.6,
+        "weight": 78.5,
+        "illustratorName": [
+            "Mousho"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

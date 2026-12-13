@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6204,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0A596BBF2A99403CB3603711AD2C6858.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0A596BBF2A99403CB3603711AD2C6858.png",
+        "evolveText": "1阶进化",
+        "cardName": "火神蛾",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "020/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P637",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "火焰旋涡",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "太阳宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "637",
+        "pokedexText": "传说，它从熊熊燃烧着火焰的茧中诞生，会救助受寒冷之苦的人和宝可梦。",
+        "height": 1.6,
+        "weight": 46.0,
+        "illustratorName": [
+            "Mika Pikazo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

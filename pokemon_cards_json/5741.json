@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5741,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9007A63A0EDC4C0E97D5CE2B496379AF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9007A63A0EDC4C0E97D5CE2B496379AF.png",
+        "evolveText": "V进化",
+        "cardName": "霜奶仙VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "070/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 310,
+        "attribute": "5",
+        "yorenCode": "Y636",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "妆点",
+                "abilityText": "给自己的所有备战宝可梦，各附着1张牌库中的【超】能量。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "超极巨甜奶泡击",
+                "abilityText": "将附着于自己场上宝可梦身上的任意数量的能量放于弃牌区，造成其张数×60点伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "60×"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 302,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/545181FF07C34DFAAAAB70A6A559FAE3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/545181FF07C34DFAAAAB70A6A559FAE3.png",
+        "evolveText": "基础",
+        "cardName": "卡璞・蝶蝶GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "202/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "99",
+        "rarityText": "UR",
+        "hp": 170,
+        "attribute": "5",
+        "yorenCode": "Y11",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "奇迹触摸",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将自己牌库中的1张支援者，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "能量驱动",
+                "abilityText": "造成双方战斗宝可梦身上附有的能量数量×20点伤害。这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "卡璞治愈GX",
+                "abilityText": "将自己的2只备战宝可梦的HP，全部回复。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

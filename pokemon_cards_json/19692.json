@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19692,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D85E6E7B276241ACA647DCB5678CE616.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D85E6E7B276241ACA647DCB5678CE616.png",
+        "evolveText": "基础",
+        "cardName": "基拉祈",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "119/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "P385",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "恒星之幕",
+                "featureDesc": "只要这只宝可梦在场上，自己所有的备战宝可梦，不会因为对手的【基础】宝可梦所使用的招式的效果，而被放置伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "能量充填",
+                "abilityText": "选择自己牌库中最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "祈愿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0385",
+        "pokedexText": "据说它在１０００年之中醒来的时间只有７天，醒来后可使用能实现任何愿望的力量。",
+        "height": 0.3,
+        "weight": 1.1,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

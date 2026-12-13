@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21867,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EB7DA54317DD4A538ABB79B91793D942.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EB7DA54317DD4A538ABB79B91793D942.png",
+        "evolveText": "1阶进化",
+        "cardName": "灰尘山",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "378/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/13/dDv2Mkfxrt9r8Rs97A99FQQQbvMFZ9jj.png",
+        "commodityCode": "MISSION10",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P569",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抛弃",
+                "abilityText": "将自己手牌中任意数量的「宝可梦道具」放于弃牌区，造成其张数×50伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "毒液一击",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "垃圾场宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0569",
+        "pokedexText": "从右臂喷出的毒液十分危险，虚弱的生物只要一沾到，立刻就会丢掉性命。",
+        "height": 1.9,
+        "weight": 107.3,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第十弹",
+                "commodityCode": "MISSION10"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

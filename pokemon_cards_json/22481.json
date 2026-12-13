@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22481,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/095705F91F1A4F7295EF63BF0E756A5E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/095705F91F1A4F7295EF63BF0E756A5E.png",
+        "evolveText": "2阶进化",
+        "cardName": "肋骨海龟",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "026/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "3",
+        "yorenCode": "P565",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "威猛硬壳",
+                "featureDesc": "这只宝可梦不会受到身上附着了特殊能量的对手宝可梦的招式的伤害和效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "啃住",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦无法撤退。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "古代龟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0565",
+        "pokedexText": "生活在大海与陆地。是拥有强大力量，可以一掌击穿油轮底部的宝可梦。",
+        "height": 1.2,
+        "weight": 81.0,
+        "illustratorName": [
+            "Gemi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

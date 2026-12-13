@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20375,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3F63284FD6FF46CA86D26D3403A94052.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3F63284FD6FF46CA86D26D3403A94052.png",
+        "evolveText": "1阶进化",
+        "cardName": "N的齿轮组",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "157/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P0600",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "转转齿轮",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "正面对决",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0600",
+        "pokedexText": "如果认真起来，大齿轮外圈的齿轮会和小齿轮完全接合。此时转速将会大幅提升。",
+        "height": 0.6,
+        "weight": 51.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

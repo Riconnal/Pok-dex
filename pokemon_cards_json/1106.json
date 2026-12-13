@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1106,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C2874DE17CD340FC8391EBB6AC3F43D6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C2874DE17CD340FC8391EBB6AC3F43D6.png",
+        "evolveText": "1阶进化",
+        "cardName": "坐骑山羊",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "019/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P673",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞叶强打",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「飞叶强打」的伤害「+50」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "坐骑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "673",
+        "pokedexText": "在山岳地带生活。互相撞角比力气的胜利者就是群体的首领。",
+        "height": 1.7,
+        "weight": 91.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6992,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9064D76FF4504066A97691439613E9CC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9064D76FF4504066A97691439613E9CC.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴雪王",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "013/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "P460",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毅力提升",
+                "featureDesc": "只要这只宝可梦在场上，自己场上的所有「一击」宝可梦（除「暴雪王」外）的最大HP，各提高「50」点。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "百万吨重拳",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "树冰宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "460",
+        "pokedexText": "会引发暴风雪的宝可梦。只要它摇动巨大的身体，周围立刻会变得一片雪白。",
+        "height": 2.2,
+        "weight": 135.5,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 200,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A115D9D918C4F3BB4BB3D8C3FE9780F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A115D9D918C4F3BB4BB3D8C3FE9780F.png",
+        "evolveText": "基础",
+        "cardName": "黏黏宝",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "100/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "10",
+        "yorenCode": "P704",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "柔软粘膜",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手宝可梦使用招式所需能量，就会增加1个【无】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "9",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "软体生物宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "704",
+        "pokedexText": "用滑腻腻的粘膜保护身体。因为粘膜上尽是各种细菌，接触后要好好地洗手哦。",
+        "height": 0.3,
+        "weight": 2.8,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

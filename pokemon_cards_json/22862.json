@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22862,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/85329FBCEB46463DB71407186743FF6E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/85329FBCEB46463DB71407186743FF6E.png",
+        "evolveText": "1阶进化",
+        "cardName": "哈约克",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "073/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P507",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吼叫",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞倒",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "忠犬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0507",
+        "pokedexText": "像斗篷一样覆盖在身上的黑色体毛非常坚硬。可以让它减少受到的伤害。",
+        "height": 0.9,
+        "weight": 14.7,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

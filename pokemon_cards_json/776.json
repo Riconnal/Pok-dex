@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 776,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/64D29D0A7D5246F298CB68CA86D96004.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/64D29D0A7D5246F298CB68CA86D96004.png",
+        "evolveText": "基础",
+        "cardName": "水君GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "021/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 180,
+        "attribute": "3",
+        "yorenCode": "Y122",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "幻影之风",
+                "featureDesc": "如果这只宝可梦在备战区的话，则在自己的回合可以使用1次。将这只宝可梦，以及放于其身上的所有卡牌，放回自己的牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "治愈湍流",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用的招式的伤害「-30」。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "极寒冰柱GX",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

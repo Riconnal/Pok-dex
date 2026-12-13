@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17942,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A4C08A51EB85429DAE32A98B5C7E89CC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A4C08A51EB85429DAE32A98B5C7E89CC.png",
+        "evolveText": "基础",
+        "cardName": "齿轮儿",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "143/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P599",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸引",
+                "abilityText": "从自己牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0599",
+        "pokedexText": "２个身体比双胞胎还要亲近。要是换成别的齿轮儿。就没有办法好好咬合。",
+        "height": 0.3,
+        "weight": 21.0,
+        "illustratorName": [
+            "osare"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

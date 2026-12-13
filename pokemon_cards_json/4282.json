@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4282,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/324822BE6B0647F7A3DD86C04BBB99B2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/324822BE6B0647F7A3DD86C04BBB99B2.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 呆壳兽V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "116/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "7",
+        "yorenCode": "Y507",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毒液急射",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。使对手的战斗宝可梦陷入【中毒】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "阻拦射击",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "pokemonType": "9|1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10037,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2C4D8655FEE142EF9CF986CFD3B2DBB6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2C4D8655FEE142EF9CF986CFD3B2DBB6.png",
+        "evolveText": "1阶进化",
+        "cardName": "姆克鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "102/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P397",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "翅膀攻击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "椋鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "397",
+        "pokedexText": "栖息在森林和草原。如果遇到同类的团队，就会开始争夺领地。",
+        "height": 0.6,
+        "weight": 15.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

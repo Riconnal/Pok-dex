@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1744,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF80C0745A3F4845BDCBE04644D96917.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF80C0745A3F4845BDCBE04644D96917.png",
+        "evolveText": "基础",
+        "cardName": "好胜蟹",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "159/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P739",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "推打",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "拳斗冲撞",
+                "abilityText": "如果自己的剩余奖赏卡张数，比对手多的话，则追加造成60点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "拳斗宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "739",
+        "pokedexText": "坚硬的钳子攻守皆宜。好胜蟹同类之间的战斗就像是拳击一样。",
+        "height": 0.6,
+        "weight": 7.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

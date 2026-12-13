@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23052,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8438836966604B64B618F00E0E5F2FF8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8438836966604B64B618F00E0E5F2FF8.png",
+        "evolveText": "基础",
+        "cardName": "毕力吉翁",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "010/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P640",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "终极吸取",
+                "abilityText": "回复这只宝可梦与给对手战斗宝可梦造成的伤害相同数值的HP。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "绿宝石利刃",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "草原宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0640",
+        "pokedexText": "为了保护伙伴而向人类发起战斗的宝可梦。作为传说流传于世。",
+        "height": 2.0,
+        "weight": 200.0,
+        "illustratorName": [
+            "Felicia Chen"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

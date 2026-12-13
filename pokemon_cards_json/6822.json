@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6822,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8FBCFF9E382E4C6D800E6E0BBB9882AB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8FBCFF9E382E4C6D800E6E0BBB9882AB.png",
+        "evolveText": "2阶进化",
+        "cardName": "闪焰王牌",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "023/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "2",
+        "yorenCode": "P815",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "急中生力",
+                "featureDesc": "这只宝可梦所使用的招式，给对手战斗宝可梦造成的伤害，会因为每张对手已经获得的奖赏卡而「+30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火球射击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "2,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "前锋宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "815",
+        "pokedexText": "拥有熟练的进攻和防守技巧。只要得到声援就会更有冲劲，但有时会为了出风头而弄巧成拙。",
+        "height": 1.4,
+        "weight": 33.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

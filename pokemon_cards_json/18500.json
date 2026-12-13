@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18500,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/15442DD47D3D4F3DAD8A08F9470419A4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/15442DD47D3D4F3DAD8A08F9470419A4.png",
+        "evolveText": "基础",
+        "cardName": "啃果虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "20 01/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/17/15/pvwRPUhsrX1mH92Sqsv4E2bLSFIfQ2FN.png",
+        "commodityCode": "CBB5C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 40,
+        "attribute": "10",
+        "yorenCode": "P840",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "找朋友",
+                "abilityText": "选择自己牌库中的1张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "1,2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "苹果居宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "0840",
+        "pokedexText": "平时生活在苹果中。如果失去了苹果，身体的水分就会流失，从而逐渐虚弱。",
+        "height": 0.2,
+        "weight": 0.5,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.5",
+                "commodityCode": "CBB5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

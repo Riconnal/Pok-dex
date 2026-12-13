@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13086,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E58957E3B53444F8BA032BE1ABD8DB7B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E58957E3B53444F8BA032BE1ABD8DB7B.png",
+        "evolveText": "基础",
+        "cardName": "雷丘V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "041/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/04/14/18/vHG4ADpI1k4Ok2d68E5W0e9x23FtwPPy.png",
+        "commodityCode": "CSVE1C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "4",
+        "yorenCode": "Y1001",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速充能",
+                "abilityText": "这个招式，即使是先攻玩家的最初回合也可以使用。选择自己牌库中的1张【雷】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "强劲电光",
+                "abilityText": "将附着于自己场上宝可梦身上任意数量的【雷】能量放于弃牌区，造成其张数×60点伤害。",
+                "abilityCost": "4,4",
+                "abilityDamage": "60×"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "MUGENUP"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

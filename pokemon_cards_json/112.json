@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 112,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/330722F928774CC88D23A62BFEA52C06.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/330722F928774CC88D23A62BFEA52C06.png",
+        "evolveText": "1阶进化",
+        "cardName": "熔岩蜗牛GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "012/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "2",
+        "yorenCode": "Y2",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "粉碎充能",
+                "featureDesc": "在自己的回合可以使用1次。将自己牌库上方的1张卡牌放于弃牌区，如果该卡牌是基本能量的话，则附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "熔岩流",
+                "abilityText": "将附着于这只宝可梦身上的任意数量的基本能量放于弃牌区，追加造成其张数×50点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "50+"
+            },
+            {
+                "abilityName": "岩浆灼烧GX",
+                "abilityText": "将对手牌库上方的5张卡牌放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

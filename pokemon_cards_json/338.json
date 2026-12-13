@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 338,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/51E814E1233F47E892C8F2A2BD0C24ED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/51E814E1233F47E892C8F2A2BD0C24ED.png",
+        "evolveText": "基础",
+        "cardName": "未知图腾",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "037/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P201",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "放逐",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。\\n如果对手的放逐区中的支援者的张数达到12张以上（包含12张），则这场对战算做自己的胜利。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "觉醒力量",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "象征宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "201",
+        "pokedexText": "很像古代文明的文字。是先有文字还是先有未知图腾，这是世界七大不可思议之一。",
+        "height": 0.5,
+        "weight": 5.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9732,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E5B423BF53C84380A11E6AB6DC77183C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E5B423BF53C84380A11E6AB6DC77183C.png",
+        "evolveText": "1阶进化",
+        "cardName": "钻角犀兽",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "062/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P112",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "角钻",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "猛撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "钻锥宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "112",
+        "pokedexText": "进化后会变得仅用后脚就能站立。如果被它的角刺中，就连岩石也会被开个洞。",
+        "height": 1.9,
+        "weight": 120.0,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

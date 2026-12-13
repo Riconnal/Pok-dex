@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4744,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/376A50527F7B4425BA0457ED0A4FE22C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/376A50527F7B4425BA0457ED0A4FE22C.png",
+        "evolveText": "1阶进化",
+        "cardName": "颤弦蝾螈",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "041/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P849",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "铤而走弦",
+                "abilityText": "抛掷1次硬币如果为正面，则将对手牌库上方5张卡牌放于弃牌区。如果为反面，则将自己牌库上方5张卡牌放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "电力攻击",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "庞克宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "849",
+        "pokedexText": "当它用力抓挠胸部的突起物来制造电力时，\n四周会响起如同吉他演奏般的声音。",
+        "height": 1.6,
+        "weight": 40.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

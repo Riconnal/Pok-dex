@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20297,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9C3A6ED821974E2390A6DDF436E6EE99.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9C3A6ED821974E2390A6DDF436E6EE99.png",
+        "evolveText": "基础",
+        "cardName": "电击兽",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "066/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P125",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电气猛击",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "电击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0125",
+        "pokedexText": "全身总是在放电，因此接近它的话，头发就会竖起来。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Amelicart"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

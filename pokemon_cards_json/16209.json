@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16209,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7725B0376DB449FBB048ED5F880A0649.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7725B0376DB449FBB048ED5F880A0649.png",
+        "evolveText": "基础",
+        "cardName": "比克提尼",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "043/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P494",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "上下拍打",
+                "abilityText": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取6张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "烧落",
+                "abilityText": "选择对手战斗宝可梦身上附着的1个特殊能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "胜利宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0494",
+        "pokedexText": "是会带来胜利的宝可梦。据说带着比克提尼的训练家会赢得任何对战。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

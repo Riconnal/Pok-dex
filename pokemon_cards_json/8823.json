@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8823,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/689E6BA152094028B7D9600C0EC841FC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/689E6BA152094028B7D9600C0EC841FC.png",
+        "evolveText": "基础",
+        "cardName": "毛辫羊",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "362/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P831",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "阻挠",
+                "abilityText": "选择附着于对手战斗宝可梦身上的1个特殊能量，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "一同滚动",
+                "abilityText": "造成自己备战区中，拥有招式「一同滚动」的宝可梦数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "绵羊宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "831",
+        "pokedexText": "要是身上的毛长得太长就会不能动弹。用毛辫羊的体毛织成的布结实得让人吃惊。",
+        "height": 0.6,
+        "weight": 6.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7534,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2490DCEDC7574F7287EAE0D6C6A1CCC6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2490DCEDC7574F7287EAE0D6C6A1CCC6.png",
+        "evolveText": "1阶进化",
+        "cardName": "一击武道熊师",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "044/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "7",
+        "yorenCode": "Y787",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "场地粉碎",
+                "abilityText": "将场上对手的竞技场放于弃牌区。",
+                "abilityCost": "7,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "修罗重拳",
+                "abilityText": "如果这只宝可梦身上放置有伤害指示物的话，则追加造成100点伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "拳法宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "892",
+        "pokedexText": "生活在遥远地区的山岳地带。通过在断崖绝壁上奔跑来锻炼腰腿，磨炼招式。",
+        "height": 1.9,
+        "weight": 105.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17602,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B1084515A7BB46488B45E9940CA18515.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B1084515A7BB46488B45E9940CA18515.png",
+        "evolveText": "基础",
+        "cardName": "愿增猿ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "225/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "7",
+        "yorenCode": "Y1454",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "松口气",
+                "featureDesc": "当这只宝可梦，受到对手宝可梦的招式的伤害而【昏厥】时，如果自己场上有「桃歹郎【ex】」的话，则对手拿取的奖赏卡将减少1张。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "恶劣头击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「恶劣头击」。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

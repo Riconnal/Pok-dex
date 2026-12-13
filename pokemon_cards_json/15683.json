@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15683,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/29F348771FB84F759292A18647A934F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/29F348771FB84F759292A18647A934F5.png",
+        "evolveText": "基础",
+        "cardName": "轰鸣月ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "096/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 230,
+        "attribute": "7",
+        "yorenCode": "Y1370",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "发狂深挖",
+                "abilityText": "令对手的战斗宝可梦【昏厥】。然后，给这只宝可梦造成200伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "灾厄风暴",
+                "abilityText": "若希望，可将场上的竞技场放于弃牌区。在这种情况下，追加造成120伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15243,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/219237958A1147F6A32122A0D15DE546.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/219237958A1147F6A32122A0D15DE546.png",
+        "evolveText": "基础",
+        "cardName": "洛奇亚",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "004/023",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/qQz28b9G4cskwrpes5ukTbLnunFmjVtp.png",
+        "commodityCode": "CSVH3aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P249",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "气旋球",
+                "abilityText": "造成双方战斗宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "深击粉碎",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "潜水宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "249",
+        "pokedexText": "被传为海神的宝可梦。流传着在暴风雨之夜见过其身影的传说。",
+        "height": 5.2,
+        "weight": 216.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠 改造包",
+                "commodityCode": "CSVH3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14407,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3C5C688BAC1647F18F75219D210379E1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3C5C688BAC1647F18F75219D210379E1.png",
+        "evolveText": "1阶进化",
+        "cardName": "坐骑山羊",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "003/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P673",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "顶起",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "坐骑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0673",
+        "pokedexText": "用角一碰就可以感受到对方的心情。从５０００年前起就一直协助着人类工作至今。",
+        "height": 1.7,
+        "weight": 91.0,
+        "illustratorName": [
+            "Gemi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

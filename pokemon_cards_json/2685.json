@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2685,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2E719ABEBA7141E09EB50848E4578E76.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2E719ABEBA7141E09EB50848E4578E76.png",
+        "evolveText": "基础",
+        "cardName": "心鳞宝",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "113/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "10",
+        "yorenCode": "P782",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愤怒之爪",
+                "abilityText": "追加造成放置于这只宝可梦身上的伤害指示物数量×10点伤害。",
+                "abilityCost": "4,6",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "鳞片宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "782",
+        "pokedexText": "用头部的鳞片砰砰砰地敲响岩石和地面，威吓对手。也会用声音和伙伴联络。",
+        "height": 0.6,
+        "weight": 29.7,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7027,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CE56E34E8C7C4095BC924C6F3693B514.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CE56E34E8C7C4095BC924C6F3693B514.png",
+        "evolveText": "1阶进化",
+        "cardName": "胖甜妮",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "051/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P685",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闻味而至",
+                "abilityText": "抛掷3次硬币，选择自己弃牌区中最多与出现正面次数相同数量的任意卡牌，在给对手看过之后，加入手牌。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "妖精之风",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "泡沫奶油宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "685",
+        "pokedexText": "因为体毛里富含空气，所以摸起来十分柔软，重量也比看起来要轻。",
+        "height": 0.8,
+        "weight": 5.0,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

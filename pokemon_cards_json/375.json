@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 375,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2503A8814E0470BB6B8F150D36A1859.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2503A8814E0470BB6B8F150D36A1859.png",
+        "evolveText": "基础",
+        "cardName": "独剑鞘",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "087/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P679",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈落",
+                "abilityText": "抛掷1次硬币如果为正面，则将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "刀剑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "679",
+        "pokedexText": "用蓝布卷住握剑柄之人的手臂，吸取生命直至其倒下。",
+        "height": 0.8,
+        "weight": 2.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13096,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E04353591FDA464B964EF1CB335D5456.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E04353591FDA464B964EF1CB335D5456.png",
+        "evolveText": "基础",
+        "cardName": "花舞鸟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "064/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/04/14/18/vHG4ADpI1k4Ok2d68E5W0e9x23FtwPPy.png",
+        "commodityCode": "CSVE1C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P741",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "混合呼唤",
+                "abilityText": "选择自己牌库中的宝可梦和支援者各1张，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "锐利之羽",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "741",
+        "pokedexText": "吸食了兰紫色花蜜的花舞鸟。也有舞者会参考它柔美而艳丽的舞蹈。",
+        "height": 0.6,
+        "weight": 3.4,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

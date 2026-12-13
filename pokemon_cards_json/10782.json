@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10782,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0AC9C3D5A6BB405EAA65CB8C9F97A606.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0AC9C3D5A6BB405EAA65CB8C9F97A606.png",
+        "evolveText": "1阶进化",
+        "cardName": "风速狗",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "032/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P059",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰缠身",
+                "abilityText": "选择自己弃牌区中的1张【火】能量，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "斗志冲撞",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦V」的话，则追加造成100点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "传说宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "059",
+        "pokedexText": "只需要一昼夜时间就能跑完１００００公里的身影令许多人为之沉醉。",
+        "height": 1.9,
+        "weight": 155.0,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

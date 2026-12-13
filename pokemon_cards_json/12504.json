@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12504,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/83B370286DB84CBE83AC63CEA21335C7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/83B370286DB84CBE83AC63CEA21335C7.png",
+        "evolveText": "基础",
+        "cardName": "圆法师",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "005/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P401",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "打滚",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "蟋蟀宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "401",
+        "pokedexText": "触角之间互相碰撞的话，就会奏出叮叮咚咚如同木琴一般的音色。",
+        "height": 0.3,
+        "weight": 2.2,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

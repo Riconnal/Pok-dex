@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3132,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/289C9431290F4669B94B9EAF8BEB3CB7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/289C9431290F4669B94B9EAF8BEB3CB7.png",
+        "evolveText": "1阶进化",
+        "cardName": "风妖精GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "085/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 190,
+        "attribute": "9",
+        "yorenCode": "Y370",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "蓬松棉花",
+                "featureDesc": "当这只宝可梦受到招式的伤害时，自己抛掷1次硬币。如果为正面，则这只宝可梦不受到该伤害影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "能量重击",
+                "abilityText": "追加造成这只宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "9",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "玩具箱GX",
+                "abilityText": "将自己牌库中任意卡牌最多5张，加入手牌。并重洗牌库。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "9",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

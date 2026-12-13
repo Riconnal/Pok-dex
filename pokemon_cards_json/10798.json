@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10798,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BA81F067EB274CC48D1B176C9D5E9FE2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BA81F067EB274CC48D1B176C9D5E9FE2.png",
+        "evolveText": "2阶进化",
+        "cardName": "炽焰咆哮虎",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "052/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "2",
+        "yorenCode": "P727",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "秘技",
+                "abilityText": "选择这只宝可梦进化前拥有的1个招式，作为这个招式使用。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "闪焰射击",
+                "abilityText": "将附着于这只宝可梦身上的能量，全部放于弃牌区。",
+                "abilityCost": "2,2",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "反派宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "727",
+        "pokedexText": "如果燃起了斗志，腰周围的火焰也会燃烧得格外猛烈。",
+        "height": 1.8,
+        "weight": 83.0,
+        "illustratorName": [
+            "Hideki Ishikawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

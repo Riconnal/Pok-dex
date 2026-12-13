@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10946,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2656B8B581144E76BDC6E893B1314F0C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2656B8B581144E76BDC6E893B1314F0C.png",
+        "evolveText": "基础",
+        "cardName": "妖火红狐V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "012/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "2",
+        "yorenCode": "Y1157",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "奇异灯火",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】和【混乱】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "魔法烈火",
+                "abilityText": "将附着于这只宝可梦身上的2个能量，放于放逐区，给对手的1只备战宝可梦，也造成120点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

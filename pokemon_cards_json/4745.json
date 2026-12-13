@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4745,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/37B4374C64B24E8D8A803ECDDCB816AF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/37B4374C64B24E8D8A803ECDDCB816AF.png",
+        "evolveText": "基础",
+        "cardName": "颤弦蝾螈V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "042/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "4",
+        "yorenCode": "Y473",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒击",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "电气铁拳",
+                "abilityText": "如果对手的战斗宝可梦处于【中毒】状态的话，则追加造成90点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

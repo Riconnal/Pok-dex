@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20516,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/204C7B3DC88C4AB5BFFF679BAC22CCE7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/204C7B3DC88C4AB5BFFF679BAC22CCE7.png",
+        "evolveText": "基础",
+        "cardName": "大吾的小碎钻",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "091/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P0703",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "岩石宫殿",
+                "featureDesc": "只要这只宝可梦在备战区，自己所有「大吾的宝可梦」所受到的对手宝可梦的招式的伤害「-30」。无论拥有这个特性的宝可梦有多少只，这个效果都不会重复。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "宝石宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0703",
+        "pokedexText": "从出生开始，数亿年间一直都沉睡在地底。挖掘洞窟的话，偶尔会挖出它。",
+        "height": 0.3,
+        "weight": 5.7,
+        "illustratorName": [
+            "Ligton"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

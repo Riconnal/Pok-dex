@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 703,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/199BA5A8A41544A3BA5EB35F2A88A80E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/199BA5A8A41544A3BA5EB35F2A88A80E.png",
+        "evolveText": "基础",
+        "cardName": "扒手猫",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "088/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P509",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "摆尾拍打",
+                "abilityText": "抛掷2次硬币，造成正面次数×20点伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "坏心眼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "509",
+        "pokedexText": "用可爱的动作让对手疏忽，抓住那个空当抢夺持有物。一旦生气，就会竖起爪子反击。",
+        "height": 0.4,
+        "weight": 10.1,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3005,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FDFD85CD6F284168A7C41AAE58093D0E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FDFD85CD6F284168A7C41AAE58093D0E.png",
+        "evolveText": "1阶进化",
+        "cardName": "路卡利欧",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "104/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P448",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "联手指导",
+                "featureDesc": "只要这只宝可梦在场上，自己所有的「TAG TEAM」宝可梦，受到对手宝可梦的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "音速直击",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "波导宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "448",
+        "pokedexText": "它集中精神所放出的一种神奇的波，被称为波导，连巨大的岩石都能击得粉碎。",
+        "height": 1.2,
+        "weight": 54.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

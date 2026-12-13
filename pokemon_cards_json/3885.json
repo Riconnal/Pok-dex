@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3885,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3DC315D411EB4C7CA137FA262038DB9E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3DC315D411EB4C7CA137FA262038DB9E.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴鲤龙GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "004/025",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/Z2DOEotQxz1kbMMOQEeJq51VRYv4PzFS.png",
+        "commodityCode": "CSMPcC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "3",
+        "yorenCode": "Y453",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙之怒",
+                "abilityText": "none",
+                "abilityCost": "3,3,3,11",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "破坏光线GX",
+                "abilityText": "[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "3,3,3,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 水",
+                "commodityCode": "CSMPcC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

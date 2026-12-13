@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11868,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BCB4C7931E194C7391FD3AEC75FB2815.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BCB4C7931E194C7391FD3AEC75FB2815.png",
+        "evolveText": "基础",
+        "cardName": "米立龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "041/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P0978",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "预先准备",
+                "abilityText": "选择自己牌库中最多2张「基本【水】能量」，附着于自己的1只【基础】宝可梦身上。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "上弓折返",
+                "abilityText": "将这只宝可梦，以及放于其身上的所有卡牌，放回手牌。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "拟态宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0978",
+        "pokedexText": "小型的龙宝可梦。会住在吃吼霸嘴里，保护自己免于外敌袭击。",
+        "height": 0.3,
+        "weight": 8.0,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

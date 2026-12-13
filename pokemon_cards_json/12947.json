@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12947,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C230311A1B4949DAA04419D3770160F1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C230311A1B4949DAA04419D3770160F1.png",
+        "evolveText": "1阶进化",
+        "cardName": "蒂蕾喵",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "011/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P0907",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "种子炸弹",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "魔法鞭打",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "草猫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0907",
+        "pokedexText": "灵巧地操控长长的体毛下隐藏着的藤蔓，接着把坚硬的花苞甩向敌人。",
+        "height": 0.9,
+        "weight": 12.2,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

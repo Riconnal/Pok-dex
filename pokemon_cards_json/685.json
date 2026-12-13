@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 685,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E893F4D5AAE14B52A1E74A2EE424BB89.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E893F4D5AAE14B52A1E74A2EE424BB89.png",
+        "evolveText": "基础",
+        "cardName": "斑斑马",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "061/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P522",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "活蹦乱跳",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "电气踢",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "带电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "522",
+        "pokedexText": "如果放电，鬃毛就会发光。通过鬃毛闪耀的次数和节奏与伙伴对话。",
+        "height": 0.8,
+        "weight": 29.8,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

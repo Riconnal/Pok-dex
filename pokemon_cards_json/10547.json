@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10547,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4F20C64E1830474DA27893D21BBD8A1B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4F20C64E1830474DA27893D21BBD8A1B.png",
+        "evolveText": "基础",
+        "cardName": "沙丘娃",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "081/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P769",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "穷追不舍",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "沙丘宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "769",
+        "pokedexText": "死者的怨念附着在沙丘上，变成了宝可梦。很喜欢头上的小铲子。",
+        "height": 0.5,
+        "weight": 70.0,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

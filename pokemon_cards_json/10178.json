@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10178,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/908792FE300D4B6BA4E891B0E238F61A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/908792FE300D4B6BA4E891B0E238F61A.png",
+        "evolveText": "基础",
+        "cardName": "雷吉艾勒奇",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "026/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P894",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电磁声呐",
+                "abilityText": "选择自己弃牌区中的1张训练家，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "标靶伏特",
+                "abilityText": "将附着于这只宝可梦身上的2个【雷】能量放于弃牌区，给对手的1只备战宝可梦，造成120点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "电子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "894",
+        "pokedexText": "由电能聚集而成。据说在解开身上的圆环后会释放出隐藏的力量。",
+        "height": 1.2,
+        "weight": 145.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

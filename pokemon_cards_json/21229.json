@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21229,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D635B8F9F1AF46A685D2D991C8DA4D4E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D635B8F9F1AF46A685D2D991C8DA4D4E.png",
+        "evolveText": "基础",
+        "cardName": "顽皮熊猫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "034/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P674",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "推打",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "真气突刺",
+                "abilityText": "抛掷1次硬币，如果为反面，则这个招式失败。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "顽皮宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0674",
+        "pokedexText": "为了不被小看而一直瞪着对手，然而绷紧的神经一旦稍有放松，它就会在无意中露出笑脸。",
+        "height": 0.6,
+        "weight": 8.0,
+        "illustratorName": [
+            "Yuriko Akase"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

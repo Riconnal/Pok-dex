@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2821,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/295BF3042F2F4E539866FEB7C5E47AB2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/295BF3042F2F4E539866FEB7C5E47AB2.png",
+        "evolveText": "2阶进化",
+        "cardName": "太古盔甲",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "101/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P348",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "远古爆破",
+                "abilityText": "追加造成自己弃牌区中的「谜之化石」的张数×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "音速爪",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "甲胄宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "348",
+        "pokedexText": "生活在陆地上，曾为了寻找猎物而出发去海里狩猎。锐利的爪子是它最大的武器。",
+        "height": 1.5,
+        "weight": 68.2,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

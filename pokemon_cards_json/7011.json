@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7011,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6120A6F8B30242DF9E69EF32A35B6958.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6120A6F8B30242DF9E69EF32A35B6958.png",
+        "evolveText": "2阶进化",
+        "cardName": "电龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "032/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "4",
+        "yorenCode": "P181",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电击",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "探照灯之尾",
+                "abilityText": "查看对手的手牌，如果其中有能量的话，则追加造成90点伤害。",
+                "abilityCost": "4,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "灯宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "181",
+        "pokedexText": "尾巴会发出很强的亮光。从以前起，它就被船员们当做路标而深受重视。",
+        "height": 1.4,
+        "weight": 61.5,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

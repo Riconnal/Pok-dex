@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4708,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F41D7E7BA7C4F13A3713EDBC97B0B5B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F41D7E7BA7C4F13A3713EDBC97B0B5B.png",
+        "evolveText": "1阶进化",
+        "cardName": "金鱼王",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "005/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P119",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "利角剥离",
+                "abilityText": "抛掷3次硬币，选择与出现正面次数相同数量的附着于对手战斗宝可梦身上的能量放于弃牌区。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "金鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "119",
+        "pokedexText": "金鱼王之所以会用角挖穿河底的岩石来筑巢，是为了防止产下的卵被水流冲走。",
+        "height": 1.3,
+        "weight": 39.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9545,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/005E1E969A134DE2B55626A997754279.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/005E1E969A134DE2B55626A997754279.png",
+        "evolveText": "基础",
+        "cardName": "宝石海星V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "041/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 190,
+        "attribute": "3",
+        "yorenCode": "Y971",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高速星星",
+                "abilityText": "这个招式的伤害，不计算弱点、抗性以及对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "能量螺旋",
+                "abilityText": "造成对手场上宝可梦身上附有的能量数量×50点伤害。",
+                "abilityCost": "3,3",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexText": "",
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2638,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F0AF2A3ACF82407E970C8E355E20F43B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F0AF2A3ACF82407E970C8E355E20F43B.png",
+        "evolveText": "基础",
+        "cardName": "小磁怪",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "061/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P081",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "镜光射击",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦在使用招式时，对手将抛掷1次硬币。如果为反面则那个招式失败。",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "磁铁宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "081",
+        "pokedexText": "因为它时常会引发停电，所以有些发电厂会发出小磁怪讨厌的电波。",
+        "height": 0.3,
+        "weight": 6.0,
+        "illustratorName": [
+            "Suwama Chiaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8756,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/80CDDC1DA97847D9B15807DE5E18A099.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/80CDDC1DA97847D9B15807DE5E18A099.png",
+        "evolveText": "基础",
+        "cardName": "铜象",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "311/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "8",
+        "yorenCode": "P878",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "十万马力",
+                "abilityText": "给这只宝可梦也造成20点伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "像铜宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "878",
+        "pokedexText": "擅长需要力气的工作。铜质的身体会因雨水而生锈，转变成鲜艳的绿色。",
+        "height": 1.2,
+        "weight": 100.0,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

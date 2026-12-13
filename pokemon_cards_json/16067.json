@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16067,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F794064241E94D52AF4AADED9C3195A9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F794064241E94D52AF4AADED9C3195A9.png",
+        "evolveText": "基础",
+        "cardName": "飘飘球",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "074/052",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/05/10/xRZYQ7OO2OAPAog4T609qIqvD3zQxN15.png",
+        "commodityCode": "CSVL2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P425",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "起风",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "气球炸弹",
+                "abilityText": "造成这只宝可梦身上放置的伤害指示物数量×30伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "气球宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0425",
+        "pokedexText": "据说把它误认成气球而拿在手上的小孩，有的会就此消失无踪。",
+        "height": 0.4,
+        "weight": 1.2,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "游历专题包",
+                "commodityCode": "CSVL2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10973,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/56A3261AE86F402FBDA3DC99A47D6171.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/56A3261AE86F402FBDA3DC99A47D6171.png",
+        "evolveText": "基础",
+        "cardName": "黑暗鸦",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "039/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P198",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "结群",
+                "abilityText": "选择自己牌库中最多2张「黑暗鸦」，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "黑暗宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "198",
+        "pokedexText": "会为老大去寻找闪闪发光的东西。据说它很不吉利，厌恶它的人也很多。",
+        "height": 0.5,
+        "weight": 2.1,
+        "illustratorName": [
+            "Ligton"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

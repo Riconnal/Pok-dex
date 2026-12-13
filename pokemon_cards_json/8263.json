@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8263,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D560400CD714445BBD814DE2A31ED2C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D560400CD714445BBD814DE2A31ED2C.png",
+        "evolveText": "基础",
+        "cardName": "千面避役V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "014/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 200,
+        "attribute": "3",
+        "yorenCode": "Y556",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "水流子弹",
+                "abilityText": "给对手的1只备战宝可梦，也造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

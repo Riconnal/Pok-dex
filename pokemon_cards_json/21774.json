@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21774,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5A4D164B2F7848CE933E63E075ADC107.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5A4D164B2F7848CE933E63E075ADC107.png",
+        "evolveText": "LV.X",
+        "cardName": "帕路奇亚LV.X",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "147/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "Y1658",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "重建（宝可力量）",
+                "featureDesc": "在自己的回合可以使用1次。对手玩家选择我方的1只备战宝可梦，自己选择对手的1只备战宝可梦。然后，各将被选择的宝可梦与战斗宝可梦互换。（没有备战宝可梦的玩家不用执行互换。）如果这只宝可梦处于特殊状态的话，则无法使用这个力量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水炮反射",
+                "abilityText": "若希望，可以将这只宝可梦身上所有的能量以任意方式转附于自己的备战宝可梦身上。（如果自己没有备战宝可梦的话，则这个效果消除。）",
+                "abilityCost": "3,3,3",
+                "abilityDamage": "60"
+            }
+        ],
+        "ruleText": "将这张卡牌叠放于战斗场上的帕路奇亚身上使其升级。可以使用升级前的招式、宝可力量，宝可体质也生效。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "Ryo Ueda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

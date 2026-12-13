@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8265,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F2F1FA6E697E483A980316C2450BDD0F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F2F1FA6E697E483A980316C2450BDD0F.png",
+        "evolveText": "基础",
+        "cardName": "正电拍拍",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "016/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P311",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双子电光",
+                "abilityText": "在上一个自己的回合，如果自己的「负电拍拍」使用了招式的话，则追加造成100点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "加油宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "311",
+        "pokedexText": "能从电线杆上吸取电力。会通过让体内储存的电流短路来发出声音。",
+        "height": 0.4,
+        "weight": 4.2,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

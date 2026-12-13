@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22989,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D665638BB9A84AF8BC635FC455C35F9F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D665638BB9A84AF8BC635FC455C35F9F.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷电斑马",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "029/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P523",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "电气子弹",
+                "abilityText": "给对手的1只备战宝可梦也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "雷电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0523",
+        "pokedexText": "有着闪电般的瞬间爆发力。如果雷电斑马以全速奔跑，就会雷声轰鸣。",
+        "height": 1.6,
+        "weight": 79.5,
+        "illustratorName": [
+            "Mugi Hamada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

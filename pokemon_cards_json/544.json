@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 544,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C798396BE92E417CB6F99C932C405007.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C798396BE92E417CB6F99C932C405007.png",
+        "evolveText": "基础",
+        "cardName": "阿尔宙斯◇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "113/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "4",
+        "rarityText": "PR",
+        "hp": 160,
+        "attribute": "11",
+        "yorenCode": "P493",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "始源法则",
+                "featureDesc": "这只宝可梦，不会受到对手宝可梦所使用招式的效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "三重之星",
+                "abilityText": "这个招式，只有在自己的备战区中有【草】和【水】和【雷】宝可梦时才可使用。将自己牌库中最多3张基本能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "在1副卡组中只能放入1张同名的◇（棱镜之星）卡。这张卡牌不会被放入弃牌区，而会被放入放逐区。",
+        "pokemonCategory": "创造宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "493",
+        "pokedexText": "在神话里，它被描述为宇宙尚未存在时，就诞生的最早的宝可梦。",
+        "height": 3.2,
+        "weight": 320.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "4"
+    }
+}

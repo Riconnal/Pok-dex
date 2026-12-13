@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 260,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/55F13A03A6B24E59AC0F9BEA1F2B99DF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/55F13A03A6B24E59AC0F9BEA1F2B99DF.png",
+        "evolveText": "基础",
+        "cardName": "小磁怪",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "160/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P081",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "磁力搜索",
+                "abilityText": "将自己牌库中最多3张【钢】能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "磁铁宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "081",
+        "pokedexText": "释放出电磁波，在空中飘浮。如果在吞食电力的时候触碰它，就会全身被电得噼里啪啦的。",
+        "height": 0.3,
+        "weight": 6.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

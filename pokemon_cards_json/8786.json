@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8786,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D7C7B78F39649619DADCFA19B63E83A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D7C7B78F39649619DADCFA19B63E83A.png",
+        "evolveText": "1阶进化",
+        "cardName": "幸福蛋",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "333/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P242",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "浑圆高手",
+                "featureDesc": "只要这只宝可梦在场上，自己场上的所有拥有招式「一同滚动」的宝可梦，不会受到对手的「宝可梦【VMAX】」的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "一同滚动",
+                "abilityText": "造成自己备战区中，拥有招式「一同滚动」的宝可梦数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "幸福宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "242",
+        "pokedexText": "心中充满着爱的宝可梦。据说只有和训练家心灵相通的吉利蛋才能进化。",
+        "height": 1.5,
+        "weight": 46.8,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

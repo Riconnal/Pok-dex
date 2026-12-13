@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 995,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/37A993DCA92640B48ABA604681326539.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/37A993DCA92640B48ABA604681326539.png",
+        "evolveText": "基础",
+        "cardName": "小小象",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "038/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P231",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "挺住",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦受到招式的伤害而【昏厥】时，不会【昏厥】，而会以剩余「10」点HP的状态留在场上。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "长鼻宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "231",
+        "pokedexText": "身体虽小却充满了力量。能轻轻松松地将成年人驮在背上行走。",
+        "height": 0.5,
+        "weight": 33.5,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

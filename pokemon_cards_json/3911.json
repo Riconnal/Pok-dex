@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3911,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F1B40B4CC66E4D27B83F5DAC735BC6B9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F1B40B4CC66E4D27B83F5DAC735BC6B9.png",
+        "evolveText": "基础",
+        "cardName": "乌波",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "005/025",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/Z2DOEotQxz1kbMMOQEeJq51VRYv4PzFS.png",
+        "commodityCode": "CSMPcC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P194",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "泼水",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "水鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "194",
+        "pokedexText": "傍晚天气变凉之后，乌波们就会从水里上来，走在水边觅食。",
+        "height": 0.4,
+        "weight": 8.5,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 水",
+                "commodityCode": "CSMPcC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

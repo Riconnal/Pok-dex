@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19672,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0DF22E50AE33451EA1D600EC0958FEDF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0DF22E50AE33451EA1D600EC0958FEDF.png",
+        "evolveText": "基础",
+        "cardName": "螺钉地鼠",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "094/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P529",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "拼命挖",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。选择自己牌库中最多3张「基本【斗】能量」，放于弃牌区。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "沙沫",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "鼹鼠宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0529",
+        "pokedexText": "会将双掌上的爪子并拢，并让身体高速旋转，瞄准猎物冲过去。",
+        "height": 0.3,
+        "weight": 8.5,
+        "illustratorName": [
+            "Kariya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

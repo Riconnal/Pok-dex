@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20453,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/77E263875F8B44B7AD6B9BF2DA73844B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/77E263875F8B44B7AD6B9BF2DA73844B.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的团珠蛛",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "018/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "Y1570",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猛撞",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "线球宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0917",
+        "pokedexText": "包裹着身体的丝线团具有十足的弹力，能把天敌飞天螳螂的镰刀反弹回去。",
+        "height": 0.3,
+        "weight": 4.0,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

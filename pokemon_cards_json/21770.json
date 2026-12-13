@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21770,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/39DA4A66BD1A4EF885B60369ADCA103C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/39DA4A66BD1A4EF885B60369ADCA103C.png",
+        "evolveText": "1阶进化",
+        "cardName": "优雅猫",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "143/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P301",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "能量抽取（宝可力量）",
+                "featureDesc": "在自己的回合可以使用1次这个力量。选择自己手牌中的1张能量，放于弃牌区。然后，从自己牌库上方抽取最多3张卡牌。如果这只宝可梦处于特殊状态的话，则无法使用这个力量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "能量弹MAX",
+                "abilityText": "造成自己所有战斗宝可梦的能量数量×10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Atsuko Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

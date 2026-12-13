@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15062,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/185342FADB4C426DA9CA72CF00CA21AB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/185342FADB4C426DA9CA72CF00CA21AB.png",
+        "evolveText": "基础",
+        "cardName": "月石",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "011/064",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/q5utefB9qM85RM0OD1z4H0gvcTJ1JlML.png",
+        "commodityCode": "CSVH3C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P337",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "循环抽取",
+                "abilityText": "将自己的1张手牌放于弃牌区。然后，从自己牌库上方抽取3张卡牌。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "月亮强念",
+                "abilityText": "追加造成这只宝可梦身上附有的【超】能量数量×30点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "陨石宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "337",
+        "pokedexText": "月亮的盈缺似乎会影响它力量的增减。每到满月之夜就会变得活跃。",
+        "height": 1.0,
+        "weight": 168.0,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠",
+                "commodityCode": "CSVH3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

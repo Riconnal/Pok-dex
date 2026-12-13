@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3396,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/04BE1748F3484BE7B3321947E4A277C0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/04BE1748F3484BE7B3321947E4A277C0.png",
+        "evolveText": "基础",
+        "cardName": "闪耀梦幻",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "005/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/1VhamQKpG01wsr5I9pu35ZEkamXlFY8L.png",
+        "commodityCode": "CSMJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 30,
+        "attribute": "5",
+        "yorenCode": "Y408",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "传说指引",
+                "abilityText": "将自己牌库中最多2张能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "新种宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "151",
+        "pokedexText": "因为能使用所有的招式，所以有很多学者认为它是宝可梦的祖先。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒：闪耀宝可梦",
+                "commodityCode": "CSMJC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

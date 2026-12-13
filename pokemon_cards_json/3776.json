@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3776,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A25E2F3DE5B47A183DEF3DAE4F5C905.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A25E2F3DE5B47A183DEF3DAE4F5C905.png",
+        "evolveText": "1阶进化",
+        "cardName": "尖牙陆鲨",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "006/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/ch11iiC9f5PnQhu2PVngMiqQTes4hcn0.png",
+        "commodityCode": "CSMPfC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "10",
+        "yorenCode": "P444",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "觉醒",
+                "abilityText": "从自己的牌库中选择1张从这只宝可梦进化而来的卡牌，放于这只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "洞穴宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "444",
+        "pokedexText": "最喜欢闪闪发光的东西。一直呆在巢穴里，盯着宝石和捕捉到的小碎钻。",
+        "height": 1.4,
+        "weight": 56.0,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 斗",
+                "commodityCode": "CSMPfC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

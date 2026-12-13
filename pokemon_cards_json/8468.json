@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8468,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/914316CD40B742C4AB0777CD9115EBF3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/914316CD40B742C4AB0777CD9115EBF3.png",
+        "evolveText": "1阶进化",
+        "cardName": "风速狗",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "050/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P059",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火之爪",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "高温冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "传说宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "059",
+        "pokedexText": "从古时候起就是俘获了众多人心的美丽宝可梦。能像飞一样轻巧地奔跑。",
+        "height": 1.9,
+        "weight": 155.0,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

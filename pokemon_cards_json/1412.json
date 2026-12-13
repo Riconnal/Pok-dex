@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1412,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DE007DE689CC455C988F7382D918BE60.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DE007DE689CC455C988F7382D918BE60.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷丘GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "325/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "4",
+        "yorenCode": "Y181",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力电光",
+                "abilityText": "追加造成自己场上宝可梦身上附有的【雷】能量数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "打雷",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "160"
+            },
+            {
+                "abilityName": "伏特摆尾GX",
+                "abilityText": "使对手的战斗宝可梦陷入【麻痹】状态。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

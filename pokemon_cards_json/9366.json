@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9366,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BC8B3620481B4BDBB7F5389B458D8AAE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BC8B3620481B4BDBB7F5389B458D8AAE.png",
+        "evolveText": "1阶进化",
+        "cardName": "骑士蜗牛",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "091/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P589",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "奇迹铠甲",
+                "featureDesc": "这只宝可梦受到对手「宝可梦【V】」的招式的伤害「-100」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "长枪",
+                "abilityText": "给对手的1只备战宝可梦，也造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "骑兵宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "589",
+        "pokedexText": "抢走小嘴蜗的壳，将自己全副武装。在伽勒尔地区，骑士蜗牛非常受到人们喜爱。",
+        "height": 1.0,
+        "weight": 33.0,
+        "illustratorName": [
+            "Nurikabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

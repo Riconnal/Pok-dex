@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14021,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF5A9659C1274A17AD994EE0D7C4B6BF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF5A9659C1274A17AD994EE0D7C4B6BF.png",
+        "evolveText": "1阶进化",
+        "cardName": "蚊香君",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "094/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P061",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "蛙跳",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成60伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "蝌蚪宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0061",
+        "pokedexText": "流出的汗是黏滑的粘液状。即使被敌人捉住，也能哧溜一下滑走逃脱。",
+        "height": 1.0,
+        "weight": 20.0,
+        "illustratorName": [
+            "Gemi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

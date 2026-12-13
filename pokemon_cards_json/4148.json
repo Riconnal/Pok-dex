@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4148,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A3B9BAC654A54D91BFDCD0CC97A10328.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A3B9BAC654A54D91BFDCD0CC97A10328.png",
+        "evolveText": "基础",
+        "cardName": "巨石丁V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "006/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/U1RAtshfrDQXUPeEfxBnJyRlsHsMU1zV.png",
+        "commodityCode": "CSAC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "6",
+        "yorenCode": "Y475",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-20」。",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "百万吨重踢",
+                "abilityText": "none",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "极巨争锋 卡组构筑礼盒",
+                "commodityCode": "CSAC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3796,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/402344F065CE48EBB6091E22B0A9569C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/402344F065CE48EBB6091E22B0A9569C.png",
+        "evolveText": "基础",
+        "cardName": "瓦斯弹",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "001/021",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/lC1cSmTHAZqr2tjvrYHFDU07Fe1jronv.png",
+        "commodityCode": "CSMPeC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P109",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "飞散炸弹",
+                "featureDesc": "在自己的回合，当这张卡牌因为「霍米加」的效果而被放于弃牌区时，可使用1次。给对手的所有宝可梦身上，各放置1个伤害指示物。(放置伤害指示物的时间点在「霍米加」的效果之后。)"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毒瓦斯",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "毒气宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "109",
+        "pokedexText": "薄薄的气球状身体里贮满了剧毒的瓦斯。它靠过来的话，会感觉很臭。",
+        "height": 0.6,
+        "weight": 1.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 超",
+                "commodityCode": "CSMPeC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

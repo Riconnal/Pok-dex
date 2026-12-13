@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5339,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9B722BD9571D4A499098299227F8A7FA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9B722BD9571D4A499098299227F8A7FA.png",
+        "evolveText": "1阶进化",
+        "cardName": "电击魔兽",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "033/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "4",
+        "yorenCode": "P466",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "钢铁射击",
+                "abilityText": "如果对手的战斗宝可梦是【钢】宝可梦的话，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "伏特拳斗",
+                "abilityText": "none",
+                "abilityCost": "4,4,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "雷电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "466",
+        "pokedexText": "兴奋的时候会捶胸鸣叫。每到那时，电火花会飞溅，雷声会在四周回响。",
+        "height": 1.8,
+        "weight": 138.6,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

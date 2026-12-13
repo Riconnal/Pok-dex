@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14378,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F90A6D41F3EB426DBBD248F9DFC8D0E9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F90A6D41F3EB426DBBD248F9DFC8D0E9.png",
+        "evolveText": "基础",
+        "cardName": "卡璞・鸣鸣ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "139/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "4",
+        "yorenCode": "P0785",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "复仇冲击",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成90伤害，令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "激电流",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0785",
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

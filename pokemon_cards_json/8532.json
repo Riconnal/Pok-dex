@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8532,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6229F3DBDF604878BA521FD5CE38A786.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6229F3DBDF604878BA521FD5CE38A786.png",
+        "evolveText": "基础",
+        "cardName": "冰宝",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "110/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P712",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "冰块宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "712",
+        "pokedexText": "栖息在极其寒冷的地域。会把自己的脚冻在冰岩怪的背上固定起来。",
+        "height": 1.0,
+        "weight": 99.5,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

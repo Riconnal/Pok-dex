@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4588,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/119DF40F4C0B41F29E598EF167DC7A17.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/119DF40F4C0B41F29E598EF167DC7A17.png",
+        "evolveText": "基础",
+        "cardName": "绿毛虫",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "001/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P010",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "适应进化",
+                "featureDesc": "这只宝可梦，即使是最初的自己的回合以及刚被放出的回合也可进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "啃咬",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "虫宝宝宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "010",
+        "pokedexText": "会从头部的触角中释放出强烈的臭气，以此来赶走敌人保护自己。",
+        "height": 0.3,
+        "weight": 2.9,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

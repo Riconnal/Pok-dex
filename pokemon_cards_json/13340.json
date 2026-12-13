@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13340,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3537FBC6EAF246E088194FA2837CC693.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3537FBC6EAF246E088194FA2837CC693.png",
+        "evolveText": "基础",
+        "cardName": "团珠蛛",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "013/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P0917",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "束缚",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "线球宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0917",
+        "pokedexText": "包裹着身体的丝线团具有十足的弹力，能把天敌飞天螳螂的镰刀反弹回去。",
+        "height": 0.3,
+        "weight": 4.0,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

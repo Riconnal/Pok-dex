@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21813,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/12F21FBBBCE04C80BAE46405AF9A94A9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/12F21FBBBCE04C80BAE46405AF9A94A9.png",
+        "evolveText": "基础",
+        "cardName": "捷拉奥拉",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "007/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/08/aI50fjjI2zH4y7b1LaBYuK0wow001OVK.png",
+        "commodityCode": "30thDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P807",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速抽取",
+                "abilityText": "从自己牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "电气子弹",
+                "abilityText": "给对手的1只备战宝可梦也造成20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "奔雷宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0807",
+        "pokedexText": "以媲美闪电的速度奔跑，用能释放高压电的爪子将敌人撕得粉碎。",
+        "height": 1.5,
+        "weight": 44.5,
+        "illustratorName": [
+            "Bun Toujo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30 周年庆典 豪华卡组套装",
+                "commodityCode": "30thDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

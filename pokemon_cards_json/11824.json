@@ -1,0 +1,70 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11824,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A387D62CB4384BC59915A0BCC117692B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A387D62CB4384BC59915A0BCC117692B.png",
+        "evolveText": "1阶进化",
+        "cardName": "哈克龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "148/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "10",
+        "yorenCode": "P148",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "水流斩",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "3,4",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0148",
+        "pokedexText": "据说它全身散发出气场时，周围的天气会在转眼间发生突变。",
+        "height": 4.0,
+        "weight": 16.5,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

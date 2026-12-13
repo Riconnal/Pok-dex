@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2742,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/25541707966B474EBC1F5DB644764783.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/25541707966B474EBC1F5DB644764783.png",
+        "evolveText": "2阶进化",
+        "cardName": "保姆虫",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "022/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P542",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "襁褓编织者",
+                "featureDesc": "只要这只宝可梦在场上，则自己的所有【草】宝可梦，受到对手宝可梦的招式的伤害「-40」。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "飞叶快刀",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "育儿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "542",
+        "pokedexText": "如果发现幼小的宝可梦，就会用嘴里吐出的粘丝为它缝制叶子衣服。",
+        "height": 1.2,
+        "weight": 20.5,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

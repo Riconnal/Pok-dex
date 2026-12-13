@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6216,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5CE6E24A29A54A82981B009D91D6480D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5CE6E24A29A54A82981B009D91D6480D.png",
+        "evolveText": "1阶进化",
+        "cardName": "海魔狮",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "032/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P364",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "极光束",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "滚球宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "364",
+        "pokedexText": "只要是圆的，无论是精灵球还是海豹球，都能顶在鼻子上随心所欲地骨碌骨碌转。",
+        "height": 1.1,
+        "weight": 87.6,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

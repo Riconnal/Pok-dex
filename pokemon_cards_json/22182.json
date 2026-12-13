@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22182,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A0C4915C784F4EA78A65C9AA065B7853.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A0C4915C784F4EA78A65C9AA065B7853.png",
+        "evolveText": "基础",
+        "cardName": "爆焰龟兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "012/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P776",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喷涌射击",
+                "abilityText": "给对手的1只备战宝可梦，造成40伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "2,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "爆热炮",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "爆炸龟宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0776",
+        "pokedexText": "背上的甲壳上敷了炸药。会用大爆炸去回击来攻击自己的敌人。",
+        "height": 2.0,
+        "weight": 212.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

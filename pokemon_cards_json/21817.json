@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21817,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BAACDF0950E340AD98F8428FAC37C206.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BAACDF0950E340AD98F8428FAC37C206.png",
+        "evolveText": "基础",
+        "cardName": "梦幻",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "011/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/08/aI50fjjI2zH4y7b1LaBYuK0wow001OVK.png",
+        "commodityCode": "30thDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P151",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附着的能量数量×40伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "新种宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0151",
+        "pokedexText": "至今仍被人称为幻之宝可梦。就算是在全国范围内也几乎没有几个人目睹过它的身姿。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "Cona Nitanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30 周年庆典 豪华卡组套装",
+                "commodityCode": "30thDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20027,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FD42AA2E2BB24A6C9EED9431FE301E09.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FD42AA2E2BB24A6C9EED9431FE301E09.png",
+        "evolveText": "基础",
+        "cardName": "N的电电虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "076/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P0595",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈啪短路",
+                "abilityText": "在造成伤害前，将放于对手战斗宝可梦身上的「宝可梦道具」放于弃牌区。如果成功放于弃牌区的话，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "吸附宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0595",
+        "pokedexText": "因为自己不能制造电，所以会附在其它大型宝可梦身上吸取静电。",
+        "height": 0.1,
+        "weight": 0.6,
+        "illustratorName": [
+            "Iori Suzuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

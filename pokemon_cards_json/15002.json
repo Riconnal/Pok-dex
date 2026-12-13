@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15002,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/56CEC09EAFBE466B91DDCF1BE7201BF6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/56CEC09EAFBE466B91DDCF1BE7201BF6.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬼斯通",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "077/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P093",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "黑色微寐",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "7,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "气体状宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0093",
+        "pokedexText": "喜欢隐匿在黑暗中伸出气体状的手去拍人的肩膀。若被它碰到，身体就会抖个不停。",
+        "height": 1.6,
+        "weight": 0.1,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

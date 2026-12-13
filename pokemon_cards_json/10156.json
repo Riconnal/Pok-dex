@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10156,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/35DA7B47D58C4F14A2950F526E0EC10D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/35DA7B47D58C4F14A2950F526E0EC10D.png",
+        "evolveText": "基础",
+        "cardName": "圆法师",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "004/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P401",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "打滚",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "蟋蟀宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "401",
+        "pokedexText": "触角之间互相碰撞的话，就会奏出叮叮咚咚如同木琴一般的音色。",
+        "height": 0.3,
+        "weight": 2.2,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

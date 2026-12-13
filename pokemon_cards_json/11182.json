@@ -1,0 +1,47 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11182,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5CC0774A3A3046FDBF72014E5F502574.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5CC0774A3A3046FDBF72014E5F502574.png",
+        "evolveText": "V进化",
+        "cardName": "伊布VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "004/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/12/05/11/dqEj21u7tdG953fkCMUvZbUXDXRib07s.png",
+        "commodityCode": "CS0LC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 300,
+        "attribute": "11",
+        "yorenCode": "Y512",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨热情拥抱",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦在使用招式时，对手将抛掷1次硬币。如果为反面则那个招式失败。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "皮在伊起 流沙卡牌展示挂件礼盒",
+                "commodityCode": "CS0LC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

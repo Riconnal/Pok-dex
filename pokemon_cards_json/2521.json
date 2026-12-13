@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2521,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/69D119FBED2C432DAC97D6AE5535EA63.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/69D119FBED2C432DAC97D6AE5535EA63.png",
+        "evolveText": "基础",
+        "cardName": "树枕尾熊",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "129/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P775",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "半梦半醒",
+                "featureDesc": "当这只宝可梦处于【睡眠】状态时，在宝可梦检查中，这只宝可梦没有从【睡眠】状态恢复的话，则给对手的战斗宝可梦身上，放置6个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "昏昏欲睡",
+                "abilityText": "使这只宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "半梦半醒宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "775",
+        "pokedexText": "出生后就一直都睡着。进入深度睡眠的时候，会变的一动也不动。",
+        "height": 0.4,
+        "weight": 19.9,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7785,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2EC9EB2F995A422C9699AF3614D8CDEC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2EC9EB2F995A422C9699AF3614D8CDEC.png",
+        "evolveText": "基础",
+        "cardName": "强颚鸡母虫",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "014/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P736",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "带电",
+                "abilityText": "选择自己弃牌区中的1张【雷】能量，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "幼虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "736",
+        "pokedexText": "会用巨大的颚部在森林中挖地制造巢穴。最喜欢甜甜的树汁。",
+        "height": 0.4,
+        "weight": 4.4,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

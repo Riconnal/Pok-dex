@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17294,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5684BC2B22C742C1996A90A798E9B8CE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5684BC2B22C742C1996A90A798E9B8CE.png",
+        "evolveText": "基础",
+        "cardName": "沙丘娃",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "188/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P769",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泼沙",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦在使用招式时，对手将抛掷1次硬币。如果为反面则那个招式失败。",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "幽魂射击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "沙丘宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0769",
+        "pokedexText": "会用沙子攻击猎物的眼睛后趁机接近，但却总是因为行动缓慢而让猎物逃走。",
+        "height": 0.5,
+        "weight": 70.0,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10138,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3FFD489303A14746ADA4998DEC68806C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3FFD489303A14746ADA4998DEC68806C.png",
+        "evolveText": "V进化",
+        "cardName": "梦幻VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "019/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/08/14/M2Q429435mnyEhHYmS9nA8opMe7ANx9L.png",
+        "commodityCode": "CS5.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 310,
+        "attribute": "5",
+        "yorenCode": "Y844",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "交错汇流",
+                "abilityText": "选择自己备战区的「汇流」宝可梦所拥有的1个招式，作为这个招式使用。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "极巨奇迹",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。",
+                "abilityCost": "5,5",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第二弹",
+                "commodityCode": "CS5.1C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

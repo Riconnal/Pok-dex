@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8289,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DDD81BD0BCE347D2B27A2CA99833F621.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DDD81BD0BCE347D2B27A2CA99833F621.png",
+        "evolveText": "基础",
+        "cardName": "雷吉铎拉戈",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "040/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "10",
+        "yorenCode": "P895",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "巨龙威能",
+                "abilityText": "这个招式的伤害，会被减少相当于放置于这只宝可梦身上伤害指示物的数量×20点伤害的数值。",
+                "abilityCost": "1,1,2",
+                "abilityDamage": "240-"
+            }
+        ],
+        "pokemonCategory": "龙玉宝可梦",
+        "retreatCost": 3,
+        "pokedexCode": "895",
+        "pokedexText": "整个身体是龙之能量的结晶。据说它拥有所有龙宝可梦的能力。",
+        "height": 2.1,
+        "weight": 200.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

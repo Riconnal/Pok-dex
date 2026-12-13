@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21182,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9B98B547549F4E1B8FB2074054682B5C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9B98B547549F4E1B8FB2074054682B5C.png",
+        "evolveText": "基础",
+        "cardName": "下石鸟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "036/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P0962",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滑翔",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "下坠射击",
+                "abilityText": "将这只宝可梦身上附着的所有能量放于弃牌区，给对手的1只宝可梦，造成120伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "掉东西宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0962",
+        "pokedexText": "会用胸口的袋子包住食物，然后带回巢里。以弄掉会发出响亮声音的东西为乐。",
+        "height": 1.5,
+        "weight": 42.9,
+        "illustratorName": [
+            "Gemi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 258,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/18F110B922CF44D1BC5887EA1FFCD67A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/18F110B922CF44D1BC5887EA1FFCD67A.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌贼王",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "158/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P687",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "精神充能",
+                "featureDesc": "在自己的回合可以使用1次。将自己弃牌区中的1张【超】能量，附着于自己的备战宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "念动弹",
+                "abilityText": "none",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "倒转宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "687",
+        "pokedexText": "用催眠术引诱对手靠近，再用头部的触手缠住它，然后泼洒消化液将其了结。",
+        "height": 1.5,
+        "weight": 47.0,
+        "illustratorName": [
+            "Hideki Ishikawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

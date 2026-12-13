@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6308,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1466A07D7BD24596A327BB51AB3F9176.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1466A07D7BD24596A327BB51AB3F9176.png",
+        "evolveText": "基础",
+        "cardName": "多丽米亚",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "124/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P676",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "找朋友",
+                "abilityText": "选择自己牌库中的1张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "毛皮攻击",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-20」。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "贵宾犬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "676",
+        "pokedexText": "如果置之不理，体毛会不断地长长，但只允许信赖的人修剪。",
+        "height": 1.2,
+        "weight": 28.0,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

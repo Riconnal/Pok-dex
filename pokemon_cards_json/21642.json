@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21642,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6324791755C34019A5878DD6D4B0E718.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6324791755C34019A5878DD6D4B0E718.png",
+        "evolveText": "基础",
+        "cardName": "拉普拉斯",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "011/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P131",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乘载游动",
+                "abilityText": "选择自己牌库中的1张支援者，在给对手看过之后加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冰冻光束",
+                "abilityText": "抛掷1次硬币，如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "乘载宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0131",
+        "pokedexText": "拥有能理解人类语言的高智商。是喜欢让人乘在背上畅游大海的宝可梦。",
+        "height": 2.5,
+        "weight": 220.0,
+        "illustratorName": [
+            "Masa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

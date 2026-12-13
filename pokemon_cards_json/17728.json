@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17728,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4A57170990D64763B575C57F9AF08FE4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4A57170990D64763B575C57F9AF08FE4.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 风速狗",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "098/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "Y977",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "自尊獠牙",
+                "abilityText": "如果自己的备战宝可梦身上放置有伤害指示物的话，则追加造成90伤害。",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "烧焦",
+                "abilityText": "令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "传说宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0059",
+        "pokedexText": "将猛烈燃烧的火焰缠绕在牙齿上扑向猎物。虽然体型很大，却能以灵巧的假动作戏弄敌手，那姿态就像是舞蹈一般。",
+        "height": 2.0,
+        "weight": 168.0,
+        "illustratorName": [
+            "SIE NANAHARA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5631,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A3532B400B474841933CF134F86583EE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A3532B400B474841933CF134F86583EE.png",
+        "evolveText": "基础",
+        "cardName": "盔甲鸟",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "072/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P227",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "金属武装",
+                "abilityText": "如果这只宝可梦身上放有「宝可梦道具」的话，则追加造成40点伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "利刃之风",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "钢甲鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "227",
+        "pokedexText": "全身披着钢甲。虽然看上去很重，但最快能以每小时３００公里的速度飞行。",
+        "height": 1.7,
+        "weight": 50.5,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

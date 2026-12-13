@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6278,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E806AC34D6A44C3385EE02884F0855C3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E806AC34D6A44C3385EE02884F0855C3.png",
+        "evolveText": "基础",
+        "cardName": "勾魂眼",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "094/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P302",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "骗取",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "无理取闹",
+                "abilityText": "选择1个对手战斗宝可梦所拥有的招式。在下一个对手的回合，受到这个招式影响的宝可梦，将无法使用被选择的招式。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "黑暗宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "302",
+        "pokedexText": "宝石的眼睛发出诡异光芒时，就会摄取人的魂魄。是令人恐惧的宝可梦。",
+        "height": 0.5,
+        "weight": 11.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

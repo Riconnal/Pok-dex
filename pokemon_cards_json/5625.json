@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5625,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8C2C088223774704950517915A962BFA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8C2C088223774704950517915A962BFA.png",
+        "evolveText": "基础",
+        "cardName": "投掷猴",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "060/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P766",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "岩石投射",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "配合宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "766",
+        "pokedexText": "听从老大的指挥互相帮助，通过完美的团队合作来寻找最爱的树果。",
+        "height": 2.0,
+        "weight": 82.8,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22749,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/701B3AA8C8EF4BB9BAA76A6321EA1560.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/701B3AA8C8EF4BB9BAA76A6321EA1560.png",
+        "evolveText": "基础",
+        "cardName": "小灰怪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "043/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P605",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "稍稍错开",
+                "abilityText": "选择对手场上的宝可梦身上附着的1个能量，转附于对手的其他宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "脑宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0605",
+        "pokedexText": "操纵强劲的精神力量。用精神力量勒住对手的大脑，引起头痛。",
+        "height": 0.5,
+        "weight": 9.0,
+        "illustratorName": [
+            "Apios"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

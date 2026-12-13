@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12533,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/69FD135C82D14D4396443322520205CA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/69FD135C82D14D4396443322520205CA.png",
+        "evolveText": "基础",
+        "cardName": "霹雳电球",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "042/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P100",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动攻击",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0100",
+        "pokedexText": "靠翻滚身体来移动，如果地面凹凸不平，就会受到冲击而爆炸。",
+        "height": 0.5,
+        "weight": 10.4,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

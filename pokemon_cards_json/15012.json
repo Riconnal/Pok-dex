@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15012,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F6AF2938B41400A856139F5CB47AFEB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F6AF2938B41400A856139F5CB47AFEB.png",
+        "evolveText": "基础",
+        "cardName": "好啦鱿",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "087/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P686",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "紧抱",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "回转宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0686",
+        "pokedexText": "会让敌人看到自己闪烁的发光体来让对方丧失战意，然后趁机逃之夭夭。",
+        "height": 0.4,
+        "weight": 3.5,
+        "illustratorName": [
+            "Kedamahadaitai Yawarakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

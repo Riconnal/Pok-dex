@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17523,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F341D38C639543C89EA06663B2140299.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F341D38C639543C89EA06663B2140299.png",
+        "evolveText": "基础",
+        "cardName": "钥圈儿",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "146/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "P707",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "开锁抽取",
+                "abilityText": "将自己的1张手牌放于弃牌区。然后，从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "钩住",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "钥匙串宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0707",
+        "pokedexText": "过去的贵族会将掌管金库钥匙的钥圈儿一代代地传承下去，好好珍惜。",
+        "height": 0.2,
+        "weight": 3.0,
+        "illustratorName": [
+            "mingo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5738,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BFFFCED0EEAB4E8BB7DF127339A05C21.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BFFFCED0EEAB4E8BB7DF127339A05C21.png",
+        "evolveText": "基础",
+        "cardName": "小仙奶",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "067/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "5",
+        "yorenCode": "P868",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "甜甜香气",
+                "abilityText": "选择自己的1只宝可梦，回复其「20」点HP。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "鲜奶油宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "868",
+        "pokedexText": "空气中甜甜香气的成分集中之后诞生。身体由鲜奶油构成。",
+        "height": 0.2,
+        "weight": 0.3,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

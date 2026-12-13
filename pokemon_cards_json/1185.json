@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1185,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/140DFA45BBE44A4685C9CA347A51D97A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/140DFA45BBE44A4685C9CA347A51D97A.png",
+        "evolveText": "基础",
+        "cardName": "阿柏蛇",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "098/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P023",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒针",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "蛇宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "023",
+        "pokedexText": "身体会随着年龄增长不断变长。每到夜里，它会一圈圈地将身体缠绕在树枝上休息。",
+        "height": 2.0,
+        "weight": 6.9,
+        "illustratorName": [
+            "DemizuPosuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

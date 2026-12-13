@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8612,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/095D00A057D84AB8958829E63513BBD7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/095D00A057D84AB8958829E63513BBD7.png",
+        "evolveText": "1阶进化",
+        "cardName": "泥偶巨人",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "187/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "5",
+        "yorenCode": "P623",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强化拳",
+                "abilityText": "如果这只宝可梦身上放有「宝可梦道具」的话，则追加造成90点伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "百万吨坠落",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "5,5,11,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "pokemonCategory": "魔像宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "623",
+        "pokedexText": "虽然有人认为它体内有着生成能量的永动机，但至今仍未得到证实。",
+        "height": 2.8,
+        "weight": 330.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

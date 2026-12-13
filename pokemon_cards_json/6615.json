@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6615,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/424CCA08AFBC4BAFA1027FA1F45A25B9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/424CCA08AFBC4BAFA1027FA1F45A25B9.png",
+        "evolveText": "基础",
+        "cardName": "变隐龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "099/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P352",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "多重变幻",
+                "featureDesc": "这只宝可梦，会变为与这只宝可梦身上附有的基本能量相同的属性。（如果附有2种以上（包含2种）属性的基本能量的话，则同时变为各种对应的属性。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "变色宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "352",
+        "pokedexText": "在不隐身的时候，身体的颜色也会随着心情和状态改变。颜色越浓的时候越有精神。",
+        "height": 1.0,
+        "weight": 22.0,
+        "illustratorName": [
+            "KIYOTAKA OSHIYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15143,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/92927346C5AB4972BF255CE65726F9BF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/92927346C5AB4972BF255CE65726F9BF.png",
+        "evolveText": "基础",
+        "cardName": "小火焰猴",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "002/064",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/q5utefB9qM85RM0OD1z4H0gvcTJ1JlML.png",
+        "commodityCode": "CSVH3C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "2",
+        "yorenCode": "P390",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火花",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "小猴宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "390",
+        "pokedexText": "腹部产生的瓦斯在屁屁燃烧着。身体状况不好的话，火焰会变弱。",
+        "height": 0.5,
+        "weight": 6.2,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠",
+                "commodityCode": "CSVH3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

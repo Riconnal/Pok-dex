@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7492,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/75CE5188F3AF43E7813BC1CE83F1ABE4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/75CE5188F3AF43E7813BC1CE83F1ABE4.png",
+        "evolveText": "V进化",
+        "cardName": "比克提尼VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "083/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 310,
+        "attribute": "2",
+        "yorenCode": "Y777",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蔓延之火",
+                "abilityText": "选择自己弃牌区中最多3张【火】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "极巨创胜",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦V」的话，则追加造成120点伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

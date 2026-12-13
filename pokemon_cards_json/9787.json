@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9787,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3ABF15E4B3ED46E2A93AC9DEE3240ACF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3ABF15E4B3ED46E2A93AC9DEE3240ACF.png",
+        "evolveText": "2阶进化",
+        "cardName": "喷火龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "003/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "2",
+        "yorenCode": "P006",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "猛烈燃烧",
+                "featureDesc": "只要这只宝可梦在场上，附着于自己场上宝可梦身上的基本【火】能量，各被视作2个【火】能量。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "闪焰冲锋",
+                "abilityText": "将附着于这只宝可梦身上的【火】能量，全部放于弃牌区。",
+                "abilityCost": "2,2,11,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "006",
+        "pokedexText": "能够喷出猛烈的火焰，仿佛连岩石都能烤焦。有时会引发森林火灾。",
+        "height": 1.7,
+        "weight": 90.5,
+        "illustratorName": [
+            "LINNE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

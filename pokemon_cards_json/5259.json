@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5259,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3D14C6BFDECE4C50A9260A2A762E2615.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3D14C6BFDECE4C50A9260A2A762E2615.png",
+        "evolveText": "基础",
+        "cardName": "锹农炮虫V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "076/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "4",
+        "yorenCode": "Y579",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "麻痹伏特",
+                "abilityText": "在下一个对手的回合，对手无法从手牌使出物品。",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "超电磁炮",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

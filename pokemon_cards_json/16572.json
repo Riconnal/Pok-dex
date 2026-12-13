@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16572,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7AA098C9D69B4ECAADAFF4BF3241DE49.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7AA098C9D69B4ECAADAFF4BF3241DE49.png",
+        "evolveText": "2阶进化",
+        "cardName": "高傲雉鸡",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "169/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P521",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆动之风",
+                "abilityText": "若希望，可选择对手战斗宝可梦身上附着的2个能量，放回对手的手牌。",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "潜力",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "自尊心宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0521",
+        "pokedexText": "拥有高度的飞行能力。雌性擅于持久，雄性擅长速度。",
+        "height": 1.2,
+        "weight": 29.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

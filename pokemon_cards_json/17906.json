@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17906,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A9660C37DAFB42A7A9CFB013BF05E952.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A9660C37DAFB42A7A9CFB013BF05E952.png",
+        "evolveText": "1阶进化",
+        "cardName": "嘎啦嘎啦",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "100/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "Y712",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "叫声",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用的招式的伤害「-40」。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "骨棒复仇",
+                "abilityText": "如果自己备战区的「卡拉卡拉」身上放置有伤害指示物的话，则追加造成120伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "爱骨宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0105",
+        "pokedexText": "摆脱悲伤后，进化得更加强壮。以骨头为武器，勇敢地与敌人进行交锋。",
+        "height": 1.0,
+        "weight": 45.0,
+        "illustratorName": [
+            "cochi8i"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

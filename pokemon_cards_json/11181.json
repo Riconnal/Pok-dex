@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11181,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/042FD3D311C24E1BB59F733D7ACD428B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/042FD3D311C24E1BB59F733D7ACD428B.png",
+        "evolveText": "基础",
+        "cardName": "伊布V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "003/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/12/05/11/dqEj21u7tdG953fkCMUvZbUXDXRib07s.png",
+        "commodityCode": "CS0LC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "11",
+        "yorenCode": "Y511",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "伊布英勇",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦V」的话，则追加造成80点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "皮在伊起 流沙卡牌展示挂件礼盒",
+                "commodityCode": "CS0LC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

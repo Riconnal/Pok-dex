@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4287,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/68CFB0A677CA402FAD64FD3C7916D87D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/68CFB0A677CA402FAD64FD3C7916D87D.png",
+        "evolveText": "基础",
+        "cardName": "钳尾蝎",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "121/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P451",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "毒针",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "利爪挥砍",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "蝎子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "451",
+        "pokedexText": "用尾巴上带毒的钩爪袭击对手。一旦被夹住，毒素就会扩散开来，导致全身无法动弹。",
+        "height": 0.8,
+        "weight": 12.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

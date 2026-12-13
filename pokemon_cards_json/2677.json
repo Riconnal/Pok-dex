@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2677,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B2ADFE8F9232433CA6331DCCDC125171.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B2ADFE8F9232433CA6331DCCDC125171.png",
+        "evolveText": "1阶进化",
+        "cardName": "骑士蜗牛",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "102/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P589",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "看透之枪",
+                "abilityText": "如果对手的战斗宝可梦身上没有放置伤害指示物的话，则这个招式失败。",
+                "abilityCost": "8",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "钢铁枪矛",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "骑兵宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "589",
+        "pokedexText": "用从小嘴蜗那里抢来的壳盖住自己的身体，一边防守一边用２根长矛突刺。",
+        "height": 1.0,
+        "weight": 33.0,
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

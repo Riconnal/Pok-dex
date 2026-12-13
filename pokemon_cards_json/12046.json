@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12046,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9B8EF5C7B8CD4D35B55D40C810BD97DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9B8EF5C7B8CD4D35B55D40C810BD97DE.png",
+        "evolveText": "2阶进化",
+        "cardName": "花洁夫人",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "058/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P671",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "缤纷花园",
+                "featureDesc": "只要这只宝可梦在场上，自己所有宝可梦的弱点，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "月亮之力",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用招式的伤害「-30」。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "花园宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0671",
+        "pokedexText": "据说由花洁夫人打造的花园中会源源不断地倾注着能够治愈身心的力量。",
+        "height": 1.1,
+        "weight": 10.0,
+        "illustratorName": [
+            "Haru Akasaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

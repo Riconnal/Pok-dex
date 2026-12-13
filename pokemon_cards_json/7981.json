@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7981,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D58E2FFEA1224DA58923F5C38EFFF8A9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D58E2FFEA1224DA58923F5C38EFFF8A9.png",
+        "evolveText": "基础",
+        "cardName": "烈空坐V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "097/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "10",
+        "yorenCode": "Y853",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙之波动",
+                "abilityText": "将自己牌库上方2张卡牌放于弃牌区。",
+                "abilityCost": "4",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "螺旋爆破",
+                "abilityText": "若希望，可将附着于这只宝可梦身上的【火】或【雷】属性中的1种属性的最多2张基本能量放于弃牌区，追加造成其张数×80点伤害。",
+                "abilityCost": "2,4",
+                "abilityDamage": "20+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

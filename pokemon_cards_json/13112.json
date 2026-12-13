@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13112,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A6B72256E0874BC69FD473F765B5FC8C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A6B72256E0874BC69FD473F765B5FC8C.png",
+        "evolveText": "基础",
+        "cardName": "青绵鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "094/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/04/14/18/vHG4ADpI1k4Ok2d68E5W0e9x23FtwPPy.png",
+        "commodityCode": "CSVE1C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P333",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续旋转",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×20点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "绵鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "333",
+        "pokedexText": "像丝绵一样的翅膀中含有空气，触感蓬松。绝不会忽视对翅膀精细地保养。",
+        "height": 0.4,
+        "weight": 1.2,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

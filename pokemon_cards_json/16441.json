@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16441,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/97ED80F5FCBF4E37B729D26A6D6091EE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/97ED80F5FCBF4E37B729D26A6D6091EE.png",
+        "evolveText": "1阶进化",
+        "cardName": "罗丝雷朵",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "016/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P407",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毒刺",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，会令使用了招式的宝可梦陷入【中毒】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "束缚",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "花束宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0407",
+        "pokedexText": "会用馥郁芬芳的花香迷惑敌人，并用荆棘上的鞭子猛力抽打对方。",
+        "height": 0.9,
+        "weight": 14.5,
+        "illustratorName": [
+            "Gapao"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

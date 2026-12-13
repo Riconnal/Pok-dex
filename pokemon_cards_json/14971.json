@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14971,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D8C760B7F7C2440088FDD09B222D9DB2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D8C760B7F7C2440088FDD09B222D9DB2.png",
+        "evolveText": "1阶进化",
+        "cardName": "电灯怪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "041/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P171",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光亮弹",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "水流电光",
+                "abilityText": "如果这只宝可梦身上附着了【水】能量的话，则追加造成120伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "灯宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0171",
+        "pokedexText": "发出强光蒙住猎物的眼睛。抓住那一瞬间的空档，使其遭受电的攻击。",
+        "height": 1.2,
+        "weight": 22.5,
+        "illustratorName": [
+            "aspara"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

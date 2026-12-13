@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22528,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0C2932AC321F46ADB1E69DD016864408.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0C2932AC321F46ADB1E69DD016864408.png",
+        "evolveText": "基础",
+        "cardName": "豆豆鸽",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "073/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P519",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "侦察",
+                "abilityText": "查看对手的手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "小鸽宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0519",
+        "pokedexText": "有着会认真听从训练家命令的性格，但有时无法理解复杂的指令。",
+        "height": 0.3,
+        "weight": 2.1,
+        "illustratorName": [
+            "Tomomi Ozaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

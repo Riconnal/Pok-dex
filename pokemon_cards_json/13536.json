@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13536,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/199806F3922C4FAA85C893D0C0B7B26D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/199806F3922C4FAA85C893D0C0B7B26D.png",
+        "evolveText": "基础",
+        "cardName": "猫鼬斩",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "105/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P335",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强行拖出",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，给新出场的宝可梦造成30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "利爪挥砍",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "猫鼬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0335",
+        "pokedexText": "与饭匙蛇是死对头。一旦遇到，就会立刻张开前脚的爪子来威吓对方。",
+        "height": 1.3,
+        "weight": 40.3,
+        "illustratorName": [
+            "aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

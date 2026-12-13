@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14422,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0303CF3437C44C4599196732A246B235.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0303CF3437C44C4599196732A246B235.png",
+        "evolveText": "1阶进化",
+        "cardName": "喷火驼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "018/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P323",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰灼烧",
+                "abilityText": "令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火山渣加农炮",
+                "abilityText": "若希望，可选择这只宝可梦身上附着的1个【斗】能量，放于弃牌区。在这种情况下，追加造成120伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "喷火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0323",
+        "pokedexText": "平时生活在火山口。它背上的驼峰每１０年都会大爆发一次，便因而闻名。",
+        "height": 1.9,
+        "weight": 220.0,
+        "illustratorName": [
+            "satoma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

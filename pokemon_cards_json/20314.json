@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20314,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/289561CDAF57446787D60E9B81EB9532.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/289561CDAF57446787D60E9B81EB9532.png",
+        "evolveText": "基础",
+        "cardName": "大吾的天秤偶",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "087/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P0343",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "召集信号",
+                "abilityText": "选择自己牌库中最多2张【基础】宝可梦的「大吾的宝可梦」，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "念动弹",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "泥偶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0343",
+        "pokedexText": "在古代遗迹被发现。会一边旋转一边移动。晚上睡觉的时候也是单脚站着。",
+        "height": 0.5,
+        "weight": 21.5,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4598,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1241B2EBEF58448CA942145CECE412EB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1241B2EBEF58448CA942145CECE412EB.png",
+        "evolveText": "1阶进化",
+        "cardName": "雨翅蛾",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "013/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P284",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "花纹惊吓",
+                "abilityText": "在下一个对手的回合，无法从手牌将能量附着于受到这个招式影响的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "急速折返",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "眼珠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "284",
+        "pokedexText": "像薄薄的翅膀一样的触角很容易吸收湿气。雨天会静静地待在树洞等地方度过。",
+        "height": 0.8,
+        "weight": 3.6,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

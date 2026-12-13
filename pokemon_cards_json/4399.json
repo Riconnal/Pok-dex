@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4399,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/27A2A7B951354CA6B2E71B70BB19AA1A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/27A2A7B951354CA6B2E71B70BB19AA1A.png",
+        "evolveText": "2阶进化",
+        "cardName": "乐天河童",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "011/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "1",
+        "yorenCode": "P272",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "洋洋突进",
+                "abilityText": "造成自己已经获得的奖赏卡张数×60点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60×"
+            },
+            {
+                "abilityName": "超级吸取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "乐天宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "272",
+        "pokedexText": "快乐的音乐节奏会让乐天河童的细胞活性化，使其发挥出强大的力量。",
+        "height": 1.5,
+        "weight": 55.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

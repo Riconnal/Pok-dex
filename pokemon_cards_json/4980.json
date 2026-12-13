@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4980,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E01D237201E744238EDD4184AD67FAC4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E01D237201E744238EDD4184AD67FAC4.png",
+        "evolveText": "基础",
+        "cardName": "多龙梅西亚",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "076/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P885",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电光一闪",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成10点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "哀怨宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "885",
+        "pokedexText": "曾经栖息在古代的大海。在重生为幽灵宝可梦后，会在昔日的住处徘徊。",
+        "height": 0.5,
+        "weight": 2.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3324,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/12F6FED85753464BBCABC58BA2EBD77B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/12F6FED85753464BBCABC58BA2EBD77B.png",
+        "evolveText": "2阶进化",
+        "cardName": "快龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "097/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "10",
+        "yorenCode": "P149",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "快速呼唤",
+                "featureDesc": "在自己的回合可以使用1次。将自己牌库中的1张支援者，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "3,4,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "149",
+        "pokedexText": "即便是狂风暴雨的海上，它也能波澜不惊地飞过。目睹过它那身姿的船长称其为大海的化身。",
+        "height": 2.2,
+        "weight": 210.0,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

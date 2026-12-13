@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12148,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/570A1EF15B81406483E641462B8102BD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/570A1EF15B81406483E641462B8102BD.png",
+        "evolveText": "基础",
+        "cardName": "帕奇利兹",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "045/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P417",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "电气袋",
+                "featureDesc": "这只宝可梦不会陷入【麻痹】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "一同放电",
+                "abilityText": "追加造成自己备战区中【雷】宝可梦数量×20伤害。这个招式的伤害不计算弱点。",
+                "abilityCost": "4,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "电松鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0417",
+        "pokedexText": "有时候也会发现为了将储存的电分给同伴而互相摩擦颊囊的帕奇利兹。",
+        "height": 0.4,
+        "weight": 3.9,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22548,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FCDF3FFB2E4845DCA2C0486F45E580B1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FCDF3FFB2E4845DCA2C0486F45E580B1.png",
+        "evolveText": "基础",
+        "cardName": "沙铃仙人掌",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "093/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P556",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "活泼尖刺",
+                "abilityText": "在这个回合，如果回复了这只宝可梦的HP的话，则追加造成100伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "仙人掌宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0556",
+        "pokedexText": "对于那些以花的种子为目标的天敌鸟宝可梦，会用节奏轻快的舞蹈和音乐来驱赶。",
+        "height": 1.0,
+        "weight": 28.0,
+        "illustratorName": [
+            "Heisuke Kitazawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

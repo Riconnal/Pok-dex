@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22975,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CD0770D33D7C4CF79ADDCD47B27C554D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CD0770D33D7C4CF79ADDCD47B27C554D.png",
+        "evolveText": "2阶进化",
+        "cardName": "炎武王",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "013/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "2",
+        "yorenCode": "P500",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "烈火乱舞",
+                "featureDesc": "在自己的回合可以使用任意次。选择自己手牌中的1张「基本【火】能量」，附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高温重压",
+                "abilityText": "none",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "大火猪宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0500",
+        "pokedexText": "用下颚的火焰燃烧拳头，连续使出火焰拳。是对伙伴非常体贴的宝可梦。",
+        "height": 1.6,
+        "weight": 150.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5773,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1B0D57995A1045429AD985EFDB532B81.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1B0D57995A1045429AD985EFDB532B81.png",
+        "evolveText": "1阶进化",
+        "cardName": "藏饱栗鼠",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "102/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P820",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "刮落",
+                "abilityText": "在造成伤害前，将放于对手战斗宝可梦身上的「宝可梦道具」放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "卷铺逃脱",
+                "abilityText": "将这只宝可梦，以及放于其身上的所有卡牌，放回手牌。",
+                "abilityCost": "11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "贪欲宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "820",
+        "pokedexText": "在尾巴里囤积树果。虽然囤过头了就会掉出来，但是迟钝的它不会发现。",
+        "height": 0.6,
+        "weight": 6.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

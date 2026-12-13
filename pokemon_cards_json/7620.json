@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7620,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CB207089CDA948A4939D7E2B6CF398EB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CB207089CDA948A4939D7E2B6CF398EB.png",
+        "evolveText": "2阶进化",
+        "cardName": "巨沼怪",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "031/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "3",
+        "yorenCode": "P260",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "泥巴制造者",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中的1张【水】或【斗】能量，附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "地震",
+                "abilityText": "给自己的所有备战宝可梦，也各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "沼鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "260",
+        "pokedexText": "拥有能拖着大型船只游动的力量。只要挥一挥粗壮的手臂就能打倒对手。",
+        "height": 1.5,
+        "weight": 81.9,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

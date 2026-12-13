@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8664,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4F9D7C8E61D84AD8A95460EC867856DC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4F9D7C8E61D84AD8A95460EC867856DC.png",
+        "evolveText": "基础",
+        "cardName": "小炭仔",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "238/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P837",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "837",
+        "pokedexText": "在满是岩石的崎岖之路上也能像独轮车那样自在移动。靠燃烧煤炭维持生命。",
+        "height": 0.3,
+        "weight": 12.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

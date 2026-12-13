@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13594,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF40326AC2184B26B85256FC90101923.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF40326AC2184B26B85256FC90101923.png",
+        "evolveText": "1阶进化",
+        "cardName": "嘟嘟利",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "034/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/BF26VcCOoSRchOKfkBasEFswQRW1gtEi.png",
+        "commodityCode": "CSVH2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P085",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暴走抽取",
+                "featureDesc": "在自己的回合可以使用1次。给这只宝可梦身上放置1个伤害指示物。然后，从自己牌库上方抽取1张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "愤怒之喙",
+                "abilityText": "追加造成这只宝可梦身上放置的伤害指示物数量×30伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "三头鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0085",
+        "pokedexText": "极少见的珍稀物种。３个脑袋会各自表现出愉快、悲伤和愤怒之情。",
+        "height": 1.8,
+        "weight": 85.2,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 路卡利欧&甲贺忍蛙&藏玛然特&獒教父",
+                "commodityCode": "CSVH2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

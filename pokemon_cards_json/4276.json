@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4276,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4537B18AE05341C78851DE02E97E7088.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4537B18AE05341C78851DE02E97E7088.png",
+        "evolveText": "1阶进化",
+        "cardName": "重泥挽马",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "110/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P750",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "双重冲击",
+                "abilityText": "抛掷2次硬币，造成正面次数×120点伤害。",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "120×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "挽马宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "750",
+        "pokedexText": "泥巴使它的蹄子变得比岩石还要坚硬，只要一击就能产生能够破坏卡车的威力。",
+        "height": 2.5,
+        "weight": 920.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

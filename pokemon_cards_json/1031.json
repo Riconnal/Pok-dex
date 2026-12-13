@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1031,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/019BCFB830D841CD8418FD5E64732D70.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/019BCFB830D841CD8418FD5E64732D70.png",
+        "evolveText": "1阶进化",
+        "cardName": "仙子伊布",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "082/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "9",
+        "yorenCode": "P700",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "使眼色",
+                "abilityText": "查看对手的手牌。若希望，将其中的1张支援者，放于弃牌区。在这种情况下，将该支援者的效果，作为这个招式的效果使用。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "9,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "连结宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "700",
+        "pokedexText": "发现猎物后，就会摇晃蝴蝶结状的触角让对方大意，一旦出现可趁之机就会猛扑过去。",
+        "height": 1.0,
+        "weight": 23.5,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

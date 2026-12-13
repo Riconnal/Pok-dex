@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11048,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FBABFC285A734C8D87D42837FCC9FB26.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FBABFC285A734C8D87D42837FCC9FB26.png",
+        "evolveText": "基础",
+        "cardName": "拉鲁拉丝",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "029/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P280",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "记忆跳越",
+                "abilityText": "选择1个对手战斗宝可梦所拥有的招式。在下一个对手的回合，受到这个招式影响的宝可梦，将无法使用被选择的招式。",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "心情宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "280",
+        "pokedexText": "能敏锐地捕捉人和宝可梦的感情。感受到敌意后就会躲进暗处。",
+        "height": 0.4,
+        "weight": 6.6,
+        "illustratorName": [
+            "Nagomi Nijo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

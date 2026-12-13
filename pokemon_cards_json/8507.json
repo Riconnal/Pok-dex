@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8507,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/290B900AB774411987DDCFF7130CB55B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/290B900AB774411987DDCFF7130CB55B.png",
+        "evolveText": "基础",
+        "cardName": "海星星",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "085/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P120",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重旋转",
+                "abilityText": "抛掷2次硬币，造成正面次数×10点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "星形宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "120",
+        "pokedexText": "夏季快结束时去海边，就能看到以有规律的节奏发光的海星星族群。",
+        "height": 0.8,
+        "weight": 34.5,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

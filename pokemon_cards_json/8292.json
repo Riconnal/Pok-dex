@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8292,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B21453F8657D43ED90D2AA4D50156321.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B21453F8657D43ED90D2AA4D50156321.png",
+        "evolveText": "基础",
+        "cardName": "卷卷耳",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "043/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P427",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "二连踢",
+                "abilityText": "抛掷2次硬币，造成正面次数×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "兔子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "427",
+        "pokedexText": "一只耳朵一直卷着是为了被敌人袭击的时候能立即反击。",
+        "height": 0.4,
+        "weight": 5.5,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14176,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/31A89499C6F94444A40F5D441E5242DB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/31A89499C6F94444A40F5D441E5242DB.png",
+        "evolveText": "基础",
+        "cardName": "代拉基翁",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "081/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P639",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩窟冲撞",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到招式的伤害。在上一个自己的回合，如果自己的宝可梦使用了「岩窟冲撞」的话，则无法使用这个招式。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "岩窟宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "639",
+        "pokedexText": "拥有异常强大的力量。会把欺负弱小宝可梦的对手打得再也站不起来。",
+        "height": 1.9,
+        "weight": 260.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

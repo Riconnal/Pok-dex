@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9562,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DB00A01C053C40FC95FA46CF15101E61.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DB00A01C053C40FC95FA46CF15101E61.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 风速狗",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "058/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "Y977",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩石粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "灼热之角",
+                "abilityText": "如果这只宝可梦身上附有【火】能量的话，则追加造成80点伤害，使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "传说宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "059",
+        "pokedexText": "将猛烈燃烧的火焰缠绕在牙齿上扑向猎物。虽然体型很大，却能以灵巧的假动作戏弄敌手，那姿态就像是舞蹈一般。",
+        "height": 2.0,
+        "weight": 168.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "10",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

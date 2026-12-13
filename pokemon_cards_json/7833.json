@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7833,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D48A3AE7776F4F509CD81AE435CF35D8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D48A3AE7776F4F509CD81AE435CF35D8.png",
+        "evolveText": "1阶进化",
+        "cardName": "隆隆石",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "076/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "Y400",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "岩石粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "岩石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "075",
+        "pokedexText": "会从悬崖上滚下来移动。如果不慎落入河里，就会来个大爆炸以作最后挣扎。",
+        "height": 1.0,
+        "weight": 105.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

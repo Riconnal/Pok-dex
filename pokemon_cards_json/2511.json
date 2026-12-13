@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2511,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/118C2ADAD721485596B0201203CD1FA5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/118C2ADAD721485596B0201203CD1FA5.png",
+        "evolveText": "基础",
+        "cardName": "大葱鸭",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "119/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P083",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "道具剥离",
+                "abilityText": "在造成伤害前，将放于对手战斗宝可梦身上的「宝可梦道具」放于弃牌区。如果成功放于弃牌区的话，则追加造成70点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "黄嘴鸭宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "083",
+        "pokedexText": "手上拿着的茎也是重要的武器，能像刀一样挥舞并切断很多东西。",
+        "height": 0.8,
+        "weight": 15.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

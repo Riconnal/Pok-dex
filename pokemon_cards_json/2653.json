@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2653,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0C5B1A7EE45F4696841329247977E9DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0C5B1A7EE45F4696841329247977E9DE.png",
+        "evolveText": "2阶进化",
+        "cardName": "锹农炮虫",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "077/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "4",
+        "yorenCode": "P738",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "隐形之躯",
+                "featureDesc": "如果场上有竞技场的话，则将这只宝可梦的弱点，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "电气炮",
+                "abilityText": "若希望，可将附着于这只宝可梦身上的【雷】能量，全部放于弃牌区。在这种情况下，追加造成100点伤害。",
+                "abilityCost": "4,4,4,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "锹形虫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "738",
+        "pokedexText": "腹部拥有发电器官。在大颚里收集能量，释放出惊人的电击。",
+        "height": 1.5,
+        "weight": 45.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

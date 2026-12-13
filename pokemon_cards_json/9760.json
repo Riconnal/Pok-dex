@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9760,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6109931ACA4F4A34B36FFC09B48B0F72.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6109931ACA4F4A34B36FFC09B48B0F72.png",
+        "evolveText": "2阶进化",
+        "cardName": "齿轮怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "100/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "8",
+        "yorenCode": "P601",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "齿轮墙",
+                "featureDesc": "只要这只宝可梦在场上，自己的所有【基础】宝可梦，受到对手宝可梦的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "滚动攻击",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成90点伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "601",
+        "pokedexText": "会从尖刺的前端发出强力电击。红色核心里填充着非常多的能量。",
+        "height": 0.6,
+        "weight": 81.0,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

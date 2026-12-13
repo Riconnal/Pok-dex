@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15169,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B6312B00FA19432EAF968EB0E543CE20.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B6312B00FA19432EAF968EB0E543CE20.png",
+        "evolveText": "基础",
+        "cardName": "摔角鹰人",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "028/064",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/q5utefB9qM85RM0OD1z4H0gvcTJ1JlML.png",
+        "commodityCode": "CSVH3C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P701",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "展示姿态",
+                "abilityText": "选择自己弃牌区中最多2张基本能量，附着于1只备战宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "挥落",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成30点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "摔角宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "701",
+        "pokedexText": "利用发挥轻盈体型优势的战法，在消耗了对手的体力之后使用华丽的绝招分出胜负。",
+        "height": 0.8,
+        "weight": 21.5,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠",
+                "commodityCode": "CSVH3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

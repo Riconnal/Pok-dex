@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8181,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F1CBE47B2AE24B67BD7D2DEF0F02D7D0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F1CBE47B2AE24B67BD7D2DEF0F02D7D0.png",
+        "evolveText": "1阶进化",
+        "cardName": "苹裹龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "121/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "10",
+        "yorenCode": "P841",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "一飞冲天",
+                "abilityText": "选择自己弃牌区中最多3张基本能量，附着于1只备战宝可梦身上。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "酸液溶解",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "1,2",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "苹果翅宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "841",
+        "pokedexText": "会用苹果皮的翅膀飞翔，并吐出强酸性的唾液。可以变成苹果的形状。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

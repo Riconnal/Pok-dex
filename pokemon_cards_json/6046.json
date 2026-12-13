@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6046,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1906144F6BC84EC9B5318E86B261A9CE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1906144F6BC84EC9B5318E86B261A9CE.png",
+        "evolveText": "1阶进化",
+        "cardName": "力壮鸡",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "007/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P256",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "高温鸟嘴",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "幼鸡宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "256",
+        "pokedexText": "战斗时体内的火焰便会熊熊燃烧。腿技极具破坏力。",
+        "height": 0.9,
+        "weight": 19.5,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

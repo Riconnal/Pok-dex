@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9570,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/57B1C5F7A67044E6A8139DCEB2290EF8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/57B1C5F7A67044E6A8139DCEB2290EF8.png",
+        "evolveText": "1阶进化",
+        "cardName": "天蝎王",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "066/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P472",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飓风冲击",
+                "abilityText": "抛掷4次硬币，造成正面次数×50点伤害。如果出现2次以上（包含2次）正面的话，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "6,6",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "牙蝎宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "472",
+        "pokedexText": "可以不发出振翅声而在空中飞行。用长长的尾巴捕捉猎物，再用牙齿一击刺中要害。",
+        "height": 2.0,
+        "weight": 42.5,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

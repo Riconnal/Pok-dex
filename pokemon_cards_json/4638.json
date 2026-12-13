@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4638,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/947C0032CE934102806A5E72DB4BFEDE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/947C0032CE934102806A5E72DB4BFEDE.png",
+        "evolveText": "2阶进化",
+        "cardName": "伽勒尔 堵拦熊",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "061/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "7",
+        "yorenCode": "P862",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "粗野高吼",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。给对手的1只宝可梦身上，放置3个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "拦堵",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到【基础】宝可梦的招式的伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "停止宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "862",
+        "pokedexText": "在不断的斗争中得到了进化。它交叉着双臂发出的怒吼能让一切对手都为之胆怯。",
+        "height": 1.6,
+        "weight": 46.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

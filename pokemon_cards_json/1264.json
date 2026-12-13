@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1264,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/56B9E4972E1E489194B063E526DBFE25.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/56B9E4972E1E489194B063E526DBFE25.png",
+        "evolveText": "1阶进化",
+        "cardName": "劈斩司令",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "177/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "8",
+        "yorenCode": "P625",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "一点突刺",
+                "abilityText": "如果这只宝可梦身上没有放置伤害指示物的话，则追加造成90点伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "力量利刃",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "刀刃宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "625",
+        "pokedexText": "率领一大群驹刀小兵，成群地穷追猎物。劈斩司令会给予致命一击。",
+        "height": 1.6,
+        "weight": 70.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21883,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF614D3576934223AC1846BCC7F0717A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF614D3576934223AC1846BCC7F0717A.png",
+        "evolveText": "1阶进化",
+        "cardName": "大朝北鼻",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "394/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/5jzmpowgK8i3zXKwqvteHNnHizsrchhT.png",
+        "commodityCode": "PROMOSVEVENT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P476",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "力量宝石",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "山岳坠落",
+                "abilityText": "如果场上有竞技场的话，则追加造成70伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "罗盘宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0476",
+        "pokedexText": "会用磁力操纵３个被称为小朝北鼻的组件，从３个方向干掉对手。",
+        "height": 1.4,
+        "weight": 340.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第五弹",
+                "commodityCode": "PROMOSVEVENT05"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

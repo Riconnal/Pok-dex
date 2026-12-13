@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7034,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5214CEA1774F4B4B910A632E9843292B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5214CEA1774F4B4B910A632E9843292B.png",
+        "evolveText": "1阶进化",
+        "cardName": "蓝蟾蜍",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "061/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P536",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "舌头拍击",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "震动宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "536",
+        "pokedexText": "有时也会发出悦耳的叫声。身上突起物越大的蓝蟾蜍越能在更广的音域来鸣叫。",
+        "height": 0.8,
+        "weight": 17.0,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

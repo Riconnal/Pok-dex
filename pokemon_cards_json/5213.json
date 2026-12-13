@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5213,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4410A1E45C134D369E2A2737B086BC17.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4410A1E45C134D369E2A2737B086BC17.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 喵头目",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "030/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P863",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "钢之意志",
+                "featureDesc": "只要这只宝可梦在场上，自己的【钢】宝可梦使用的招式，给对手战斗宝可梦造成的伤害「+20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "金属爪",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "维京宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "863",
+        "pokedexText": "有着十分好战的性格。头上像铁头盔一样的东西其实是它硬化后的体毛。",
+        "height": 0.8,
+        "weight": 28.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,68 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11380,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/349CFC895ADF4D1F8646C70B99A7824D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/349CFC895ADF4D1F8646C70B99A7824D.png",
+        "evolveText": "1阶进化",
+        "cardName": "比比鸟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "017/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P017",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "振翅",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0017",
+        "pokedexText": "有着广阔的领地。要是有哪个讨厌鬼胆敢入侵，就会被它狠狠地啄击。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

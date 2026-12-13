@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3408,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9F1CF55F0E0C46518C244E7DABCAA43C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9F1CF55F0E0C46518C244E7DABCAA43C.png",
+        "evolveText": "基础",
+        "cardName": "蛋蛋",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "002/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P102",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "种子机关枪",
+                "abilityText": "抛掷4次硬币，造成正面次数×10点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "102",
+        "pokedexText": "６只加在一起算１只。即便出于某些原因少了１只，到了次日清晨也一定会变回６只。",
+        "height": 0.4,
+        "weight": 2.5,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

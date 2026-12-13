@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22760,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B65591A36D484F9D9375452823393AB8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B65591A36D484F9D9375452823393AB8.png",
+        "evolveText": "基础",
+        "cardName": "土地云",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "056/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P645",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "丰收",
+                "abilityText": "选择自己弃牌区中的1张「基本【斗】能量」，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "地震",
+                "abilityText": "给自己所有备战宝可梦也各造成10伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "丰饶宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0645",
+        "pokedexText": "土地云造访的土地，作物收成必定大好，因此被称为农田之神。",
+        "height": 1.5,
+        "weight": 68.0,
+        "illustratorName": [
+            "Kazumasa Yasukuni"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

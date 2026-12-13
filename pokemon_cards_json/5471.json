@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5471,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/623F06AF68FC457884C3923C2E3C83BC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/623F06AF68FC457884C3923C2E3C83BC.png",
+        "evolveText": "基础",
+        "cardName": "壶壶",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "041/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P213",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "牌库榨取",
+                "abilityText": "抛掷硬币直到出现反面，从对手的牌库上方将与出现正面次数相同数量的卡牌放于弃牌区。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "发酵宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "213",
+        "pokedexText": "甲壳里储存着树果。为了避免受到袭击，它会一动不动地躲在岩石下面。",
+        "height": 0.6,
+        "weight": 20.5,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

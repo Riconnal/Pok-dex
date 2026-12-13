@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4383,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9F13677836624ABB8BCCEE0814DD7774.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9F13677836624ABB8BCCEE0814DD7774.png",
+        "evolveText": "1阶进化",
+        "cardName": "猾大狐",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "217/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P828",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "小偷",
+                "abilityText": "查看对手的手牌，选择其中1张卡牌，放回对手的牌库下方。",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "暗之牙",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "828",
+        "pokedexText": "会偷偷在看中的猎物身上留下标记，追踪目标的气味，在对方放松警戒时偷盗。",
+        "height": 1.2,
+        "weight": 19.9,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

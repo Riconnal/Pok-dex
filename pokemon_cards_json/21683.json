@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21683,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A873919845A447BB99081F86733AAA1D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A873919845A447BB99081F86733AAA1D.png",
+        "evolveText": "基础",
+        "cardName": "莫鲁贝可",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "052/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P877",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "选点心",
+                "abilityText": "将自己牌库上方3张卡牌放于弃牌区，选择其中1张卡牌，在给对手看过之后加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "巴掌",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "双面宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0877",
+        "pokedexText": "胃很小，所以不常吃袋子里的种子的话，肚子马上就会饿。",
+        "height": 0.3,
+        "weight": 3.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

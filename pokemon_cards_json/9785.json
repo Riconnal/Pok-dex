@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9785,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D2FDA5D714C943F8A5E229FEB4D2B544.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D2FDA5D714C943F8A5E229FEB4D2B544.png",
+        "evolveText": "基础",
+        "cardName": "小火龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "001/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P004",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "燃烧之尾",
+                "abilityText": "选择自己牌库中的1张【火】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "蜥蜴宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "004",
+        "pokedexText": "天生喜欢热热的东西。据说当它被雨淋湿的时候，尾巴的末端会冒出烟来。",
+        "height": 0.6,
+        "weight": 8.5,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

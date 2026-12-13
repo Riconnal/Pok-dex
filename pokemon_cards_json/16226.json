@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16226,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/85ABBA0A897343F1A536287C9342CBF9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/85ABBA0A897343F1A536287C9342CBF9.png",
+        "evolveText": "基础",
+        "cardName": "盖欧卡ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "060/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 230,
+        "attribute": "3",
+        "yorenCode": "Y1388",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "潮漩浪花",
+                "abilityText": "若希望，可将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "潮汐巨浪",
+                "abilityText": "选择这只宝可梦身上附着的2个能量，放于弃牌区。",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "230"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

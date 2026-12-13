@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4642,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/04BC767DE4B740D2B8793749540EA497.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/04BC767DE4B740D2B8793749540EA497.png",
+        "evolveText": "基础",
+        "cardName": "不良蛙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "066/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P453",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "撞倒",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "毒击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "453",
+        "pokedexText": "会从自己脸颊上的毒囊发出声音来威吓对手，趁对手畏惧的时间使出毒击。",
+        "height": 0.7,
+        "weight": 23.0,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

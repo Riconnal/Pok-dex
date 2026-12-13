@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3960,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/05FD46C56A304F7994E7C6FEE112DC84.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/05FD46C56A304F7994E7C6FEE112DC84.png",
+        "evolveText": "1阶进化",
+        "cardName": "火恐龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "003/025",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/TanBgv6ByNKZiYFeOlGPIs7NwtBB3fyK.png",
+        "commodityCode": "CSMPbC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "2",
+        "yorenCode": "P005",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "喷射火焰",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "005",
+        "pokedexText": "会先挥舞尾巴扫倒对手，然后再用利爪将其撕成碎片。",
+        "height": 1.1,
+        "weight": 19.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 火",
+                "commodityCode": "CSMPbC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

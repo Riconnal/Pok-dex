@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15657,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A0A13F3464F4CC9AEB45E9AAD5DF81E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A0A13F3464F4CC9AEB45E9AAD5DF81E.png",
+        "evolveText": "基础",
+        "cardName": "功夫鼬",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "070/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P619",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢倒",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "正拳突刺",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "武术宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0619",
+        "pokedexText": "个头虽小脾气却很暴躁。面对疏忽大意接近自己的对手，会施展出华丽的连击。",
+        "height": 0.9,
+        "weight": 20.0,
+        "illustratorName": [
+            "Natsumi Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

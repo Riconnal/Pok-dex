@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5222,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CA44DB4B9B864AEBB314252519A01162.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CA44DB4B9B864AEBB314252519A01162.png",
+        "evolveText": "2阶进化",
+        "cardName": "钢铠鸦",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "039/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "11",
+        "yorenCode": "P823",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "飞翔出租车",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择自己的1只宝可梦（除「钢铠鸦」外），将该宝可梦，以及放于其身上的所有卡牌，放回手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "爆破疾风",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "乌鸦宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "823",
+        "pokedexText": "在伽勒尔地区的空中所向披靡。它那黑得发亮的钢铁之躯有着让敌人畏惧的威慑力。",
+        "height": 2.2,
+        "weight": 75.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

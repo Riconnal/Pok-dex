@@ -1,0 +1,89 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8207,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C642361724E04485BCD194C1C6F4FB7F.PNG",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C642361724E04485BCD194C1C6F4FB7F.PNG",
+        "evolveText": "基础",
+        "cardName": "究极奈克洛兹玛GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "016/021",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/NtNqVWPhYGtg4j0wakNN9G9N2OR5IeZa.png",
+        "commodityCode": "CSFC4",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "10",
+        "yorenCode": "Y25",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光子喷涌",
+                "abilityText": "将附着于这只宝可梦身上的基本【超】能量全部放于弃牌区，追加造成其张数×80点伤害。",
+                "abilityCost": "5,8",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "终焉之光GX",
+                "abilityText": "这个招式，只有在双方的合计剩余奖赏卡，在6张以下（包含6张）时才可使用。给对手的所有宝可梦身上，各放置6个伤害指示物。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,8",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Otani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 黏美龙",
+                "commodityCode": "CSFC10"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 焰白酋雷姆",
+                "commodityCode": "CSFC9"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 拉帝亚斯&拉帝欧斯",
+                "commodityCode": "CSFC8"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 快龙",
+                "commodityCode": "CSFC7"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 铝钢龙",
+                "commodityCode": "CSFC6"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 阿罗拉椰蛋树",
+                "commodityCode": "CSFC5"
+            },
+            {
+                "commodityName": "龙之再临进阶礼盒 辉光",
+                "commodityCode": "CSFC4"
+            },
+            {
+                "commodityName": "龙之再临进阶礼盒 凛烈",
+                "commodityCode": "CSFC3"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 究极奈克洛兹玛",
+                "commodityCode": "CSFC2"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 烈空坐",
+                "commodityCode": "CSFC1"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

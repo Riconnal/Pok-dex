@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21377,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D2B05CAD1DFF43198405F2805743519C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D2B05CAD1DFF43198405F2805743519C.png",
+        "evolveText": "基础",
+        "cardName": "艾姆利多",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "12 02/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P481",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "心满意足",
+                "abilityText": "选择自己手牌中最多2张「基本【超】能量」，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "神破",
+                "abilityText": "如果自己的备战区中没有「由克希」「亚克诺姆」的话，则这个招式失败。",
+                "abilityCost": "5,5",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "感情宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0481",
+        "pokedexText": "教会了人们悲伤的痛苦和快乐的宝贵。被称为感情之神。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

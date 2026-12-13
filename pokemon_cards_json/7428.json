@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7428,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D99CF85115AC4F2BAA5350A0DC97CC86.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D99CF85115AC4F2BAA5350A0DC97CC86.png",
+        "evolveText": "基础",
+        "cardName": "飘浮泡泡 雨水的样子",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "019/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "Y779",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "预测天气",
+                "featureDesc": "如果自己的弃牌区中有8张以上（包含8张）「竞技场」的话，则这只宝可梦使用招式所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "雨水浴",
+                "abilityText": "给对手的所有宝可梦，各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "天气宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "351",
+        "pokedexText": "被雨淋到时飘浮泡泡的样子。在让它淋浴的实验里，没有变成这个形态。",
+        "height": 0.3,
+        "weight": 0.8,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

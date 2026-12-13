@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15400,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/903BC4C80B7F451E959DCF3864199E77.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/903BC4C80B7F451E959DCF3864199E77.png",
+        "evolveText": "基础",
+        "cardName": "莫鲁贝可",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "14 01/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/12/14/H7gH44foH9kEBIaBRU3eiaORGsCpcavj.png",
+        "commodityCode": "CBB3C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P877",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "空腹冲刺",
+                "featureDesc": "如果这只宝可梦身上没有附着任何能量的话，则这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "能量车轮",
+                "abilityText": "选择这只宝可梦身上附着的2个【恶】能量，转附于1只备战宝可梦身上。",
+                "abilityCost": "7,7",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "双面宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0877",
+        "pokedexText": "饥饿荷尔蒙改变了它的性情。它会做尽一切的坏事，直到把肚子填饱为止。",
+        "height": 0.3,
+        "weight": 3.0,
+        "illustratorName": [
+            "Cona Nitanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.3",
+                "commodityCode": "CBB3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

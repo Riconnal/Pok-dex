@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22497,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4B4952816E294A6994A5DAEC77B22880.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4B4952816E294A6994A5DAEC77B22880.png",
+        "evolveText": "2阶进化",
+        "cardName": "人造细胞卵",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "042/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P579",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "细胞觉醒",
+                "abilityText": "选择自己牌库中从自己所有备战宝可梦进化而来的卡牌各1张，分别放于各只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "进化金勾臂",
+                "abilityText": "追加造成自己场上的进化宝可梦数量×40伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "pokemonCategory": "增幅宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0579",
+        "pokedexText": "如果人造细胞卵互相握住手，大脑就像通过网络连接一样，精神力量得以增强。",
+        "height": 1.0,
+        "weight": 20.1,
+        "illustratorName": [
+            "LINNE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

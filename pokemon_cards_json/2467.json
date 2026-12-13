@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2467,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DA116BFD69F24259B296CCC741904124.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DA116BFD69F24259B296CCC741904124.png",
+        "evolveText": "基础",
+        "cardName": "咚咚鼠GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "075/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 160,
+        "attribute": "4",
+        "yorenCode": "Y276",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "咚咚替换",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将自己的手牌全部放于弃牌区，从牌库上方抽取6张卡牌。在这个回合，如果已经使用了其他的「咚咚替换」了的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "劈啪折返GX",
+                "abilityText": "使对手的战斗宝可梦陷入【麻痹】状态。将这只宝可梦，以及放于其身上的所有卡牌，放回手牌。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

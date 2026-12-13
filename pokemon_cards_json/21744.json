@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21744,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C4BB01E58D5A45378A70B5553F4F9A13.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C4BB01E58D5A45378A70B5553F4F9A13.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬃岩狼人",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "113/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P745",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双倍奉还",
+                "abilityText": "追加造成与这只宝可梦在上一个对手的回合所受到的招式的伤害相同数值的伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "岩石粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "80"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "狼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0745",
+        "pokedexText": "性情十分粗暴。只要是为了解决掉对手，就算会伤害到自己也无所谓。",
+        "height": 1.1,
+        "weight": 25.0,
+        "illustratorName": [
+            "Raita Kazama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

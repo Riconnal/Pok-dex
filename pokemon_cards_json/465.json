@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 465,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D8B68EFFC16841F9A8037E8D87449D42.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D8B68EFFC16841F9A8037E8D87449D42.png",
+        "evolveText": "1阶进化",
+        "cardName": "兰螳花GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "034/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "1",
+        "yorenCode": "Y63",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "鲜花供给",
+                "abilityText": "将自己弃牌区中的2张基本能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "1",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "日光刃",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "绿叶镰刀GX",
+                "abilityText": "造成这只宝可梦身上附有的【草】能量数量×50点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "1",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

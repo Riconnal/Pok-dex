@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15389,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4AD4824ED00A4BE7810EF07F8AED37CB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4AD4824ED00A4BE7810EF07F8AED37CB.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬃岩狼人",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "12 04/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/12/14/H7gH44foH9kEBIaBRU3eiaORGsCpcavj.png",
+        "commodityCode": "CBB3C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P745",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "致命之牙",
+                "abilityText": "如果对手的战斗宝可梦身上没有放置伤害指示物的话，则这个招式失败。",
+                "abilityCost": "6",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "利爪挥砍",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "狼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0745",
+        "pokedexText": "会用岩石鬃毛斩断接近者。只要不合它意，那么就算是训练家的指示也不会顺从。",
+        "height": 1.1,
+        "weight": 25.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.3",
+                "commodityCode": "CBB3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

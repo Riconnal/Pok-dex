@@ -1,0 +1,49 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16799,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C65319676EA54AC99B4ECA62B5E890FF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C65319676EA54AC99B4ECA62B5E890FF.png",
+        "evolveText": "1阶进化",
+        "cardName": "墓扬犬ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "028/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 260,
+        "attribute": "5",
+        "yorenCode": "Y1310",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "惊悚獠牙",
+                "abilityText": "抛掷硬币直到出现反面，追加造成正面次数×20伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

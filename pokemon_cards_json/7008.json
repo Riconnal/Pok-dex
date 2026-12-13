@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7008,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5202593489804C9E8521E58B9CE87FBA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5202593489804C9E8521E58B9CE87FBA.png",
+        "evolveText": "1阶进化",
+        "cardName": "电击魔兽",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "029/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "4",
+        "yorenCode": "P466",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动攻击",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "闪电投掷",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「闪电投掷」。",
+                "abilityCost": "4,4,4,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "雷电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "466",
+        "pokedexText": "只要１只电击魔兽就能提供一座大城市的建筑物１年所需的全部电力。",
+        "height": 1.8,
+        "weight": 138.6,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

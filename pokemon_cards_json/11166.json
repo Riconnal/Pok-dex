@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11166,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5C629FC01E68406D97A3C9B9E4D5E6C1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5C629FC01E68406D97A3C9B9E4D5E6C1.png",
+        "evolveText": "基础",
+        "cardName": "大牙狸",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "004/011",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/12/05/11/gPqAIEdHJTm5EeIKzu819LL5LCbP4gXx.png",
+        "commodityCode": "CSYC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P399",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毫不在意",
+                "featureDesc": "只要这只宝可梦，处于备战区，就不会受到招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "终结门牙",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "圆鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "399",
+        "pokedexText": "总是啃大树和石头来磨结实的门牙。在水边筑巢生活。",
+        "height": 0.5,
+        "weight": 20.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球/等级球礼盒：宝可梦艺术插画庆典 聚",
+                "commodityCode": "CSYC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

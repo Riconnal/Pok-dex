@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8609,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7AF227000F2E4FF68D211FC2F5797FE9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7AF227000F2E4FF68D211FC2F5797FE9.png",
+        "evolveText": "1阶进化",
+        "cardName": "心蝙蝠",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "184/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P528",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "同步低音",
+                "abilityText": "如果自己的手牌张数与对手的手牌张数相同的话，则追加造成80点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "求爱宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "528",
+        "pokedexText": "据说有些地区的人觉得它鼻子的形状很吉利，而把它当成幸福的象征来祭拜。",
+        "height": 0.9,
+        "weight": 10.5,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9938,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CF4119358CD8407C951856009C0B7615.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CF4119358CD8407C951856009C0B7615.png",
+        "evolveText": "V进化",
+        "cardName": "代欧奇希斯VMAX",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "154/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 330,
+        "attribute": "5",
+        "yorenCode": "Y1011",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "防卫因子",
+                "featureDesc": "只要这只宝可梦在场上，自己的所有宝可梦，受到对手「宝可梦【VSTAR】」的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "极巨吸取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

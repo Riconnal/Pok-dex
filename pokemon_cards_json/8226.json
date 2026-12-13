@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8226,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4108323B858D41F8945E286CCE8491CB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4108323B858D41F8945E286CCE8491CB.png",
+        "evolveText": "基础",
+        "cardName": "智挥猩",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "008/008",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/21/18/jYWVmAaSzcPooNLO9Qj6SDftO2mSlRiN.png",
+        "commodityCode": "CSGC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P765",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "智慧猩",
+                "featureDesc": "在自己的回合可以使用1次。选择自己的1张手牌，将其与牌库上方的卡牌互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "打倒",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "贤者宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "765",
+        "pokedexText": "对森林的各个角落都了如指掌。如果有宝可梦受伤了，就会去寻找药草为它们治疗。",
+        "height": 1.5,
+        "weight": 76.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌展示套礼盒",
+                "commodityCode": "CSGC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

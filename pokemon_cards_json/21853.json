@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21853,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4D19CA502CED47ADA7E033121902466A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4D19CA502CED47ADA7E033121902466A.png",
+        "evolveText": "基础",
+        "cardName": "朝北鼻",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "428/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/bPde7s9bOyp2QYd94rfWXKEpoGoPDMJl.png",
+        "commodityCode": "PROMO21",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P299",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "力量突进",
+                "abilityText": "抛掷1次硬币如果为反面，则在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "罗盘宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0299",
+        "pokedexText": "遇到危机时，它有时会增强磁力吸引周围的铁块来保护自身。",
+        "height": 1.0,
+        "weight": 97.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡 朱&紫",
+                "commodityCode": "PROMO21"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14984,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C40672B27DBC4EF6BF8939FDDC8249AF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C40672B27DBC4EF6BF8939FDDC8249AF.png",
+        "evolveText": "1阶进化",
+        "cardName": "天然鸟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "054/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P178",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "以太感知",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中的1张「基本【超】能量」，附着于备战宝可梦身上。然后，从自己牌库上方抽取2张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超念力",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "神秘宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0178",
+        "pokedexText": "能够看穿过去和未来。日复一日注视着太阳动向的奇异宝可梦。",
+        "height": 1.5,
+        "weight": 15.0,
+        "illustratorName": [
+            "Tetsu Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

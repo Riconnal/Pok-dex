@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4544,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CBC3FA196472422DBF29315F3D33F47B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CBC3FA196472422DBF29315F3D33F47B.png",
+        "evolveText": "基础",
+        "cardName": "贪心栗鼠",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "156/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P819",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "贪吃宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "819",
+        "pokedexText": "在伽勒尔随处可见。如果不往两边的颊囊里塞满树果，就会感到不安。",
+        "height": 0.3,
+        "weight": 2.5,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

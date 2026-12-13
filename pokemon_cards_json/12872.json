@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12872,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2E5D112EACCF4AE4BB016D64E73146C1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2E5D112EACCF4AE4BB016D64E73146C1.png",
+        "evolveText": "基础",
+        "cardName": "跳跳猪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "057/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P325",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "跃起",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "弹跳宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0325",
+        "pokedexText": "如果不保持跳动就会死亡。头上戴着的珍珠能让自己的精神力量增强。",
+        "height": 0.7,
+        "weight": 30.6,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

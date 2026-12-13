@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21635,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/40DBEF36DC704CFCB7ECB97164A20BCB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/40DBEF36DC704CFCB7ECB97164A20BCB.png",
+        "evolveText": "基础",
+        "cardName": "甜甜萤",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "004/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P0314",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "绝佳费洛蒙",
+                "featureDesc": "如果自己场上有「电萤虫」的话，则能生效。只要这只宝可梦在场上，双方战斗宝可梦的弱点按「×3」计算伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "萤火虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0314",
+        "pokedexText": "会诱导电萤虫在夜空中描绘记号。也有学者在研究记号的含意。",
+        "height": 0.6,
+        "weight": 17.7,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

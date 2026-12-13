@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10624,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C6F93D1006394588ADA1814531F34F14.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C6F93D1006394588ADA1814531F34F14.png",
+        "evolveText": "基础",
+        "cardName": "爆香猿V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "039/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "2",
+        "yorenCode": "Y913",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "溅射之力",
+                "abilityText": "若希望，可选择自己手牌中最多2张基本能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "闪焰漏球",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

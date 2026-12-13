@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2675,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/330D695E7AE84FA78380619A76715C69.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/330D695E7AE84FA78380619A76715C69.png",
+        "evolveText": "1阶进化",
+        "cardName": "路卡利欧",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "100/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P448",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "下盘踢",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "急先锋",
+                "abilityText": "在这个回合，如果从手牌将「宝可梦道具」放于这只宝可梦身上的话，则追加造成70点伤害。",
+                "abilityCost": "8,8",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "波导宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "448",
+        "pokedexText": "它集中精神所放出的一种神奇的波，被称为波导，连巨大的岩石都能击得粉碎。",
+        "height": 1.2,
+        "weight": 54.0,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

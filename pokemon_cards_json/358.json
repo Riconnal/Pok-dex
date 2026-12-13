@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 358,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A743F09B22B44AAA875EC1F2AC15F39.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A743F09B22B44AAA875EC1F2AC15F39.png",
+        "evolveText": "基础",
+        "cardName": "卡拉卡拉",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "064/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P104",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沉重骨头",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "孤独宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "104",
+        "pokedexText": "头上戴着的是死去母亲的头盖骨。据说，当它摆脱母亲死亡的悲痛时就会进化。",
+        "height": 0.4,
+        "weight": 6.5,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

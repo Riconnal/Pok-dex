@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9369,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/68E186FA9CFF4C08B5264276EA81A7FB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/68E186FA9CFF4C08B5264276EA81A7FB.png",
+        "evolveText": "基础",
+        "cardName": "钥圈儿",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "094/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "P707",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "解锁",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "钥匙串宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "707",
+        "pokedexText": "过去一直住在矿山里，但因为作为食物的矿物不断减少，便开始出现在村落里。",
+        "height": 0.2,
+        "weight": 3.0,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

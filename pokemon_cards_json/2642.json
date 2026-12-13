@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2642,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DC23A3846A374D9AA1E8EB9FF4F11626.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DC23A3846A374D9AA1E8EB9FF4F11626.png",
+        "evolveText": "1阶进化",
+        "cardName": "顽皮雷弹",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "065/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P101",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "电气混合器",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择附着于自己场上宝可梦身上的任意数量的【雷】能量，以任意方式转附于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高速球",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "101",
+        "pokedexText": "稍微受点刺激就会爆炸。有着炸弹球的外号而令人恐惧。",
+        "height": 1.2,
+        "weight": 66.6,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

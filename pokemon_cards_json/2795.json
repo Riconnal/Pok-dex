@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2795,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B4F93671DA9E40D1A6FC6D9E87FD8E87.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B4F93671DA9E40D1A6FC6D9E87FD8E87.png",
+        "evolveText": "2阶进化",
+        "cardName": "坚盾剑怪",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "075/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P681",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "不朽之剑",
+                "featureDesc": "当这只宝可梦，受到对手宝可梦的招式的伤害而【昏厥】时，不放于弃牌区，而是放回手牌。（除宝可梦以外的卡牌，全部放于弃牌区。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "瓦砾斩",
+                "abilityText": "造成自己弃牌区中的物品张数×10点伤害。最多可造成相当于13张物品的伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "王剑宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "681",
+        "pokedexText": "曾跟随着历代国王。用灵力控制人和宝可梦的心，使之服从。",
+        "height": 1.7,
+        "weight": 53.0,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

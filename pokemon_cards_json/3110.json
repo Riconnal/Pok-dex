@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3110,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/35FCB47A24BB402B9EBAC92B0912E9D8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/35FCB47A24BB402B9EBAC92B0912E9D8.png",
+        "evolveText": "1阶进化",
+        "cardName": "头巾混混",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "063/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P560",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "围殴",
+                "abilityText": "追加造成自己的奖赏卡张数×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "甩头猛撞",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "恶党宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "560",
+        "pokedexText": "性格粗鲁，但是对于自己的家族、群体的伙伴和领地，非常重视。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

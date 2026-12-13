@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15014,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B91F43EDD03C453493E4568AD44CED6C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B91F43EDD03C453493E4568AD44CED6C.png",
+        "evolveText": "基础",
+        "cardName": "伊裴尔塔尔",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "089/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P717",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "挥落",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成60伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "暗黑锋刃",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "破坏宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0717",
+        "pokedexText": "听说，寿命终结时，会吸光所有生物的生命，返回到茧的样子。",
+        "height": 5.8,
+        "weight": 203.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

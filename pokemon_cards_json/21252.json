@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21252,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2457F797734E44339B7894324021A0E6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2457F797734E44339B7894324021A0E6.png",
+        "evolveText": "1阶进化",
+        "cardName": "月亮伊布ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "298/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/14/15/SjJufJYBIkwMgQzx1SqLdJ08aZaCrb2R.png",
+        "commodityCode": "PROMOEEVEE",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 280,
+        "attribute": "7",
+        "yorenCode": "Y1561",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "月亮幻影",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "160"
+            },
+            {
+                "abilityName": "缟玛瑙",
+                "abilityText": "将这只宝可梦身上附着的所有能量放于弃牌区，自己拿取1张奖赏卡。",
+                "abilityCost": "4,5,7",
+                "abilityDamage": "none"
+            }
+        ],
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "伊布“们”的专属礼盒",
+                "commodityCode": "PROMOEEVEE"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

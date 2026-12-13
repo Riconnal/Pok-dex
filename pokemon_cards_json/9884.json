@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9884,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A4ED803DE5054588ABB3DA369A888E53.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A4ED803DE5054588ABB3DA369A888E53.png",
+        "evolveText": "基础",
+        "cardName": "飘浮泡泡",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "100/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P351",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重抽取",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暴风",
+                "abilityText": "选择附着于这只宝可梦身上的1个基本能量，转附于备战宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "天气宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "351",
+        "pokedexText": "样子会根据天气发生变化。天气越恶劣，性格也会变得越暴躁。",
+        "height": 0.3,
+        "weight": 0.8,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3010,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/27DCFFB56FED4A34955FCC316AB456BF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/27DCFFB56FED4A34955FCC316AB456BF.png",
+        "evolveText": "基础",
+        "cardName": "基格尔德",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "110/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P718",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "细胞伙伴",
+                "featureDesc": "只要这只宝可梦在备战区，自己的「基格尔德（包含GX）」使用的招式，给对手的战斗宝可梦造成的伤害「+20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "突进獠牙",
+                "abilityText": "将自己弃牌区中的1张【斗】能量，附着于自己的备战宝可梦身上。",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "秩序宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "718",
+        "pokedexText": "基格尔德的一部分聚集了十分之一左右。会扑到对手的怀里用锐利的牙齿咬住。",
+        "height": 1.2,
+        "weight": 33.5,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

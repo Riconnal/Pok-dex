@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23022,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C9DFCD7A1206471295A1786C59CAAD7B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C9DFCD7A1206471295A1786C59CAAD7B.png",
+        "evolveText": "1阶进化",
+        "cardName": "坚果哑铃",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "064/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P598",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力鞭打",
+                "abilityText": "给对手的1只宝可梦造成这只宝可梦身上附着的能量数量×20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "金属爪",
+                "abilityText": "none",
+                "abilityCost": "8,11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "刺球宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0598",
+        "pokedexText": "会挥舞３根带刺的触手来战斗。摔打钢刺时的破坏力能够粉碎巨岩。",
+        "height": 1.0,
+        "weight": 110.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

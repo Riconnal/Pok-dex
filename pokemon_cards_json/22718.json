@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22718,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EBFFB6C1297B46ABAD21BB7CE7A2DB80.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EBFFB6C1297B46ABAD21BB7CE7A2DB80.png",
+        "evolveText": "基础",
+        "cardName": "哎呀球菇",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "010/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P590",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒孢子",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0590",
+        "pokedexText": "以酷似精灵球的花纹引诱对手并向其喷出毒孢子。为何那么像还是一个谜。",
+        "height": 0.2,
+        "weight": 1.0,
+        "illustratorName": [
+            "Kurata So"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

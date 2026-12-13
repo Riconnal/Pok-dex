@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10534,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C8C1CFC41FF347D2B72D32DE226D28C4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C8C1CFC41FF347D2B72D32DE226D28C4.png",
+        "evolveText": "1阶进化",
+        "cardName": "念力土偶",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "068/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P344",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "神秘充能",
+                "featureDesc": "如果自己的弃牌区中没有支援者的话，则在自己的回合可使用1次。选择自己弃牌区中的1张【斗】能量，附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "泥偶宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "344",
+        "pokedexText": "似乎是由２万年前的古代人制作的泥偶蜕变而来的谜之宝可梦。",
+        "height": 1.5,
+        "weight": 108.0,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9523,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/15B2DCC669534D16AADE150F1745F972.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/15B2DCC669534D16AADE150F1745F972.png",
+        "evolveText": "1阶进化",
+        "cardName": "斗笠菇",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "019/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P286",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "孢子弹",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "粉尘上勾拳",
+                "abilityText": "这个招式，只有在上一个自己的回合，这只宝可梦使用了「孢子弹」的情况下才可以使用。",
+                "abilityCost": "1",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "286",
+        "pokedexText": "会撒出毒孢子，然后再让因吸入孢子而苦痛不堪的对手吃上一记重拳。",
+        "height": 1.2,
+        "weight": 39.2,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

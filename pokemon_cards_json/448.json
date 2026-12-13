@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 448,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/63D96FD685C94045900DA027BE3631E7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/63D96FD685C94045900DA027BE3631E7.png",
+        "evolveText": "2阶进化",
+        "cardName": "蜥蜴王",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "017/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "P254",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "自然力量",
+                "featureDesc": "只要这只宝可梦在场上，身上附有【草】能量的所有自己的宝可梦，不会受到对手的「究极异兽」的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "强力风暴",
+                "abilityText": "造成自己场上宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "密林宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "254",
+        "pokedexText": "会轻快地在丛林里跑来跑去，并用手臂上长出的锋利叶子解决猎物。",
+        "height": 1.7,
+        "weight": 52.2,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

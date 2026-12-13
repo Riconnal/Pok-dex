@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20036,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/38DB4FEB784645F6BF587F5B5F2ED23B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/38DB4FEB784645F6BF587F5B5F2ED23B.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的超梦ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "085/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 280,
+        "attribute": "5",
+        "yorenCode": "Y1584",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "力量抑制者",
+                "featureDesc": "只有在自己场上的「火箭队的宝可梦」数量在4只及以上时，这只宝可梦才可以使用招式。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "擦除球",
+                "abilityText": "若希望，可以将最多2张自己备战宝可梦身上附着的能量放于弃牌区，追加造成其张数×60伤害。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "160+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

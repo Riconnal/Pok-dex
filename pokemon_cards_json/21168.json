@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21168,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BD77A116A5374F05A53996B7C7AE87A1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BD77A116A5374F05A53996B7C7AE87A1.png",
+        "evolveText": "2阶进化",
+        "cardName": "阿罗拉 隆隆岩",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "022/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "4",
+        "yorenCode": "P076",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电磁投石",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×70伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "70×"
+            },
+            {
+                "abilityName": "百万吨坠落",
+                "abilityText": "给这只宝可梦也造成40伤害。",
+                "abilityCost": "4,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "重量级宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0076",
+        "pokedexText": "发射出带着电的岩石。哪怕没有命中，只是擦到，对手也会麻痹而失去意识。",
+        "height": 1.7,
+        "weight": 316.0,
+        "illustratorName": [
+            "Takeshi Nakamura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

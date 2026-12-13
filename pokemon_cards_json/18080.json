@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18080,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5250CB05489C488D96841F515BC48CF0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5250CB05489C488D96841F515BC48CF0.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷电斑马",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "015/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P523",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "重踢",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "音速伏特",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "雷电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0523",
+        "pokedexText": "一旦听到雷鸣声，就会为了让群体中的斑斑马能通过雷电充电而成群地追赶雷雨云。",
+        "height": 1.6,
+        "weight": 79.5,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14458,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3DDB9FF6D40341B3B02BC1D688BF16AD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3DDB9FF6D40341B3B02BC1D688BF16AD.png",
+        "evolveText": "1阶进化",
+        "cardName": "苍炎刃鬼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "059/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P0937",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "生命汲取者",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "斗志大剑",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦【ex】・V」的话，则追加造成100伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "火剑士宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0937",
+        "pokedexText": "双臂的火焰之剑是靠着得志前就亡命的剑士的怨念而燃烧。",
+        "height": 1.6,
+        "weight": 62.0,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

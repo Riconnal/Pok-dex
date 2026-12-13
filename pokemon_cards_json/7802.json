@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7802,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D5695DC5CB0F499A946738D1FBAA8FF2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D5695DC5CB0F499A946738D1FBAA8FF2.png",
+        "evolveText": "基础",
+        "cardName": "铁臂枪虾",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "038/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P692",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "夹住",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "水枪宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "692",
+        "pokedexText": "从右侧的钳子里喷出水来移动。因为平衡性很差，所以不擅长直线游泳。",
+        "height": 0.5,
+        "weight": 8.3,
+        "illustratorName": [
+            "Pani Kobayashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

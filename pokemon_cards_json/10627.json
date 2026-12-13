@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10627,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/032178C17C0C4104836CF0FD7B980E8C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/032178C17C0C4104836CF0FD7B980E8C.png",
+        "evolveText": "1阶进化",
+        "cardName": "火神蛾",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "042/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P637",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "磷火",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "火山高温",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "太阳宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "637",
+        "pokedexText": "据说它会挥撒自己的火焰鳞粉，造成火灾。也有说法说它会拯救遭受寒冷之苦的生灵。",
+        "height": 1.6,
+        "weight": 46.0,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

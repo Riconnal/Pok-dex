@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10906,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AD2B86F9FB0A4E8B928804AD2EBA5CC8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AD2B86F9FB0A4E8B928804AD2EBA5CC8.png",
+        "evolveText": "1阶进化",
+        "cardName": "麻麻鳗",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "181/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P603",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "登场冲击",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "603",
+        "pokedexText": "是食欲旺盛的宝可梦。一旦发现猎物就会发动袭击，将对方用电麻痹后再吃掉。",
+        "height": 1.2,
+        "weight": 22.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

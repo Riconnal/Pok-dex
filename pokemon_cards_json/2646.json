@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2646,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/42D6304FDBDD49F2996ED0305E9A381C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/42D6304FDBDD49F2996ED0305E9A381C.png",
+        "evolveText": "1阶进化",
+        "cardName": "电蜘蛛",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "069/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P596",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "麻麻电缆",
+                "abilityText": "给对手的1只宝可梦，造成50点伤害。这个招式的伤害，即使作用于备战宝可梦也要计算弱点、抗性。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "电蜘蛛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "596",
+        "pokedexText": "会用带电的丝设下陷阱。会慢慢地享用触电后无法动弹的猎物。",
+        "height": 0.8,
+        "weight": 14.3,
+        "illustratorName": [
+            "Yumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

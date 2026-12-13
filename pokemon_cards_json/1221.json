@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1221,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1A2A877CFA1F46C1B2D8144AA5DB8861.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1A2A877CFA1F46C1B2D8144AA5DB8861.png",
+        "evolveText": "基础",
+        "cardName": "太阳岩",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "134/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P338",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重抽取",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "日光高温",
+                "abilityText": "如果场上有竞技场的话，则追加造成20点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "陨石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "338",
+        "pokedexText": "太阳能量是其力量之源，所以白天会很强。旋转时身体会发光。",
+        "height": 1.2,
+        "weight": 154.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

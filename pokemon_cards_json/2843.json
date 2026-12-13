@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2843,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A84D4C186FC4F0EBF09D40CC30C378E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A84D4C186FC4F0EBF09D40CC30C378E.png",
+        "evolveText": "1阶进化",
+        "cardName": "化石翼龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "123/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P142",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超音波",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "化石牙",
+                "abilityText": "如果自己的备战区没有「宝可梦GX・EX」的话，则追加造成90点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "化石宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "142",
+        "pokedexText": "由琥珀中残留的遗传基因复原而来。性情比想像的还要粗暴，甚至还出现了牺牲者。",
+        "height": 1.8,
+        "weight": 59.0,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

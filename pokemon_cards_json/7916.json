@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7916,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FCA4E7FDCCFB423688CFC7B1E84D7892.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FCA4E7FDCCFB423688CFC7B1E84D7892.png",
+        "evolveText": "1阶进化",
+        "cardName": "樱花鱼",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "032/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P368",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "连击消除器",
+                "featureDesc": "只要这只宝可梦在场上，对手场上的「连击」宝可梦的特性，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "吸取之吻",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "3,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "南海宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "368",
+        "pokedexText": "吸食猎物的体液。剩下的肉会沉入海底，成为其他宝可梦的食物。",
+        "height": 1.8,
+        "weight": 22.6,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14072,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E788422A79A843E488339638E5290426.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E788422A79A843E488339638E5290426.png",
+        "evolveText": "1阶进化",
+        "cardName": "一家鼠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "030/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/MalTQZ7bnGcRky30eq55J3NdnmOkv6uf.png",
+        "commodityCode": "PROMOSV04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P0925",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "乱啃",
+                "abilityText": "将与自己场上「一家鼠」数量相同数量的伤害指示物，各放置于对手的所有宝可梦身上。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "家族宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0925",
+        "pokedexText": "会制造巨大的巢穴，并根据用途来分出多个房间，包含寝室、餐厅等等。",
+        "height": 0.3,
+        "weight": 2.3,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦金属卡组收纳盒套装",
+                "commodityCode": "PROMOSV04"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

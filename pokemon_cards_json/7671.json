@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7671,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/11BABB1F01344C49807D9A7F54ECFE3B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/11BABB1F01344C49807D9A7F54ECFE3B.png",
+        "evolveText": "1阶进化",
+        "cardName": "念力土偶",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "082/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P344",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高速旋转",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。然后，对手将其战斗宝可梦与备战宝可梦互换。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "古代刻印",
+                "abilityText": "在对手的战斗宝可梦身上放置伤害指示物，直到其剩余HP变为「60」点。",
+                "abilityCost": "6,6",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "泥偶宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "344",
+        "pokedexText": "似乎是从古代人做的泥偶诞生而来的宝可梦。能靠念力浮在空中移动。",
+        "height": 1.5,
+        "weight": 108.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

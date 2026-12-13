@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7684,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/742374D806494E89B9EADB0B059E16A5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/742374D806494E89B9EADB0B059E16A5.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 喵喵",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "095/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "Y509",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "叫声",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用的招式的伤害「-20」。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "妖怪猫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "052",
+        "pokedexText": "额头上的金币越黑就越硬，也越能受到伙伴的尊敬。性格勇猛，什么都不怕。",
+        "height": 0.4,
+        "weight": 7.5,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

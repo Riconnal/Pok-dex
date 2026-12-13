@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1153,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4AAF53F0EA4E4017B8AA4D97BE378872.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4AAF53F0EA4E4017B8AA4D97BE378872.png",
+        "evolveText": "基础",
+        "cardName": "无壳海兔",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "066/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P422",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "再生",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "掷泥",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "海兔宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "422",
+        "pokedexText": "岩岸是它主要的居所。根据栖息地的环境和食物的质地，颜色和样子会有所不同。",
+        "height": 0.3,
+        "weight": 6.3,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

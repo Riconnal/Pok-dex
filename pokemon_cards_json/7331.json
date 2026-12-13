@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7331,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B7B0AEDB88214A6F815FAC84ED6D84D6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B7B0AEDB88214A6F815FAC84ED6D84D6.png",
+        "evolveText": "基础",
+        "cardName": "赫拉克罗斯",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "002/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/bQdIPs3viMOqHytETHd1jQPEyyThPCLv.png",
+        "commodityCode": "CSMPjC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P214",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毅力",
+                "featureDesc": "当这只宝可梦，受到招式的伤害【昏厥】时，抛掷1次硬币。如果为正面，则这只宝可梦不会【昏厥】，而是以剩余HP为「10」点的状态留在场上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "抛掷",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "1,1",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "独角宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "214",
+        "pokedexText": "能将引以为豪的角强行顶入对手的腹部下方，然后将其一口气举起并扔出去的大力士。",
+        "height": 1.5,
+        "weight": 54.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 草",
+                "commodityCode": "CSMPjC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

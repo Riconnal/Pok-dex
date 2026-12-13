@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7987,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E16CA2B24927446299A1DC3F3020E2A0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E16CA2B24927446299A1DC3F3020E2A0.png",
+        "evolveText": "基础",
+        "cardName": "爆焰龟兽",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "103/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "10",
+        "yorenCode": "P776",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "陷阱甲壳",
+                "abilityText": "在下一个对手的回合，当这只宝可梦受到招式的伤害时，将8个伤害指示物放置于使用了招式的宝可梦身上。",
+                "abilityCost": "2,6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "高温重压",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "爆炸龟宝可梦",
+        "retreatCost": 3,
+        "pokedexCode": "776",
+        "pokedexText": "在火山上生活，吃下的硫磺就是甲壳上炸药的原料。连粪便也会爆炸，十分危险。",
+        "height": 2.0,
+        "weight": 212.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

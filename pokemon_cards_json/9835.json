@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9835,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B367D53A15F84C478E877EAB47550C25.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B367D53A15F84C478E877EAB47550C25.png",
+        "evolveText": "1阶进化",
+        "cardName": "念力土偶",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "051/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P344",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "泥好泥偶",
+                "abilityText": "如果自己的备战宝可梦与对手的备战宝可梦数量相同的话，则追加造成90点伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "泥偶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "344",
+        "pokedexText": "似乎是由２万年前的古代人制作的泥偶蜕变而来的谜之宝可梦。",
+        "height": 1.5,
+        "weight": 108.0,
+        "illustratorName": [
+            "Kazuma Koda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

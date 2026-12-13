@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8948,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/30DEBEA5C5414C38A027E1E705B26CA9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/30DEBEA5C5414C38A027E1E705B26CA9.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷丘",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "128/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P026",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力电火花",
+                "abilityText": "给双方场上所有「宝可梦V・GX」，各造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "十万伏特",
+                "abilityText": "将附着于这只宝可梦身上的能量，全部放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "026",
+        "pokedexText": "如果电囊空了，它就会直直地竖起尾巴，收集空气中的电流。",
+        "height": 0.8,
+        "weight": 30.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

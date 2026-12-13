@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22985,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F6749E8C1834453B8E1EBD63D417085E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F6749E8C1834453B8E1EBD63D417085E.png",
+        "evolveText": "基础",
+        "cardName": "迷你冰",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "024/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P582",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "冰之利刃",
+                "abilityText": "抛掷1次硬币，如果为正面，则追加造成20伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "新雪宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0582",
+        "pokedexText": "吐出零下５０度的气息，制作雪的结晶，让周围下雪。",
+        "height": 0.4,
+        "weight": 5.7,
+        "illustratorName": [
+            "cochi8i"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

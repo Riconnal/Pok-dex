@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21962,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/36F258BF892E4BB3B87F7ED716CA5C24.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/36F258BF892E4BB3B87F7ED716CA5C24.png",
+        "evolveText": "2阶进化",
+        "cardName": "耿鬼ex",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "131/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 280,
+        "attribute": "7",
+        "yorenCode": "Y1434",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "归天宣告",
+                "featureDesc": "当这只宝可梦受到对手宝可梦的招式的伤害而【昏厥】时，自己抛掷1次硬币。如果为正面，则令使用了招式的宝可梦【昏厥】。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "混沌伤痛",
+                "abilityText": "给对手的1只宝可梦身上放置13个伤害指示物。",
+                "abilityCost": "7,7",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "CHORISO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

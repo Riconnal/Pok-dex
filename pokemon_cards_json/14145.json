@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14145,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E2D5D8B8557E4BB18B192BE3A0474A5A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E2D5D8B8557E4BB18B192BE3A0474A5A.png",
+        "evolveText": "基础",
+        "cardName": "凤王",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "018/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P250",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "神圣之火",
+                "abilityText": "给对手的1只宝可梦，造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "2,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "大字爆炎",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "虹色宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "250",
+        "pokedexText": "据说会一边闪耀着七彩翅膀，一边出现在正直的训练家面前。",
+        "height": 3.8,
+        "weight": 199.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

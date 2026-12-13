@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9761,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2A6ED83FA58C4CF7BB0D0B4CDA76EAA7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2A6ED83FA58C4CF7BB0D0B4CDA76EAA7.png",
+        "evolveText": "基础",
+        "cardName": "驹刀小兵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "101/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P624",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "利器宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "624",
+        "pokedexText": "挥舞锐利的刀刃将敌人逼向绝境。会用河滩的石头来精心保养刀刃。",
+        "height": 0.5,
+        "weight": 10.2,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

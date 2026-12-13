@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2828,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4C6378D9931742C2A6AFEACC179CEA4A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4C6378D9931742C2A6AFEACC179CEA4A.png",
+        "evolveText": "基础",
+        "cardName": "代拉基翁",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "108/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P639",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩窟王",
+                "abilityText": "如果自己所有的备战宝可梦身上都放置有伤害指示物的话，则追加造成150点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "50+"
+            },
+            {
+                "abilityName": "岩石粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,6,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "岩窟宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "639",
+        "pokedexText": "拥有一击冲破巨大城墙的猛撞力。是传说中所描述的宝可梦。",
+        "height": 1.9,
+        "weight": 260.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

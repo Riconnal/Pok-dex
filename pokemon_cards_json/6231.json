@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6231,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6E77843CCA164FE594F3B25DD036B3D5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6E77843CCA164FE594F3B25DD036B3D5.png",
+        "evolveText": "基础",
+        "cardName": "落雷兽",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "047/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P309",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "闪电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "309",
+        "pokedexText": "会将静电储存在体毛中进行放电。暴风雨临近时，会从全身散发出火花。",
+        "height": 0.6,
+        "weight": 15.2,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

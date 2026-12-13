@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10657,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E33F53ADE52143FF9436EE759BCAD47C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E33F53ADE52143FF9436EE759BCAD47C.png",
+        "evolveText": "1阶进化",
+        "cardName": "光电伞蜥",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "072/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P695",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "疯狂伏特",
+                "abilityText": "给这只宝可梦也造成50点伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "发电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "695",
+        "pokedexText": "在如今已灭亡的沙漠之国曾经是人们珍视的对象。和财宝一起来到了伽勒尔地区。",
+        "height": 1.0,
+        "weight": 21.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

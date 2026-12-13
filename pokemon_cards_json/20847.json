@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20847,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BB13D1F6BF5E48589AC379D44E0C3B2A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BB13D1F6BF5E48589AC379D44E0C3B2A.png",
+        "evolveText": "1阶进化",
+        "cardName": "哈克龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "022/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/SzX0m6oyd6s6tpfnITA1JQtfDOcXq94x.png",
+        "commodityCode": "CSVH5C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "10",
+        "yorenCode": "P148",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "龙尾",
+                "abilityText": "抛掷2次硬币，造成正面次数×70伤害。",
+                "abilityCost": "3,4",
+                "abilityDamage": "70×"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0148",
+        "pokedexText": "据说它全身散发出气场时，周围的天气会在转眼间发生突变。",
+        "height": 4.0,
+        "weight": 16.5,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 快龙&超梦&喷火驼&来悲粗茶",
+                "commodityCode": "CSVH5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

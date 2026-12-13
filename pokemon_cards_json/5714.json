@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5714,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/92231E4C5A104D6999BC4A7C38E77047.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/92231E4C5A104D6999BC4A7C38E77047.png",
+        "evolveText": "基础",
+        "cardName": "啪嚓海胆V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "043/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 170,
+        "attribute": "4",
+        "yorenCode": "Y633",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "针刺反击",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，自己抛掷3次硬币，将出现正面次数×3个伤害指示物，放置于使用了招式的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "电火花攻击",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "pokemonCategory": "海胆宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "871",
+        "pokedexText": "能从刺的尖端放电。会用锐利的牙齿刮取附在岩石上的海藻吃。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5715,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E2165DFE29594186B736161548CCCD91.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E2165DFE29594186B736161548CCCD91.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷鸟龙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "044/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "4",
+        "yorenCode": "P880",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲天电流",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「冲天电流」的伤害「+90」。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "终极冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "pokemonCategory": "化石宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "880",
+        "pokedexText": "在远古时代曾凭借自己强大的下半身而所向无敌，但因吃光了赖以为生的植物而灭绝了。",
+        "height": 1.8,
+        "weight": 190.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

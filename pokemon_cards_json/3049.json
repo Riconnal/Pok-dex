@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3049,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E7B4C9DB52FC41A7BF85C9D8D3243459.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E7B4C9DB52FC41A7BF85C9D8D3243459.png",
+        "evolveText": "基础",
+        "cardName": "小火龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "002/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "2",
+        "yorenCode": "P004",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "回击",
+                "abilityText": "造成放置于这只宝可梦身上的伤害指示物数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "蜥蜴宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "004",
+        "pokedexText": "尾巴上的火焰是小火龙生命力的象征。如果精神不错，火焰就会熊熊燃烧。",
+        "height": 0.6,
+        "weight": 8.5,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

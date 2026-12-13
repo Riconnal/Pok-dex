@@ -1,0 +1,86 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8194,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/00F0AE2470F141778F24F039E90B7F1F.PNG",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/00F0AE2470F141778F24F039E90B7F1F.PNG",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 椰蛋树",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "003/021",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/NtNqVWPhYGtg4j0wakNN9G9N2OR5IeZa.png",
+        "commodityCode": "CSFC4",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "10",
+        "yorenCode": "P103",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "热带摇晃",
+                "abilityText": "追加造成自己弃牌区中的基本能量的属性种类数量×20点伤害。伤害最多可增加相当于5种属性的数值。",
+                "abilityCost": "1",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "椰子宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "103",
+        "pokedexText": "悠然惬意地长大之后，它便不再需要原来的精神力量，沉睡于体内的龙之力量已经觉醒。",
+        "height": 10.9,
+        "weight": 415.6,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 黏美龙",
+                "commodityCode": "CSFC10"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 焰白酋雷姆",
+                "commodityCode": "CSFC9"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 拉帝亚斯&拉帝欧斯",
+                "commodityCode": "CSFC8"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 快龙",
+                "commodityCode": "CSFC7"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 铝钢龙",
+                "commodityCode": "CSFC6"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 阿罗拉椰蛋树",
+                "commodityCode": "CSFC5"
+            },
+            {
+                "commodityName": "龙之再临进阶礼盒 辉光",
+                "commodityCode": "CSFC4"
+            },
+            {
+                "commodityName": "龙之再临进阶礼盒 凛烈",
+                "commodityCode": "CSFC3"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 究极奈克洛兹玛",
+                "commodityCode": "CSFC2"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 烈空坐",
+                "commodityCode": "CSFC1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

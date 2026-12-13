@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21387,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5047577536F4831931D3544D910C0AD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5047577536F4831931D3544D910C0AD.png",
+        "evolveText": "2阶进化",
+        "cardName": "人造细胞卵",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "13 05/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P579",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "召唤之门",
+                "abilityText": "查看自己牌库上方8张卡牌，选择其中任意数量的宝可梦，放于备战区。将剩余的卡牌放回牌库并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "脑力震撼",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "增幅宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0579",
+        "pokedexText": "比起使用超能力，它更喜欢靠着挥动自傲的手臂来打倒对手。",
+        "height": 1.0,
+        "weight": 20.1,
+        "illustratorName": [
+            "Gemi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10864,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/ED9329E271AE402F8C136A09645ED91D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/ED9329E271AE402F8C136A09645ED91D.png",
+        "evolveText": "基础",
+        "cardName": "岩狗狗",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "002/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/19/16/dyXqOTlWIVqu4onatPhBvLY082Lw2z6y.png",
+        "commodityCode": "CS6.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P744",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重抽取",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "后踢",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "744",
+        "pokedexText": "虽然很容易亲近，但是因为它喜欢乱咬，所以培育起来也很伤神。",
+        "height": 0.5,
+        "weight": 9.2,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第三弹",
+                "commodityCode": "CS6.1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

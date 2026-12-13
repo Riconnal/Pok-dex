@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1152,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CDD5F297729D4940B76457225BE7D87A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CDD5F297729D4940B76457225BE7D87A.png",
+        "evolveText": "2阶进化",
+        "cardName": "帝王拿波",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "065/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P395",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "掌控全局",
+                "abilityText": "造成双方备战宝可梦数量×20点伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "潮旋",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "皇帝宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "395",
+        "pokedexText": "从嘴部延伸出的３只角是实力的象征。领袖的角是最大的。",
+        "height": 1.7,
+        "weight": 84.5,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

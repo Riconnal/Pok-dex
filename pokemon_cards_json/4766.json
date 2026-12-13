@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4766,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/71C0BAA3F83343C2A6ACAFD570FAD06A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/71C0BAA3F83343C2A6ACAFD570FAD06A.png",
+        "evolveText": "1阶进化",
+        "cardName": "梦梦蚀",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "063/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P518",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "熟睡波动",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。因这个【睡眠】而抛掷的硬币次数变为2次，只要不是全为正面就不会恢复。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "催眠爆破",
+                "abilityText": "如果对手的战斗宝可梦处于【睡眠】状态的话，则追加造成120点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "半梦半醒宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "518",
+        "pokedexText": "总是在打瞌睡做梦。刚睡醒的时候会闹脾气，所以最好别去招惹它。",
+        "height": 1.1,
+        "weight": 60.5,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

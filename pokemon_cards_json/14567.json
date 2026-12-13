@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14567,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B3CABCAF812148B383E4E92465EF01C8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B3CABCAF812148B383E4E92465EF01C8.png",
+        "evolveText": "基础",
+        "cardName": "太阳岩",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "052/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P338",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "陨石宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0338",
+        "pokedexText": "太阳能量是其力量之源，所以白天会很强。旋转时身体会发光。",
+        "height": 1.2,
+        "weight": 154.0,
+        "illustratorName": [
+            "Tetsu Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

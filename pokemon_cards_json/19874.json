@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19874,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C0C64EA2A46048CBA7236027908B8D0B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C0C64EA2A46048CBA7236027908B8D0B.png",
+        "evolveText": "基础",
+        "cardName": "铁辙迹",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "130/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P0990",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "双重核心",
+                "featureDesc": "只要这只宝可梦身上放有「驱劲能量 未来」，这只宝可梦的属性变为【斗】和【钢】2种。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "传递轮",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，转附于备战宝可梦身上。",
+                "abilityCost": "8,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0990",
+        "pokedexText": "近年有人目击到它。是与古老的探险记中记载的不明物体长得很像的宝可梦。",
+        "height": 0.9,
+        "weight": 240.0,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

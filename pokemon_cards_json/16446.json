@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16446,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B2AF084C391445B5801DC115DBF7FC21.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B2AF084C391445B5801DC115DBF7FC21.png",
+        "evolveText": "基础",
+        "cardName": "木棉球",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "022/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P546",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三重旋转",
+                "abilityText": "抛掷3次硬币，造成正面次数×10伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "棉球宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0546",
+        "pokedexText": "会喷出棉花保护身体。有时会被台风吹到地球的另一边。",
+        "height": 0.3,
+        "weight": 0.6,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

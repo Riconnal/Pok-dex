@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2416,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F8B28AEA5F424F86A03B72E0460DC49D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F8B28AEA5F424F86A03B72E0460DC49D.png",
+        "evolveText": "基础",
+        "cardName": "鲤鱼王",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "024/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P129",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "鱼跃龙门",
+                "abilityText": "抛掷1次硬币如果为正面，则从自己的弃牌区中选择1张从这只宝可梦进化而来的卡牌，放于这只宝可梦身上进行进化。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "129",
+        "pokedexText": "在非常遥远的过去，它还是十分强大的，但随着时间的推移，它变得越来越弱，越来越弱了。",
+        "height": 0.9,
+        "weight": 10.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

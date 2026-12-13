@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9683,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2ABE195E287C436DB0E103027B235FA8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2ABE195E287C436DB0E103027B235FA8.png",
+        "evolveText": "基础",
+        "cardName": "妙蛙种子",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "001/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P001",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "藤鞭",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "飞叶快刀",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "种子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "001",
+        "pokedexText": "从出生的时候开始，背上就有一颗植物种子。这颗种子会渐渐地长大。",
+        "height": 0.7,
+        "weight": 6.9,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10969,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D8AE32CAE1204707A8C621F75F7E6124.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D8AE32CAE1204707A8C621F75F7E6124.png",
+        "evolveText": "1阶进化",
+        "cardName": "超能妙喵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "035/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P678",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "招招耳",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择自己牌库中最多2张支援者，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超念力",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "抑制宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "678",
+        "pokedexText": "性格要比雄性更任性一些，而且也更具攻击性。要是惹得它不高兴，就会被它用精神力量狠狠教训。",
+        "height": 0.6,
+        "weight": 8.5,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

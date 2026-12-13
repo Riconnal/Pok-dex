@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2673,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1E75D9B692DC4E70AEBA683463892182.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1E75D9B692DC4E70AEBA683463892182.png",
+        "evolveText": "1阶进化",
+        "cardName": "可多拉",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "098/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P305",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "硬直",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "铁铠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "305",
+        "pokedexText": "非常喜欢吃铁矿石。会用钢铁之躯互相撞击来争夺领地。",
+        "height": 0.9,
+        "weight": 120.0,
+        "illustratorName": [
+            "Suwama Chiaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

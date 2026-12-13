@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10501,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8EA07CCA46744E7394CB241C26851218.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8EA07CCA46744E7394CB241C26851218.png",
+        "evolveText": "1阶进化",
+        "cardName": "引梦貘人",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "030/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P097",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "迷幻呼唤",
+                "abilityText": "选择自己牌库中最多2张【1阶进化】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "意念头锤",
+                "abilityText": "none",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "催眠宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "097",
+        "pokedexText": "为了帮助那些在晚上无法入睡的人们，也有些引梦貘人会去医院协助医生。",
+        "height": 1.6,
+        "weight": 75.6,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

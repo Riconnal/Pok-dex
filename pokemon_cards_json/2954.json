@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2954,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BF27FF1C8B75496A99AE1FC669126E3C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BF27FF1C8B75496A99AE1FC669126E3C.png",
+        "evolveText": "基础",
+        "cardName": "蛋蛋",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "050/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "5",
+        "yorenCode": "P102",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "寄生种子",
+                "abilityText": "回复这只宝可梦「10」点HP。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "102",
+        "pokedexText": "６只加在一起算１只。即便出于某些原因少了１只，到了次日清晨也一定会变回６只。",
+        "height": 0.4,
+        "weight": 2.5,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

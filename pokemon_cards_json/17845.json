@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17845,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4820ACB3A3C34DFB8C26D30FF40E7F0C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4820ACB3A3C34DFB8C26D30FF40E7F0C.png",
+        "evolveText": "1阶进化",
+        "cardName": "熔岩蜗牛",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "030/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P219",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "熔岩地带",
+                "featureDesc": "只要这只宝可梦在场上，在对手的回合，每当对手的战斗宝可梦回到备战区时，令新出场的宝可梦陷入【灼伤】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "熔岩宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0219",
+        "pokedexText": "背上的壳很容易崩裂，体内循环着的高热火焰会时不时地喷发出来。",
+        "height": 0.8,
+        "weight": 55.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

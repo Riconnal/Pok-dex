@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 383,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6D36FD18E6FB4063B58C4C654D790CE6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6D36FD18E6FB4063B58C4C654D790CE6.png",
+        "evolveText": "2阶进化",
+        "cardName": "暴飞龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "098/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "10",
+        "yorenCode": "P373",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "龙之风",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。\\n选择1只对手的备战宝可梦，将其与战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "2,3,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "373",
+        "pokedexText": "用最后终于长出来的翅膀在浩瀚的天空翱翔。兴奋地喷出火焰，将大地变成一片燃烧的原野。",
+        "height": 1.5,
+        "weight": 102.6,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

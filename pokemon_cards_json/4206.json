@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4206,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/25A7507E6A3842ECBE61B4C9049267B6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/25A7507E6A3842ECBE61B4C9049267B6.png",
+        "evolveText": "基础",
+        "cardName": "烧火蚣",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "040/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P850",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "连续火焰",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×40点伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "40×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "发热宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "850",
+        "pokedexText": "靠储存在体内的可燃气体来发热。热度最高的是腹部的黄色部分。",
+        "height": 0.7,
+        "weight": 1.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

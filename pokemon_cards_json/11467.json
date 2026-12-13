@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11467,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6454387243B9468E9380EA208EE1C981.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6454387243B9468E9380EA208EE1C981.png",
+        "evolveText": "基础",
+        "cardName": "卡拉卡拉",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "104/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P104",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "声援之骨",
+                "featureDesc": "只要这只宝可梦在备战区，自己的「嘎啦嘎啦」所使用的招式，给对手的战斗宝可梦造成的伤害「+30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "二连敲",
+                "abilityText": "抛掷2次硬币，造成正面次数×10伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "孤独宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0104",
+        "pokedexText": "它头上戴着死去母亲的头骨。虽然也会因悲伤的梦境而哭泣，但每流一次泪，都会变得更加坚强。",
+        "height": 0.4,
+        "weight": 6.5,
+        "illustratorName": [
+            "Shinya Komatsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

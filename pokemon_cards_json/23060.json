@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23060,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/523825FFB676425B81F85DAF76F4F0D2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/523825FFB676425B81F85DAF76F4F0D2.png",
+        "evolveText": "1阶进化",
+        "cardName": "双刃丸",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "019/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P502",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量贝壳",
+                "abilityText": "造成这只宝可梦身上附着的能量数量×30伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "修行宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0502",
+        "pokedexText": "通过严格的修炼，将使用２片扇贝贝的刀法运用得行云流水。",
+        "height": 0.8,
+        "weight": 24.5,
+        "illustratorName": [
+            "rika"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

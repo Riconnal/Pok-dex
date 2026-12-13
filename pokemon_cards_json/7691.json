@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7691,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/390573FF397E486C90DD86E95AD33C44.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/390573FF397E486C90DD86E95AD33C44.png",
+        "evolveText": "2阶进化",
+        "cardName": "三首恶龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "102/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "10",
+        "yorenCode": "P635",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙之反击",
+                "abilityText": "追加造成在上一个对手的回合，对手所拿取的奖赏卡张数×100点伤害。",
+                "abilityCost": "5,7",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "漆黑之牙",
+                "abilityText": "none",
+                "abilityCost": "5,7,11,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "pokemonCategory": "凶暴宝可梦",
+        "retreatCost": 3,
+        "pokedexCode": "635",
+        "pokedexText": "３个头会轮流去咬敌人。在对方倒下之前，绝对不会停止攻击。",
+        "height": 1.8,
+        "weight": 160.0,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

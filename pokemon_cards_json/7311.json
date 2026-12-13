@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7311,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0DF15F9EBE0B44A297C265AFB2C6F499.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0DF15F9EBE0B44A297C265AFB2C6F499.png",
+        "evolveText": "基础",
+        "cardName": "捷克罗姆",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "010/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P644",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "场地粉碎",
+                "abilityText": "将场上对手的竞技场放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "焰白闪电",
+                "abilityText": "如果自己的备战区有「莱希拉姆」的话，则追加造成80点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "黑阴宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "644",
+        "pokedexText": "用尾巴制造出电。把全身隐藏在雷云里，在合众地区的空中飞行。",
+        "height": 2.9,
+        "weight": 345.0,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

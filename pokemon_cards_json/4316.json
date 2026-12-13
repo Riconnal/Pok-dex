@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4316,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/973A92A8C68D4D648887D57368532A60.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/973A92A8C68D4D648887D57368532A60.png",
+        "evolveText": "基础",
+        "cardName": "伊布V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "150/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "11",
+        "yorenCode": "Y511",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己的牌库上方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "英勇搭档",
+                "abilityText": "在这个回合，如果从手牌使出了支援者的话，则追加造成80点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexText": "",
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

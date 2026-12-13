@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16547,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/20204469947142E7A373B376AE310E22.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/20204469947142E7A373B376AE310E22.png",
+        "evolveText": "基础",
+        "cardName": "勾魂眼",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "140/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P302",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "伤害集结",
+                "abilityText": "选择对手备战宝可梦身上放置的任意数量的伤害指示物，转放于对手的战斗宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "黑暗宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0302",
+        "pokedexText": "会在阴暗的洞窟建造住所，并用锋利的爪子挖宝石吃。",
+        "height": 0.5,
+        "weight": 11.0,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

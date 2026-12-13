@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2652,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AAE980070EA14F7C90E3C86CAF9F44BB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AAE980070EA14F7C90E3C86CAF9F44BB.png",
+        "evolveText": "1阶进化",
+        "cardName": "虫电宝",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "076/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P737",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "蓄电池",
+                "featureDesc": "如果这张卡牌在手牌中的话，则在自己的回合可以使用1次。将这张卡牌作为特殊能量附着于自己的「锹农炮虫（包含GX）」身上。只要这张卡牌，被附着于宝可梦身上就可被视作2个【雷】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "蓄电池宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "737",
+        "pokedexText": "埋在落叶里一动不动，专心致志地吃着腐叶土。如果不小心错踩到它，就会被电到。",
+        "height": 0.5,
+        "weight": 10.5,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

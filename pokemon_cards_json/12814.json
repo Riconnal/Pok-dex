@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12814,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B7D49A044E6B4152ACEF56A4C4D4776A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B7D49A044E6B4152ACEF56A4C4D4776A.png",
+        "evolveText": "基础",
+        "cardName": "怒鹦哥ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "156/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 160,
+        "attribute": "11",
+        "yorenCode": "Y1253",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "英武重抽",
+                "featureDesc": "只有在最初的自己的回合可以使用1次。将自己的手牌全部放于弃牌区，从牌库上方抽取6张卡牌。在这个回合，如果已经使用了其他的「英武重抽」的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "鼓足干劲",
+                "abilityText": "选择自己弃牌区中最多2张基本能量，附着于1只备战宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexText": "",
+        "illustratorName": [
+            "Amelicart"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

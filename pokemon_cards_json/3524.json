@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3524,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/081FC654F6DB4472BC9769EF0492D699.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/081FC654F6DB4472BC9769EF0492D699.png",
+        "evolveText": "基础",
+        "cardName": "土地云",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "024/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P645",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "直击弹",
+                "abilityText": "给对手的1只宝可梦，造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "力量旋风",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，转附于备战宝可梦身上。",
+                "abilityCost": "6,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "丰饶宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "645",
+        "pokedexText": "土地云造访的土地，作物收成必定大好，因此被称为农田之神。",
+        "height": 1.5,
+        "weight": 68.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

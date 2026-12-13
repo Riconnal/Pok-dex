@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12563,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8043B25419AC42F199C9382334EBE037.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8043B25419AC42F199C9382334EBE037.png",
+        "evolveText": "基础",
+        "cardName": "卡比兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "093/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P143",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "贪嘴",
+                "featureDesc": "在自己的回合可以使用1次。选择自己弃牌区中最多2张「吃剩的东西」，在给对手看过之后，加入手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "厚重压制",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "瞌睡宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0143",
+        "pokedexText": "拥有一个结实的胃，即使吃了发霉腐烂的东西，也完全不会吃坏肚子。",
+        "height": 2.1,
+        "weight": 460.0,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11031,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D594349E252C4B5A8365BA20B0466F97.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D594349E252C4B5A8365BA20B0466F97.png",
+        "evolveText": "基础",
+        "cardName": "橡实果",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "002/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P273",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸取",
+                "abilityText": "回复这只宝可梦「10」点HP。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "橡实宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "273",
+        "pokedexText": "在它一动不动的时候，看上去和树果没有分别。以吓唬来啄食自己的宝可梦为乐。",
+        "height": 0.5,
+        "weight": 4.0,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3051,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CA9D98BBD57F47E4AAE0E8C087E79C5C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CA9D98BBD57F47E4AAE0E8C087E79C5C.png",
+        "evolveText": "2阶进化",
+        "cardName": "喷火龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "004/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "2",
+        "yorenCode": "P006",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "旺盛斗气",
+                "featureDesc": "在自己的回合可以使用1次。给这只宝可梦身上放置2个伤害指示物。然后，将自己牌库中最多2张【火】能量，附着于这只宝可梦身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "连续火焰球",
+                "abilityText": "将附着于这只宝可梦身上的【火】能量全部放于弃牌区，追加造成其张数×50点伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "006",
+        "pokedexText": "从嘴里吐出灼热的火焰时，尾巴尖端就会燃起更加鲜红炽烈的火焰。",
+        "height": 1.7,
+        "weight": 90.5,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

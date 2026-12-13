@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6051,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C12A35C5D97445B8811C8FE582D5AB3A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C12A35C5D97445B8811C8FE582D5AB3A.png",
+        "evolveText": "1阶进化",
+        "cardName": "双刃丸",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "012/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P502",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "水流清洗",
+                "abilityText": "若希望，可选择附着于对手战斗宝可梦身上的1个能量，放回对手的手牌。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "修行宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "502",
+        "pokedexText": "经过严格的修炼后，每只双刃丸都会习得不同套路的扇贝贝刀法。",
+        "height": 0.8,
+        "weight": 24.5,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

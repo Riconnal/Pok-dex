@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 474,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4583F142B3A54764BCFDE84769229724.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4583F142B3A54764BCFDE84769229724.png",
+        "evolveText": "基础",
+        "cardName": "费洛美螂GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "043/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 170,
+        "attribute": "1",
+        "yorenCode": "Y66",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速突袭",
+                "abilityText": "这个招式，即使是先攻玩家的最初回合也可以使用。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "残酷刺钉",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "1,1",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "美丽GX",
+                "abilityText": "造成对手已经获得的奖赏卡张数×50点伤害。\\n[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "1,1",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0
+    }
+}

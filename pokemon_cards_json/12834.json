@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12834,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9FC4CB713C1743CFA0A6429DF9A2FE01.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9FC4CB713C1743CFA0A6429DF9A2FE01.png",
+        "evolveText": "1阶进化",
+        "cardName": "烈腿蝗",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "014/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P0920",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突袭踢",
+                "abilityText": "在这个回合，如果这只宝可梦从「豆蟋蟀」进化而来的话，则追加造成100伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "高速攻击",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "蝗虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0920",
+        "pokedexText": "认真起来时会靠折起的脚站起来进入决战模式。会在短时间内压制敌人。",
+        "height": 1.0,
+        "weight": 17.5,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

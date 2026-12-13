@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13390,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E935256D116B481188BB341E06E8442C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E935256D116B481188BB341E06E8442C.png",
+        "evolveText": "基础",
+        "cardName": "不良蛙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "071/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P453",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒针",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "毒击宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0453",
+        "pokedexText": "鼓起毒囊鸣叫，让周围响起诡异的声音，如果对手畏缩了，便施以毒击。",
+        "height": 0.7,
+        "weight": 23.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19129,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2875CA4EAB514049BB23FA81B1C6A110.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2875CA4EAB514049BB23FA81B1C6A110.png",
+        "evolveText": "基础",
+        "cardName": "盔甲鸟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "130/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P227",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "利刃之风",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "狂风暴雨",
+                "abilityText": "将场上的竞技场放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "钢甲鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0227",
+        "pokedexText": "由于它身上掉落下来的羽毛可以用来制剑，因此作为纹章的图案也很有人气。",
+        "height": 1.7,
+        "weight": 50.5,
+        "illustratorName": [
+            "toi8"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

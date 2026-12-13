@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22885,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E5C5A21F4D78408695AFC089F5DF2331.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E5C5A21F4D78408695AFC089F5DF2331.png",
+        "evolveText": "基础",
+        "cardName": "暖暖猪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "096/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P498",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "滚动",
+                "abilityText": "none",
+                "abilityCost": "2,2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "火猪宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0498",
+        "pokedexText": "可以轻巧地躲避敌人的攻击，从鼻子里射出火球来。会用火烤树果吃。",
+        "height": 0.5,
+        "weight": 9.9,
+        "illustratorName": [
+            "Orca"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

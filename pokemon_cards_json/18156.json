@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18156,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C4692E30878647609E6117985B801B87.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C4692E30878647609E6117985B801B87.png",
+        "evolveText": "1阶进化",
+        "cardName": "飘香豚",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "042/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P0916",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飘香重压",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，受到这个招式影响的宝可梦，无法使用招式。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "鲁莽头击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "猪宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0916",
+        "pokedexText": "喜欢干净，个性一丝不苟。会让花香包裹全身来治愈周围的宝可梦们。",
+        "height": 1.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

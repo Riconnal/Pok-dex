@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14122,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/650BDAF371164927B55087EFAD28C5F9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/650BDAF371164927B55087EFAD28C5F9.png",
+        "evolveText": "基础",
+        "cardName": "藏玛然特V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "114/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "8",
+        "yorenCode": "Y547",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "王者之姿",
+                "featureDesc": "在自己的回合可以使用1次，如果使用了，则自己的回合结束。将自己的手牌全部放于弃牌区，从牌库上方抽取5张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "复仇爆破",
+                "abilityText": "追加造成对手已经获得的奖赏卡张数×30点伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

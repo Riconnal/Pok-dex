@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4534,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/42A46CB9E88C4529A200CE683E0074A7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/42A46CB9E88C4529A200CE683E0074A7.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 直冲熊",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "146/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P264",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暗袭要害",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "猛冲宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "264",
+        "pokedexText": "有着十分好战的性情。即使是比自己强的对手也会鲁莽地发起挑战。",
+        "height": 0.5,
+        "weight": 32.5,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

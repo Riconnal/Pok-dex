@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19238,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CE040299560744D4A94D6B7459FADAAD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CE040299560744D4A94D6B7459FADAAD.png",
+        "evolveText": "基础",
+        "cardName": "暗黑酋雷姆ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "261/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "3",
+        "yorenCode": "Y1447",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰雪时代",
+                "abilityText": "如果对手的战斗宝可梦是【龙】宝可梦的话，则令那只宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "暗黑冰霜",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "250"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

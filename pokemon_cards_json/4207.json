@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4207,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/833BFC220CB4497FB71230F5246B62E8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/833BFC220CB4497FB71230F5246B62E8.png",
+        "evolveText": "1阶进化",
+        "cardName": "焚焰蚣",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "041/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P851",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "烧焦",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "高温履带",
+                "abilityText": "none",
+                "abilityCost": "2,2,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "发热宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "851",
+        "pokedexText": "发热时的体温大约有８００度。会像鞭子那样弯曲身体朝着敌人弹跳过去。",
+        "height": 3.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

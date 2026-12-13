@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6048,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/25C1A72C79464A628761D2C44DA39353.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/25C1A72C79464A628761D2C44DA39353.png",
+        "evolveText": "基础",
+        "cardName": "烈箭鹰V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "009/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 190,
+        "attribute": "2",
+        "yorenCode": "Y655",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速飞行",
+                "abilityText": "这个招式，即使是先攻玩家的最初回合也可以使用。将自己的手牌全部放于弃牌区，从牌库上方抽取6张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "红莲之翼",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

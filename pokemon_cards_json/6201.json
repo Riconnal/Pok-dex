@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6201,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BF9DA0D87FD14B6588331A8E6CFD3300.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BF9DA0D87FD14B6588331A8E6CFD3300.png",
+        "evolveText": "1阶进化",
+        "cardName": "熔岩蜗牛",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "017/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P219",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "红莲火焰",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "2,2,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "熔岩宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "219",
+        "pokedexText": "身体总在不断起伏着，像熔岩一样灼热。时不时地会从壳里冒出火花。",
+        "height": 0.8,
+        "weight": 55.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

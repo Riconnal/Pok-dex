@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14439,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/033F4E68E2064B43968EBC738A2A4915.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/033F4E68E2064B43968EBC738A2A4915.png",
+        "evolveText": "1阶进化",
+        "cardName": "布土拨",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "037/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P0922",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "电气子弹",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0922",
+        "pokedexText": "当群体受到袭击的时候，会率先挑起战斗，并活用电击的格斗招式打倒敌人。",
+        "height": 0.4,
+        "weight": 6.5,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

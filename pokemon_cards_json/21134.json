@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21134,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/30D90CEA3B5C4B97AE7619FD9274EADA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/30D90CEA3B5C4B97AE7619FD9274EADA.png",
+        "evolveText": "1阶进化",
+        "cardName": "骑士蜗牛",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "037/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P589",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "钢铁爆破",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "8,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "骑兵宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0589",
+        "pokedexText": "会举起长矛突击敌人。有一幅名画描绘着它和葱游兵决斗的场景。",
+        "height": 1.0,
+        "weight": 33.0,
+        "illustratorName": [
+            "Takumi Wada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7728,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F1CE5B48B7C74FDABA01D0574D094A96.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F1CE5B48B7C74FDABA01D0574D094A96.png",
+        "evolveText": "基础",
+        "cardName": "水伊布V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "139/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "3",
+        "yorenCode": "Y808",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三重抽取",
+                "abilityText": "从自己的牌库上方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "飞溅跳跃",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

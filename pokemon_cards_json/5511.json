@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5511,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D598485B3C524065B035797C8DBAE5FC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D598485B3C524065B035797C8DBAE5FC.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 泥巴鱼",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "081/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "Y544",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "反击",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，将3个伤害指示物放置于使用了招式的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "夹封",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "618",
+        "pokedexText": "栖息于富含铁质的泥巴里，因此获得了结实坚固的钢铁身躯。",
+        "height": 0.7,
+        "weight": 20.5,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21647,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/298619CCB5FC4E73A5F1F5779B0EB9FD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/298619CCB5FC4E73A5F1F5779B0EB9FD.png",
+        "evolveText": "基础",
+        "cardName": "弱丁鱼",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "016/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P746",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "群起反击",
+                "featureDesc": "只要这只宝可梦在场上，自己战斗场上的「弱丁鱼（包含『宝可梦【ex】』）」受到对手宝可梦的招式的伤害时，就给使用了招式的宝可梦身上放置3个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币，如果为反面，则这个招式失败。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "小鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0746",
+        "pokedexText": "单独１只十分弱小，所以学会了通过群体行动来对抗敌人的能力。",
+        "height": 0.2,
+        "weight": 0.3,
+        "illustratorName": [
+            "Narano"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

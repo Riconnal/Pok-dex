@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4818,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/994482D90B0449A08934E7C398198917.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/994482D90B0449A08934E7C398198917.png",
+        "evolveText": "基础",
+        "cardName": "聒噪鸟",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "115/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P441",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "幸运配对",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。抛掷1次硬币如果为正面，则选择自己弃牌区中的1张支援者，在给对手看过之后，加入手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "滑翔",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "音符宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "441",
+        "pokedexText": "学习人类的语言来鸣叫。当伙伴们聚集在同一个地方时，大家就会学习到同样的词汇。",
+        "height": 0.5,
+        "weight": 1.9,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

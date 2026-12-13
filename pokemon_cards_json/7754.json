@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7754,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1C2689A66A0E44E38191E3B670885B08.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1C2689A66A0E44E38191E3B670885B08.png",
+        "evolveText": "V进化",
+        "cardName": "叶伊布VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "165/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 310,
+        "attribute": "1",
+        "yorenCode": "Y804",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "打草结",
+                "abilityText": "造成对手战斗宝可梦的【撤退】所需能量数量×60点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "60×"
+            },
+            {
+                "abilityName": "极巨绿叶",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

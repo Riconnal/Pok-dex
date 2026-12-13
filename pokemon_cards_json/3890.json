@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3890,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AC40564F176345A9832400C310DD44C0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AC40564F176345A9832400C310DD44C0.png",
+        "evolveText": "基础",
+        "cardName": "磨牙彩皮鱼",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "009/025",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/Z2DOEotQxz1kbMMOQEeJq51VRYv4PzFS.png",
+        "commodityCode": "CSMPcC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P779",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "活力充能",
+                "abilityText": "将自己牌库中最多3张基本能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神之牙",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "磨牙宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "779",
+        "pokedexText": "用念力让猎物麻痹，用结实的牙齿将其咬碎。即使是大舌贝的壳也不在话下。",
+        "height": 0.9,
+        "weight": 19.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 水",
+                "commodityCode": "CSMPcC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

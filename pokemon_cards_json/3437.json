@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3437,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D5A1B14FFFFA4A968C991BAA8907D230.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D5A1B14FFFFA4A968C991BAA8907D230.png",
+        "evolveText": "2阶进化",
+        "cardName": "甲贺忍蛙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "031/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P658",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "终结",
+                "abilityText": "除这只宝可梦外，从双方场上所有宝可梦中，选择1只剩余HP最少的宝可梦，使其【昏厥】。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "霞斩",
+                "abilityText": "这个招式的伤害，不计算弱点、抗性以及对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "7,7",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "忍者宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "658",
+        "pokedexText": "压缩水，制造出手里剑。让它高速旋转后飞出的话，连金属也能一劈两半。",
+        "height": 1.5,
+        "weight": 40.0,
+        "illustratorName": [
+            "Yusuke Ohmura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

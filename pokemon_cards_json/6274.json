@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6274,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/958172B430A2409C958BAA44ACC488CD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/958172B430A2409C958BAA44ACC488CD.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 呆呆王V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "090/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "7",
+        "yorenCode": "Y683",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "调合",
+                "abilityText": "将自己的1张手牌放于弃牌区。然后，从自己牌库上方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "破灭言语",
+                "abilityText": "在下一个对手的回合结束时，受到这个招式影响的宝可梦会【昏厥】。",
+                "abilityCost": "7,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "pokemonType": "1|9",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

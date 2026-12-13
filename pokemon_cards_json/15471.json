@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15471,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A4C3995A0CA4916A6D4F32ACAA28981.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A4C3995A0CA4916A6D4F32ACAA28981.png",
+        "evolveText": "基础",
+        "cardName": "光辉甲贺忍蛙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "016/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/3hqnwqPDeWmg6zX2v5Z0nLGtzO5b3mC8.png",
+        "commodityCode": "CSVE2pC2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "Y1160",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "隐藏牌",
+                "featureDesc": "在自己的回合，如果将自己手牌中的1张能量放于弃牌区的话，则可使用1次。从自己牌库上方抽取2张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "月光手里剑",
+                "abilityText": "将附着于这只宝可梦身上的2个能量放于弃牌区，给对手的2只宝可梦，各造成90点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "忍者宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "658",
+        "pokedexText": "像忍者般神出鬼没。以敏捷的动作玩弄对手，再用水之手里剑将对方劈开。",
+        "height": 1.5,
+        "weight": 40.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下 奖赏包",
+                "commodityCode": "CSVE2pC2"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0
+    }
+}

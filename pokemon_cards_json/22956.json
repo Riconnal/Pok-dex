@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22956,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4114A9B672F04D16BB55E9BB8C027A0C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4114A9B672F04D16BB55E9BB8C027A0C.png",
+        "evolveText": "1阶进化",
+        "cardName": "风妖精ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "167/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 230,
+        "attribute": "1",
+        "yorenCode": "Y1682",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量馈赠",
+                "abilityText": "选择自己牌库中最多3张基本能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "奇迹棉花",
+                "abilityText": "查看对手的手牌，造成其中训练家张数×50伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "mele"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15984,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AB4872EDDBA94899A6BEB1C53ACC7C35.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AB4872EDDBA94899A6BEB1C53ACC7C35.png",
+        "evolveText": "基础",
+        "cardName": "墓仔狗",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "103/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/yuuv4PAaHpw02HsFb8F1vt6NhW18C51g.png",
+        "commodityCode": "MISSION05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P0971",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "彼界散步",
+                "abilityText": "查看对手的手牌，选择其中1张支援者，放回对手的牌库下方。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "锐利之牙",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "鬼犬宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0971",
+        "pokedexText": "爱亲近人，害怕寂寞。即使只和它玩了一小会儿，它也会一直跟在身后。",
+        "height": 0.6,
+        "weight": 35.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第五弹",
+                "commodityCode": "MISSION05"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

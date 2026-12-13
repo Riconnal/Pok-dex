@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1248,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A4CB1D482B7D400891D61FE4D69D8188.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A4CB1D482B7D400891D61FE4D69D8188.png",
+        "evolveText": "基础",
+        "cardName": "伊裴尔塔尔",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "161/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P717",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "阻挠",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个特殊能量，放于弃牌区。",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "紧抓",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "7,7",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "破坏宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "717",
+        "pokedexText": "听说，寿命终结时，会吸光所有生物的生命，返回到茧的样子。",
+        "height": 5.8,
+        "weight": 203.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

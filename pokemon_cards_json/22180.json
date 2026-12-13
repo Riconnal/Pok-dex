@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22180,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C209BF0023464C54A3D6F6A90D6DE222.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C209BF0023464C54A3D6F6A90D6DE222.png",
+        "evolveText": "基础",
+        "cardName": "火红不倒翁",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "010/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P554",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怪力",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "火焰冲撞",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "不倒翁宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0554",
+        "pokedexText": "能量之源是体内的火焰。如果火焰变小了，它马上就会睡着。",
+        "height": 0.6,
+        "weight": 37.5,
+        "illustratorName": [
+            "osare"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

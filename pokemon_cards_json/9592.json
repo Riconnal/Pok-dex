@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9592,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B0F7C5FA983A48CB8B559F2F510DA8A0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B0F7C5FA983A48CB8B559F2F510DA8A0.png",
+        "evolveText": "基础",
+        "cardName": "光辉大钢蛇",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "088/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "16",
+        "rarityText": "K",
+        "hp": 170,
+        "attribute": "8",
+        "yorenCode": "Y983",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量气流",
+                "abilityText": "选择自己弃牌区中最多2张【钢】能量，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "终结破坏",
+                "abilityText": "将自己的牌库从上方开始放于弃牌区直到剩余张数变为1张为止，追加造成放于弃牌区的卡牌中能量张数×30点伤害。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "铁蛇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "208",
+        "pokedexText": "据说当大岩蛇活到了１００年以上，身体的成分就会变得如同钻石一般。",
+        "height": 9.2,
+        "weight": 400.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

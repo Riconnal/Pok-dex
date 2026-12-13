@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4212,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7E1260531BCE4FCE885621A2E17706A7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7E1260531BCE4FCE885621A2E17706A7.png",
+        "evolveText": "基础",
+        "cardName": "拉普拉斯",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "046/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P131",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "水流清洗",
+                "abilityText": "若希望，选择附着于对手战斗宝可梦身上的2个能量，放回对手的手牌。",
+                "abilityCost": "3,3,3,3",
+                "abilityDamage": "70"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "乘载宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "131",
+        "pokedexText": "头脑聪慧，心地善良的宝可梦。会一边以优美的声音歌唱，一边畅游于大海之上。",
+        "height": 2.5,
+        "weight": 220.0,
+        "illustratorName": [
+            "Kazuma Koda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 794,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6D44FF41115E40DF9C6C0C62DF5AA3A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6D44FF41115E40DF9C6C0C62DF5AA3A8.png",
+        "evolveText": "1阶进化",
+        "cardName": "顿甲",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "039/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P232",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "结实",
+                "featureDesc": "在这只宝可梦的HP为全满状态下，当这只宝可梦受到招式伤害而【昏厥】时，这只宝可梦不会【昏厥】，而会以剩余「10」点HP的状态留在场上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "滚动旋转",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「滚动旋转」的伤害「+70」。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "铠甲宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "232",
+        "pokedexText": "牙齿越长越大，在族群里的地位就越高。牙齿长长需要很多时间。",
+        "height": 1.1,
+        "weight": 120.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20745,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7BA34BA695404903ACE2AA93A899AFF9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7BA34BA695404903ACE2AA93A899AFF9.png",
+        "evolveText": "基础",
+        "cardName": "蜻蜻蜓",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "313/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/13/hiqDAeUcxCXm24GhjeKlEMSqkcMGGMex.png",
+        "commodityCode": "PROMOSVEVENT04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P193",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "寂静之翼",
+                "abilityText": "查看对手的手牌。",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "薄翼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0193",
+        "pokedexText": "因为它无需转动大大的眼珠就能环视各个方向，所以连敌人和食物也能马上发现。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "Dsuke"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第四弹",
+                "commodityCode": "PROMOSVEVENT04"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

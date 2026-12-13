@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12488,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E2B59D3C7467496295DC07621370D54B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E2B59D3C7467496295DC07621370D54B.png",
+        "evolveText": "2阶进化",
+        "cardName": "妙蛙花ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "001/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/9Em2W0GYY0ktL3VMSsLxfhEG055tyJZ1.png",
+        "commodityCode": "CSVE1pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 340,
+        "attribute": "1",
+        "yorenCode": "Y1180",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "安抚之花",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。回复自己1只宝可梦「60」HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "剧毒鞭打",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】和【混乱】状态。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "Saki Hayashiro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 上 奖赏包",
+                "commodityCode": "CSVE1pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

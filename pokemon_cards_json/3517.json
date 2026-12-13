@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3517,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F3C3B26B562C4EC0B33020FC4A4CC169.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F3C3B26B562C4EC0B33020FC4A4CC169.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 雷丘",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "014/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "Y392",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "电气雨",
+                "abilityText": "将附着于这只宝可梦身上的任意数量的【雷】能量放于弃牌区，选择与其相同数量的对手的宝可梦（同1只宝可梦可以选择多次）。然后，给所有被选择的宝可梦，在不计算弱点、抗性的情况下，造成被选择次数×30点伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "雷电球",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "026",
+        "pokedexText": "会骑上集中有精神力量的尾巴，像滑行一样移动。有着“陆地冲浪手”这一别名。",
+        "height": 0.7,
+        "weight": 21.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

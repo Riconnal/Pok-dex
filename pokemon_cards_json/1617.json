@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1617,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/42093FC371BF46DF844631A676F7C326.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/42093FC371BF46DF844631A676F7C326.png",
+        "evolveText": "基础",
+        "cardName": "小火马",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "032/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P077",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小使者",
+                "abilityText": "将自己牌库中最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "火马宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "077",
+        "pokedexText": "刚出生时连站起来都十分不易。但跑得越多，腰腿就会被锻炼得越多，速度也会随之增加。",
+        "height": 1.0,
+        "weight": 30.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15155,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/01952D2D005249C78B4B2B14B96B9D31.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/01952D2D005249C78B4B2B14B96B9D31.png",
+        "evolveText": "基础",
+        "cardName": "代欧奇希斯",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "014/064",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/q5utefB9qM85RM0OD1z4H0gvcTJ1JlML.png",
+        "commodityCode": "CSVH3C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P386",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神拳",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "基因螺旋",
+                "abilityText": "将这只宝可梦身上附着的所有能量，以任意方式转附于备战宝可梦身上。",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "ＤＮＡ宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0386",
+        "pokedexText": "宇宙病毒发生突变后变成了宝可梦。出现在极光的附近。",
+        "height": 1.7,
+        "weight": 60.8,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠",
+                "commodityCode": "CSVH3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

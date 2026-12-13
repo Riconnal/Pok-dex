@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20235,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/573DB7E037B24D3CACDB49E394D68B19.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/573DB7E037B24D3CACDB49E394D68B19.png",
+        "evolveText": "2阶进化",
+        "cardName": "火箭队的叉字蝠ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "284/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "99",
+        "rarityText": "UR",
+        "hp": 310,
+        "attribute": "7",
+        "yorenCode": "Y1591",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "乱咬",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可以使用1次。给对手的2只宝可梦身上各放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "奇袭回转",
+                "abilityText": "若希望，可以将这只宝可梦放回手牌。（除宝可梦以外的卡牌全部放于弃牌区。）",
+                "abilityCost": "7,7",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

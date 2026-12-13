@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23057,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E5DD1E702A3F43A58DC1DCF00B956F69.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E5DD1E702A3F43A58DC1DCF00B956F69.png",
+        "evolveText": "1阶进化",
+        "cardName": "爆香猿",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "015/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "2",
+        "yorenCode": "P514",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "火花宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0514",
+        "pokedexText": "非常喜欢吃甜的东西，因为甜食可以成为它燃烧体内火焰的能量。",
+        "height": 1.0,
+        "weight": 28.0,
+        "illustratorName": [
+            "Julie Hang"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5224,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B88FB86760694E3C993B9216CBB39808.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B88FB86760694E3C993B9216CBB39808.png",
+        "evolveText": "V进化",
+        "cardName": "古月鸟VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "041/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 320,
+        "attribute": "11",
+        "yorenCode": "Y585",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极巨喷射",
+                "abilityText": "抛掷与这只宝可梦身上附有的能量数量相同次数的硬币，造成正面次数×80点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80×"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

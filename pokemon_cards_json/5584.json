@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5584,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/07425A43F17F4FE0A8646DEEBB68D3B2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/07425A43F17F4FE0A8646DEEBB68D3B2.png",
+        "evolveText": "基础",
+        "cardName": "土居忍士",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "011/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "1",
+        "yorenCode": "P290",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸取",
+                "abilityText": "回复这只宝可梦「10」点HP。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "入门宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "290",
+        "pokedexText": "因为长时间生活在地下，所以眼睛几乎什么都看不到。会靠触角来探察周围的情况。",
+        "height": 0.5,
+        "weight": 5.5,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

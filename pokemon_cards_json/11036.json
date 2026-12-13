@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11036,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D96DB26AA8AB433380A13C39B0973C87.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D96DB26AA8AB433380A13C39B0973C87.png",
+        "evolveText": "基础",
+        "cardName": "蕾冠王",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "008/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P898",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "王之号令",
+                "abilityText": "若希望，可选择自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "闪耀绽放",
+                "abilityText": "将自己所有宝可梦的HP，各回复「20」点。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "国王宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "898",
+        "pokedexText": "拥有治愈与恩泽之力，满腹慈爱之心的宝可梦。在很久以前曾统治伽勒尔。",
+        "height": 1.1,
+        "weight": 7.7,
+        "illustratorName": [
+            "Nurikabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

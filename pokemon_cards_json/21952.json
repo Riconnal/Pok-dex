@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21952,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F57E845473F64F1AAEAFB6FC0A1D66FD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F57E845473F64F1AAEAFB6FC0A1D66FD.png",
+        "evolveText": "基础",
+        "cardName": "赫普的啪嚓海胆ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "413/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/6iFWwNIekOKeup9Jk5YU1khcoJI8o1Zm.png",
+        "commodityCode": "PROMOGIFT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "4",
+        "yorenCode": "P0871",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "反击针刺",
+                "featureDesc": "当这只宝可梦在战斗场上受到对手宝可梦的招式的伤害时，给使用了招式的宝可梦身上放置3个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "尖钉闪电",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0871",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动奖赏包 第五弹",
+                "commodityCode": "PROMOGIFT05"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10536,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CE32EB18E51B48898355923C248B29BD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CE32EB18E51B48898355923C248B29BD.png",
+        "evolveText": "2阶进化",
+        "cardName": "太古盔甲",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "070/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P348",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "收割钩爪",
+                "abilityText": "如果对手战斗宝可梦的剩余HP在「100」以下（包含「100」）的话，使其【昏厥】。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "岩石粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "甲胄宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "348",
+        "pokedexText": "进化之后登上了陆地。下半身得到了强化，尾巴的攻击破坏力极强。",
+        "height": 1.5,
+        "weight": 68.2,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

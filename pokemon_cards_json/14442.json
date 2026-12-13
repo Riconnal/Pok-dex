@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14442,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F9D5820D807A4707980D5D4652B83B1B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F9D5820D807A4707980D5D4652B83B1B.png",
+        "evolveText": "1阶进化",
+        "cardName": "电肚蛙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "041/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P0939",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电气子弹",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "电蛙宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0939",
+        "pokedexText": "只要伸缩胖嘟嘟的身体，就能让肚子上的发电脐产生大量的电气。",
+        "height": 1.2,
+        "weight": 113.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

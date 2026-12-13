@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13113,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF1F849B59D84592B9416B32970685C6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF1F849B59D84592B9416B32970685C6.png",
+        "evolveText": "基础",
+        "cardName": "老翁龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "099/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/04/14/18/vHG4ADpI1k4Ok2d68E5W0e9x23FtwPPy.png",
+        "commodityCode": "CSVE1C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P780",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "螺旋突进",
+                "abilityText": "抛掷硬币直到出现反面，追加造成正面次数×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "悠游宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "780",
+        "pokedexText": "心地善良爱亲近人，但只要生气就会刮起强风吹倒一切。",
+        "height": 3.0,
+        "weight": 185.0,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

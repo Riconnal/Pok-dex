@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19785,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/13B47EC94C33420FB935D6452A467714.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/13B47EC94C33420FB935D6452A467714.png",
+        "evolveText": "1阶进化",
+        "cardName": "来悲粗茶",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "020/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P1013",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咒术水滴",
+                "abilityText": "将4个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "泼洒热茶",
+                "abilityText": "将自己场上宝可梦身上附着的最多3张【草】能量放于弃牌区，造成其张数×70伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "70×"
+            }
+        ],
+        "pokemonCategory": "抹茶宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1013",
+        "pokedexText": "喜欢待在民宅的地板下和架子深处等阴凉的地方。日落后会四处徘徊寻找猎物。",
+        "height": 0.2,
+        "weight": 2.2,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

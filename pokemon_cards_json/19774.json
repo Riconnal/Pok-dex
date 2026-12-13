@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19774,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/12E5A537EEBC47178A6E1835183CA414.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/12E5A537EEBC47178A6E1835183CA414.png",
+        "evolveText": "1阶进化",
+        "cardName": "风妖精",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "008/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P547",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "轻柔治愈",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。将自己战斗场上【草】宝可梦的HP，全部回复。然后，将回复了HP的宝可梦身上附着的能量，全部放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "种子炸弹",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "风隐宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0547",
+        "pokedexText": "喜欢到处撒棉花捣蛋。沾水之后就会变重而动弹不得，只能听天由命。",
+        "height": 0.7,
+        "weight": 6.6,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

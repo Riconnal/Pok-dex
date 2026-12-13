@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13580,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/036BDD51F30043A189B7C20A64C5088E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/036BDD51F30043A189B7C20A64C5088E.png",
+        "evolveText": "基础",
+        "cardName": "莫鲁贝可",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "020/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/BF26VcCOoSRchOKfkBasEFswQRW1gtEi.png",
+        "commodityCode": "CSVH2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P877",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "捡食",
+                "abilityText": "选择自己弃牌区中的1张物品，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "空腹撞击",
+                "abilityText": "如果自己没有手牌的话，则追加造成90点伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "双面宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "877",
+        "pokedexText": "饥饿荷尔蒙改变了它的性情。它会做尽一切的坏事，直到把肚子填饱为止。",
+        "height": 0.3,
+        "weight": 3.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 路卡利欧&甲贺忍蛙&藏玛然特&獒教父",
+                "commodityCode": "CSVH2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

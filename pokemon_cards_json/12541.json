@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12541,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/62C855BA69C341E6B1A23E5DA86FF869.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/62C855BA69C341E6B1A23E5DA86FF869.png",
+        "evolveText": "V进化",
+        "cardName": "超梦VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "055/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 280,
+        "attribute": "5",
+        "yorenCode": "Y1004",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神净化",
+                "abilityText": "将附着于自己场上宝可梦身上最多3张【超】能量放于弃牌区，造成其张数×90点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "90×"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "星耀突袭",
+                "desc": "给对手的所有「宝可梦V」，各造成120点伤害。这个招式的伤害不计算弱点、抗性。[对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "5,11"
+            }
+        ]
+    }
+}

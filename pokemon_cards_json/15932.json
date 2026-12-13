@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15932,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7596956F93534D64BD670445E37563BF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7596956F93534D64BD670445E37563BF.png",
+        "evolveText": "1阶进化",
+        "cardName": "八爪武师",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "074/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P853",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "缓缓攻克",
+                "abilityText": "在下一个对手的回合结束时，受到这个招式影响的宝可梦会【昏厥】。",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "音速直击",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "柔术宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0853",
+        "pokedexText": "会为了试自己的身手而登上陆地寻找对手。战斗结束后就会回到海里。",
+        "height": 1.6,
+        "weight": 39.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

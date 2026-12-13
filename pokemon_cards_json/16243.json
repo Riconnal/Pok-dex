@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16243,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B6ED7F6469594D4C97E644E134C2A7D3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B6ED7F6469594D4C97E644E134C2A7D3.png",
+        "evolveText": "基础",
+        "cardName": "闪电鸟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "077/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P145",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电磁波",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "十万伏特",
+                "abilityText": "将这只宝可梦身上附着的能量，全部放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "pokemonCategory": "电击宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0145",
+        "pokedexText": "能够随心所欲地操纵雷电。据传说，它的巢穴处在漆黑的雷云中。",
+        "height": 1.6,
+        "weight": 52.6,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 979,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D2BA491A320A43A3BCF243965E17051E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D2BA491A320A43A3BCF243965E17051E.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴鲤龙",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "013/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P130",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱发脾气",
+                "abilityText": "造成自己弃牌区中「鲤鱼王」的张数×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "飞溅暴击",
+                "abilityText": "给自己的所有备战宝可梦，也各造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "凶恶宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "130",
+        "pokedexText": "据说，让暴鲤龙怒火中烧的某个街镇在一晚上就被燃烧殆尽，然后便消失无踪了。",
+        "height": 6.5,
+        "weight": 235.0,
+        "illustratorName": [
+            "so-taro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

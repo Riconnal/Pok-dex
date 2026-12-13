@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7340,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C2141F6CA47B4F55872492100F4E095A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C2141F6CA47B4F55872492100F4E095A.png",
+        "evolveText": "基础",
+        "cardName": "拉帝欧斯",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "001/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/kG5S4QsUo6B8pz9LEotWXWkWy4C1I7vj.png",
+        "commodityCode": "CSMPnC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P381",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突破",
+                "abilityText": "给对手的1只备战宝可梦，也造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "礁湖飞行",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "无限宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "381",
+        "pokedexText": "拥有很高智商的宝可梦。收起前肢飞行的话，速度能超越喷气式飞机。",
+        "height": 2.0,
+        "weight": 60.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 超",
+                "commodityCode": "CSMPnC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

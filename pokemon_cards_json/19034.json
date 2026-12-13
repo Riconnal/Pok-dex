@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19034,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C448DC17B0B940F38605F2957C4A4C7F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C448DC17B0B940F38605F2957C4A4C7F.png",
+        "evolveText": "基础",
+        "cardName": "夜盗火蜥",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "024/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P757",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火花",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "毒蜥宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0757",
+        "pokedexText": "唯有雌性造出的气体会释放费洛蒙。被迷得神魂颠倒的雄性会对雌性唯命是从。",
+        "height": 0.6,
+        "weight": 4.8,
+        "illustratorName": [
+            "Felicia Chen"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

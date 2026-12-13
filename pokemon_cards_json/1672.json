@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1672,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9897B5576506427A8F23CD6402D74CE6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9897B5576506427A8F23CD6402D74CE6.png",
+        "evolveText": "1阶进化",
+        "cardName": "顽皮雷弹",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "087/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "4",
+        "yorenCode": "P101",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光亮弹",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "电气冲撞",
+                "abilityText": "抛掷2次硬币，追加造成正面次数×30点伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "101",
+        "pokedexText": "稍微受点刺激就会爆炸。有着炸弹球的外号而令人恐惧。",
+        "height": 1.2,
+        "weight": 66.6,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

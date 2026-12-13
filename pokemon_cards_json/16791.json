@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16791,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D5E7716221742938465775946369769.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D5E7716221742938465775946369769.png",
+        "evolveText": "1阶进化",
+        "cardName": "茸茸羊",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "020/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P180",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "电球",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "绵毛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0180",
+        "pokedexText": "松软的体毛易于蓄电，不过多亏有橡胶般的皮肤才没有电麻自己。",
+        "height": 0.8,
+        "weight": 13.3,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

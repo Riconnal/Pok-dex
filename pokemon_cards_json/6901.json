@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6901,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FDA465DE4BAC40DC8F94B892BBD415D8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FDA465DE4BAC40DC8F94B892BBD415D8.png",
+        "evolveText": "V进化",
+        "cardName": "龙卷云VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "102/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 320,
+        "attribute": "11",
+        "yorenCode": "Y738",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "爆破疾风",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "极巨风神",
+                "abilityText": "如果场上有竞技场的话，则追加造成120点伤害。然后，将该竞技场放于弃牌区。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

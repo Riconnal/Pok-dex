@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14997,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/215F34CF5C96499D9E12393ACB55DDF1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/215F34CF5C96499D9E12393ACB55DDF1.png",
+        "evolveText": "基础",
+        "cardName": "泥巴鱼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "068/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P618",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "特制陷阱",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，如果这只宝可梦身上放有「宝可梦道具」的话，则将5个伤害指示物放置于使用了招式的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "大地轰鸣",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0618",
+        "pokedexText": "当从身上的黄色斑纹里释放出强大电流时，它会莫名地露出微笑。",
+        "height": 0.7,
+        "weight": 11.0,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

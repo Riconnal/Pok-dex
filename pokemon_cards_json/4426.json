@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4426,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/21E316C4CF0540278E0556714771F127.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/21E316C4CF0540278E0556714771F127.png",
+        "evolveText": "1阶进化",
+        "cardName": "鸭嘴炎兽",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "038/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P467",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "爆破拳",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "大地燃烧",
+                "abilityText": "双方各自将牌库上方1张卡牌放于弃牌区，追加造成其中能量张数×100点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "爆炎宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "467",
+        "pokedexText": "发射出火球，一招制敌。因为会把对方弄得焦黑，所以在捕捉猎物时不会使用。",
+        "height": 1.6,
+        "weight": 68.0,
+        "illustratorName": [
+            "Kazuma Koda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

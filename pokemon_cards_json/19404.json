@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19404,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9A6FC53CED0D4B58B9D5C92384482C12.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9A6FC53CED0D4B58B9D5C92384482C12.png",
+        "evolveText": "1阶进化",
+        "cardName": "太阳伊布",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "067/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P196",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神伤害",
+                "abilityText": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×10伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "念力",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "太阳宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0196",
+        "pokedexText": "预知对手的行动时，分叉的尾巴前端就会微妙地摆动。",
+        "height": 0.9,
+        "weight": 26.5,
+        "illustratorName": [
+            "Kariya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

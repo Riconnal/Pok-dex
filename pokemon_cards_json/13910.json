@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13910,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E3331D284229483DAB79BC3E06C8F2DA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E3331D284229483DAB79BC3E06C8F2DA.png",
+        "evolveText": "基础",
+        "cardName": "炭小侍",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "040/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/14/13/YIfIMGvoFEXE1TccQx6Qa7WhJkfsEMrT.png",
+        "commodityCode": "MISSION02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P0935",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火种",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "增量拳",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "小火星宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0935",
+        "pokedexText": "生命寄宿在燃烧的木炭上，变成了宝可梦。即使面对强敌，也会以燃烧的斗志来迎战。",
+        "height": 0.6,
+        "weight": 10.5,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第二弹",
+                "commodityCode": "MISSION02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

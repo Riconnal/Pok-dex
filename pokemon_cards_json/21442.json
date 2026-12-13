@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21442,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A5B95C139BA24A09AFD7B0D3CEDC5389.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A5B95C139BA24A09AFD7B0D3CEDC5389.png",
+        "evolveText": "1阶进化",
+        "cardName": "丰蜜龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "21 04/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 90,
+        "attribute": "10",
+        "yorenCode": "P842",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "甜甜软化",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法使用招式。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "1,2",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "苹果汁宝可梦",
+        "retreatCost": 3,
+        "pokedexCode": "0842",
+        "pokedexText": "当有爱吃豚来舔食自己背上的甜甜蜜时，会吐出黏糊糊的蜜汁来将其击退。",
+        "height": 0.4,
+        "weight": 13.0,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

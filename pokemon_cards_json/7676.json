@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7676,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E4238ADC3A3D4875889DEA7105B3DAE2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E4238ADC3A3D4875889DEA7105B3DAE2.png",
+        "evolveText": "1阶进化",
+        "cardName": "毒骷蛙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "087/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P454",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "腐坏毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为4个。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "增量拳",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "毒击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "454",
+        "pokedexText": "制服了猎物之后，便会呱呱地发出胜利的欢呼。与蟾蜍王是相近的物种。",
+        "height": 1.3,
+        "weight": 44.4,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

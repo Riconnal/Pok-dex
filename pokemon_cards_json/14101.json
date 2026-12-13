@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14101,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4B0E9D0AE3B0404298C3364427F31052.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4B0E9D0AE3B0404298C3364427F31052.png",
+        "evolveText": "基础",
+        "cardName": "光辉胡地",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "004/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/ExSkUJoB55DcqwAYlktlzdSiM7Ed31GD.png",
+        "commodityCode": "CSVE2pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "Y1088",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "伤痛汤匙",
+                "featureDesc": "在自己的回合可以使用1次。选择对手场上1只宝可梦身上放置的最多2个伤害指示物，转放于对手1只其他宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "意志控制者",
+                "abilityText": "造成对手手牌张数×20点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "念力宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "065",
+        "pokedexText": "拥有非常高的智力。据说它记得从生到死发生过的所有事情。",
+        "height": 1.5,
+        "weight": 48.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 上 奖赏包",
+                "commodityCode": "CSVE2pC"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0
+    }
+}

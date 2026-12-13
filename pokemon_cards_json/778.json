@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 778,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7EE487EA82174E1786386BBF5159DEAB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7EE487EA82174E1786386BBF5159DEAB.png",
+        "evolveText": "1阶进化",
+        "cardName": "沼跃鱼",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "023/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P259",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "浊流",
+                "abilityText": "给对手的1只备战宝可梦，也造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "沼鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "259",
+        "pokedexText": "生活在粘稠泥泞的地上，久而久之就锻炼出了强韧的腰腿。",
+        "height": 0.7,
+        "weight": 28.0,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

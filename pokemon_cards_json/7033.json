@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7033,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E48E3DB2F1394A549BBE9B10105AAEF0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E48E3DB2F1394A549BBE9B10105AAEF0.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 葱游兵",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "059/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P865",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "大葱打击",
+                "abilityText": "如果这只宝可梦身上放有「宝可梦道具」的话，则追加造成90点伤害。在这种情况下，这个招式的伤害不计算抗性。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "黄嘴鸭宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "865",
+        "pokedexText": "会用坚硬的葱叶抵挡攻击，接着用锋利的茎反击。它的葱既是武器也是食材。",
+        "height": 0.8,
+        "weight": 117.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

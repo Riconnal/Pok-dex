@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1769,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4C7BE52DB0D947D194277C8169BC8D5A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4C7BE52DB0D947D194277C8169BC8D5A.png",
+        "evolveText": "基础",
+        "cardName": "雷吉斯奇鲁",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "184/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P379",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "坚硬身躯",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "白银拳",
+                "abilityText": "如果对手的战斗宝可梦拥有特性的话，则追加造成60点伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "黑金宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "379",
+        "pokedexText": "身体据说比任何金属都坚硬。调查的结果显示，身体内部是空洞。",
+        "height": 1.9,
+        "weight": 205.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

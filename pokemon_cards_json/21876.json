@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21876,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BB76360FCB1E43CFA9ABCFA05963DA0B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BB76360FCB1E43CFA9ABCFA05963DA0B.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷丘",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "387/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/5jzmpowgK8i3zXKwqvteHNnHizsrchhT.png",
+        "commodityCode": "PROMOSVEVENT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P026",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "牵引伏特",
+                "abilityText": "给除这只宝可梦以外的，身上放置有伤害指示物的双方所有宝可梦，各造成50伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "雷电球",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0026",
+        "pokedexText": "如果脸颊上的电囊储存的电力达到最大时，两只耳朵就会直直地竖起。",
+        "height": 0.8,
+        "weight": 30.0,
+        "illustratorName": [
+            "cochi8i"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第五弹",
+                "commodityCode": "PROMOSVEVENT05"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

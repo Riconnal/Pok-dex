@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3285,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4DAC1B47F9E84ADC89B09D031B28FF23.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4DAC1B47F9E84ADC89B09D031B28FF23.png",
+        "evolveText": "基础",
+        "cardName": "阿勃梭鲁",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "054/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P359",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥告知",
+                "abilityText": "将附着于对手场上宝可梦身上的1个特殊能量，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "恶劣投掷",
+                "abilityText": "将自己的1张手牌放于弃牌区。如果无法将卡牌放于弃牌区的话，则这个招式失败。",
+                "abilityCost": "7,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "灾祸宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "359",
+        "pokedexText": "不祥的只是它的外表。实际上它是会帮忙守护田地，或是告知人们异变的难能可贵的存在。",
+        "height": 1.2,
+        "weight": 47.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

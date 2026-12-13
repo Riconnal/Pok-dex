@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10285,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A3D1587298F4F3DAD4AD11D3A8FD50D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A3D1587298F4F3DAD4AD11D3A8FD50D.png",
+        "evolveText": "基础",
+        "cardName": "雷吉铎拉戈",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "054/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "10",
+        "yorenCode": "P895",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "龙之秘宝",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。从牌库上方抽取卡牌，直到自己的手牌变为4张为止。在这个回合，如果已经使用了其他的「龙之秘宝」了的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "巨大之牙",
+                "abilityText": "none",
+                "abilityCost": "1,2,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "龙玉宝可梦",
+        "retreatCost": 3,
+        "pokedexCode": "895",
+        "pokedexText": "有一种未经证实的学术说法认为它手臂的形状是古代龙宝可梦的头。",
+        "height": 2.1,
+        "weight": 200.0,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

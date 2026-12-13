@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17381,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F52EE269E1AB43918A4A464816095D1E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F52EE269E1AB43918A4A464816095D1E.png",
+        "evolveText": "1阶进化",
+        "cardName": "安瓢虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "004/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P166",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "烁星花纹",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择对手备战区中的1只剩余HP在「90」及以下的宝可梦，将其与战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高速星星",
+                "abilityText": "这个招式的伤害，不计算弱点、抗性以及对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "五星宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0166",
+        "pokedexText": "夜空中星光闪烁时，它会一边抛撒闪亮的粉末，一边翩翩飞过。",
+        "height": 1.4,
+        "weight": 35.6,
+        "illustratorName": [
+            "Masako Tomii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

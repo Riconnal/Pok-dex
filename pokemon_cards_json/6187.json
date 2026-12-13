@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6187,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3D48533DA8D342F28BA35AC636F150E8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3D48533DA8D342F28BA35AC636F150E8.png",
+        "evolveText": "基础",
+        "cardName": "蜻蜻蜓",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "003/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P193",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "翅膀攻击",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "薄翼宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "193",
+        "pokedexText": "如果高速挥动翅膀，就会产生冲击波依次震碎周围的玻璃窗。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

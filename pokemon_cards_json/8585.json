@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8585,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/791B1833EF8B4F77B3BBF186941B40A3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/791B1833EF8B4F77B3BBF186941B40A3.png",
+        "evolveText": "基础",
+        "cardName": "雷鸟龙V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "160/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "4",
+        "yorenCode": "Y783",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "远古之喙",
+                "abilityText": "在下一个对手的回合，无法从手牌将能量附着于受到这个招式影响的宝可梦身上。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "山岳挥打",
+                "abilityText": "将自己牌库上方的3张卡牌放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

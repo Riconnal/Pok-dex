@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7509,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2340AFB0430C4D968DC44289FBD814EA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2340AFB0430C4D968DC44289FBD814EA.png",
+        "evolveText": "基础",
+        "cardName": "烧火蚣",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "014/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P850",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烧焦",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "发热宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "850",
+        "pokedexText": "会用滚烫的身体勒紧猎物，等到烤得恰到好处之时，就把它们大口大口地吃掉。",
+        "height": 0.7,
+        "weight": 1.0,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

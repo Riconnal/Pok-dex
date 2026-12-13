@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4250,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1A1632C942204D47BC76308C80DDF1FE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1A1632C942204D47BC76308C80DDF1FE.png",
+        "evolveText": "基础",
+        "cardName": "梦幻V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "084/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "5",
+        "yorenCode": "Y503",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "交错球",
+                "abilityText": "造成双方战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "30×"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexText": "",
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

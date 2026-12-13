@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14796,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/608A6469E953497EA4F717114554D220.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/608A6469E953497EA4F717114554D220.png",
+        "evolveText": "1阶进化",
+        "cardName": "红莲铠骑ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "139/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 260,
+        "attribute": "2",
+        "yorenCode": "Y1333",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "红莲盔甲",
+                "featureDesc": "如果这只宝可梦的HP为全满状态的话，则这只宝可梦受到对手宝可梦的招式的伤害「-80」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "灼热火箭炮",
+                "abilityText": "追加造成这只宝可梦身上附着的【火】能量数量×40伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

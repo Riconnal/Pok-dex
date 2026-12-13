@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1052,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4E078C7C1F1147D590C503B9DA801806.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4E078C7C1F1147D590C503B9DA801806.png",
+        "evolveText": "基础",
+        "cardName": "猫鼬少",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "112/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P734",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "侦察",
+                "abilityText": "查看对手的手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "猛撞",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "巡回宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "734",
+        "pokedexText": "不断巡回着寻找食物。到了太阳落山的时候，因为精疲力尽而一头栽倒就这么睡着。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

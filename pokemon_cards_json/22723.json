@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22723,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/83B8F59D42E8431090FCF71D4D3CEF7E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/83B8F59D42E8431090FCF71D4D3CEF7E.png",
+        "evolveText": "基础",
+        "cardName": "烛光灵",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "015/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P607",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "点亮燃烧",
+                "abilityText": "查看自己牌库上方1张卡牌后，放回原处。若希望，可以将那张卡牌放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "蜡烛宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0607",
+        "pokedexText": "烛光灵点亮的烛光是靠吸取人和宝可梦的生命力来燃烧的。",
+        "height": 0.3,
+        "weight": 3.1,
+        "illustratorName": [
+            "satoma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

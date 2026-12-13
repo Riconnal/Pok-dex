@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 690,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3C30E0DAE952497798736BFC49D563C9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3C30E0DAE952497798736BFC49D563C9.png",
+        "evolveText": "基础",
+        "cardName": "托戈德玛尔",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "068/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P777",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蹭蹭脸颊",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "滚动",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "蜷缩宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "777",
+        "pokedexText": "背上的针毛平时是倒伏的。一旦兴奋就会倒立起来，刺向前来袭击的敌人。",
+        "height": 0.3,
+        "weight": 3.3,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

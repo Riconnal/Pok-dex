@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18218,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A1A92C8CA8834865B986F2E66F890826.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A1A92C8CA8834865B986F2E66F890826.png",
+        "evolveText": "基础",
+        "cardName": "铁哑铃",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "016/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/yqIIR4IwIhp5XCgiSLSbdwWehPkFCybD.png",
+        "commodityCode": "CSVH4C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "P374",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "亮爪",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "钢铁撞击",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "铁球宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "374",
+        "pokedexText": "从臀部发出磁力，猛地将敌人吸过来，然后用锐利的爪子把对方刺穿。",
+        "height": 0.6,
+        "weight": 95.2,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿",
+                "commodityCode": "CSVH4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22591,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E117FF89E652429CB03E1E83B5B00A8B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E117FF89E652429CB03E1E83B5B00A8B.png",
+        "evolveText": "1阶进化",
+        "cardName": "岩殿居蟹",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "136/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P558",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "结实",
+                "featureDesc": "当这只宝可梦的HP为全满的状态下，这只宝可梦受到招式的伤害而【昏厥】时，这只宝可梦不会【昏厥】，而是以剩余HP为「10」的状态留在场上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "尖石攻击",
+                "abilityText": "抛掷1次硬币，如果为正面，则追加造成60伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "岩居宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0558",
+        "pokedexText": "为了争夺领地，岩殿居蟹之间会展开激烈的战斗。岩石被破坏的一方就算输。",
+        "height": 1.4,
+        "weight": 200.0,
+        "illustratorName": [
+            "MINAMINAMI Take"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

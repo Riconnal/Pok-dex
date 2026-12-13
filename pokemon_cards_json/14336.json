@@ -1,0 +1,48 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14336,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F3C269DE7B12483F988A2F515D0C8F3B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F3C269DE7B12483F988A2F515D0C8F3B.png",
+        "evolveText": "基础",
+        "cardName": "摩托蜥",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "097/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P0967",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高速驾驶",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "1,7,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "坐骑宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "0967",
+        "pokedexText": "似乎自古以来就会让人类坐在背上。１万年前的壁画里描绘着那样的情景。",
+        "height": 1.6,
+        "weight": 63.0,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

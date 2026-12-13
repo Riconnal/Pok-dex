@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10491,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3D3892C5215C4F38982893A5BB66D6F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3D3892C5215C4F38982893A5BB66D6F5.png",
+        "evolveText": "1阶进化",
+        "cardName": "霓虹鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "017/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P457",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "随心游动",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "攀瀑",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "霓虹宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "457",
+        "pokedexText": "像是爬行一样在深海的海底游泳。鳍上发出的充满幻想的光就像是夜空的星星。",
+        "height": 1.2,
+        "weight": 24.0,
+        "illustratorName": [
+            "zig"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

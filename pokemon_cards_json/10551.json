@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10551,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D6635D4EF8CC4CE1A7627C086BFEF273.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D6635D4EF8CC4CE1A7627C086BFEF273.png",
+        "evolveText": "基础",
+        "cardName": "洗翠 千针鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "085/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "Y1013",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "气球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "211",
+        "pokedexText": "会用针散布毒素的棘手家伙，因而受到渔民们的厌恶。栖息在其他地区的千针鱼则是呈现着不同的姿态。",
+        "height": 0.5,
+        "weight": 3.9,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

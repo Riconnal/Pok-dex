@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2779,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6429271C649248498DAC01F04DFFE4B3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6429271C649248498DAC01F04DFFE4B3.png",
+        "evolveText": "基础",
+        "cardName": "夜巡灵",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "059/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "5",
+        "yorenCode": "P355",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "孤魂进化",
+                "featureDesc": "在自己的回合可以使用1次。将自己的3张手牌放于弃牌区。然后，从自己的牌库中选择1张从这只宝可梦进化而来的卡牌，放于这只宝可梦身上进行进化。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "不祥之眼",
+                "abilityText": "给对手的1只宝可梦身上，放置2个伤害指示物。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "渡魂宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "355",
+        "pokedexText": "会无止境地追逐猎物。性格十分执着，但是太阳升起后就会放弃。",
+        "height": 0.8,
+        "weight": 15.0,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

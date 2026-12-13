@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13806,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F86E9068D6EF4C80A61297CDD8A7CFA3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F86E9068D6EF4C80A61297CDD8A7CFA3.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷伊布",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "03 10/14",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/09/mf87r3dhJuXKiyGGiM6kuKveiNBYoNnZ.png",
+        "commodityCode": "CBB2C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 100,
+        "attribute": "4",
+        "yorenCode": "P135",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "带电",
+                "abilityText": "选择自己弃牌区中的1张【雷】能量，附着于这只宝可梦身上。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "打雷",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "雷宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "135",
+        "pokedexText": "当雷伊布生气或是吃惊时，它全身的体毛会像针一样竖起来刺穿对手。",
+        "height": 0.8,
+        "weight": 24.5,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.2",
+                "commodityCode": "CBB2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

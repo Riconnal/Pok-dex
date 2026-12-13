@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16239,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7A72A5C34B8040048497F2C8EFBB4437.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7A72A5C34B8040048497F2C8EFBB4437.png",
+        "evolveText": "基础",
+        "cardName": "波荡水",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "073/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P1009",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极光增辉",
+                "abilityText": "回复这只宝可梦「20」HP。",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "波荡切裂",
+                "abilityText": "给这只宝可梦身上放置最多9个伤害指示物，造成放置的伤害指示物数量×20伤害。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1009",
+        "pokedexText": "充满谜团的残暴生物。名字来源于古老探险记中所记载的水之怪物。",
+        "height": 3.5,
+        "weight": 280.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1761,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E8E6CB135D56403D83E8F4658B054D21.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E8E6CB135D56403D83E8F4658B054D21.png",
+        "evolveText": "1阶进化",
+        "cardName": "混混鳄",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "176/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P552",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "穷追不舍",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "沙漠鳄鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "552",
+        "pokedexText": "非常害怕身体变冷。在气温下降的夜晚会潜藏在沙漠的沙子深处。",
+        "height": 1.0,
+        "weight": 33.4,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

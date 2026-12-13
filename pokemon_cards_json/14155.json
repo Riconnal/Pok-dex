@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14155,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F8E13F42DA07405CB09EAFB9A8397D38.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F8E13F42DA07405CB09EAFB9A8397D38.png",
+        "evolveText": "基础",
+        "cardName": "急冻鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "033/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P144",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰之翼",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "疯狂冰冻",
+                "abilityText": "给这只宝可梦也造成50点伤害。使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3,3",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "冰冻宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "144",
+        "pokedexText": "据说它那蓝色的美丽羽毛是由冰构成的。会飘曳着长尾巴飞过茫茫雪山。",
+        "height": 1.7,
+        "weight": 55.4,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10592,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/65F79D707AA64749AFF88F01DB37D97F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/65F79D707AA64749AFF88F01DB37D97F.png",
+        "evolveText": "基础",
+        "cardName": "蔓藤怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "007/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P114",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "藤鞭",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "藤蔓状宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "114",
+        "pokedexText": "藤蔓即使断了也能无限生长，里面的真面目是什么样子，直到今天也未被查明。",
+        "height": 1.0,
+        "weight": 35.0,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

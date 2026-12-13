@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5799,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2A337DE96BDD4887B99242DD34568C75.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2A337DE96BDD4887B99242DD34568C75.png",
+        "evolveText": "基础",
+        "cardName": "龙王蝎V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "128/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "7",
+        "yorenCode": "Y639",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摔碎",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "危险利爪",
+                "abilityText": "将附着于这只宝可梦身上的2个能量放于弃牌区，使对手的战斗宝可梦陷入【中毒】和【麻痹】状态。",
+                "abilityCost": "7,11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1206,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/91110510CE074F709DB405797A2785C8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/91110510CE074F709DB405797A2785C8.png",
+        "evolveText": "基础",
+        "cardName": "沙丘娃",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "119/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P769",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "生命吸取",
+                "abilityText": "回复这只宝可梦「10」点HP。",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "沙丘宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "769",
+        "pokedexText": "倒毙路边者的怨念附在孩子们堆砌的沙丘上，诞生而成的。",
+        "height": 0.5,
+        "weight": 70.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

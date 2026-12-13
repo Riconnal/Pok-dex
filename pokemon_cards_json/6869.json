@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6869,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/21142AB083A141D5B7621EFFC7DE113B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/21142AB083A141D5B7621EFFC7DE113B.png",
+        "evolveText": "基础",
+        "cardName": "巨石丁",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "070/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P874",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大地颤动",
+                "abilityText": "如果场上有竞技场的话，则追加造成30点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "终极重锤",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「终极重锤」。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "巨石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "874",
+        "pokedexText": "每年会有一天，它们会在特定的时间突然出现，聚集在一起排成一个圈。",
+        "height": 2.5,
+        "weight": 520.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

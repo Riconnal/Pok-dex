@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6208,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/79B66D0DE14B4D6E8A6B8D60D3396760.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/79B66D0DE14B4D6E8A6B8D60D3396760.png",
+        "evolveText": "1阶进化",
+        "cardName": "腾蹴小将",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "024/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P814",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "截击踢",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "2,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "兔子宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "814",
+        "pokedexText": "会用脚把树果从树木上踢落，用来练习颠球，借此锻炼自己的脚法。",
+        "height": 0.6,
+        "weight": 9.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

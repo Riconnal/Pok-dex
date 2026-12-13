@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15917,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F11C0F804B064BDFB9B630861B12F708.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F11C0F804B064BDFB9B630861B12F708.png",
+        "evolveText": "基础",
+        "cardName": "南瓜精",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "058/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P710",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "种子炸弹",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "南瓜宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0710",
+        "pokedexText": "南瓜的洞里发出的光会催眠并控制看到它的人和宝可梦。",
+        "height": 0.4,
+        "weight": 5.0,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

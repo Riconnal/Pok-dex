@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18873,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7A2AE24907C24B77B6712C55FD317FB3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7A2AE24907C24B77B6712C55FD317FB3.png",
+        "evolveText": "1阶进化",
+        "cardName": "原盖海龟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "044/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P564",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞溅回转",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "3,3",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "古代龟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0564",
+        "pokedexText": "曾经栖息于古代的海洋。虽然只会爬着走，但为了寻找猎物也会到陆地上来。",
+        "height": 0.7,
+        "weight": 16.5,
+        "illustratorName": [
+            "takashi shiraishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

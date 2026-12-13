@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10790,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2700C874C5814661AC623DD33A47D9BD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2700C874C5814661AC623DD33A47D9BD.png",
+        "evolveText": "基础",
+        "cardName": "火狐狸",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "044/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P653",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "引导",
+                "abilityText": "选择自己牌库中的1张支援者，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火种",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "653",
+        "pokedexText": "随身带着小树枝，嘎吱嘎吱地当零食吃。从耳朵里喷出热气威吓对手。",
+        "height": 0.4,
+        "weight": 9.4,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

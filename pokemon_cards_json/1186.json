@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1186,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/92046E26C73543B59490B444FA9881B5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/92046E26C73543B59490B444FA9881B5.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿柏怪",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "099/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P024",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "威吓花纹",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手战斗宝可梦使用的招式的伤害，全部「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毒牙",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "眼镜蛇宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "024",
+        "pokedexText": "腹部的花纹看起来像一张可怕的脸。弱小的敌人只要看到这个花纹就会被吓跑。",
+        "height": 3.5,
+        "weight": 65.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

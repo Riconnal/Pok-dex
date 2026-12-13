@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2643,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/312FF48493824F5688F1A7BBF6D9DB62.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/312FF48493824F5688F1A7BBF6D9DB62.png",
+        "evolveText": "基础",
+        "cardName": "灯笼鱼",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "066/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P170",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "侦察",
+                "abilityText": "查看对手的手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "鳍之利刃",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "琵琶鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "170",
+        "pokedexText": "会通过２根触手发出微光来吸引猎物。是一种在夜钓时很有用的宝可梦。",
+        "height": 0.5,
+        "weight": 12.0,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11560,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CBEC47B8898C4EEF9C84D137FF2EB1DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CBEC47B8898C4EEF9C84D137FF2EB1DE.png",
+        "evolveText": "2阶进化",
+        "cardName": "大针蜂",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "015/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P015",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆境尖刺",
+                "abilityText": "如果自己没有手牌的话，则追加造成120伤害，令对手的战斗宝可梦陷入【中毒】和【麻痹】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "1,1",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "毒蜂宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0015",
+        "pokedexText": "有时会成群结队地出现。能以超快的速度飞来飞去，并用尾部的毒针不断刺击对手。",
+        "height": 1.0,
+        "weight": 29.5,
+        "illustratorName": [
+            "nisimono"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

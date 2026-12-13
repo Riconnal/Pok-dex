@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22179,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5EFC0694C87F4E60B73DA311A14CBB3C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5EFC0694C87F4E60B73DA311A14CBB3C.png",
+        "evolveText": "1阶进化",
+        "cardName": "爆香猿",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "009/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P514",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重粉碎",
+                "abilityText": "抛掷2次硬币，造成正面次数×70伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "70×"
+            }
+        ],
+        "pokemonCategory": "火花宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0514",
+        "pokedexText": "燃烧体内的火焰，从头和尾巴纷纷扬扬地撒出火花，把敌人都烧焦。",
+        "height": 1.0,
+        "weight": 28.0,
+        "illustratorName": [
+            "Taiga Kasai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

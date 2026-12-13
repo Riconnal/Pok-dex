@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5844,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3DA5CCC9CAB7489F9F109CF69A483806.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3DA5CCC9CAB7489F9F109CF69A483806.png",
+        "evolveText": "1阶进化",
+        "cardName": "麻麻鳗",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "037/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P603",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "麻麻粉碎",
+                "abilityText": "抛掷1次硬币如果为正面，则选择附着于对手场上宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "伏特头击",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "603",
+        "pokedexText": "是食欲旺盛的宝可梦。一旦发现猎物就会发动袭击，将对方用电麻痹后再吃掉。",
+        "height": 1.2,
+        "weight": 22.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17758,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BD66C2AA86534D2A83790EEAA8BD4827.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BD66C2AA86534D2A83790EEAA8BD4827.png",
+        "evolveText": "2阶进化",
+        "cardName": "蜈蚣王",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "130/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "7",
+        "yorenCode": "P545",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "残酷一击",
+                "abilityText": "在对手战斗宝可梦身上放置伤害指示物，直到其剩余HP变为「10」为止。",
+                "abilityCost": "7,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "污泥炸弹",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "巨蜈蚣宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0545",
+        "pokedexText": "用颈部的爪子抓住猎物后，会直接将对方摔向地面，然后将带毒的尖刺猛戳进去。",
+        "height": 2.5,
+        "weight": 200.5,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

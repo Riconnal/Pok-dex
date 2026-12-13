@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2502,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7E166ACABC3D4263B7C81FCD9E4D702F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7E166ACABC3D4263B7C81FCD9E4D702F.png",
+        "evolveText": "1阶进化",
+        "cardName": "哈克龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "110/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "10",
+        "yorenCode": "P148",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙卷风",
+                "abilityText": "抛掷2次硬币，将与出现正面次数相同数量的附着于对手战斗宝可梦身上的能量放于弃牌区。如果全是反面，则这个招式失败。",
+                "abilityCost": "3,4",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "148",
+        "pokedexText": "人们相信它能操纵天气，所以在哈克龙栖息的湖里，供品总是源源不断。",
+        "height": 4.0,
+        "weight": 16.5,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

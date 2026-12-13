@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14026,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/03DA8BA0C99240D18B41B9182B4393E4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/03DA8BA0C99240D18B41B9182B4393E4.png",
+        "evolveText": "基础",
+        "cardName": "魔墙人偶",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "099/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P122",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "模仿屏障",
+                "featureDesc": "如果这只宝可梦身上附着的能量数量与对手战斗宝可梦身上附着的能量数量相同的话，则这只宝可梦，不受到对手宝可梦的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神力量",
+                "abilityText": "将3个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "屏障宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0122",
+        "pokedexText": "擅长表演默剧。用手指放出的波动制造墙壁，保护自己免于大多数攻击。",
+        "height": 1.3,
+        "weight": 54.5,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

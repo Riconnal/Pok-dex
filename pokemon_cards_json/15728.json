@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15728,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BA915D99AB334ED18F932429A5206747.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BA915D99AB334ED18F932429A5206747.png",
+        "evolveText": "1阶进化",
+        "cardName": "迭失棺ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "141/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 260,
+        "attribute": "5",
+        "yorenCode": "Y1367",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "黄金之棺",
+                "featureDesc": "当这只宝可梦，受到对手宝可梦的招式的伤害而【昏厥】时，选择自己牌库中任意1张卡牌，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "幽魂之手",
+                "abilityText": "将5个伤害指示物，以任意方式放置于对手的备战宝可梦身上。",
+                "abilityCost": "5,5",
+                "abilityDamage": "110"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

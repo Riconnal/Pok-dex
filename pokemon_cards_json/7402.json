@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7402,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/47D1E38CC58F4A509F85DC684C66A7EC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/47D1E38CC58F4A509F85DC684C66A7EC.png",
+        "evolveText": "基础",
+        "cardName": "水君",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "003/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/2jtcP6sVfCB0yMiVhZsawGhjHPcuAVAc.png",
+        "commodityCode": "CSMPlC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P245",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "冻结水流",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "极光增辉",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "极光宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "245",
+        "pokedexText": "拥有瞬间净化肮脏浑水的力量。据说是北风的化身。",
+        "height": 2.0,
+        "weight": 187.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 水",
+                "commodityCode": "CSMPlC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

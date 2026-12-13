@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17967,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F7C930F927C148A18BB8808D172A8591.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F7C930F927C148A18BB8808D172A8591.png",
+        "evolveText": "1阶进化",
+        "cardName": "穿着熊",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "171/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P760",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "力量充能",
+                "abilityText": "选择自己牌库中的1张基本能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "强臂宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0760",
+        "pokedexText": "如果它认定你是它的伙伴，便会要来拥抱你来表示喜爱。但这会弄碎你的骨头，非常危险。",
+        "height": 2.1,
+        "weight": 135.0,
+        "illustratorName": [
+            "Takeshi Nakamura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

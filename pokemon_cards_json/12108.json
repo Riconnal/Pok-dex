@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12108,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/437C2C49175B4E1F96672FACA1039615.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/437C2C49175B4E1F96672FACA1039615.png",
+        "evolveText": "基础",
+        "cardName": "榛果球",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "001/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P204",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "蓑衣虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0204",
+        "pokedexText": "口中吐出的液体是它用来粘树皮的胶水。一接触到空气就会凝固。",
+        "height": 0.6,
+        "weight": 7.2,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

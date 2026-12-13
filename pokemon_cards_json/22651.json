@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22651,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/71EE686C373249EDA81C0099BB5AD6EF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/71EE686C373249EDA81C0099BB5AD6EF.png",
+        "evolveText": "1阶进化",
+        "cardName": "蓝蟾蜍",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "023/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P536",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "轮唱",
+                "abilityText": "造成自己场上的拥有招式「轮唱」的宝可梦数量×40伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40×"
+            },
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "振动宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0536",
+        "pokedexText": "如果让头上的瘤振动，不只是水里泛起波浪，连地面也会像地震一样摇晃。",
+        "height": 0.8,
+        "weight": 17.0,
+        "illustratorName": [
+            "Yukihiro Tada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

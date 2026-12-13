@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1462,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/48F1A812D58945AEBE51D05F142DA2AE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/48F1A812D58945AEBE51D05F142DA2AE.png",
+        "evolveText": "基础",
+        "cardName": "露奈雅拉◇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "019/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "4",
+        "rarityText": "PR",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "Y390",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "满月星辰",
+                "abilityText": "将自己弃牌区中，与对手场上宝可梦数量相同个数的【超】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神风暴",
+                "abilityText": "造成双方场上宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "5,5,5,5",
+                "abilityDamage": "20×"
+            }
+        ],
+        "ruleText": "在1副卡组中只能放入1张同名的◇（棱镜之星）卡。这张卡牌不会被放入弃牌区，而会被放入放逐区。",
+        "pokemonCategory": "月轮宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "792",
+        "pokedexText": "据说是栖息在其他世界的。不断吞食光线，会令白昼也昏暗得好像午夜一般。",
+        "height": 4.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "4"
+    }
+}

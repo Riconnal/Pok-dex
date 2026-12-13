@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 178,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B6AC9739AC494851AA054921171C5464.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B6AC9739AC494851AA054921171C5464.png",
+        "evolveText": "基础",
+        "cardName": "基拉祈◇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "078/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "4",
+        "rarityText": "PR",
+        "hp": 80,
+        "attribute": "8",
+        "yorenCode": "P385",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "对星许愿",
+                "featureDesc": "在自己的回合，当从反面朝上的自己的奖赏卡中拿取了这张卡牌时，如果自己的备战区有空位的话，则在加入手牌前可以使用。将这只宝可梦放于自己的备战区，并额外拿取1张奖赏卡。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毁灭之梦",
+                "abilityText": "使这只宝可梦陷入【睡眠】状态。在下一个对手的回合结束时，受到这个招式影响的对手宝可梦【昏厥】。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "在1副卡组中只能放入1张同名的◇（棱镜之星）卡。这张卡牌不会被放入弃牌区，而会被放入放逐区。",
+        "pokemonCategory": "祈愿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "385",
+        "pokedexText": "据说它在１０００年之中醒来的时间只有７天，醒来后可使用能实现任何愿望的力量。",
+        "height": 0.3,
+        "weight": 1.1,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "4"
+    }
+}

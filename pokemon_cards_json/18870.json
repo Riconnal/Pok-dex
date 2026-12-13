@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18870,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/578883587CB54FC8BA62F0734018CC13.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/578883587CB54FC8BA62F0734018CC13.png",
+        "evolveText": "1阶进化",
+        "cardName": "海魔狮",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "041/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P364",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞倒",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "冰球",
+                "abilityText": "none",
+                "abilityCost": "3,3",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "滚球宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0364",
+        "pokedexText": "在浮冰上生活。能一边游泳一边分辨猎物的味道，找到对方的位置并将其捕获。",
+        "height": 1.1,
+        "weight": 87.6,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

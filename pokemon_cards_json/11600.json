@@ -1,0 +1,66 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11600,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2E379CAF5F14077A77570B109175ABA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2E379CAF5F14077A77570B109175ABA.png",
+        "evolveText": "基础",
+        "cardName": "卡蒂狗",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "058/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P058",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蒸发",
+                "abilityText": "选择对手战斗宝可梦身上附着的1个【水】能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0058",
+        "pokedexText": "能毫无畏惧地去对抗比自己更强更大的对手。性格勇敢非常可靠。",
+        "height": 0.7,
+        "weight": 19.0,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

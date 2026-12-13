@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16059,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B68738BC51314B548F2ED6492DBBACD7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B68738BC51314B548F2ED6492DBBACD7.png",
+        "evolveText": "基础",
+        "cardName": "波普海豚",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "066/052",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/05/10/xRZYQ7OO2OAPAog4T609qIqvD3zQxN15.png",
+        "commodityCode": "CSVL2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "3",
+        "yorenCode": "Y1302",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "勇气进化",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。然后，从自己牌库中选择1张从这只宝可梦进化而来的卡牌，放于这只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "鳍之利刃",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "海豚宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0963",
+        "pokedexText": "喜欢用尾鳍的水环和伙伴一起玩耍。会通过超音波来感知生物的心情。",
+        "height": 1.3,
+        "weight": 60.2,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "游历专题包",
+                "commodityCode": "CSVL2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

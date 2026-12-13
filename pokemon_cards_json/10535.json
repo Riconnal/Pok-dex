@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10535,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/09FD9AC8D52B4B84B0F304EA2918AE2A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/09FD9AC8D52B4B84B0F304EA2918AE2A.png",
+        "evolveText": "1阶进化",
+        "cardName": "太古羽虫",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "069/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P347",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "化石坠落",
+                "abilityText": "若希望，可选择自己手牌中的1张「谜之化石」，放于弃牌区。在这种情况下，追加造成120点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "古虾宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "347",
+        "pokedexText": "从化石复原而来的宝可梦。曾经生活在大约１亿年前的大海，用２只爪子捕捉猎物。",
+        "height": 0.7,
+        "weight": 12.5,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

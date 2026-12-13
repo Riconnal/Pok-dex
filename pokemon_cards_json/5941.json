@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5941,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/04E3D015ED67474BB19201304D8B47DB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/04E3D015ED67474BB19201304D8B47DB.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 蛇纹熊",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "065/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P263",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暴躁头击",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。给对手的1只宝可梦身上，放置1个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "豆狸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "263",
+        "pokedexText": "这似乎是蛇纹熊最古老的样子。会之字形乱走，把周围弄得一团糟。",
+        "height": 0.4,
+        "weight": 17.5,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

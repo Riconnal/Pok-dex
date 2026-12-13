@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15432,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E6CE22BB73EF41FB8EB890A2288E7E71.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E6CE22BB73EF41FB8EB890A2288E7E71.png",
+        "evolveText": "2阶进化",
+        "cardName": "弃世猴",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "18 05/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/12/14/H7gH44foH9kEBIaBRU3eiaORGsCpcavj.png",
+        "commodityCode": "CBB3C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P0979",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愤怒之拳",
+                "abilityText": "造成对手已经获得的奖赏卡张数×70伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "70×"
+            },
+            {
+                "abilityName": "裂爆拳",
+                "abilityText": "给这只宝可梦也造成50伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "愤怒猴宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0979",
+        "pokedexText": "会将隐藏在心里的愤怒之情凝聚在拳头里，其威力能深入对手骨髓，使其粉碎。",
+        "height": 1.2,
+        "weight": 56.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.3",
+                "commodityCode": "CBB3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

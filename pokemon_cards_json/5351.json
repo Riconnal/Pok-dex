@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5351,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/45CBB356455444878A52D9FFC3C5AAC4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/45CBB356455444878A52D9FFC3C5AAC4.png",
+        "evolveText": "基础",
+        "cardName": "闪电鸟",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "034/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P145",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突袭闪电",
+                "abilityText": "在这个回合，如果这只宝可梦从备战区被放于战斗场上的话，则追加造成70点伤害。这个招式的伤害不计算弱点。",
+                "abilityCost": "4",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "电击宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "145",
+        "pokedexText": "据说是在雷云中的传说的宝可梦。能够随心所欲地操纵雷电。",
+        "height": 1.6,
+        "weight": 52.6,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

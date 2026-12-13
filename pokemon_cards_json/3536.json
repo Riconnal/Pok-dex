@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3536,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/16BB67970DBD4310BB84D7B0EB58A80B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/16BB67970DBD4310BB84D7B0EB58A80B.png",
+        "evolveText": "1阶进化",
+        "cardName": "多边兽2型",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "042/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P233",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重抽取",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "233",
+        "pokedexText": "搭载有ＡＩ。会自己学习各种各样的事情，但也会记住一些多余的东西。",
+        "height": 0.6,
+        "weight": 32.5,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

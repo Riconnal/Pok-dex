@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22573,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2FE52284D47F41DDA436E6D42042E122.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2FE52284D47F41DDA436E6D42042E122.png",
+        "evolveText": "1阶进化",
+        "cardName": "麻麻鳗",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "118/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P603",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "电气发电机",
+                "featureDesc": "在自己的回合可以使用1次。选择自己弃牌区中的1张「基本【雷】能量」，附着于备战宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "雷电球",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0603",
+        "pokedexText": "圆圆的花纹是发电器官。会先缠住对手，然后把花纹压在对手身上后放出电流。",
+        "height": 1.2,
+        "weight": 22.0,
+        "illustratorName": [
+            "Kurata So"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

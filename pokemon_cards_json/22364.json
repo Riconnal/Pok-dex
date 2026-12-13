@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22364,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5A2766EBBF684B23BE48A01319ECB9F0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5A2766EBBF684B23BE48A01319ECB9F0.png",
+        "evolveText": "基础",
+        "cardName": "袋兽",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "446/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/TiaG8NtuwSa2SZRc0c6F1ZjfOHxS4GfL.png",
+        "commodityCode": "MISSION11",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P115",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "迷昏拳",
+                "abilityText": "抛掷2次硬币，造成正面次数×90伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90×"
+            }
+        ],
+        "pokemonCategory": "亲子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0115",
+        "pokedexText": "据记载，曾有没孩子的袋兽将遇难人类的小孩抚养长大。",
+        "height": 2.2,
+        "weight": 80.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第十一弹",
+                "commodityCode": "MISSION11"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

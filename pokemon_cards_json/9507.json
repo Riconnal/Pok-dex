@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9507,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7C1902560AFE42BFA3D8D3947ED85264.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7C1902560AFE42BFA3D8D3947ED85264.png",
+        "evolveText": "2阶进化",
+        "cardName": "妙蛙花",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "003/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "1",
+        "yorenCode": "P003",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "眩晕捕捉",
+                "featureDesc": "在自己的回合可以使用1次。抛掷1次硬币如果为正面，则选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，使新出场的宝可梦陷入【中毒】和【睡眠】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,1,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "种子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "003",
+        "pokedexText": "把太阳的能源当成养分，开出硕大的花朵。总是朝着有阳光的地方移动。",
+        "height": 2.0,
+        "weight": 100.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

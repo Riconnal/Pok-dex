@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17760,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F361B9BF6FF48078371011499ADBDD7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F361B9BF6FF48078371011499ADBDD7.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌贼王",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "132/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P687",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "勾结触手",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，给新出场的宝可梦造成120伤害。在这个回合，如果没有从手牌使出「库瑟洛斯奇的企图」的话，则这个招式失败。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "倒转宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0687",
+        "pokedexText": "要是盯着乌贼王的发光体看，就会马上陷入催眠状态，并且受到它的控制。",
+        "height": 1.5,
+        "weight": 47.0,
+        "illustratorName": [
+            "akagi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

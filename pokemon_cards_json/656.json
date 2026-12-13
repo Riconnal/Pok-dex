@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 656,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BDACCB8455034B92BC38C2579B7EB69D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BDACCB8455034B92BC38C2579B7EB69D.png",
+        "evolveText": "基础",
+        "cardName": "樱花宝",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "023/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P420",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "樱桃宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "420",
+        "pokedexText": "吸收储存在小球里的养分，作为进化的能量。",
+        "height": 0.4,
+        "weight": 3.3,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

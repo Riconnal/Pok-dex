@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7887,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C35C04331C784149B9343CE1BE43EF62.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C35C04331C784149B9343CE1BE43EF62.png",
+        "evolveText": "2阶进化",
+        "cardName": "毽子棉",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "003/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P189",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "棉絮连打",
+                "featureDesc": "这只宝可梦，可以连续使用2次招式。（如果第1次的招式使对手的战斗宝可梦【昏厥】的话，则在下一只对手的宝可梦被放于战斗场后，继续使用第2次招式。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "棉草宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "189",
+        "pokedexText": "不管被什么风吹拂，都能随心所欲操纵绒毛，前往世界上自己喜欢的地方。",
+        "height": 0.8,
+        "weight": 3.0,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

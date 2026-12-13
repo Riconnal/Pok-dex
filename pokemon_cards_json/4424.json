@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4424,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0465730059284BE48C99DCD698A88643.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0465730059284BE48C99DCD698A88643.png",
+        "evolveText": "1阶进化",
+        "cardName": "风速狗",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "036/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P059",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "热身",
+                "featureDesc": "如果这只宝可梦身上放有「燃烧围巾」的话，则这只宝可梦的最大HP增加「100」点。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火焰鬃毛",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "传说宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "059",
+        "pokedexText": "只需要一昼夜时间就能跑完１００００公里的身影令许多人为之沉醉。",
+        "height": 1.9,
+        "weight": 155.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22947,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A52BF21670E64AFD8ED70D67795ADA84.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A52BF21670E64AFD8ED70D67795ADA84.png",
+        "evolveText": "基础",
+        "cardName": "龙卷云",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "158/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P641",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "裹风",
+                "abilityText": "选择自己手牌中的1张基本能量，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暴风",
+                "abilityText": "选择这只宝可梦身上附着的1个基本能量，转附于备战宝可梦身上。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "旋风宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0641",
+        "pokedexText": "下半身被云一样的能量体包裹着。以３００公里的时速在空中飞行。",
+        "height": 1.5,
+        "weight": 63.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

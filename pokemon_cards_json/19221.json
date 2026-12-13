@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19221,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0BED47037DD746D1A9182AFA43D60CF8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0BED47037DD746D1A9182AFA43D60CF8.png",
+        "evolveText": "基础",
+        "cardName": "月月熊 赫月ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "031/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/ZTYtkmFEbLThafqWmJ9UJs8RhEyKTFOw.png",
+        "commodityCode": "CSVNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 260,
+        "attribute": "11",
+        "yorenCode": "Y1461",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "老练招式",
+                "featureDesc": "这只宝可梦使用「血月」所需能量会减少与对手已经获得的奖赏卡张数相同数量的【无】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "血月",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11,11,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "北上乡专题包（5张装）",
+                "commodityCode": "CSVNC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

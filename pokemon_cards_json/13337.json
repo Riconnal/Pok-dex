@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13337,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AD1DC411512241F8A32DC3C3BE6A47F2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AD1DC411512241F8A32DC3C3BE6A47F2.png",
+        "evolveText": "基础",
+        "cardName": "甜竹竹",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "010/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P761",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "1,1",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0761",
+        "pokedexText": "它的汗水像是煮干的水果甜味，在甜食较少的过去颇受重视。",
+        "height": 0.3,
+        "weight": 3.2,
+        "illustratorName": [
+            "Kurata So"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

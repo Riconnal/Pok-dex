@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7458,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/20E85EEA00B14596A6EB60CF3935C007.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/20E85EEA00B14596A6EB60CF3935C007.png",
+        "evolveText": "基础",
+        "cardName": "大舌头",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "049/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P108",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "舌头拍击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "舔舔宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "108",
+        "pokedexText": "会用舌头将污渍舔干净。舔过之后有点臭臭的，所以是否真的干净很令人怀疑。",
+        "height": 1.2,
+        "weight": 65.5,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

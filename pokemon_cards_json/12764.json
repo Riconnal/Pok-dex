@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12764,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3EB37036CADD4E5C8EE8178BA6D849BA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3EB37036CADD4E5C8EE8178BA6D849BA.png",
+        "evolveText": "基础",
+        "cardName": "滋汁鼹",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "106/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P0944",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "毒液门牙",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "毒鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0944",
+        "pokedexText": "虽然性格温和，但一旦被谁激怒，就会用渗入了毒的锋利门牙咬住对方，使其全身麻痹。",
+        "height": 0.2,
+        "weight": 0.7,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

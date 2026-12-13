@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 655,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FDCAB62F6F364887A5759BEF9DFEB72A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FDCAB62F6F364887A5759BEF9DFEB72A.png",
+        "evolveText": "1阶进化",
+        "cardName": "蜂女王",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "022/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P416",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "女王的命令",
+                "abilityText": "如果自己的备战区的【草】宝可梦不足5只的话，则这个招式失败。",
+                "abilityCost": "1",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "蜂巢宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "416",
+        "pokedexText": "躯体成为了孩子们的巢穴。用三蜜蜂采集到的花蜜养育孩子们。",
+        "height": 1.2,
+        "weight": 38.5,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16669,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/778C764C47944DB884B0CA52384C50E1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/778C764C47944DB884B0CA52384C50E1.png",
+        "evolveText": "1阶进化",
+        "cardName": "勒克猫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "079/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P404",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啃住",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "4,4",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "电光宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0404",
+        "pokedexText": "当把尾巴和伙伴连接在一起时，就能从爪子释放出更为强大的电击。",
+        "height": 0.9,
+        "weight": 30.5,
+        "illustratorName": [
+            "Takumi Wada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

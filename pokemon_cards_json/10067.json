@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10067,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1832DD639D96479791B99DC084BD5628.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1832DD639D96479791B99DC084BD5628.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛狃拉",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "152/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P461",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "利爪追打",
+                "abilityText": "给对手的1只备战宝可梦，造成其身上放置的伤害指示物数量×20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "钩爪宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "461",
+        "pokedexText": "成群结队袭击猎物。通过团队合作，连象牙猪那样强大的对手也能轻松解决。",
+        "height": 1.1,
+        "weight": 34.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

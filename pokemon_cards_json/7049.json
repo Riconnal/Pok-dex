@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7049,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3D588C33F015464C83260C869515329D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3D588C33F015464C83260C869515329D.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 双弹瓦斯",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "078/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "Y582",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "能量工厂",
+                "featureDesc": "只要这只宝可梦在场上，自己场上的，名字中带有「双弹瓦斯」的宝可梦身上附有的基本【恶】能量，就会各被视作2个【恶】能量。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "瓦斯包围",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "毒气宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "110",
+        "pokedexText": "在往昔工厂林立，空气严重污染的时代，双弹瓦斯不知道为什么变成了这个样子。",
+        "height": 3.0,
+        "weight": 16.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7443,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C6D15B8F2E33457181D1EFB706AA7F26.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C6D15B8F2E33457181D1EFB706AA7F26.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌贼王",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "034/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P687",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连击触手",
+                "abilityText": "将自己手牌中任意数量的「连击」卡给对手查看，造成其张数×40点伤害。然后，将给对手查看过的「连击」卡放回牌库并重洗牌库。",
+                "abilityCost": "5",
+                "abilityDamage": "40×"
+            }
+        ],
+        "pokemonCategory": "倒转宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "687",
+        "pokedexText": "据说那些能够改变历史的重大事件其实都和乌贼王的催眠能力有关。",
+        "height": 1.5,
+        "weight": 47.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

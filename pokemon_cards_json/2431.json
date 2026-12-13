@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2431,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B8D197694CD84851B37BEB21802370E9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B8D197694CD84851B37BEB21802370E9.png",
+        "evolveText": "2阶进化",
+        "cardName": "帝王拿波",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "039/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P395",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "回忆",
+                "abilityText": "选择这只宝可梦进化前的1个招式，作为这个招式使用。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水流坠落",
+                "abilityText": "将附着于这只宝可梦身上的能量，全部放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "皇帝宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "395",
+        "pokedexText": "能以不输摩托艇的速度游泳。翅膀的边缘很锐利，能将浮冰切断。",
+        "height": 1.7,
+        "weight": 84.5,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3491,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D9C20497C6804ED798E0F9D405489455.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D9C20497C6804ED798E0F9D405489455.png",
+        "evolveText": "基础",
+        "cardName": "朽木妖&黑夜魔灵GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "085/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 270,
+        "attribute": "5",
+        "yorenCode": "Y416",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "守夜人",
+                "abilityText": "在不看正面的前提下选择对手2张手牌，在查看过该卡牌之后，放回对手牌库并重洗牌库。",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "150"
+            },
+            {
+                "abilityName": "苍月GX",
+                "abilityText": "在下一个对手的回合结束时，受到这个招式影响的宝可梦会【昏厥】。如果追加附有1个【超】能量的话，则将附着于对手战斗宝可梦身上的能量，全部放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,11,12",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

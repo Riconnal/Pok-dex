@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9573,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/89496D7E96EB4EDB8C4343BF1B39BD41.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/89496D7E96EB4EDB8C4343BF1B39BD41.png",
+        "evolveText": "2阶进化",
+        "cardName": "战槌龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "069/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "6",
+        "yorenCode": "P409",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "鲁莽头击",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "侏罗纪重锤",
+                "abilityText": "如果对手的手牌在3张以下（包含3张）的话，则这个招式失败。",
+                "abilityCost": "6,6",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "头锤宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "409",
+        "pokedexText": "擅长头锤的古代宝可梦。因为大脑真的很小，所以也有说法它是因愚笨而灭亡的。",
+        "height": 1.6,
+        "weight": 102.5,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

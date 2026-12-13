@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13270,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/794E30EDFB3B452B95C411AF514FC992.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/794E30EDFB3B452B95C411AF514FC992.png",
+        "evolveText": "基础",
+        "cardName": "猫鼬少",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "107/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P734",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "弹飞",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "巡回宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0734",
+        "pokedexText": "整个躯体几乎都是胃。每天都在固定的路线上四处寻找新鲜的食物。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

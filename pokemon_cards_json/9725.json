@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9725,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A5B9283DA07949D7A24B5178EE911A52.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A5B9283DA07949D7A24B5178EE911A52.png",
+        "evolveText": "基础",
+        "cardName": "洗翠 野蛮鲈鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "053/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "3",
+        "yorenCode": "Y974",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "集群",
+                "abilityText": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "温厚宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "550",
+        "pokedexText": "此宝可梦具有多项野蛮鲈鱼的特征，虽然有性情温驯等不同点存在，本人仍将其定义为野蛮鲈鱼的地区形态。",
+        "height": 1.0,
+        "weight": 18.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "10",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

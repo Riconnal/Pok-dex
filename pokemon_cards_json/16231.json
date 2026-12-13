@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16231,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D94D6674FBC541CA97ED1CB734F83AD0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D94D6674FBC541CA97ED1CB734F83AD0.png",
+        "evolveText": "1阶进化",
+        "cardName": "呱头蛙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "065/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P657",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "麻麻水",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "泡蛙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0657",
+        "pokedexText": "使用投掷被泡泡包着的小石头的招式。控制力很强，可以击中３０米外的空罐子。",
+        "height": 0.6,
+        "weight": 10.9,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

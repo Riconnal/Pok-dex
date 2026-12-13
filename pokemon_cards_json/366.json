@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 366,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A65797C38854CAB9FF4E2A4C5A92D6A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A65797C38854CAB9FF4E2A4C5A92D6A.png",
+        "evolveText": "基础",
+        "cardName": "铁哑铃",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "073/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P374",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "核心光束",
+                "abilityText": "将附着于这只宝可梦身上的1个【钢】能量，放于弃牌区。",
+                "abilityCost": "8",
+                "abilityDamage": "20"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "铁球宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "374",
+        "pokedexText": "细胞全部是磁铁。使用磁力和伙伴之间进行交流。",
+        "height": 0.6,
+        "weight": 95.2,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

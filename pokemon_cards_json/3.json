@@ -1,0 +1,37 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EDDFF45DE2204470BE92DE50868CFB98.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EDDFF45DE2204470BE92DE50868CFB98.png",
+        "cardName": "基本水能量",
+        "collectionNumber": "WAT",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "attribute": "3",
+        "yorenCode": "Y459",
+        "cardType": "3",
+        "cardTypeText": "能量",
+        "featureFlag": "2",
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 水",
+                "commodityCode": "CSMPcC"
+            },
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            },
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "energyType": "1",
+        "energyTypeText": "基本能量",
+        "collectionFlag": 0
+    }
+}

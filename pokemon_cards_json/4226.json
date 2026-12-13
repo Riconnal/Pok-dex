@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4226,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CAC097B6F2A245DD8DD6AEC75BF472E2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CAC097B6F2A245DD8DD6AEC75BF472E2.png",
+        "evolveText": "基础",
+        "cardName": "古月鸟",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "060/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P845",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "水之矢",
+                "abilityText": "给对手的1只宝可梦，造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3,3",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "一口吞宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "845",
+        "pokedexText": "虽然拥有一击定胜负的威力，由于记性实在太差，对战还没结束就会忘记对手是谁。",
+        "height": 0.8,
+        "weight": 18.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

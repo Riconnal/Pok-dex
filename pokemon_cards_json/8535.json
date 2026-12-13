@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8535,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4DB933015B38407BBCB6AC623CDD4206.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4DB933015B38407BBCB6AC623CDD4206.png",
+        "evolveText": "基础",
+        "cardName": "弱丁鱼",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "113/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P746",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "群聚之力",
+                "featureDesc": "如果这只宝可梦身上附有3个以上（包含3个）【水】能量的话，则这只宝可梦的最大HP增加「150」点。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "鱼群枪炮",
+                "abilityText": "追加造成这只宝可梦身上附有的基本能量数量×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "小鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "746",
+        "pokedexText": "感觉到危险时眼睛就会变得湿润。眼泪的光亮会成为召集伙伴的信号，让许多的弱丁鱼聚在一起。",
+        "height": 0.2,
+        "weight": 0.3,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

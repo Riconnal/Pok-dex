@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16408,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C780119FB04B4C1B8CDD6D83F3D54474.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C780119FB04B4C1B8CDD6D83F3D54474.png",
+        "evolveText": "2阶进化",
+        "cardName": "甲贺忍蛙ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "242/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 310,
+        "attribute": "6",
+        "yorenCode": "Y1247",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "忍刃",
+                "abilityText": "若希望，可选择自己牌库中任意1张卡牌，加入手牌。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "170"
+            },
+            {
+                "abilityName": "分身连打",
+                "abilityText": "将这只宝可梦身上附着的2个能量放于弃牌区，给对手的2只宝可梦，各造成120伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexText": "",
+        "illustratorName": [
+            "akagi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": [],
+        "specialCard": "6"
+    }
+}

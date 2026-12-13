@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 105,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0B2EC9C7511248A3B30BC993509F5CF9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0B2EC9C7511248A3B30BC993509F5CF9.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 嘎啦嘎啦",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "005/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P105",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "林波舞",
+                "abilityText": "将自己牌库中最多2张基本能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "阿罗拉圆阵",
+                "abilityText": "造成自己场上的，名字中带有「阿罗拉」的宝可梦数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "爱骨宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "105",
+        "pokedexText": "有哀悼伙伴的习性。如果路边有隆起的土，那是嘎啦嘎啦的坟墓。",
+        "height": 1.0,
+        "weight": 34.0,
+        "illustratorName": [
+            "Suwama Chiaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

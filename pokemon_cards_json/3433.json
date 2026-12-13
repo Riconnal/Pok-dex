@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3433,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/889A016E74714063848E722D3D4FE22B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/889A016E74714063848E722D3D4FE22B.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 喵喵",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "027/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P052",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "虚张声势",
+                "abilityText": "抛掷1次硬币如果为正面，则将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "钩住",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "妖怪猫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "052",
+        "pokedexText": "浮躁、任性、耐不住性子。深受那些比起被别人照顾，更喜欢照顾别人的训练家欢迎。",
+        "height": 0.4,
+        "weight": 4.2,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

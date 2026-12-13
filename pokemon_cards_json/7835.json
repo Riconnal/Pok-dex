@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7835,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A624EDB2B4B740A1AAEEB3F54F01723B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A624EDB2B4B740A1AAEEB3F54F01723B.png",
+        "evolveText": "基础",
+        "cardName": "天蝎",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "078/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P207",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒针",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "飞蝎宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "207",
+        "pokedexText": "会迎面飞来，然后趁着被缠上的猎物惊慌失措时刺入毒针。",
+        "height": 1.1,
+        "weight": 64.8,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

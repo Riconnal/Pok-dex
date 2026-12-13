@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8510,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6FEFE02B462847C29C0990C3F0903C3C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6FEFE02B462847C29C0990C3F0903C3C.png",
+        "evolveText": "基础",
+        "cardName": "玛力露",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "088/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "3",
+        "yorenCode": "P183",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "直冲水流",
+                "abilityText": "给对手的1只备战宝可梦，造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "一同滚动",
+                "abilityText": "造成自己备战区中，拥有招式「一同滚动」的宝可梦数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "水鼠宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "183",
+        "pokedexText": "体毛的防水性能很好，就算是从冰冷的海里上岸，身体也会立刻干掉，一点都不冷。",
+        "height": 0.4,
+        "weight": 8.5,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

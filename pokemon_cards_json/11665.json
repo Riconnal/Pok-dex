@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11665,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B3623FBD2E854665ABF9D7079978BC00.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B3623FBD2E854665ABF9D7079978BC00.png",
+        "evolveText": "基础",
+        "cardName": "凯罗斯",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "127/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P127",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "夹住",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "蛮干抛掷",
+                "abilityText": "如果自己的剩余奖赏卡张数，比对手的剩余奖赏卡张数多的话，则追加造成90伤害。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "锹形虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0127",
+        "pokedexText": "用角夹住猎物后，不是直接把对方切成两半，就是强行把对方扔飞。",
+        "height": 1.5,
+        "weight": 55.0,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

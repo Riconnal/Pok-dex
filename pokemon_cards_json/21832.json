@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21832,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF12890956974B3C9AAEAA069A023A1E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF12890956974B3C9AAEAA069A023A1E.png",
+        "evolveText": "基础",
+        "cardName": "伊布",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "026/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/08/aI50fjjI2zH4y7b1LaBYuK0wow001OVK.png",
+        "commodityCode": "30thDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P133",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电光一闪",
+                "abilityText": "抛掷1次硬币，如果为正面，则追加造成20伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "进化宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0133",
+        "pokedexText": "由于不稳定的遗传基因，蕴含着各种各样进化可能性的特殊宝可梦。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30 周年庆典 豪华卡组套装",
+                "commodityCode": "30thDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

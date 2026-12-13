@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3317,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/30BDE93CAE0F4ACC85396997C947C35C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/30BDE93CAE0F4ACC85396997C947C35C.png",
+        "evolveText": "基础",
+        "cardName": "粉香香",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "089/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "9",
+        "yorenCode": "P682",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "稍事休息",
+                "abilityText": "回复这只宝可梦「20」点HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "妖精之风",
+                "abilityText": "none",
+                "abilityCost": "9",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "香水宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "682",
+        "pokedexText": "从身体里飘出令闻者神魂颠倒的香气。香气会因所吃的食物而改变。",
+        "height": 0.2,
+        "weight": 0.5,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

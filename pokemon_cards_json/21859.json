@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21859,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/39F680AF85E447FEACD82ABD8B563C98.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/39F680AF85E447FEACD82ABD8B563C98.png",
+        "evolveText": "1阶进化",
+        "cardName": "裹蜜虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "370/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/13/dDv2Mkfxrt9r8Rs97A99FQQQbvMFZ9jj.png",
+        "commodityCode": "MISSION10",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P1011",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量环",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放回手牌。",
+                "abilityCost": "1",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "糖苹果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "1011",
+        "pokedexText": "以仅能在某地区栽培的特殊苹果进化而成。是２只为一体的宝可梦。",
+        "height": 0.4,
+        "weight": 4.4,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第十弹",
+                "commodityCode": "MISSION10"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

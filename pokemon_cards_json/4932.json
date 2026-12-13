@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4932,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2E5D20000F0543ADA15027AA877CEA54.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2E5D20000F0543ADA15027AA877CEA54.png",
+        "evolveText": "基础",
+        "cardName": "弱丁鱼",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "014/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P746",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "深海漩涡",
+                "abilityText": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取8张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "小鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "746",
+        "pokedexText": "单独１只十分弱小，所以学会了通过群体行动来对抗敌人的能力。",
+        "height": 0.2,
+        "weight": 0.3,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

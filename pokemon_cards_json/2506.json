@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2506,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/798D0E70ECD74202A1CE2921DED02B0E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/798D0E70ECD74202A1CE2921DED02B0E.png",
+        "evolveText": "1阶进化",
+        "cardName": "鳞甲龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "114/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "10",
+        "yorenCode": "P783",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "战士的咆哮",
+                "featureDesc": "这只宝可梦，如果对手的战斗场上有「宝可梦GX・EX」的话，则即使是刚放出的回合也可直接进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "龙切",
+                "abilityText": "none",
+                "abilityCost": "4,6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "鳞片宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "783",
+        "pokedexText": "让鳞片互相敲击，发出声响。在节奏达到最高潮的时候发动袭击。",
+        "height": 1.2,
+        "weight": 47.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

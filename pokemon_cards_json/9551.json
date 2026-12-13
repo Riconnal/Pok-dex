@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9551,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF34ED2AC664461AAD644742A2C47995.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF34ED2AC664461AAD644742A2C47995.png",
+        "evolveText": "基础",
+        "cardName": "爱心鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "047/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P370",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "对对看",
+                "abilityText": "双方玩家，各从自己牌库上方抽取2张卡牌，互相展示过正面后加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "相随宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "370",
+        "pokedexText": "温暖海域的珊瑚礁是它的栖息地。特别喜欢在太阳珊瑚的枝条间睡觉。",
+        "height": 0.6,
+        "weight": 8.7,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

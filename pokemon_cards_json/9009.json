@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9009,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/048B106A32EF4F48AE40D6F1F0134EEF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/048B106A32EF4F48AE40D6F1F0134EEF.png",
+        "evolveText": "1阶进化",
+        "cardName": "铁掌力士",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "168/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P297",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "推倒",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "6,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "筋肉掌掴",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "猛推宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "297",
+        "pokedexText": "体型粗壮的铁掌力士未必强大。即便身型矮小，也有身轻如燕，擅长巧力的铁掌力士。",
+        "height": 2.3,
+        "weight": 253.8,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

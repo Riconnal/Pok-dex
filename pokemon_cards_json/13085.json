@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13085,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E1CFCB8CAE77438F9C19942985F7D701.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E1CFCB8CAE77438F9C19942985F7D701.png",
+        "evolveText": "基础",
+        "cardName": "冰砌鹅",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "040/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/04/14/18/vHG4ADpI1k4Ok2d68E5W0e9x23FtwPPy.png",
+        "commodityCode": "CSVE1C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P875",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰块滑梯",
+                "abilityText": "给对手的1只宝可梦，造成自己场上宝可梦身上附有的「汇流能量」数量×40点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冰柱导弹",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "企鹅宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "875",
+        "pokedexText": "头上的毛连接着大脑的表层，一旦开始动脑思考就会产生冷气。",
+        "height": 1.4,
+        "weight": 89.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

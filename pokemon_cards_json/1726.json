@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1726,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3EAC5F9778A34922B6DC5F03300F043A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3EAC5F9778A34922B6DC5F03300F043A.png",
+        "evolveText": "基础",
+        "cardName": "赫拉克罗斯",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "141/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P214",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "掀翻擂台",
+                "abilityText": "在上一个对手的回合，如果对手的宝可梦使用了GX招式，则将对手的战斗宝可梦，及放于其身上的所有卡牌，放回对手的牌库并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "独角宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "214",
+        "pokedexText": "粗粗的角是其骄傲。在阿罗拉，锹农炮虫是它最大的竞争者，双方经常大打出手。",
+        "height": 1.5,
+        "weight": 54.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

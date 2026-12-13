@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 128,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B2976BC1E2AD4CE4A85DBFD7E31E09A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B2976BC1E2AD4CE4A85DBFD7E31E09A8.png",
+        "evolveText": "基础",
+        "cardName": "小狮狮",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "028/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P667",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "野性冲刺",
+                "featureDesc": "如果对手场上有「宝可梦GX・EX」的话，则这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "猛撞",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "幼狮宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "667",
+        "pokedexText": "为了变强而开始离开群体，独自生活。血气旺盛，很冲动。",
+        "height": 0.6,
+        "weight": 13.5,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

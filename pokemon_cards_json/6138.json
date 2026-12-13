@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6138,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2641844FD2B04CB99559F962B336765E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2641844FD2B04CB99559F962B336765E.png",
+        "evolveText": "1阶进化",
+        "cardName": "豪力",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "023/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P067",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢倒",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "痛打一顿",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成70点伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "怪力宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "067",
+        "pokedexText": "因为肉体非常强韧，所以戴着力量限制腰带来控制力量。",
+        "height": 1.5,
+        "weight": 70.5,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

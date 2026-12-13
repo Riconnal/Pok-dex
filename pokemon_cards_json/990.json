@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 990,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/626B86F27FEA4B4382B9D9A973023F05.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/626B86F27FEA4B4382B9D9A973023F05.png",
+        "evolveText": "基础",
+        "cardName": "结冰洛托姆",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "028/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P479",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "洛托引擎",
+                "featureDesc": "如果自己的弃牌区中有9张以上（包含9张）「宝可梦道具」的话，则这只宝可梦使用招式所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冰霜粉碎",
+                "abilityText": "追加造成对手场上宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "等离子宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "479",
+        "pokedexText": "身体由等离子构成。因潜入电器中搞恶作剧而闻名。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

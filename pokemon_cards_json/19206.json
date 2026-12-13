@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19206,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E2DFC836C8B04F6280A322CE02D3CD9D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E2DFC836C8B04F6280A322CE02D3CD9D.png",
+        "evolveText": "基础",
+        "cardName": "厄诡椪 水井面具",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "016/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/ZTYtkmFEbLThafqWmJ9UJs8RhEyKTFOw.png",
+        "commodityCode": "CSVNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "Y1550",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水之神乐",
+                "abilityText": "选择自己牌库中1张「基本【水】能量」，附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "泡沫吸取",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "面具宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1017",
+        "pokedexText": "这是它攻守兼备的样子，会像不断涌出的水一样无间断地使出招式。",
+        "height": 1.2,
+        "weight": 39.8,
+        "illustratorName": [
+            "rika"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "北上乡专题包（5张装）",
+                "commodityCode": "CSVNC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4477,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4D8E3A271C75432B910E68D01687130B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4D8E3A271C75432B910E68D01687130B.png",
+        "evolveText": "1阶进化",
+        "cardName": "骑士蜗牛",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "089/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P589",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连斩",
+                "abilityText": "抛掷3次硬币。如果出现1次正面，则追加造成20点伤害。如果出现2次，则追加造成70点伤害。如果全部都是正面，则追加造成140点伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "贝壳攻击",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "骑兵宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "589",
+        "pokedexText": "抢走小嘴蜗的壳，将自己全副武装。在伽勒尔地区，骑士蜗牛非常受到人们喜爱。",
+        "height": 1.0,
+        "weight": 33.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

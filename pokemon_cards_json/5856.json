@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5856,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CBE55EBD3D634DD6A497500650B77FA4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CBE55EBD3D634DD6A497500650B77FA4.png",
+        "evolveText": "基础",
+        "cardName": "麒麟奇",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "051/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P203",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神力量",
+                "abilityText": "将2个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "尾巴指示",
+                "abilityText": "若希望，可让对手将对手自己的所有手牌放回牌库并重洗牌库。在这种情况下，对手从牌库上方抽取4张卡牌。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "长颈宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "203",
+        "pokedexText": "尾巴上也有着小小的大脑。如果有谁靠近的话，它就会对其气味产生反应并一口咬过来，需要注意。",
+        "height": 1.5,
+        "weight": 41.5,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

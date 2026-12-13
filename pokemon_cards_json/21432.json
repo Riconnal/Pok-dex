@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21432,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D46E0F9E21D444CC9B18A53DB02EE4E4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D46E0F9E21D444CC9B18A53DB02EE4E4.png",
+        "evolveText": "1阶进化",
+        "cardName": "苹裹龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "20 01/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 80,
+        "attribute": "10",
+        "yorenCode": "P841",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "酸酸喷吐",
+                "abilityText": "造成对手战斗宝可梦身上放置的伤害指示物数量×20伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "高速飞行",
+                "abilityText": "none",
+                "abilityCost": "1,2",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "苹果翅宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "0841",
+        "pokedexText": "会用体液修补苹果。身经百战的强者的苹果会整体呈现出黏土色。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "GOTO minori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

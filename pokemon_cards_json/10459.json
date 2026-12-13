@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10459,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DC3687A017034F4F930F8129315F820E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DC3687A017034F4F930F8129315F820E.png",
+        "evolveText": "基础",
+        "cardName": "龙王蝎V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "156/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 210,
+        "attribute": "7",
+        "yorenCode": "Y639",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "狂野风格",
+                "featureDesc": "这只宝可梦使用招式所需能量会减少与对手场上「一击」「连击」「汇流」宝可梦数量相同数量的【无】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "强劲之尾",
+                "abilityText": "给自己的1只宝可梦，也造成60点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

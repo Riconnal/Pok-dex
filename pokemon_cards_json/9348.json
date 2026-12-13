@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9348,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/609627DF22F440BAAE87C34EDF76A951.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/609627DF22F440BAAE87C34EDF76A951.png",
+        "evolveText": "1阶进化",
+        "cardName": "大炭车",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "073/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P838",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "838",
+        "pokedexText": "能通过高速旋转自己的脚，以３０公里的时速奔跑。能喷出１０００度的火焰。",
+        "height": 1.1,
+        "weight": 78.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3841,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A44C1E3F9D904DAF9204DDF91596FF8F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A44C1E3F9D904DAF9204DDF91596FF8F.png",
+        "evolveText": "基础",
+        "cardName": "帕奇利兹",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "003/021",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/wiajoAGIsC9FB8PZhtQGb69b1IMNtwfZ.png",
+        "commodityCode": "CSMPdC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P417",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蹭蹭发电",
+                "abilityText": "给自己备战区所有拥有「蹭蹭脸颊」招式的宝可梦，各附着1张牌库中的【雷】能量。并重洗牌库。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "蹭蹭脸颊",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "电松鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "417",
+        "pokedexText": "有时候也会发现为了将储存的电分给同伴而互相摩擦颊囊的帕奇利兹。",
+        "height": 0.4,
+        "weight": 3.9,
+        "illustratorName": [
+            "OOYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 雷",
+                "commodityCode": "CSMPdC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

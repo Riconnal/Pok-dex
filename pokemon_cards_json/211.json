@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 211,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7457438E1E87410EACF6CA67360163A0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7457438E1E87410EACF6CA67360163A0.png",
+        "evolveText": "1阶进化",
+        "cardName": "多边兽2型",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "111/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P233",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "计算",
+                "abilityText": "查看自己牌库上方6张卡牌，以任意顺序重新排列，放回牌库上方。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "233",
+        "pokedexText": "将行星的开发纳入视野，以当时的最新技术升级了多边兽。",
+        "height": 0.6,
+        "weight": 32.5,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6772,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/966890C4B6D54E1D95CCBE02ADC3DF34.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/966890C4B6D54E1D95CCBE02ADC3DF34.png",
+        "evolveText": "1阶进化",
+        "cardName": "劈斩司令",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "094/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "8",
+        "yorenCode": "P625",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "钢切",
+                "abilityText": "如果对手的战斗宝可梦是【钢】宝可梦的话，则追加造成90点伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "刀刃宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "625",
+        "pokedexText": "为了抢占能找到磨刀石的地方，和斧牙龙展开了激烈的斗争。",
+        "height": 1.6,
+        "weight": 70.0,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

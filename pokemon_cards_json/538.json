@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 538,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/000AC984FC774A2986F40EEA309AA76C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/000AC984FC774A2986F40EEA309AA76C.png",
+        "evolveText": "1阶进化",
+        "cardName": "大嘴雀",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "107/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P022",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "扬风",
+                "abilityText": "对手将其所有的手牌放回牌库并重洗牌库。然后，对手从牌库上方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "斩落",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「斩落」。",
+                "abilityCost": "11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "鸟嘴宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "022",
+        "pokedexText": "经查证，在遥远的太古时代壁画中描绘有形似大嘴雀的宝可梦。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "Hideki Ishikawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

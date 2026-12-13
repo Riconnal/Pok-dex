@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17144,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0ED6DFE877B84725B0F73000B9AB7FDA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0ED6DFE877B84725B0F73000B9AB7FDA.png",
+        "evolveText": "1阶进化",
+        "cardName": "大朝北鼻",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "11 04/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P476",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突袭镭射",
+                "abilityText": "如果对手的战斗宝可梦身上放有「宝可梦道具」的话，则追加造成80伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80+"
+            },
+            {
+                "abilityName": "大地粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "罗盘宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0476",
+        "pokedexText": "因为会释放强大的磁力，所以导致附近的电器都变得无法使用。",
+        "height": 1.4,
+        "weight": 340.0,
+        "illustratorName": [
+            "OKUBO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

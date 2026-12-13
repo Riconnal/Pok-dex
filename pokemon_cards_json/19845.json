@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19845,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/70707666B9DE4B3AB837F5BA18E1639F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/70707666B9DE4B3AB837F5BA18E1639F.png",
+        "evolveText": "基础",
+        "cardName": "月月熊 赫月",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "096/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P0901",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "经验法则",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。选择自己手牌中最多2张「基本【斗】能量」，附着于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "狂热撕咬",
+                "abilityText": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×30伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "泥炭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0901",
+        "pokedexText": "很特别的月月熊，会用如铁般坚硬的泥土保护身体，并拥有能看穿黑暗的左眼。",
+        "height": 2.7,
+        "weight": 333.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

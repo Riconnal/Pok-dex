@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10451,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/26E065415571457791D9B88E1CCAD53D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/26E065415571457791D9B88E1CCAD53D.png",
+        "evolveText": "基础",
+        "cardName": "快龙V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "148/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 230,
+        "attribute": "10",
+        "yorenCode": "Y894",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "破坏光线",
+                "abilityText": "选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "3,4",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "爆破之尾",
+                "abilityText": "none",
+                "abilityCost": "3,4,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

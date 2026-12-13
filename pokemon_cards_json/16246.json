@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16246,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/731E88B2A2D54E74826258D90E1E16FF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/731E88B2A2D54E74826258D90E1E16FF.png",
+        "evolveText": "2阶进化",
+        "cardName": "伦琴猫ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "080/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 310,
+        "attribute": "4",
+        "yorenCode": "Y1390",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "穿刺目光",
+                "abilityText": "查看对手的手牌，选择其中1张卡牌，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "伏特打击",
+                "abilityText": "将这只宝可梦身上附着的能量，全部放于弃牌区。",
+                "abilityCost": "4,4",
+                "abilityDamage": "250"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Yamashita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2745,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/853B72758A224392B00AF08C3C056F8E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/853B72758A224392B00AF08C3C056F8E.png",
+        "evolveText": "基础",
+        "cardName": "木木枭",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "025/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P722",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "直击飞行",
+                "abilityText": "给对手的1只宝可梦，造成10点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "草羽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "722",
+        "pokedexText": "射出像刀刃般锐利的羽毛进行攻击。脚上的力量也很强，脚踢也不可小觑。",
+        "height": 0.3,
+        "weight": 1.5,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

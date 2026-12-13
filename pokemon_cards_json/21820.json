@@ -1,0 +1,49 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21820,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4D9D86D751DD472D9E3113F948AFACAC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4D9D86D751DD472D9E3113F948AFACAC.png",
+        "evolveText": "1阶进化",
+        "cardName": "太阳伊布ex",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "014/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/08/aI50fjjI2zH4y7b1LaBYuK0wow001OVK.png",
+        "commodityCode": "30thDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 260,
+        "attribute": "5",
+        "yorenCode": "Y1560",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "日光打击",
+                "abilityText": "造成自己场上的宝可梦数量×30伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30 周年庆典 豪华卡组套装",
+                "commodityCode": "30thDC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

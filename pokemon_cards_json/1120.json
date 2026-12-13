@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1120,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/777C51DCBCCF45BA9655788C8C59A95E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/777C51DCBCCF45BA9655788C8C59A95E.png",
+        "evolveText": "基础",
+        "cardName": "戴鲁比",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "033/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P228",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "团队狩猎",
+                "abilityText": "从自己的牌库上方抽取与自己场上「戴鲁比」数量相同数量的卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "阴暗宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "228",
+        "pokedexText": "会用只有伙伴才能理解的叫声一边确定各自的位置一边猛追猎物。",
+        "height": 0.6,
+        "weight": 10.8,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

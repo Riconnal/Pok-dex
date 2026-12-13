@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20739,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5FB76BFCBFAD4FED98FC4226E169E961.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5FB76BFCBFAD4FED98FC4226E169E961.png",
+        "evolveText": "1阶进化",
+        "cardName": "索罗亚克",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "307/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/13/6FpRS30cOWRAvrJR2OqwHsoywsLZhfL8.png",
+        "commodityCode": "MISSION9",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P571",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "幻影劫持",
+                "abilityText": "造成对手场上「宝可梦【ex】・V」的数量×60伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60×"
+            },
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "妖狐宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0571",
+        "pokedexText": "拥有一下子迷惑许多人的力量。展现出虚幻的景色来保护自己的住所。",
+        "height": 1.6,
+        "weight": 81.1,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第九弹",
+                "commodityCode": "MISSION9"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

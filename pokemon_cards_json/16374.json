@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16374,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/85EE071BE3004203BD93259581D69DF2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/85EE071BE3004203BD93259581D69DF2.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿柏怪",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "208/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P024",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恐慌毒液",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】和【灼伤】和【混乱】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暗之牙",
+                "abilityText": "none",
+                "abilityCost": "7,7",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "眼镜蛇宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0024",
+        "pokedexText": "腹部的花纹看起来像一张可怕的脸。弱小的敌人只要看到这个花纹就会被吓跑。",
+        "height": 3.5,
+        "weight": 65.0,
+        "illustratorName": [
+            "OKUBO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16782,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/42179672CC734591B8EC409AAABEE8F6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/42179672CC734591B8EC409AAABEE8F6.png",
+        "evolveText": "1阶进化",
+        "cardName": "红莲铠骑ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "011/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 260,
+        "attribute": "2",
+        "yorenCode": "Y1333",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "铠农炮",
+                "abilityText": "选择这只宝可梦身上附着的1个【火】能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

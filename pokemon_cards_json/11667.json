@@ -1,0 +1,66 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11667,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CDE56A7D514549589693B54EC3198465.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CDE56A7D514549589693B54EC3198465.png",
+        "evolveText": "基础",
+        "cardName": "鲤鱼王",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "129/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P129",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不断跃起",
+                "abilityText": "抛掷硬币直到出现反面，从自己牌库上方抽取与出现正面次数相同数量的卡牌。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0129",
+        "pokedexText": "没力量的可怜宝可梦。即使偶尔跳得比较高，也只能勉强超过2米。",
+        "height": 0.9,
+        "weight": 10.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

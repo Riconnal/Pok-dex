@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10825,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/190DE22770D44D53937F2C6FBCFC2DD9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/190DE22770D44D53937F2C6FBCFC2DD9.png",
+        "evolveText": "2阶进化",
+        "cardName": "巨金怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "085/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "8",
+        "yorenCode": "P376",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "紧急入场",
+                "featureDesc": "在自己的回合开始，从牌库上方抽取到这张卡牌时，如果自己的备战区有空位的话，在将卡牌加入手牌前可使用1次。将这张卡牌放于自己的备战区。然后，从自己牌库上方抽取3张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "彗星拳",
+                "abilityText": "在下一个自己的回合，这只宝可梦使用的「彗星拳」的伤害「+100」。",
+                "abilityCost": "8,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "铁足宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "376",
+        "pokedexText": "由于当气温下降至０度以下时磁力会增强，栖息在雪山上的巨金怪特别有活力。",
+        "height": 1.6,
+        "weight": 550.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1101,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7AD09D732BE54C6CAAB610AF02CD2C51.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7AD09D732BE54C6CAAB610AF02CD2C51.png",
+        "evolveText": "基础",
+        "cardName": "雪笠怪",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "014/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P459",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰砾",
+                "abilityText": "如果对手的战斗宝可梦为【斗】宝可梦的话，追加造成40点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "树冰宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "459",
+        "pokedexText": "到了春天，肚子的周围会生长出口感好似冰棍的树果。",
+        "height": 1.0,
+        "weight": 50.5,
+        "illustratorName": [
+            "match"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

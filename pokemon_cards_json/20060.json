@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20060,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EDD327CCFDFD4DDE82D01E1AA179BDE6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EDD327CCFDFD4DDE82D01E1AA179BDE6.png",
+        "evolveText": "2阶进化",
+        "cardName": "火箭队的班基拉斯",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "109/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "6",
+        "yorenCode": "P0248",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "扬沙",
+                "featureDesc": "只要这只宝可梦在战斗场上，每当宝可梦检查时，就给对手所有【基础】宝可梦身上各放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "打穿冲撞",
+                "abilityText": "选择对手战斗宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "铠甲宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0248",
+        "pokedexText": "力气之大，就连改变自己周围的地形也是小菜一碟。个性狂妄，不顾周遭的感受。",
+        "height": 2.0,
+        "weight": 202.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

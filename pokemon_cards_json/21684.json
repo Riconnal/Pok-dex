@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21684,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3DDF5DD7B10C47E29433D38AD6195808.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3DDF5DD7B10C47E29433D38AD6195808.png",
+        "evolveText": "基础",
+        "cardName": "密勒顿",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "053/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P1008",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "音速伏特",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "闪电猛冲",
+                "abilityText": "选择这只宝可梦身上附着的2个【雷】能量，放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1008",
+        "pokedexText": "它似乎就是古老的书籍中提及的铁大蛇。传说它曾用雷电将大地变为灰烬。",
+        "height": 3.5,
+        "weight": 240.0,
+        "illustratorName": [
+            "Kazumasa Yasukuni"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

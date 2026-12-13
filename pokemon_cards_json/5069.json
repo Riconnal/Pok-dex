@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5069,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8DCC0FEEC79E46368CA32752FD73BAF0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8DCC0FEEC79E46368CA32752FD73BAF0.png",
+        "evolveText": "1阶进化",
+        "cardName": "沙螺蟒",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "008/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P844",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "沙囊",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "力量压制",
+                "abilityText": "如果比起使用这个招式的所需能量，身上多附有1个【斗】能量的话，则追加造成70点伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "沙蛇宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "844",
+        "pokedexText": "蜷缩身体后从鼻孔里喷射出１００公斤的沙子。没有了沙子就会变得很懦弱。",
+        "height": 3.8,
+        "weight": 65.5,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1130,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/26A046200FFB410BB6ECF3FF33723493.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/26A046200FFB410BB6ECF3FF33723493.png",
+        "evolveText": "基础",
+        "cardName": "火斑喵",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "043/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P725",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "火猫宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "725",
+        "pokedexText": "通过理毛然后将积在腹中的落毛燃烧，喷出火焰。根据吐毛的方式不同，火焰也会变化。",
+        "height": 0.4,
+        "weight": 4.3,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

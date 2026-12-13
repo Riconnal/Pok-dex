@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 975,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9B9EABD16B2D44FAB45CD44EBFA4AB2F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9B9EABD16B2D44FAB45CD44EBFA4AB2F.png",
+        "evolveText": "2阶进化",
+        "cardName": "蚊香蛙皇",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "009/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P186",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "点名",
+                "abilityText": "将自己牌库中的「蚊香蝌蚪」「蚊香君」「蚊香泳士」各1张，放于备战区。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "高跳",
+                "abilityText": "若希望，可将这只宝可梦，以及放于其身上的所有卡牌，放回自己的牌库并重洗牌库。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "蛙宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "186",
+        "pokedexText": "在有月亮的夜晚聚集起来大合唱。那鸣叫声如怒吼般，并不美妙，但却别有韵味。",
+        "height": 1.1,
+        "weight": 33.9,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1699,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/39EEFF0B33474A9F9B8266D4CDED5E09.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/39EEFF0B33474A9F9B8266D4CDED5E09.png",
+        "evolveText": "1阶进化",
+        "cardName": "宝石海星",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "114/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P121",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "奇异波",
+                "abilityText": "将自己牌库中最多3张【水】或【超】能量，附着于自己的1只备战宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "谜宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "121",
+        "pokedexText": "发光的核心被称为海之宝石。有人将它变成昂贵的饰品，在暗地里偷偷地买卖。",
+        "height": 1.1,
+        "weight": 80.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18164,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/32AE03F5D5C7452B9177281D00B45C10.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/32AE03F5D5C7452B9177281D00B45C10.png",
+        "evolveText": "基础",
+        "cardName": "吉利蛋",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "001/023",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/QElRGhZmC0RDIrrUDY1uiMAL9Ry7On9U.png",
+        "commodityCode": "CSVH4aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P113",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "幸运奖励",
+                "featureDesc": "在自己的回合，当从反面朝上的自己的奖赏卡中拿取了这张卡牌时，如果自己的备战区有空位的话，则在加入手牌前可以使用。将这只宝可梦放于自己的备战区。然后，抛掷1次硬币如果为正面，则额外拿取1张奖赏卡。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0113",
+        "pokedexText": "性格温柔的宝可梦，会生出营养丰富的蛋分给受伤的宝可梦和人类。",
+        "height": 1.1,
+        "weight": 34.6,
+        "illustratorName": [
+            "Taiga Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 改造包",
+                "commodityCode": "CSVH4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

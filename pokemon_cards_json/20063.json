@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20063,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EF0598655B204040B1DD4EAA37C7BFC1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EF0598655B204040B1DD4EAA37C7BFC1.png",
+        "evolveText": "1阶进化",
+        "cardName": "竹兰的尖牙陆鲨",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "112/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P0444",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "王者呼声",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的1张「竹兰的宝可梦」，在给对手看过之后加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "龙切",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "洞穴宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0444",
+        "pokedexText": "偶尔蜕皮，鳞片会脱落。其成分中所含的药物成分可以让疲劳的身体活力四射。",
+        "height": 1.4,
+        "weight": 56.0,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

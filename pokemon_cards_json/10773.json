@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10773,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F4A1CBD377DC4270BFA9C22D9059133E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F4A1CBD377DC4270BFA9C22D9059133E.png",
+        "evolveText": "1阶进化",
+        "cardName": "败露球菇",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "022/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P591",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "整蛊孢子",
+                "featureDesc": "在对手的回合，当这张卡牌因为对手的招式、特性、物品、支援者的效果而从手牌被放于弃牌区时，将对手的手牌全部放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "催眠重锤",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "591",
+        "pokedexText": "会喷出带毒的孢子。如果不马上把它洗掉，那里就会长出蘑菇来哦。",
+        "height": 0.6,
+        "weight": 10.5,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

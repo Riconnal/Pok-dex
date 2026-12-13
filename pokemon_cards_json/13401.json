@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13401,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3DD4E30D230A41E696805D68BCB2E9D3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3DD4E30D230A41E696805D68BCB2E9D3.png",
+        "evolveText": "基础",
+        "cardName": "饭匙蛇",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "085/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P336",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之牙",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "挥落",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成50伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "牙蛇宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0336",
+        "pokedexText": "会用坚硬的岩石来打磨刀刃般的尾巴。会躲在草丛里，趁猎物靠近时用毒牙袭击。",
+        "height": 2.7,
+        "weight": 52.5,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

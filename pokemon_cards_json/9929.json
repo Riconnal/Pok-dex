@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9929,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5C946BA75A3E4425817ECBF8203AB20B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5C946BA75A3E4425817ECBF8203AB20B.png",
+        "evolveText": "基础",
+        "cardName": "阿尔宙斯V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "145/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 220,
+        "attribute": "11",
+        "yorenCode": "Y932",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三重蓄能",
+                "abilityText": "选择自己牌库中最多3张基本能量，以任意方式附着于自己的「宝可梦V」身上。并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "力量利刃",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

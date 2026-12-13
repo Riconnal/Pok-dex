@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9298,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E870CD4942134A9091B26EB83F893530.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E870CD4942134A9091B26EB83F893530.png",
+        "evolveText": "基础",
+        "cardName": "席多蓝恩V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "023/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "2",
+        "yorenCode": "Y937",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高热灼烧",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "熔岩坠落",
+                "abilityText": "如果场上有自己的竞技场的话，则追加造成90点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

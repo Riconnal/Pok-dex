@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4706,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0A85AE69400C4134A2DDB5BDFB75F27D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0A85AE69400C4134A2DDB5BDFB75F27D.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨钳蟹",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "003/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P099",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沉重巨钳",
+                "abilityText": "将对手牌库上方的1张卡牌放于弃牌区。",
+                "abilityCost": "3",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "深挖伤口",
+                "abilityText": "如果对手的战斗宝可梦身上放置有伤害指示物的话，则追加造成60点伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "钳子宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "099",
+        "pokedexText": "虽然坚硬的钳子有着１万马力的力量，但因为太大而行动迟缓。",
+        "height": 1.3,
+        "weight": 60.0,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

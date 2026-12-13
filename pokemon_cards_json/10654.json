@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10654,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6B8BD7340398498B96B343316CFFF9DB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6B8BD7340398498B96B343316CFFF9DB.png",
+        "evolveText": "2阶进化",
+        "cardName": "麻麻鳗鱼王",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "069/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "4",
+        "yorenCode": "P604",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "盘蜷",
+                "abilityText": "在下一个自己的回合，这只宝可梦所使用的招式，给对手战斗宝可梦造成的伤害「+120」。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "激电流",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "4,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "604",
+        "pokedexText": "用手臂的力量从海里爬出，袭击水边的猎物。在一瞬间将对方拖入海中。",
+        "height": 2.1,
+        "weight": 80.5,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

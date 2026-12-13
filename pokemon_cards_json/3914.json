@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3914,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/50687FEEFC2D492F9DAB6AC8270B86D2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/50687FEEFC2D492F9DAB6AC8270B86D2.png",
+        "evolveText": "基础",
+        "cardName": "凯路迪欧",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "008/025",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/Z2DOEotQxz1kbMMOQEeJq51VRYv4PzFS.png",
+        "commodityCode": "CSMPcC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P647",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "救出",
+                "abilityText": "将自己弃牌区中的1张【水】宝可梦，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "觉悟之剑",
+                "abilityText": "追加造成对手备战宝可梦数量×20点伤害。",
+                "abilityCost": "3,3",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "幼马宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "647",
+        "pokedexText": "在江河湖海的水面奔跑，驰骋全世界。会出现在美丽的水边。",
+        "height": 1.4,
+        "weight": 48.5,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 水",
+                "commodityCode": "CSMPcC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

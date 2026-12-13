@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10410,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D7886A08CF454D7B9D1CD51465B75921.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D7886A08CF454D7B9D1CD51465B75921.png",
+        "evolveText": "基础",
+        "cardName": "骑拉帝纳V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "107/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "10",
+        "yorenCode": "Y1098",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "深渊探求",
+                "abilityText": "查看自己牌库上方4张卡牌，选择其中2张卡牌，加入手牌。将剩余的卡牌放于放逐区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撕裂",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。",
+                "abilityCost": "1,5,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6993,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C25B7F783FEE402CBB3D19083879EF61.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C25B7F783FEE402CBB3D19083879EF61.png",
+        "evolveText": "基础",
+        "cardName": "粉蝶虫",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "014/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "1",
+        "yorenCode": "P664",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "喷粉宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "664",
+        "pokedexText": "覆盖身体的粉末能调节体温，所以无论在什么地域和气候下都能生活。",
+        "height": 0.3,
+        "weight": 2.5,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

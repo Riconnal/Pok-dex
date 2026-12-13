@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1156,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/921D0D6E38F246298067EF13B1E475FB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/921D0D6E38F246298067EF13B1E475FB.png",
+        "evolveText": "1阶进化",
+        "cardName": "冻原熊",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "069/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P614",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "觉悟之爪",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦GX・EX」的话，则追加造成60点伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "暴雪灼烧",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "3,11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "冻结宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "614",
+        "pokedexText": "让吐出的气息冻结，制造冰牙和冰爪进行战斗。生活在北方的寒冷土地上。",
+        "height": 2.6,
+        "weight": 260.0,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

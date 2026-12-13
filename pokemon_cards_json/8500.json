@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8500,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6682B0B0F3BA4150834CB7931ACDF9BB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6682B0B0F3BA4150834CB7931ACDF9BB.png",
+        "evolveText": "1阶进化",
+        "cardName": "刺甲贝",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "079/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P091",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "硬壳盔甲",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水流分裂",
+                "abilityText": "给对手的2只备战宝可梦，也各造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "双壳贝宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "091",
+        "pokedexText": "一旦它把壳闭上，无论是拥有什么样怪力的人都无法将其打开。",
+        "height": 1.5,
+        "weight": 132.5,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

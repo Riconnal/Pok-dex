@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 913,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FC946B3EF69B4B94821FF0F6C1B04B31.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FC946B3EF69B4B94821FF0F6C1B04B31.png",
+        "evolveText": "基础",
+        "cardName": "利欧路",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "158/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P447",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "看穿",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "刺拳",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "波纹宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "447",
+        "pokedexText": "能跑整整一晚上，是非常坚毅勤奋的家伙，不过仍然是毛头小子。",
+        "height": 0.7,
+        "weight": 20.2,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

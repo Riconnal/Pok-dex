@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11061,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/18E83A9F9F1D4455A06181159412B3C5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/18E83A9F9F1D4455A06181159412B3C5.png",
+        "evolveText": "1阶进化",
+        "cardName": "齿轮组",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "044/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P600",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "齿轮飞盘",
+                "abilityText": "抛掷2次硬币，造成正面次数×80点伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "80×"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "600",
+        "pokedexText": "如果认真起来，大齿轮外圈的齿轮会和小齿轮完全接合。此时转速将会大幅提升。",
+        "height": 0.6,
+        "weight": 51.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

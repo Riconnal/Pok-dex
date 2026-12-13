@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22694,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FEEE759C516149408FF1688437C3C3A2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FEEE759C516149408FF1688437C3C3A2.png",
+        "evolveText": "1阶进化",
+        "cardName": "斧牙龙",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "071/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "10",
+        "yorenCode": "P611",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "潜力",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "6,8",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "颚斧宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0611",
+        "pokedexText": "牙齿一旦折断就不会再次生长。因此战斗结束后就会使用河滩的岩石仔细地磨牙。",
+        "height": 1.0,
+        "weight": 36.0,
+        "illustratorName": [
+            "Taiga Kasai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

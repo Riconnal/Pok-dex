@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10620,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2A2DFCE15BB94EE8BD215895724258B6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2A2DFCE15BB94EE8BD215895724258B6.png",
+        "evolveText": "基础",
+        "cardName": "鸭嘴火兽",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "035/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P126",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢倒",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "炎拳",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "吐火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "126",
+        "pokedexText": "会用火焰终结猎物的性命。不过经常掌握不好火候，一不小心就把猎物烧得焦黑，让自己后悔莫及。",
+        "height": 1.3,
+        "weight": 44.5,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

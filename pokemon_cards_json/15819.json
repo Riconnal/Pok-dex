@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15819,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8932A35B40354265AEEBF172CF863B31.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8932A35B40354265AEEBF172CF863B31.png",
+        "evolveText": "1阶进化",
+        "cardName": "盐石垒",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "076/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P0933",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩石撞击",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "岩盐宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0933",
+        "pokedexText": "朝着猎物喷出盐，并将其做成盐腌物。猎物体内的水分会在此过程中被夺走。",
+        "height": 0.6,
+        "weight": 105.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

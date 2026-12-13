@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6256,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/18B1BE080D5B47B9889C4E0BF4D13B75.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/18B1BE080D5B47B9889C4E0BF4D13B75.png",
+        "evolveText": "基础",
+        "cardName": "奈克洛兹玛V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "072/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "5",
+        "yorenCode": "Y679",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "棱镜光射",
+                "abilityText": "给对手的2只备战宝可梦，也各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "特殊镭射",
+                "abilityText": "如果这只宝可梦身上附有特殊能量的话，则追加造成120点伤害。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

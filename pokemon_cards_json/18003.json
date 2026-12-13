@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18003,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/75C9A9F2E3654081AE556A7B72508713.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/75C9A9F2E3654081AE556A7B72508713.png",
+        "evolveText": "2阶进化",
+        "cardName": "狙射树枭ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "001/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Dfsg0PshlXwbrZ1Ywi837AgBBn07nY1w.png",
+        "commodityCode": "CSVH4pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "1",
+        "yorenCode": "Y1192",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "无拘无束",
+                "featureDesc": "在自己的回合可以使用1次。将处于备战区的这只宝可梦，与战斗宝可梦互换。或者，将处于战斗场上的这只宝可梦，与备战宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "狩猎之矢",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 奖赏包",
+                "commodityCode": "CSVH4pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

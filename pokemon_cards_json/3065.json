@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3065,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F354980A10EB452BAB27B49E6F65D453.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F354980A10EB452BAB27B49E6F65D453.png",
+        "evolveText": "基础",
+        "cardName": "呆火驼",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "018/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P322",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "喷射火焰",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "迟钝宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "322",
+        "pokedexText": "会把灼热的熔岩储存在背上的驼峰里。一旦淋了雨，熔岩就会冷却，动作也会变得迟缓。",
+        "height": 0.7,
+        "weight": 24.0,
+        "illustratorName": [
+            "Motofumi Fujiwara"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

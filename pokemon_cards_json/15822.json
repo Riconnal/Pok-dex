@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15822,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/126F169854A543BA9E67913B1B05C218.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/126F169854A543BA9E67913B1B05C218.png",
+        "evolveText": "1阶进化",
+        "cardName": "陆地水母",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "079/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P0949",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "双重鞭打",
+                "abilityText": "抛掷2次硬币，造成正面次数×100伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "100×"
+            }
+        ],
+        "pokemonCategory": "木耳宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0949",
+        "pokedexText": "会在森林深处建造集体生活用的聚落。非常厌恶有外来者靠近。",
+        "height": 1.9,
+        "weight": 58.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

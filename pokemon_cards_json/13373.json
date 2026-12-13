@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13373,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/17EABC5D83644E858A9F0AE4F1776DBB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/17EABC5D83644E858A9F0AE4F1776DBB.png",
+        "evolveText": "基础",
+        "cardName": "光蚪仔",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "052/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "4",
+        "yorenCode": "P0938",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电磁波",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "电蝌蚪宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0938",
+        "pokedexText": "通过摇晃尾巴来发电。若感知到有危险，会闪烁头部来通知伙伴。",
+        "height": 0.3,
+        "weight": 0.4,
+        "illustratorName": [
+            "Pani Kobayashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6301,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2495BF6B7854BA0986FDF6518ADAAD8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2495BF6B7854BA0986FDF6518ADAAD8.png",
+        "evolveText": "基础",
+        "cardName": "卡比兽",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "117/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "11",
+        "yorenCode": "P143",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "掌掴",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "一击冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "瞌睡宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "143",
+        "pokedexText": "拥有一个结实的胃，即使吃了发霉腐烂的东西，也完全不会吃坏肚子。",
+        "height": 2.1,
+        "weight": 460.0,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

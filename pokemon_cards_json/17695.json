@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17695,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/18C826F80ECE4334B4186062DA278227.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/18C826F80ECE4334B4186062DA278227.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴噬龟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "061/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P834",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "铁壁硬壳",
+                "featureDesc": "这只宝可梦，不会受到对手宝可梦的「200」及以上的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "坚硬咀嚼",
+                "abilityText": "如果对手的战斗宝可梦身上放置有伤害指示物的话，则追加造成80伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "紧咬宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0834",
+        "pokedexText": "会潜伏在岸边，趁猎物来喝水时伸长脖子，将其一口紧紧咬住。",
+        "height": 1.0,
+        "weight": 115.5,
+        "illustratorName": [
+            "Dsuke"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

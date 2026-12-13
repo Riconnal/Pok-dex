@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16704,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/633079144000477884FC4EE6FB1A5858.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/633079144000477884FC4EE6FB1A5858.png",
+        "evolveText": "基础",
+        "cardName": "泥偶小人",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "121/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P622",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "铁壁",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重拳",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "魔像宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0622",
+        "pokedexText": "诞生自黏土的古代宝可梦。不知为何，有一些泥偶小人会不断地把大石头排列起来。",
+        "height": 1.0,
+        "weight": 92.0,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

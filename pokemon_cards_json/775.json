@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 775,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3D5CB5D0D5EB40F18BD9CFCA78C16F8C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3D5CB5D0D5EB40F18BD9CFCA78C16F8C.png",
+        "evolveText": "基础",
+        "cardName": "水君",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "020/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P245",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "冻结水流",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "极光增辉",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "极光宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "245",
+        "pokedexText": "拥有瞬间净化肮脏浑水的力量。据说是北风的化身。",
+        "height": 2.0,
+        "weight": 187.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

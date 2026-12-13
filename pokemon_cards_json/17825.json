@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17825,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9EA0B0CF350F42048CC0C5A0787948DB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9EA0B0CF350F42048CC0C5A0787948DB.png",
+        "evolveText": "基础",
+        "cardName": "电电虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "009/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "1",
+        "yorenCode": "P595",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "跃起躲避",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "吸附宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0595",
+        "pokedexText": "会附在宝可梦的身上吸取静电。自身并没有制造电的能力。",
+        "height": 0.1,
+        "weight": 0.6,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1536,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A37662F3BD5249DDBA602B249B6046E1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A37662F3BD5249DDBA602B249B6046E1.png",
+        "evolveText": "基础",
+        "cardName": "帕奇利兹",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "007/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P417",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超频短路",
+                "abilityText": "在造成伤害前，将放于对手战斗宝可梦身上的「宝可梦道具」放于弃牌区。如果成功放于弃牌区的话，则追加造成40点伤害，并使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "电松鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "417",
+        "pokedexText": "有时候也会发现为了将储存的电分给同伴而互相摩擦颊囊的帕奇利兹。",
+        "height": 0.4,
+        "weight": 3.9,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 352,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E8811D126BA348EEA4133474451C52DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E8811D126BA348EEA4133474451C52DE.png",
+        "evolveText": "基础",
+        "cardName": "花舞鸟",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "053/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P741",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "奇异之舞",
+                "abilityText": "将与对手弃牌区中的宝可梦张数相同数量的伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "觉醒之舞",
+                "abilityText": "如果场上没有竞技场的话，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "741",
+        "pokedexText": "吸食了兰紫色花蜜的花舞鸟。用优雅华丽的舞蹈将敌人的身心都诱惑到异世界。",
+        "height": 0.6,
+        "weight": 3.4,
+        "illustratorName": [
+            "TOKIYA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2916,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/930AF54B4F5747EB9EF7418258B5F4C2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/930AF54B4F5747EB9EF7418258B5F4C2.png",
+        "evolveText": "2阶进化",
+        "cardName": "巴大蝶",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "006/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P012",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三重充能",
+                "abilityText": "将自己牌库中最多3张基本能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "蝴蝶宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "012",
+        "pokedexText": "翅膀上覆盖着的鳞粉有剧毒。如果发现有鸟宝可梦要袭击绿毛虫，就会撒出鳞粉将它赶跑。",
+        "height": 1.1,
+        "weight": 32.0,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1622,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B13E254964A64862850341E7E5C39EEF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B13E254964A64862850341E7E5C39EEF.png",
+        "evolveText": "1阶进化",
+        "cardName": "火伊布GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "037/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "2",
+        "yorenCode": "Y270",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高温舞台",
+                "abilityText": "若希望，可将自己手牌中最多3张【火】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "红莲火焰",
+                "abilityText": "将附着于这只宝可梦身上的2个【火】能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "190"
+            },
+            {
+                "abilityName": "复燃余烬GX",
+                "abilityText": "造成自己弃牌区中【火】能量张数×20点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2",
+                "abilityDamage": "20×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Otani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

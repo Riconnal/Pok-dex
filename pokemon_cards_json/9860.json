@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9860,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B69E4B3AA2FF439CAD5AD0925C3D07DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B69E4B3AA2FF439CAD5AD0925C3D07DE.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛狃拉",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "076/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P461",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓来抓去",
+                "abilityText": "抛掷2次硬币。如果出现正面的话，则查看对手的手牌，选择其中与出现正面次数相同数量的卡牌，将选择的卡牌以任意顺序重新排列后，放回对手的牌库下方。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "钩爪宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "461",
+        "pokedexText": "成群结队袭击猎物。通过团队合作，连象牙猪那样强大的对手也能轻松解决。",
+        "height": 1.1,
+        "weight": 34.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

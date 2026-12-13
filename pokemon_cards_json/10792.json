@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10792,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/65CAD1282F4E4324AFC994B9FE33DA15.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/65CAD1282F4E4324AFC994B9FE33DA15.png",
+        "evolveText": "2阶进化",
+        "cardName": "妖火红狐",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "046/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "2",
+        "yorenCode": "P655",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闪焰巡游",
+                "abilityText": "造成自己弃牌区中「莎莉娜」的张数×60点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "60×"
+            },
+            {
+                "abilityName": "能量粉碎",
+                "abilityText": "造成对手场上宝可梦身上附有的能量数量×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "655",
+        "pokedexText": "用超能力操纵摄氏３０００度的火焰旋涡。用旋涡包住敌人后烧得精光。",
+        "height": 1.5,
+        "weight": 39.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

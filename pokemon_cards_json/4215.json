@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4215,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BD4FE78757E8411FA35D9B894690F1A5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BD4FE78757E8411FA35D9B894690F1A5.png",
+        "evolveText": "1阶进化",
+        "cardName": "大嘴鸥",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "049/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P279",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "翅膀攻击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "力量旋风",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，转附于备战宝可梦身上。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "水鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "279",
+        "pokedexText": "把小型宝可梦和蛋放进嘴里，并运送到安全地方的空中运送员。",
+        "height": 1.2,
+        "weight": 28.0,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

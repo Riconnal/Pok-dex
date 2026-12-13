@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20185,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D741930DE0F643538C048D9B2BC4129B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D741930DE0F643538C048D9B2BC4129B.png",
+        "evolveText": "1阶进化",
+        "cardName": "浩大鲸ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "234/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 300,
+        "attribute": "3",
+        "yorenCode": "Y1576",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "混入雪中",
+                "featureDesc": "当对手从手牌使出物品或支援者时，这只宝可梦不会受到其效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "粉碎压制",
+                "abilityText": "若希望，可以将场上的竞技场放于弃牌区。在这种情况下，追加造成140伤害。",
+                "abilityCost": "3,3,3,11",
+                "abilityDamage": "140+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

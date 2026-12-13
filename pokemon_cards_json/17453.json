@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17453,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7EA85658292D4DB2BE65F91DDDE0954D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7EA85658292D4DB2BE65F91DDDE0954D.png",
+        "evolveText": "基础",
+        "cardName": "催眠貘",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "076/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P096",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥视线",
+                "abilityText": "查看对手的手牌。",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "催眠宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0096",
+        "pokedexText": "据说它那突出的鼻子在抽动时，无论是谁在哪里做着怎样的梦，都会被它知道得一清二楚。",
+        "height": 1.0,
+        "weight": 32.4,
+        "illustratorName": [
+            "OKUBO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

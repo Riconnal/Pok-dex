@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4463,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/34701D7B292B459B8C0BB364FA02B219.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/34701D7B292B459B8C0BB364FA02B219.png",
+        "evolveText": "2阶进化",
+        "cardName": "三首恶龙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "075/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "7",
+        "yorenCode": "P635",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "黑暗骤雨",
+                "featureDesc": "在自己的回合可以使用任意次。选择自己手牌中的1张【恶】能量，附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "漆黑之牙",
+                "abilityText": "none",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "凶暴宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "635",
+        "pokedexText": "会咬住一切会动的物体。有不少传说里都提到了三首恶龙毁灭村庄的故事。",
+        "height": 1.8,
+        "weight": 160.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

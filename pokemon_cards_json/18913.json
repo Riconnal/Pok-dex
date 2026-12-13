@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18913,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/88247178F1E24C9BABC5E282E1938D9A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/88247178F1E24C9BABC5E282E1938D9A.png",
+        "evolveText": "1阶进化",
+        "cardName": "迭失棺",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "087/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P563",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冥府法则",
+                "abilityText": "给双方所有拥有特性的宝可梦身上，各放置6个伤害指示物。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幽魂射击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "棺木宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0563",
+        "pokedexText": "拥有闪亮亮的黄金之躯。据说它已再也无法记起自己曾是人类。",
+        "height": 1.7,
+        "weight": 76.5,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

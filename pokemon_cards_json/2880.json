@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2880,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/011884614C9A4017957F3D78B9C79A40.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/011884614C9A4017957F3D78B9C79A40.png",
+        "evolveText": "基础",
+        "cardName": "臭臭泥&阿罗拉 臭臭泥GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "160/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 270,
+        "attribute": "5",
+        "yorenCode": "Y343",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "腐坏毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为8个。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "毒液舔舐",
+                "abilityText": "如果对手的战斗宝可梦处于【中毒】状态，则回复这只宝可梦「100」点HP。",
+                "abilityCost": "5,11,11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "黏着特调GX",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】和【麻痹】状态。如果追加附有4个能量的话，则因这个【中毒】而放置的伤害指示物数量变为15个。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "none,12",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "pokemonType": "4|6",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

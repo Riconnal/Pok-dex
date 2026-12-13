@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6190,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8D52DA1B180A43D2BDB88AA529DF0F13.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8D52DA1B180A43D2BDB88AA529DF0F13.png",
+        "evolveText": "基础",
+        "cardName": "热带龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "006/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P357",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "绿叶装点",
+                "abilityText": "选择自己弃牌区中最多2张【草】能量，以任意方式附着于自己的备战宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "起风",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "357",
+        "pokedexText": "脖子上的那串水果很美味，很受欢迎。在温暖的地方，有许多培育热带龙的牧场。",
+        "height": 2.0,
+        "weight": 100.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16909,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2CA492C7F997425CA0BCB39680C81757.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2CA492C7F997425CA0BCB39680C81757.png",
+        "evolveText": "基础",
+        "cardName": "振翼发",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "012/033",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/w7fIGHTOc9A2Hk0jRhVO355wZAAG4IWi.png",
+        "commodityCode": "CSVM1bC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P0987",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暗夜振翼",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手战斗宝可梦的特性（除「暗夜振翼」外），全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "飞来横祸",
+                "abilityText": "将2个伤害指示物，以任意方式放置于对手的备战宝可梦身上。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0987",
+        "pokedexText": "这只宝可梦与某本书中出现的一种叫振翼发的生物有着相似的特征。",
+        "height": 1.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 沙奈朵ex",
+                "commodityCode": "CSVM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

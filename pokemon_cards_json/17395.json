@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17395,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F013C475D374450B84DB1690A896C570.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F013C475D374450B84DB1690A896C570.png",
+        "evolveText": "1阶进化",
+        "cardName": "灯罩夜菇",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "018/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P756",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "安抚之光",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。令对手的战斗宝可梦陷入【睡眠】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "螺旋突进",
+                "abilityText": "抛掷硬币直到出现反面，追加造成正面次数×30伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "发光宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0756",
+        "pokedexText": "用孢子闪烁着的光吸引猎物，让对方睡着。会从指尖吸收精气。",
+        "height": 1.0,
+        "weight": 11.5,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

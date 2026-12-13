@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11045,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DE134B98646B48A9B86B3E8188F74FE8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DE134B98646B48A9B86B3E8188F74FE8.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "021/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "皮卡打击",
+                "abilityText": "在上一个自己的回合，如果自己的「咚咚鼠」使用了「咚咚短路」的话，则追加造成180点伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "025",
+        "pokedexText": "越是能制造出强大电流的皮卡丘，脸颊上的囊就越柔软，同时也越有伸展性。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

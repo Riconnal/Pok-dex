@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18167,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/041440FE36DB4021A30F5D08E26333E2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/041440FE36DB4021A30F5D08E26333E2.png",
+        "evolveText": "基础",
+        "cardName": "晃晃斑",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "004/023",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/QElRGhZmC0RDIrrUDY1uiMAL9Ry7On9U.png",
+        "commodityCode": "CSVH4aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P327",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "蹒跚",
+                "featureDesc": "如果这只宝可梦处于【混乱】状态的话，则当这只宝可梦受到招式的伤害时，自己抛掷1次硬币。如果为正面，则这只宝可梦不受到该伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "摇晃舞步",
+                "abilityText": "令这只宝可梦陷入【混乱】状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "斑点熊猫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0327",
+        "pokedexText": "每一只身上的斑点花纹都不同。会用晃晃悠悠的动作绝妙地躲避对手的攻击。",
+        "height": 1.1,
+        "weight": 5.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 改造包",
+                "commodityCode": "CSVH4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

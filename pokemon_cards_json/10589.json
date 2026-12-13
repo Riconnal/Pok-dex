@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10589,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/488D04385AAD4414B392A21F83FF2214.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/488D04385AAD4414B392A21F83FF2214.png",
+        "evolveText": "2阶进化",
+        "cardName": "美丽花",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "004/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P182",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "花朵旋转",
+                "abilityText": "抛掷3次硬币，造成正面次数×80点伤害。将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "1,11",
+                "abilityDamage": "80×"
+            }
+        ],
+        "pokemonCategory": "花宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "182",
+        "pokedexText": "在南国大量生活着。跳舞时花瓣会互相碰触，发出悦耳的声音。",
+        "height": 0.4,
+        "weight": 5.8,
+        "illustratorName": [
+            "Nagomi Nijo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

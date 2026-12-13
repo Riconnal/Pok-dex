@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4397,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F17EEB5902B64E9C94C0D16E1A003A57.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F17EEB5902B64E9C94C0D16E1A003A57.png",
+        "evolveText": "基础",
+        "cardName": "莲叶童子",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "009/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P270",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "微微吸取",
+                "abilityText": "回复这只宝可梦「10」点HP。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "浮萍宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "270",
+        "pokedexText": "会走来走去寻找清水。如果长时间不饮水的话，头上的叶子就会枯萎。",
+        "height": 0.5,
+        "weight": 2.6,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

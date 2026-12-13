@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16472,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/31ADA16432804656B5441F8EA9FE8067.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/31ADA16432804656B5441F8EA9FE8067.png",
+        "evolveText": "1阶进化",
+        "cardName": "蓝鳄",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "053/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P159",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆向喷射",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "大颚宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0159",
+        "pokedexText": "即便牙齿掉了也会不断地重新长出来。嘴里总是长满着４８颗牙齿。",
+        "height": 1.1,
+        "weight": 25.0,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

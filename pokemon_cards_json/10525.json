@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10525,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CFC0E14752FA40FAAB8ECB3ECA65F805.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CFC0E14752FA40FAAB8ECB3ECA65F805.png",
+        "evolveText": "基础",
+        "cardName": "多龙梅西亚",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "056/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P885",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "哀怨宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "885",
+        "pokedexText": "曾经栖息在古代的大海。在重生为幽灵宝可梦后，会在昔日的住处徘徊。",
+        "height": 0.5,
+        "weight": 2.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

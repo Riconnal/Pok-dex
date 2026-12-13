@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9314,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D30B68D3D78B4A068EEB08330553DA6A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D30B68D3D78B4A068EEB08330553DA6A.png",
+        "evolveText": "基础",
+        "cardName": "凯路迪欧",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "039/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P647",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "队列之力",
+                "abilityText": "追加造成自己备战宝可梦数量×20点伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "幼马宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "647",
+        "pokedexText": "通过令自己觉悟，让全身充满力量，变得敏捷，如果跳起来，只能看到残影。",
+        "height": 1.4,
+        "weight": 48.5,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

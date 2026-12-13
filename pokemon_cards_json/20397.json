@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20397,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0ADC595768744740BD01B54BE31E9921.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0ADC595768744740BD01B54BE31E9921.png",
+        "evolveText": "1阶进化",
+        "cardName": "派帕的藏饱栗鼠",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "183/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P0820",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "贪心点单",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可以使用1次。选择自己弃牌区中最多2张「派帕的三明治」，在给对手看过之后加入手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "贪欲宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0820",
+        "pokedexText": "只要发现长有树果的树，即使是在对战当中也会一溜烟地前去采集。",
+        "height": 0.6,
+        "weight": 6.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

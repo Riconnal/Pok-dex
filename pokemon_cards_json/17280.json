@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17280,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E8AC2A0DF9E6449FBC708505C51D973C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E8AC2A0DF9E6449FBC708505C51D973C.png",
+        "evolveText": "2阶进化",
+        "cardName": "土台龟ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "174/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 340,
+        "attribute": "1",
+        "yorenCode": "Y1382",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "森林行进",
+                "abilityText": "造成自己场上【草】宝可梦数量×30伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "丛林重锤",
+                "abilityText": "回复这只宝可梦「50」HP。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

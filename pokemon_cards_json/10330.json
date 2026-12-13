@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10330,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D8897D58EA09461DBA9313F3A4629186.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D8897D58EA09461DBA9313F3A4629186.png",
+        "evolveText": "基础",
+        "cardName": "雪暴马",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "027/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P896",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冻结",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的【基础】宝可梦，无法使用招式。",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "烈马宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "896",
+        "pokedexText": "会从蹄子释放出强力的冷气。性格粗暴，只要是自己想要的东西，就会竭尽全力去抢夺。",
+        "height": 2.2,
+        "weight": 800.0,
+        "illustratorName": [
+            "Jiro Sasumo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

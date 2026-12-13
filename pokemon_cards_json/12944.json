@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12944,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6990C6AC41B641AC970B8EE72393888C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6990C6AC41B641AC970B8EE72393888C.png",
+        "evolveText": "1阶进化",
+        "cardName": "粉蝶蛹",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "008/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P665",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "适应进化",
+                "featureDesc": "这只宝可梦，即使是最初的自己的回合，以及刚被放出的回合也可进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "虫咬",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "喷粉宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0665",
+        "pokedexText": "没有固定的住处。会随心所欲地在山野漫步，储存进化时所需的能量。",
+        "height": 0.3,
+        "weight": 8.4,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

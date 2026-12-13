@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12324,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/06540DE259E0459EBC4B1305E8F4EACE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/06540DE259E0459EBC4B1305E8F4EACE.png",
+        "evolveText": "基础",
+        "cardName": "咩利羊",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "011/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/VYopYv5BiOChVowKpFrNR0lXcV1TkjO2.png",
+        "commodityCode": "CSVH1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P179",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "后踢",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "电球",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "绵毛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "179",
+        "pokedexText": "绒毛摩擦产生的电力会被储存起来。如果觉得可爱而直接用手碰它的话，就会被啪地一下电得又麻又痛。",
+        "height": 0.6,
+        "weight": 7.8,
+        "illustratorName": [
+            "Yukiko Baba"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 皮卡丘&皮皮&草苗龟&索财灵",
+                "commodityCode": "CSVH1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

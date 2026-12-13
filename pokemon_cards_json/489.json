@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 489,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5EA57FD1E907453B85F9C0DAE443DAFA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5EA57FD1E907453B85F9C0DAE443DAFA.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷电兽",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "058/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P310",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "伏特启动",
+                "featureDesc": "如果自己是后攻玩家，则在对战准备中将宝可梦放于场上时，可将这张卡牌从手牌以反面朝上的状态放于场上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "双重充能",
+                "abilityText": "若希望，可将自己手牌中最多2张基本能量，附着于1只备战宝可梦身上。",
+                "abilityCost": "4",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "放电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "310",
+        "pokedexText": "一直在从鬃毛中放电。会在自己头上制造雷云，然后劈下闪电进行攻击。",
+        "height": 1.5,
+        "weight": 40.2,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

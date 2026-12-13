@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5713,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D44FC905646849379EE2973D4BEE3FD2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D44FC905646849379EE2973D4BEE3FD2.png",
+        "evolveText": "基础",
+        "cardName": "啪嚓海胆",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "042/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P871",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "团团旋转",
+                "abilityText": "给对手的所有宝可梦，各造成10点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "海胆宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "871",
+        "pokedexText": "能从刺的尖端放电。会用锐利的牙齿刮取附在岩石上的海藻吃。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

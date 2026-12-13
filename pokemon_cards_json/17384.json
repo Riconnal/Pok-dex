@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17384,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3C991D31BF9B4B27BA082D63CEBFD23C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3C991D31BF9B4B27BA082D63CEBFD23C.png",
+        "evolveText": "基础",
+        "cardName": "哎呀球菇",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "007/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P590",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "孢子弹",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0590",
+        "pokedexText": "喜欢潮湿的土地。会喷出有毒的孢子驱散靠近自己的敌人。",
+        "height": 0.2,
+        "weight": 1.0,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

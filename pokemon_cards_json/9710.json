@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9710,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2622B52741EC471FA3FDE47F3A8A2D73.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2622B52741EC471FA3FDE47F3A8A2D73.png",
+        "evolveText": "1阶进化",
+        "cardName": "蜂女王",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "029/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P416",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蜂蜜潮",
+                "abilityText": "将自己手牌中任意数量的「甜甜蜜」给对手查看，造成其张数×60点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "60×"
+            },
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "蜂巢宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "416",
+        "pokedexText": "自由自在地指挥孩子们与敌人战斗。孩子们会为了蜂女王而拼上性命。",
+        "height": 1.2,
+        "weight": 38.5,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

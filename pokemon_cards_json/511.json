@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 511,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1C48022C644D41B68C48641496809BD2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1C48022C644D41B68C48641496809BD2.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 臭臭泥",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "080/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P089",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "胡吃海喝",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。查看对手牌库上方6张卡牌，将其中任意数量的物品，放于弃牌区。将剩余的卡牌放回牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "垃圾射击",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "污泥宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "089",
+        "pokedexText": "意外地沉稳友好，但如果一直不给它垃圾吃，就会开始破坏家具当食物吃。",
+        "height": 1.0,
+        "weight": 52.0,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

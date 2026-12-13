@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14696,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/71EA5F4A24B64FAB857F91175416869F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/71EA5F4A24B64FAB857F91175416869F.png",
+        "evolveText": "基础",
+        "cardName": "超梦ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "039/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 230,
+        "attribute": "4",
+        "yorenCode": "Y1335",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "转移充能",
+                "abilityText": "选择自己弃牌区中最多2张「基本【超】能量」，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "光子强念",
+                "abilityText": "追加造成自己所有宝可梦身上附着的【超】能量数量×30伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "10+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

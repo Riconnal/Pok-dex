@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1203,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/38103AA761F647C185193C7F56A64805.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/38103AA761F647C185193C7F56A64805.png",
+        "evolveText": "基础",
+        "cardName": "花舞鸟",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "116/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P741",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "生命舞曲",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将自己牌库中的最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "晃晃巴掌",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "741",
+        "pokedexText": "摇摇摆摆地放松自己。这之后，将提高的精神力量瞄准敌人发射出去。",
+        "height": 0.6,
+        "weight": 3.4,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

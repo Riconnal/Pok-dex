@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8988,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D3B692A37EF24895BE7B2A362FF0FFD4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D3B692A37EF24895BE7B2A362FF0FFD4.png",
+        "evolveText": "基础",
+        "cardName": "花舞鸟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "001/011",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/16/10/ITeuo4G6c9olJohoT5nyC0434QGmAmBN.png",
+        "commodityCode": "CSJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P741",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "热血课程",
+                "featureDesc": "只要这只宝可梦在场上，自己所有的「汇流」宝可梦，受到对手宝可梦的招式的伤害「-20」。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "热情水滴",
+                "abilityText": "将5个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "2,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "741",
+        "pokedexText": "吸食了朱红色花蜜的花舞鸟。训练家弄错指示的话就会非常生气。是情感变化非常剧烈的家伙。",
+        "height": 0.6,
+        "weight": 3.4,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球/高级球礼盒：宝可梦艺术插画庆典 景",
+                "commodityCode": "CSJC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

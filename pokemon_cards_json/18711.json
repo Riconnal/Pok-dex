@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18711,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E213DF9B41B54F1C8E30A1EEA07517F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E213DF9B41B54F1C8E30A1EEA07517F5.png",
+        "evolveText": "1阶进化",
+        "cardName": "普隆隆姆",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "141/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P0966",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "卷土重来",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成90伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "勇往直前",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×100伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "100×"
+            }
+        ],
+        "pokemonCategory": "多汽缸宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0966",
+        "pokedexText": "用排气的声音猛烈地威吓对手。会从圆筒形的嘴巴吐出舌头并喷洒毒液。",
+        "height": 1.8,
+        "weight": 120.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

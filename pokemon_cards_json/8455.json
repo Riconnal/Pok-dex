@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8455,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AABC8D3E726D439FB37A5DCA631CA546.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AABC8D3E726D439FB37A5DCA631CA546.png",
+        "evolveText": "1阶进化",
+        "cardName": "白蓬蓬",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "039/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P830",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "全满种子",
+                "abilityText": "选择自己的1只备战宝可梦，回复其全部HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "1",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "棉饰宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "830",
+        "pokedexText": "用它头上的棉絮制成的线有着十分美丽动人的光泽，是伽勒尔地区的名产。",
+        "height": 0.5,
+        "weight": 2.5,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13852,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0E2F6336DF574DD286E2EBADEB3A0180.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0E2F6336DF574DD286E2EBADEB3A0180.png",
+        "evolveText": "V进化",
+        "cardName": "月亮伊布VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "06 14/15",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/09/mf87r3dhJuXKiyGGiM6kuKveiNBYoNnZ.png",
+        "commodityCode": "CBB2C",
+        "rarity": "21",
+        "rarityText": "★★★",
+        "hp": 310,
+        "attribute": "7",
+        "yorenCode": "Y822",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "黑暗信号",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择对手的1只备战宝可梦，将其与战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "极巨恶霸",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦【VMAX】【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.2",
+                "commodityCode": "CBB2C"
+            }
+        ],
+        "pokemonType": "2",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13676,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/179FC590B50C4E64A5D568363C9D7433.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/179FC590B50C4E64A5D568363C9D7433.png",
+        "evolveText": "基础",
+        "cardName": "拖拖蚓",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "031/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/BF26VcCOoSRchOKfkBasEFswQRW1gtEi.png",
+        "commodityCode": "CSVH2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P0968",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "营养铁质",
+                "featureDesc": "如果这只宝可梦身上附着了3个及以上【钢】能量的话，则这只宝可梦的最大HP「+100」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "刺穿",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "蚯蚓宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0968",
+        "pokedexText": "遭到敌人攻击时，会把体毛当做拳头使用，朝着敌人大秀拳头风暴。",
+        "height": 2.5,
+        "weight": 310.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 路卡利欧&甲贺忍蛙&藏玛然特&獒教父",
+                "commodityCode": "CSVH2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

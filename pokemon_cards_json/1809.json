@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1809,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/43E3BD0D9C0646B18A7F080D79CA9416.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/43E3BD0D9C0646B18A7F080D79CA9416.png",
+        "evolveText": "基础",
+        "cardName": "多丽米亚",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "224/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P676",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "报恩",
+                "abilityText": "若希望，可从牌库上方抽取卡牌，直到自己的手牌数量为5张为止。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "贵宾犬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "676",
+        "pokedexText": "在遥远过去的卡洛斯地区，被授予了护卫国王职责的宝可梦。",
+        "height": 1.2,
+        "weight": 28.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

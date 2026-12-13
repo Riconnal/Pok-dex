@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17746,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5D967454CF6A439CB4D15D5CDB0AEC81.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5D967454CF6A439CB4D15D5CDB0AEC81.png",
+        "evolveText": "基础",
+        "cardName": "晶光芽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "117/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P0969",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩石射击",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "矿石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0969",
+        "pokedexText": "成分为毒的结晶看起来就像是花瓣。会像撒花粉一样撒出毒粉来保护自身安全。",
+        "height": 0.7,
+        "weight": 8.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

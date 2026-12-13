@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7462,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FAE410CC892E4D1997AD1481EA3E8DE6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FAE410CC892E4D1997AD1481EA3E8DE6.png",
+        "evolveText": "基础",
+        "cardName": "贪心栗鼠",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "053/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P819",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "捡了就吃",
+                "abilityText": "选择自己弃牌区中的1张「宝可梦道具」，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "啃咬",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "贪吃宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "819",
+        "pokedexText": "由于它无论何时都在吃树果，使得它比外表看起来还要顽强。会出现在田地里寻找树果。",
+        "height": 0.3,
+        "weight": 2.5,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3496,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DFABD4F2183A4458B706B23F86517697.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DFABD4F2183A4458B706B23F86517697.png",
+        "evolveText": "基础",
+        "cardName": "大嘴娃GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "090/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 170,
+        "attribute": "8",
+        "yorenCode": "Y421",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "魅惑眨眼",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。查看对手的手牌，将其中任意数量的【基础】宝可梦，放于对手备战区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "活力啃咬",
+                "abilityText": "追加造成对手备战宝可梦数量×30点伤害。",
+                "abilityCost": "8,11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "大食客GX",
+                "abilityText": "查看对手的手牌，将其中的支援者，全部放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "8,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "illustratorName": [
+            "ConceptLab"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

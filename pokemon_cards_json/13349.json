@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13349,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/457FD49544BC4F0BB994890F9EB2633E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/457FD49544BC4F0BB994890F9EB2633E.png",
+        "evolveText": "2阶进化",
+        "cardName": "水晶灯火灵",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "024/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "2",
+        "yorenCode": "P609",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连锁燃烧",
+                "abilityText": "追加造成对手战斗宝可梦身上附着的能量数量×50伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "引诱宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0609",
+        "pokedexText": "据说在用水晶灯火灵来充当照明设备的房子里，丧事会接连不断。",
+        "height": 1.0,
+        "weight": 34.3,
+        "illustratorName": [
+            "Haru Akasaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

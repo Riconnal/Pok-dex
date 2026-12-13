@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5523,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1C0ACA75340A4154AE53459DDD4A0E24.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1C0ACA75340A4154AE53459DDD4A0E24.png",
+        "evolveText": "基础",
+        "cardName": "烈空坐",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "093/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "12",
+        "rarityText": "A",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P384",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "奇幻爆破",
+                "abilityText": "将附着于这只宝可梦身上的所有基本能量放于弃牌区，造成放于弃牌区的基本能量的属性种类数量×80点伤害。",
+                "abilityCost": "1,4,6",
+                "abilityDamage": "80×"
+            }
+        ],
+        "pokemonCategory": "天空宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "384",
+        "pokedexText": "因为飞行在高空的臭氧层中，迄今为止没人见过它的样子。",
+        "height": 7.0,
+        "weight": 206.5,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12314,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/79BF7F56426140199642024BA1340CCF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/79BF7F56426140199642024BA1340CCF.png",
+        "evolveText": "基础",
+        "cardName": "蘑蘑菇",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "001/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/VYopYv5BiOChVowKpFrNR0lXcV1TkjO2.png",
+        "commodityCode": "CSVH1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P285",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸取",
+                "abilityText": "回复这只宝可梦「10」HP。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "285",
+        "pokedexText": "喜欢潮湿的地方，白天会呆在森林的树荫里一动不动。会从头上放出毒粉。",
+        "height": 0.4,
+        "weight": 4.5,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 皮卡丘&皮皮&草苗龟&索财灵",
+                "commodityCode": "CSVH1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

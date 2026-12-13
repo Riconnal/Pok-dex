@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14660,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EBC7AD85D5F64FD4BC50D4191E78747D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EBC7AD85D5F64FD4BC50D4191E78747D.png",
+        "evolveText": "2阶进化",
+        "cardName": "美丽花",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "003/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P182",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "催眠粉",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "强力之舞",
+                "abilityText": "抛掷与这只宝可梦身上附着的能量数量相同次数的硬币，造成正面次数×90伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "90×"
+            }
+        ],
+        "pokemonCategory": "花宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0182",
+        "pokedexText": "有时能看到美丽花聚在一起做着像是跳舞一样的动作。据说这是呼唤太阳的仪式。",
+        "height": 0.4,
+        "weight": 5.8,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

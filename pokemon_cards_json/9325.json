@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9325,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8280B14D9DB144E08B756CC2E170DB98.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8280B14D9DB144E08B756CC2E170DB98.png",
+        "evolveText": "1阶进化",
+        "cardName": "宝石海星",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "050/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P121",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "力量宝石",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "60"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "谜宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "121",
+        "pokedexText": "当它释放强烈的精神力量时，被称为核心的器官就会发出七彩的光芒。",
+        "height": 1.1,
+        "weight": 80.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

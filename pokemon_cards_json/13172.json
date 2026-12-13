@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13172,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/98D89DFA6CBF432BAB09F25C21A7E477.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/98D89DFA6CBF432BAB09F25C21A7E477.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴雪王",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "009/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P460",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "冻结灾祸",
+                "featureDesc": "只要这只宝可梦在场上，双方所有的宝可梦，无法回复HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "增量拳",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "树冰宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0460",
+        "pokedexText": "静静地生活在万年积雪的山脉。会引发暴风雪来隐藏自己。",
+        "height": 2.2,
+        "weight": 135.5,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

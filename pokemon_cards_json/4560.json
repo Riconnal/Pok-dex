@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4560,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/48C5A32B566C4AE9A8A95C06C24F0783.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/48C5A32B566C4AE9A8A95C06C24F0783.png",
+        "evolveText": "基础",
+        "cardName": "毛毛角羊V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "172/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "11",
+        "yorenCode": "Y548",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "柔软羊毛",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "复仇爆破",
+                "abilityText": "追加造成对手已经获得的奖赏卡张数×30点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

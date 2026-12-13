@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 985,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2DAC0BEB1D8B4FED83A7D62BF15DC48C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2DAC0BEB1D8B4FED83A7D62BF15DC48C.png",
+        "evolveText": "基础",
+        "cardName": "水跃鱼",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "022/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P258",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蓄水",
+                "abilityText": "将自己牌库中最多3张【水】能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "沼鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "258",
+        "pokedexText": "会用头上的鳍感知水流，从而了解周围的情况。有着能举起岩石的力量。",
+        "height": 0.4,
+        "weight": 7.6,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

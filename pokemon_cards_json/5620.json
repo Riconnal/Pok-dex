@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5620,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/051889188B294F279CEEEC44E74E8E6D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/051889188B294F279CEEEC44E74E8E6D.png",
+        "evolveText": "基础",
+        "cardName": "基格尔德",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "055/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P718",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "核心复仇者",
+                "abilityText": "如果自己的剩余奖赏卡张数，比对手的剩余奖赏卡张数多的话，则追加造成80点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "秩序宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "718",
+        "pokedexText": "所有基格尔德・细胞聚集后诞生而成。会用武力镇压破坏生态系统者。",
+        "height": 4.5,
+        "weight": 610.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

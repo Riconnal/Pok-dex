@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9766,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5EDECE0782C54FF3A46A203B3B6AEE86.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5EDECE0782C54FF3A46A203B3B6AEE86.png",
+        "evolveText": "基础",
+        "cardName": "长尾怪手",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "108/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P190",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶作剧之尾",
+                "abilityText": "查看对手牌库上方1张卡牌，再放回原处。若希望，可重洗对手的牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "长尾宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "190",
+        "pokedexText": "拥有如同手掌般灵活的尾巴。栖息在树上，有古书将其叙述为只有一只手的奇妙宝可梦。",
+        "height": 0.8,
+        "weight": 11.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

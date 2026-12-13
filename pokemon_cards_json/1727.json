@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1727,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C9CD4238C9FF4B8BB9000EFD0AD5F3F9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C9CD4238C9FF4B8BB9000EFD0AD5F3F9.png",
+        "evolveText": "基础",
+        "cardName": "玛沙那",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "142/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P307",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "真气头锤",
+                "abilityText": "在下一个自己的回合，这个宝可梦无法使用「真气头锤」。",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "冥想宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "307",
+        "pokedexText": "总是在深山里修行。通过冥想提高精神力后，身体就会飘浮起来。",
+        "height": 0.6,
+        "weight": 11.2,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

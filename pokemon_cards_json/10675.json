@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10675,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2CB13FC179444C29A8D5724648FDED03.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2CB13FC179444C29A8D5724648FDED03.png",
+        "evolveText": "1阶进化",
+        "cardName": "坚果哑铃",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "090/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P598",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "粉碎鞭打",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "刺球宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "598",
+        "pokedexText": "用尖刺刺裂岩壁之后，它会用触手的尖端接触裂缝吸收营养。",
+        "height": 1.0,
+        "weight": 110.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

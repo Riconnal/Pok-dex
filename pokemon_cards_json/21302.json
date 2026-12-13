@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21302,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DEBD7214D3F8495DB1890278C8B4BECF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DEBD7214D3F8495DB1890278C8B4BECF.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 三地鼠",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "01 04/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 110,
+        "attribute": "8",
+        "yorenCode": "P051",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三行宾果",
+                "abilityText": "如果自己的手牌数量不为3张的话，则这个招式失败。",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "鼹鼠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0051",
+        "pokedexText": "金属材质的胡须很重，所以速度不怎么快，但有着能挖穿坚硬岩盘的力量。",
+        "height": 0.7,
+        "weight": 66.6,
+        "illustratorName": [
+            "Dsuke"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19866,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/09F3138C8D4A42F88652771AB337E022.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/09F3138C8D4A42F88652771AB337E022.png",
+        "evolveText": "基础",
+        "cardName": "席多蓝恩",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "122/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P485",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摔碎",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "钢铁爆破",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "火山口宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0485",
+        "pokedexText": "栖息在火山的洞穴里。用十字形的爪子钩住墙壁和洞顶爬来爬去。",
+        "height": 1.7,
+        "weight": 430.0,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

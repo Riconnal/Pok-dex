@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15997,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C7FAA27880C8428A8908755D39CBCB81.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C7FAA27880C8428A8908755D39CBCB81.png",
+        "evolveText": "基础",
+        "cardName": "迷你芙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "004/052",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/05/10/xRZYQ7OO2OAPAog4T609qIqvD3zQxN15.png",
+        "commodityCode": "CSVL2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P0928",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "营养素",
+                "abilityText": "回复自己1只宝可梦「30」HP。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "汁液喷吐",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "橄榄宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0928",
+        "pokedexText": "从头上的果实喷出油，以此保护自己不受敌人攻击。那种油苦涩到能让人跳起来。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "游历专题包",
+                "commodityCode": "CSVL2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

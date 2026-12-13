@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10315,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5063232EEB804BCEB4FDC9EA762034C8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5063232EEB804BCEB4FDC9EA762034C8.png",
+        "evolveText": "1阶进化",
+        "cardName": "冰鬼护",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "012/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P362",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "巨口",
+                "abilityText": "在这个回合，如果从手牌使出了「小菘」的话，则追加造成130点伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "130+"
+            }
+        ],
+        "pokemonCategory": "脸面宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "362",
+        "pokedexText": "拥有火焰也无法融化的冰之躯体。能让空气中的水分在一瞬间冻结。",
+        "height": 1.5,
+        "weight": 256.5,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

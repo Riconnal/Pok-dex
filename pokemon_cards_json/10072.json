@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10072,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D28562BA4DCB4EA6BBBA14160681B5F7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D28562BA4DCB4EA6BBBA14160681B5F7.png",
+        "evolveText": "基础",
+        "cardName": "木木枭",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "157/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P722",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞扑",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成10点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "草羽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "722",
+        "pokedexText": "在狭窄黑暗的地方会很平静。有时候也会用训练家的怀抱或包包代替巢穴。",
+        "height": 0.3,
+        "weight": 1.5,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

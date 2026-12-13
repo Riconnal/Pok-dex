@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12527,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DC05F47518E14F089BBF2ADC99CA0F84.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DC05F47518E14F089BBF2ADC99CA0F84.png",
+        "evolveText": "基础",
+        "cardName": "雷吉艾斯",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "034/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P378",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "雷吉之门",
+                "abilityText": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暴雪制约",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的「宝可梦V」，无法使用招式。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "冰山宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "378",
+        "pokedexText": "会操控冰冷至零下２００度的冷气，将接近自己的家伙一下子冰镇起来。",
+        "height": 1.8,
+        "weight": 175.0,
+        "illustratorName": [
+            "aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

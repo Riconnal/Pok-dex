@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2608,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/37420030172342558E9274B0C7CBDA0D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/37420030172342558E9274B0C7CBDA0D.png",
+        "evolveText": "基础",
+        "cardName": "急冻鸟",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "027/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P144",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暴雪之幕",
+                "featureDesc": "只要这只宝可梦在战斗场上，自己备战区的所有【水】宝可梦，当对手从手牌使出支援者时，不受其效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "极寒旋风",
+                "abilityText": "将附着于这只宝可梦身上的2个【水】能量，转附于1只备战宝可梦身上。",
+                "abilityCost": "3,3",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "冰冻宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "144",
+        "pokedexText": "传说的鸟宝可梦。能冻结空气中的水分，制造出暴风雪。",
+        "height": 1.7,
+        "weight": 55.4,
+        "illustratorName": [
+            "Yusuke Ohmura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

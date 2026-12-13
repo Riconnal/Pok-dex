@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6731,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/956EC89017444625A18F5B4E3AA93C01.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/956EC89017444625A18F5B4E3AA93C01.png",
+        "evolveText": "1阶进化",
+        "cardName": "胖嘟嘟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "042/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P593",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沉入淤水",
+                "abilityText": "造成自己弃牌区中【水】能量张数×10点伤害。",
+                "abilityCost": "3,3",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "漂浮宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "593",
+        "pokedexText": "每到满月时，胖嘟嘟会成群结队地来到海面上。这么做是为了等待猎物上门。",
+        "height": 2.2,
+        "weight": 135.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

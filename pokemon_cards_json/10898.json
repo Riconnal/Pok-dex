@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10898,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/75534CFF1FF64970A8DCF089CEC91894.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/75534CFF1FF64970A8DCF089CEC91894.png",
+        "evolveText": "1阶进化",
+        "cardName": "大舌舔",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "208/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "11",
+        "yorenCode": "P463",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "舌头拍击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "舔舔宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "463",
+        "pokedexText": "拥有不可思议的舌头，全伸出来能有身体的数倍之长。其不可思议之谜至今仍未解开。",
+        "height": 1.7,
+        "weight": 140.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

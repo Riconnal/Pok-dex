@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8652,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C433E4E1D89E4B61956218B7EC84AFF3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C433E4E1D89E4B61956218B7EC84AFF3.png",
+        "evolveText": "1阶进化",
+        "cardName": "河马兽",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "227/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P450",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "沙尘压制",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "6,6,6,11",
+                "abilityDamage": "220"
+            }
+        ],
+        "pokemonCategory": "重量宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "450",
+        "pokedexText": "生气的时候非常凶暴。会喷出储存在体内的沙子来引发沙尘暴。",
+        "height": 2.0,
+        "weight": 300.0,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6069,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E19B648E66984C1DA6950A630822EAAC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E19B648E66984C1DA6950A630822EAAC.png",
+        "evolveText": "基础",
+        "cardName": "基拉祈",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "030/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "12",
+        "rarityText": "A",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "P385",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "梦之启示",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。查看自己牌库上方2张卡牌，选择其中1张卡牌，加入手牌。将剩余的卡牌，放回牌库上方。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "奇幻星星",
+                "abilityText": "选择自己牌库中最多7张基本能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "5,6,8",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "祈愿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "385",
+        "pokedexText": "每１０００年让它听一次清澈的歌声，就能让它维持７天的清醒。",
+        "height": 0.3,
+        "weight": 1.1,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

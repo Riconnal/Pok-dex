@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7482,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F569D1C8C3314B82B57060FA141014B2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F569D1C8C3314B82B57060FA141014B2.png",
+        "evolveText": "基础",
+        "cardName": "帝王拿波V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "073/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "3",
+        "yorenCode": "Y781",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "帝王之眼",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手场上的【基础】宝可梦（除「拥有规则的宝可梦」外）的特性，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "螺旋切",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，转附于备战宝可梦身上。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

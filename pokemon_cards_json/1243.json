@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1243,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FC4CC8DA049A4EC489C920B5F61AA142.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FC4CC8DA049A4EC489C920B5F61AA142.png",
+        "evolveText": "1阶进化",
+        "cardName": "头巾混混",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "156/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P560",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "危险头击",
+                "abilityText": "如果对手的战斗宝可梦是【基础】宝可梦的话，则追加造成50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "恶党宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "560",
+        "pokedexText": "把蜕下来的皮往上提，减少伤害的同时使出脚踢！头上的冠越大，似乎地位越高。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

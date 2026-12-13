@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20503,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/33D77D1A5C444EBEB3C8C451F7E4EB26.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/33D77D1A5C444EBEB3C8C451F7E4EB26.png",
+        "evolveText": "基础",
+        "cardName": "洛托姆",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "075/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P479",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "惊吓",
+                "abilityText": "在不看正面的前提下选择对手1张手牌，查看那张卡牌的正面后放回对手牌库并重洗牌库。",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "配件秀",
+                "abilityText": "造成自己所有宝可梦身上放有的「宝可梦道具」数量×30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "等离子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0479",
+        "pokedexText": "如同电一般的身体能够进入到一部分机器里，并将其作为躯体来恶作剧。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "Yoshimi Miyoshi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

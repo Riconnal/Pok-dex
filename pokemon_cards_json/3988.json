@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3988,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DE3AFAD224FE41E2B1686689E9013F7D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DE3AFAD224FE41E2B1686689E9013F7D.png",
+        "evolveText": "基础",
+        "cardName": "凯罗斯",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "005/023",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/czrf3Mdj257BezhKnB3o4vBdppMqIdQW.png",
+        "commodityCode": "CSMPaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P127",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "天井投掷",
+                "abilityText": "抛掷1次硬币如果为正面，则将对手的战斗宝可梦，与放于其身上的所有卡牌，放回对手的手牌。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "极落钳",
+                "abilityText": "none",
+                "abilityCost": "1,1",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "锹形虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "127",
+        "pokedexText": "用角一击连大树都能折断。在阿罗拉，锹农炮虫是它最大的竞争者。",
+        "height": 1.5,
+        "weight": 55.0,
+        "illustratorName": [
+            "DemizuPosuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 草",
+                "commodityCode": "CSMPaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7818,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6958B9D8DD58415AAB921230D3D90E08.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6958B9D8DD58415AAB921230D3D90E08.png",
+        "evolveText": "基础",
+        "cardName": "迷唇姐",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "057/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P124",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重抽取",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幻惑之舞",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "人形宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "124",
+        "pokedexText": "神奇的叫声听起来就像人类的语言一样。也有些音乐家会谱写一些让迷唇姐唱的曲子。",
+        "height": 1.4,
+        "weight": 40.6,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

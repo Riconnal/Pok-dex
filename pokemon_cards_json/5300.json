@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5300,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D60E98F8FCCF48C48A234DEFE8E5DADC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D60E98F8FCCF48C48A234DEFE8E5DADC.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 双弹瓦斯",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "028/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "Y582",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "化学变化气体",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手场上宝可梦的特性（除「化学变化气体」外），全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "腐坏毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为4个。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "毒气宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "110",
+        "pokedexText": "会吸收大气中的污染成分，然后吐出新鲜的空气，这就是它的排泄方式。",
+        "height": 3.0,
+        "weight": 16.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

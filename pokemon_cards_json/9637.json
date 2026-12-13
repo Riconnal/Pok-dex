@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9637,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7C043C66A0814766BDE83F2762D0ED11.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7C043C66A0814766BDE83F2762D0ED11.png",
+        "evolveText": "基础",
+        "cardName": "谢米V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "133/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 190,
+        "attribute": "1",
+        "yorenCode": "Y967",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "振翅",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "复仇爆破",
+                "abilityText": "追加造成对手已经获得的奖赏卡张数×40点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexText": "",
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

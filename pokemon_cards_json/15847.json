@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15847,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2A0F9AB047BC4811BE95DB3506E05A26.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2A0F9AB047BC4811BE95DB3506E05A26.png",
+        "evolveText": "2阶进化",
+        "cardName": "爆音怪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "109/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "11",
+        "yorenCode": "P295",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "骤然高吼",
+                "abilityText": "将对手的战斗宝可梦，以及放于其身上的所有卡牌，放于弃牌区。在这个回合，如果这只宝可梦没有从「吼爆弹」进化而来的话，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "甩头猛撞",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "噪音宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0295",
+        "pokedexText": "它不仅仅会大喊大叫。为了和伙伴相互传情达意，它会从身体的洞里发出各种各样的音色。",
+        "height": 1.5,
+        "weight": 84.0,
+        "illustratorName": [
+            "LINNE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

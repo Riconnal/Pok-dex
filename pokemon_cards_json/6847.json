@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6847,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A10E4A790DEE438DABF9A9F9E38B8508.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A10E4A790DEE438DABF9A9F9E38B8508.png",
+        "evolveText": "基础",
+        "cardName": "妙喵",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "048/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P677",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "祈求",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "自制宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "677",
+        "pokedexText": "虽然拥有可以弹飞职业摔角手的精神力量，却因无法好好控制而感到烦恼。",
+        "height": 0.3,
+        "weight": 3.5,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

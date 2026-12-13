@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18520,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF17C112054C43A2BD85018CCBA8155D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF17C112054C43A2BD85018CCBA8155D.png",
+        "evolveText": "1阶进化",
+        "cardName": "蒂蕾喵",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "22 07/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/17/15/pvwRPUhsrX1mH92Sqsv4E2bLSFIfQ2FN.png",
+        "commodityCode": "CBB5C",
+        "rarity": "21",
+        "rarityText": "★★★",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P0907",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "魔法叶",
+                "abilityText": "抛掷1次硬币，如果为正面，则追加造成30伤害，回复这只宝可梦「30」HP。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "草猫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0907",
+        "pokedexText": "莉可的搭档，由新叶喵进化而来。\n使用藤蔓和花苞进行对战。",
+        "height": 0.9,
+        "weight": 12.2,
+        "illustratorName": [
+            "Lyu YiFei"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.5",
+                "commodityCode": "CBB5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

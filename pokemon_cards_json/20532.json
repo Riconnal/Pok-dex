@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20532,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5AE251649FCD42E09354FC75A6586E8A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5AE251649FCD42E09354FC75A6586E8A.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的沙基拉斯",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "108/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P0247",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "爆裂觉醒",
+                "abilityText": "选择自己牌库中1张从这只宝可梦进化而来的卡牌，放于这只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "子弹宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0247",
+        "pokedexText": "这种蛹会猛烈地喷出在体内压缩好的气体，让自己飞起来搞破坏。",
+        "height": 1.2,
+        "weight": 152.0,
+        "illustratorName": [
+            "Izucch"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

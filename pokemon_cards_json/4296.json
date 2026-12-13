@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4296,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/703B2A95D8C7411CA980B8D2FC0A7D58.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/703B2A95D8C7411CA980B8D2FC0A7D58.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 喵喵",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "130/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "Y509",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "磨爪",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「劈开」的伤害「+60」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "妖怪猫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "052",
+        "pokedexText": "和好战的海洋民族一起生活，久而久之身体的各个地方就都变成了黑铁。",
+        "height": 0.4,
+        "weight": 7.5,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

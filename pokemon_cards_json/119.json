@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 119,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4736D983F6D143DB90224BF8CC270833.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4736D983F6D143DB90224BF8CC270833.png",
+        "evolveText": "1阶进化",
+        "cardName": "猛火猴",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "019/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P391",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰灼烧",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "顽皮宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "391",
+        "pokedexText": "利用天花板和墙壁使出空中攻击。尾部的火焰也是武器之一。",
+        "height": 0.9,
+        "weight": 22.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

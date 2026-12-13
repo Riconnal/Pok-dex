@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15427,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/961EB485AA8D43C6A592D704EFF8DA6A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/961EB485AA8D43C6A592D704EFF8DA6A.png",
+        "evolveText": "1阶进化",
+        "cardName": "墓扬犬ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "17 07/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/12/14/H7gH44foH9kEBIaBRU3eiaORGsCpcavj.png",
+        "commodityCode": "CBB3C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 260,
+        "attribute": "5",
+        "yorenCode": "Y1310",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啃住",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "扫墓",
+                "abilityText": "追加造成自己弃牌区中【超】宝可梦的张数×10伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "160+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.3",
+                "commodityCode": "CBB3C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

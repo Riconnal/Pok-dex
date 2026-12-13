@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16269,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CCB7E33673A4407BB234071EDD57881A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CCB7E33673A4407BB234071EDD57881A.png",
+        "evolveText": "1阶进化",
+        "cardName": "蝶结萌虻",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "103/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P743",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冗余花粉",
+                "abilityText": "在下一个自己的回合，受到这个招式影响的宝可梦【昏厥】时，多拿取2张奖赏卡。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "蜂虻宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0743",
+        "pokedexText": "用花粉和花蜜制作团子。依调配的种类和剂量不同，团子的效果也不一样。",
+        "height": 0.2,
+        "weight": 0.5,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

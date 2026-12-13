@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9516,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8FF4753536C0414FA7E3D4C251AECF5B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8FF4753536C0414FA7E3D4C251AECF5B.png",
+        "evolveText": "1阶进化",
+        "cardName": "远古巨蜓",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "012/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P469",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之羽",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "广域之翼",
+                "abilityText": "如果自己的手牌张数，比对手的手牌张数多的话，则追加造成80点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "勾蜓宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "469",
+        "pokedexText": "可以用６条腿抱住成年人，轻轻松松地飞行。用尾翅保持平衡。",
+        "height": 1.9,
+        "weight": 51.5,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3498,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/715CC09375AE47E5A047B449F7CB04E5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/715CC09375AE47E5A047B449F7CB04E5.png",
+        "evolveText": "基础",
+        "cardName": "四颚针龙&恶食大王GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "092/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 280,
+        "attribute": "10",
+        "yorenCode": "Y423",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暴食",
+                "featureDesc": "在自己的回合可以使用1次。将自己手牌中的1张宝可梦放于弃牌区。然后，回复这只宝可梦「60」点HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "喷射凶针",
+                "abilityText": "none",
+                "abilityCost": "5,7,11",
+                "abilityDamage": "180"
+            },
+            {
+                "abilityName": "混沌命令GX",
+                "abilityText": "将自己的奖赏卡全部正面朝上。（在对战结束前，一直保持正面朝上状态。）如果追加附有【超】能量和【恶】能量各1个的话，则拿取2张自己的奖赏卡。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,12",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

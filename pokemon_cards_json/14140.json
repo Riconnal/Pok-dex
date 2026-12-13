@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14140,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/10B310CDCCB24EE18DF38804B9BA356E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/10B310CDCCB24EE18DF38804B9BA356E.png",
+        "evolveText": "基础",
+        "cardName": "萨戮德",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "010/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P893",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强行拖出",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，给新出场的宝可梦造成20点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "三连鞭",
+                "abilityText": "抛掷3次硬币，造成正面次数×70点伤害。",
+                "abilityCost": "1,1",
+                "abilityDamage": "70×"
+            }
+        ],
+        "pokemonCategory": "恶猿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "893",
+        "pokedexText": "成群结队地在密林中生活。攻击性很强，森林中栖息的宝可梦都很怕它。",
+        "height": 1.8,
+        "weight": 70.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

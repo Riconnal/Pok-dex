@@ -1,0 +1,49 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20020,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6462E8098FA44F2DA1DBA5E03FE44E38.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6462E8098FA44F2DA1DBA5E03FE44E38.png",
+        "evolveText": "基础",
+        "cardName": "阿响的皮丘",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "069/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "4",
+        "yorenCode": "P0172",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "霹雳电抽",
+                "abilityText": "从自己牌库上方抽取1张卡牌。",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "小鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0172",
+        "pokedexText": "不擅长存储电力。只要受到什么惊吓，就会立马放电。",
+        "height": 0.3,
+        "weight": 2.0,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

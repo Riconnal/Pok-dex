@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16003,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/880708F70C6C4E509524825598118581.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/880708F70C6C4E509524825598118581.png",
+        "evolveText": "1阶进化",
+        "cardName": "狠辣椒",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "010/052",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/05/10/xRZYQ7OO2OAPAog4T609qIqvD3zQxN15.png",
+        "commodityCode": "CSVL2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P0952",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "双重属性",
+                "featureDesc": "只要这只宝可梦在场上，属性变为【草】和【火】2种。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "辛辣头击",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "热辣宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0952",
+        "pokedexText": "把辣味成分转换成火之能量，然后从红色的头朝四周发射出辣到爆炸的火焰。",
+        "height": 0.9,
+        "weight": 15.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "游历专题包",
+                "commodityCode": "CSVL2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

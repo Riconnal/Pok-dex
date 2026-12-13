@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 143,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CAAEF298C4C749A5BD566CFD0AE77D1C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CAAEF298C4C749A5BD566CFD0AE77D1C.png",
+        "evolveText": "基础",
+        "cardName": "骑拉帝纳◇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "043/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "4",
+        "rarityText": "PR",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "P487",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "混沌之星",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将自己手牌中的2张【超】能量，附着于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "危急潜袭",
+                "abilityText": "将附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "5,5,5,5",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "在1副卡组中只能放入1张同名的◇（棱镜之星）卡。这张卡牌不会被放入弃牌区，而会被放入放逐区。",
+        "pokemonCategory": "反抗宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "487",
+        "pokedexText": "因为性格粗暴而被驱逐，一直待在毁坏的世界里，静静地看着原来的世界。",
+        "height": 6.9,
+        "weight": 650.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "4"
+    }
+}

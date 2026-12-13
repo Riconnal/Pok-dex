@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16541,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1B6C33D0062D43F2891F4F45E604DDD8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1B6C33D0062D43F2891F4F45E604DDD8.png",
+        "evolveText": "基础",
+        "cardName": "沙铁皮",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "132/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P0989",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "磁场炸裂",
+                "abilityText": "如果自己场上有3个及以上能量的话，则追加造成70伤害。这个招式的伤害不计算弱点。",
+                "abilityCost": "6",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "力量宝石",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0989",
+        "pokedexText": "没有捕获记录。资料不足。其特征与某本探险记中所记载的生物一致。",
+        "height": 2.3,
+        "weight": 60.0,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

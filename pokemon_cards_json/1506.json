@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1506,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/80E81BCACCD74897B8B488418BA8E4F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/80E81BCACCD74897B8B488418BA8E4F5.png",
+        "evolveText": "基础",
+        "cardName": "捷拉奥拉GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "063/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 190,
+        "attribute": "4",
+        "yorenCode": "Y240",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "迅雷领域",
+                "featureDesc": "只要这只宝可梦在场上，身上附有【雷】能量的自己的所有宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "等离子闪电拳",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "160"
+            },
+            {
+                "abilityName": "满溢电压GX",
+                "abilityText": "将自己弃牌区中的5张基本能量，以任意方式附着于自己的宝可梦身上。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Otani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

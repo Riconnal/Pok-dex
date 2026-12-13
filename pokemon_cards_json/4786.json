@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4786,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FB649A206F134DCE8A452CF5F5865044.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FB649A206F134DCE8A452CF5F5865044.png",
+        "evolveText": "基础",
+        "cardName": "飞腿郎",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "083/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P106",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "下盘踢",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "携腿攻击",
+                "abilityText": "如果自己的备战区有「快拳郎」的话，则追加造成80点伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "踢腿宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "106",
+        "pokedexText": "腿能自由地伸缩，即使离得很远，也能把对手踢飞。",
+        "height": 1.5,
+        "weight": 49.8,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

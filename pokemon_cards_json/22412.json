@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22412,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9512673349884295823EE63FF79051B2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9512673349884295823EE63FF79051B2.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的超音蝠",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "468/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/hvkuiau2uv2pAdhAwaINluT6MtVvexUx.png",
+        "commodityCode": "PROMOSVEVENT06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "7",
+        "yorenCode": "P0041",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液喷吐",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "蝙蝠宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0041",
+        "pokedexText": "栖息在晒不到阳光的洞窟里。到了早晨便会和同伴聚集起来，一边互相取暖一边睡觉。",
+        "height": 0.8,
+        "weight": 7.5,
+        "illustratorName": [
+            "toi8"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第六弹",
+                "commodityCode": "PROMOSVEVENT06"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

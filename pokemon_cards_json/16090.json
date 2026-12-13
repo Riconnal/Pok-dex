@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16090,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A8669F05E4B54818BB977285734F6A94.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A8669F05E4B54818BB977285734F6A94.png",
+        "evolveText": "基础",
+        "cardName": "雪童子",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "097/052",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/05/10/xRZYQ7OO2OAPAog4T609qIqvD3zQxN15.png",
+        "commodityCode": "CSVL2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P361",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰砾",
+                "abilityText": "如果对手的战斗宝可梦为【斗】宝可梦的话，则追加造成30伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "雪笠宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0361",
+        "pokedexText": "据说，好几只雪童子会聚集在大大的叶片底下，融洽地生活在一起。",
+        "height": 0.7,
+        "weight": 16.8,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "游历专题包",
+                "commodityCode": "CSVL2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

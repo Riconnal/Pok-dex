@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7142,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/969235792DAB435CBA5CFE5C53AD4CD5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/969235792DAB435CBA5CFE5C53AD4CD5.png",
+        "evolveText": "基础",
+        "cardName": "千针鱼",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "013/053",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/16/17/jq5CI4weRzGsQMFdkHM9pWbY3CDtLRZH.png",
+        "commodityCode": "CS2DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P211",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "针刺",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "气球宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "211",
+        "pokedexText": "全身上下的小针都是由鳞片变化而来的。如果被刺中的话，就会因中毒而昏迷。",
+        "height": 0.5,
+        "weight": 3.9,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌 家庭组合",
+                "commodityCode": "CS2DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

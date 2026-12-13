@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1294,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/35AE85EFF85548DEBC2E81C41EA3CBED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/35AE85EFF85548DEBC2E81C41EA3CBED.png",
+        "evolveText": "基础",
+        "cardName": "土龙弟弟",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "207/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P206",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼唤撤退",
+                "abilityText": "将自己牌库中最多3张【基础】宝可梦，放于备战区。并重洗牌库。当成功把卡牌放于备战区时，若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "大蛇闪光",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "地蛇宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "206",
+        "pokedexText": "会用尾巴挖掘地面，做出像迷宫一样的巢穴。能用翅膀稍微飞上一段距离。",
+        "height": 1.5,
+        "weight": 14.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

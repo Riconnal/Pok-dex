@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6836,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/036A66B8DEB1481F9742BA3F6E98C7A1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/036A66B8DEB1481F9742BA3F6E98C7A1.png",
+        "evolveText": "1阶进化",
+        "cardName": "逐电犬",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "037/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P836",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "穷追不舍",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "不服输电光",
+                "abilityText": "这个招式，如果这只宝可梦身上放置有伤害指示物的话，则仅需1个【雷】能量便可使用。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "狗宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "836",
+        "pokedexText": "电力增强了它的脚力。当以最高速度奔跑时，时速可以轻易超过９０公里。",
+        "height": 1.0,
+        "weight": 34.0,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9930,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4616057E165043B09ED87FAFBAFB850D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4616057E165043B09ED87FAFBAFB850D.png",
+        "evolveText": "基础",
+        "cardName": "诡角鹿V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "146/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 220,
+        "attribute": "11",
+        "yorenCode": "Y948",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "拓荒之路",
+                "featureDesc": "在自己的回合，当这只宝可梦从备战区被放入战斗场时，可使用1次。选择任意数量的附着于自己场上宝可梦身上的能量，转附于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "屏障猛攻",
+                "abilityText": "造成这只宝可梦身上附有的能量数量×40点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40×"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2872,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/57EC9658C70F4BADA4C9AF9088973BBB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/57EC9658C70F4BADA4C9AF9088973BBB.png",
+        "evolveText": "1阶进化",
+        "cardName": "龙头地鼠",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "152/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "11",
+        "rarityText": "CHR",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P530",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "绝境冲撞",
+                "abilityText": "如果自己牌库的剩余张数在3张以下（包含3张）的话，则追加造成150点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "火箭炮钻",
+                "abilityText": "将自己牌库上方4张卡牌放于弃牌区。",
+                "abilityCost": "6",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "地底宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "530",
+        "pokedexText": "进化成钢的钻头拥有穿透铁板的破坏力。在隧道工程里非常活跃。",
+        "height": 0.7,
+        "weight": 40.4,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

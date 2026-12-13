@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9865,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C89CEA7996BF4F23AB092971C725FE7E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C89CEA7996BF4F23AB092971C725FE7E.png",
+        "evolveText": "1阶进化",
+        "cardName": "大狼犬",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "081/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P262",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "活力咆哮",
+                "featureDesc": "如果对手场上有「宝可梦【VMAX】」的话，则这只宝可梦使用招式所需能量，减少3个【无】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成50点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "紧咬宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "262",
+        "pokedexText": "会组成一个１０只左右的群体，凭借有条不紊的团队合作追击并解决猎物。",
+        "height": 1.0,
+        "weight": 37.0,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6198,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7721D0C6BB074BDABD3D72A3581E31A6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7721D0C6BB074BDABD3D72A3581E31A6.png",
+        "evolveText": "V进化",
+        "cardName": "轰擂金刚猩VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "014/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 330,
+        "attribute": "1",
+        "yorenCode": "Y533",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨狂擂乱打",
+                "abilityText": "给对手的2只备战宝可梦，也各造成40点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1,11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

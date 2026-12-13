@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4785,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/842989220F9D4D56829D38E6BD131993.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/842989220F9D4D56829D38E6BD131993.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 葱游兵",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "082/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P865",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "流星突击",
+                "abilityText": "如果使用了这个招式，则这只宝可梦，在离开战斗场之前无法使用「流星突击」。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "黄嘴鸭宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "865",
+        "pokedexText": "只有经历过无数战斗的大葱鸭才能进化成这个样子。当大葱枯萎了就会离开战场。",
+        "height": 0.8,
+        "weight": 117.0,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

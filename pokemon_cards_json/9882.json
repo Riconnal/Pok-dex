@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9882,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8D5FA3523AB946A2B366B2CB346CF784.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8D5FA3523AB946A2B366B2CB346CF784.png",
+        "evolveText": "2阶进化",
+        "cardName": "月月熊",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "098/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 180,
+        "attribute": "11",
+        "yorenCode": "P901",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "寻找泥炭",
+                "abilityText": "选择自己弃牌区中任意卡牌最多2张，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "巨体冲撞",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "泥炭宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "901",
+        "pokedexText": "考察结果显示，正是遍布在洗翠大地上的湿地土壤，造就了它坚实的躯体和自在运用泥炭的新能力。",
+        "height": 2.4,
+        "weight": 290.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

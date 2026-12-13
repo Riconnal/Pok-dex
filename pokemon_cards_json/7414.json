@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7414,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/89730D783BDE465D85A030305F3FBF7C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/89730D783BDE465D85A030305F3FBF7C.png",
+        "evolveText": "基础",
+        "cardName": "音箱蟀V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "005/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 180,
+        "attribute": "1",
+        "yorenCode": "Y775",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "振奋舞台",
+                "featureDesc": "在自己的回合可以使用1次。从牌库上方抽取卡牌，直到自己的手牌变为3张为止。如果这只宝可梦在战斗场上的话，则直到自己的手牌变为4张为止。在这个回合，如果已经使用了其他的「振奋舞台」的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "十字剪",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成80点伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

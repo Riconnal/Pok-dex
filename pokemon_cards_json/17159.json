@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17159,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FCD6C76302F14823A4A5CDAB958F1528.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FCD6C76302F14823A4A5CDAB958F1528.png",
+        "evolveText": "基础",
+        "cardName": "霏欧纳",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "13 05/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P489",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招揽",
+                "abilityText": "选择自己弃牌区中的1张支援者，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "能量压制",
+                "abilityText": "造成对手战斗宝可梦身上附着的能量数量×20伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "海洋宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0489",
+        "pokedexText": "如果海水的温度上升，该宝可梦就会让头部的浮囊膨胀起来，然后集体在海面上漂浮。",
+        "height": 0.4,
+        "weight": 3.1,
+        "illustratorName": [
+            "aspara"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

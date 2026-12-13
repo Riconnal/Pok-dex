@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10933,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F2D29F400A8446D89AD67F8258D8E45.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F2D29F400A8446D89AD67F8258D8E45.png",
+        "evolveText": "V进化",
+        "cardName": "喷火龙VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "143/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/NsaTG7vuhzSnEb9v9KwmEfVqIsgYAOmP.png",
+        "commodityCode": "PROMO24",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 280,
+        "attribute": "2",
+        "yorenCode": "Y998",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "爆裂火焰",
+                "abilityText": "如果这只宝可梦身上放置有伤害指示物的话，则追加造成100点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "130+"
+            }
+        ],
+        "ruleText": "当宝可梦【VSTAR】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "KIYOTAKA OSHIYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "喷火龙VSTAR收藏套装礼盒",
+                "commodityCode": "PROMO24"
+            }
+        ],
+        "pokemonType": "3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "星耀烈焰",
+                "desc": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。[对战中，己方的【VSTAR】力量只能使用1次。]",
+                "cost": "2,2,2,11",
+                "damage": "320"
+            }
+        ]
+    }
+}

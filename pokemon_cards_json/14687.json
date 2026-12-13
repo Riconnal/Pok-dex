@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14687,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/031059DEB6D44DE1A4E05E75C686E782.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/031059DEB6D44DE1A4E05E75C686E782.png",
+        "evolveText": "基础",
+        "cardName": "帕路奇亚",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "030/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P484",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瞬移破坏",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "劣势反击",
+                "abilityText": "如果自己的剩余奖赏卡张数，比对手的剩余奖赏卡张数多的话，则追加造成80伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "空间宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0484",
+        "pokedexText": "拥有扭曲空间的能力，在神奥地区的神话里被描述成神。",
+        "height": 4.2,
+        "weight": 336.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

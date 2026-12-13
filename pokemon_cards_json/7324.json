@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7324,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B953385A79784E7F921DC8D42F13AFF1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B953385A79784E7F921DC8D42F13AFF1.png",
+        "evolveText": "基础",
+        "cardName": "飞翔皮卡丘V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "023/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "4",
+        "yorenCode": "Y771",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电击",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "飞翔",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

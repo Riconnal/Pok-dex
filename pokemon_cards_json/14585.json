@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14585,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4AB247892C314247AF724DB6A3A79206.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4AB247892C314247AF724DB6A3A79206.png",
+        "evolveText": "1阶进化",
+        "cardName": "盐石垒",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "073/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P0933",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "盐巴加农炮",
+                "abilityText": "抛掷3次硬币，造成正面次数×60伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "岩盐宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0933",
+        "pokedexText": "朝着猎物喷出盐，并将其做成盐腌物。猎物体内的水分会在此过程中被夺走。",
+        "height": 0.6,
+        "weight": 105.0,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

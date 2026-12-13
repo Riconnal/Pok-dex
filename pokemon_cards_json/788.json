@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 788,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3D641E009CE74C7FB3DE19B134285DB6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3D641E009CE74C7FB3DE19B134285DB6.png",
+        "evolveText": "基础",
+        "cardName": "波尔凯尼恩◇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "033/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "4",
+        "rarityText": "PR",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P721",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "蒸汽喷射",
+                "featureDesc": "在自己的回合可以使用1次。将自己手牌中的1张【水】能量放于弃牌区。然后，将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "桑拿炸弹",
+                "abilityText": "给对手的所有备战宝可梦，也各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3,3",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "在1副卡组中只能放入1张同名的◇（棱镜之星）卡。这张卡牌不会被放入弃牌区，而会被放入放逐区。",
+        "pokemonCategory": "蒸汽宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "721",
+        "pokedexText": "从背上的手臂里喷射出体内的水蒸气。有着把整座山一下子吹飞的威力。",
+        "height": 1.7,
+        "weight": 195.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "4"
+    }
+}

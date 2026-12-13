@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10671,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1046F221C0CD4D1D9232E47E5AD3A87C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1046F221C0CD4D1D9232E47E5AD3A87C.png",
+        "evolveText": "基础",
+        "cardName": "光辉基拉祈",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "086/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "16",
+        "rarityText": "K",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "Y1124",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "愿望寄托",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害而【昏厥】时，选择自己牌库中任意卡牌最多3张，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "星之灾厄",
+                "abilityText": "抛掷2次硬币，如果全部都是正面的话，则使对手的战斗宝可梦【昏厥】。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "祈愿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "385",
+        "pokedexText": "据说它在１０００年之中醒来的时间只有７天，醒来后可使用能实现任何愿望的力量。",
+        "height": 0.3,
+        "weight": 1.1,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0
+    }
+}

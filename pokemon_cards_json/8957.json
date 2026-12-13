@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8957,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B784E2ACE11B456DAE79A89D983B0209.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B784E2ACE11B456DAE79A89D983B0209.png",
+        "evolveText": "基础",
+        "cardName": "莫鲁贝可",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "159/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P877",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瞄准电光",
+                "abilityText": "给对手的1只宝可梦，造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "双面宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "877",
+        "pokedexText": "无论怎么吃都会马上肚子饿。十分珍爱自己用电烘烤过的种子，随时都带在身上。",
+        "height": 0.3,
+        "weight": 3.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

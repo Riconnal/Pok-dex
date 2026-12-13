@@ -1,0 +1,66 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11483,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/121C77C5B9814A39B2D12A838E9237AA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/121C77C5B9814A39B2D12A838E9237AA.png",
+        "evolveText": "基础",
+        "cardName": "海星星",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "120/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P120",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高速星星",
+                "abilityText": "这个招式的伤害，不计算弱点、抗性以及对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "星形宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0120",
+        "pokedexText": "虽然会遭到鱼宝可梦的啄食，但身体即使被咬掉一块也能马上再生，所以完全不在意。",
+        "height": 0.8,
+        "weight": 34.5,
+        "illustratorName": [
+            "Arai Kiriko"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

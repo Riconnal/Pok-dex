@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6263,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E20888A2F4A3424C9F46C8409665F36E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E20888A2F4A3424C9F46C8409665F36E.png",
+        "evolveText": "1阶进化",
+        "cardName": "师父鼬",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "079/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P620",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "拍击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "旋压鞭打",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。将这只宝可梦，以及放于其身上的所有卡牌，放回自己的牌库并重洗牌库。",
+                "abilityCost": "6,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "武术宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "620",
+        "pokedexText": "用奇妙的声音叫唤的话，就危险了。它会展开飞快的踢和劈来连续攻击。",
+        "height": 1.4,
+        "weight": 35.5,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

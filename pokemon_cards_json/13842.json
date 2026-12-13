@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13842,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C16F2C4215554A60BDB2E969A4C44F2D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C16F2C4215554A60BDB2E969A4C44F2D.png",
+        "evolveText": "1阶进化",
+        "cardName": "月亮伊布",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "06 04/15",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/09/mf87r3dhJuXKiyGGiM6kuKveiNBYoNnZ.png",
+        "commodityCode": "CBB2C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P197",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暗中奇袭",
+                "abilityText": "给身上放置有伤害指示物的1只对手的宝可梦，造成60点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "月亮幻影",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "月光宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "197",
+        "pokedexText": "在满月之夜或是兴奋的时候，它身上圈圈一样的花纹就会发出金黄色的光。",
+        "height": 1.0,
+        "weight": 27.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.2",
+                "commodityCode": "CBB2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

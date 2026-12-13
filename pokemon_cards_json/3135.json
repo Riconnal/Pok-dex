@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3135,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/07E8DB04A60D4E00B3F3844958752196.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/07E8DB04A60D4E00B3F3844958752196.png",
+        "evolveText": "2阶进化",
+        "cardName": "花洁夫人",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "088/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "9",
+        "yorenCode": "P671",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "摘花",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。在不看正面的前提下选择对手2张手牌，在查看过该卡牌的正面之后，放回对手牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "花瓣舞",
+                "abilityText": "抛掷3次硬币，造成正面次数×60点伤害。使这只宝可梦陷入【混乱】状态。",
+                "abilityCost": "9,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "花园宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "671",
+        "pokedexText": "会操纵自己培育的花。花洁夫人释放的落英缤纷，其美貌和力量都是压倒性的。",
+        "height": 1.1,
+        "weight": 10.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

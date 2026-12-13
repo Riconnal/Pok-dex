@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14838,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5FF0572B1F4440BBBB613BAF14B5286.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5FF0572B1F4440BBBB613BAF14B5286.png",
+        "evolveText": "基础",
+        "cardName": "炭小侍",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "020/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P0935",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "斗志燃烧",
+                "abilityText": "选择自己牌库中的1张「基本【火】能量」，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "握紧拳头",
+                "abilityText": "none",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "小火星宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0935",
+        "pokedexText": "生命寄宿在燃烧的木炭上，变成了宝可梦。即使面对强敌，也会以燃烧的斗志来迎战。",
+        "height": 0.6,
+        "weight": 10.5,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

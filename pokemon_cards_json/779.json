@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 779,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2B106AB2BD144E6A926DBCE01E9A0B7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2B106AB2BD144E6A926DBCE01E9A0B7.png",
+        "evolveText": "2阶进化",
+        "cardName": "巨沼怪",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "024/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P260",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "强力抽取",
+                "featureDesc": "在自己的回合可以使用1次。将自己的1张手牌放于弃牌区。然后，从牌库上方抽取3张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附有的【水】能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "沼鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "260",
+        "pokedexText": "拥有能拖着大型船只游动的力量。只要挥一挥粗壮的手臂就能打倒对手。",
+        "height": 1.5,
+        "weight": 81.9,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

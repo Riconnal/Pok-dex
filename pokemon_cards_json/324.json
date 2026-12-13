@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 324,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E338B074D246400CBBD370D76D22F4C1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E338B074D246400CBBD370D76D22F4C1.png",
+        "evolveText": "基础",
+        "cardName": "小火焰猴",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "018/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P390",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱抓",
+                "abilityText": "抛掷3次硬币，造成正面次数×10点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "小猴宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "390",
+        "pokedexText": "腹部产生的瓦斯在屁屁燃烧着。身体状况不好的话，火焰会变弱。",
+        "height": 0.5,
+        "weight": 6.2,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

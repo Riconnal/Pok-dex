@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9158,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B3CAE0BB2AC74FED86008725FC012A6C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B3CAE0BB2AC74FED86008725FC012A6C.png",
+        "evolveText": "基础",
+        "cardName": "君主蛇V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "001/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/CbD7LoyFEtR0xgq0relVykvqWxJeTVbG.png",
+        "commodityCode": "CSNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "1",
+        "yorenCode": "Y926",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高贵之光",
+                "abilityText": "将双方所有宝可梦的HP，各回复「30」点。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 卡组构筑礼盒",
+                "commodityCode": "CSNC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

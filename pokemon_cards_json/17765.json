@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17765,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FCDB7B9C231C451C907369ED88A73FC9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FCDB7B9C231C451C907369ED88A73FC9.png",
+        "evolveText": "基础",
+        "cardName": "席多蓝恩",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "142/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P485",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "灼热之躯",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，会令使用了招式的宝可梦陷入【灼伤】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "钢铁爆炸",
+                "abilityText": "将这只宝可梦身上附着的【钢】能量全部放于弃牌区，造成其张数×50伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "火山口宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "0485",
+        "pokedexText": "栖息在火山的洞穴里。用十字形的爪子钩住墙壁和洞顶爬来爬去。",
+        "height": 1.7,
+        "weight": 430.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

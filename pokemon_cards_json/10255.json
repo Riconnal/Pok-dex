@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10255,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/114EDB7690FC4E85B657E959EE0726D2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/114EDB7690FC4E85B657E959EE0726D2.png",
+        "evolveText": "2阶进化",
+        "cardName": "蚊香蛙皇",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "018/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P186",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "君主乐舞",
+                "abilityText": "自己的备战区，如果有「蚊香蝌蚪」的话则追加造成60点伤害，如果有「蚊香君」的话则追加造成90点伤害，如果有「蚊香泳士」的话则追加造成120点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "水炮飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "蛙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "186",
+        "pokedexText": "夜幕降临时便会出现在池塘边。会发出怒吼般的叫声来强调那是自己的地盘。",
+        "height": 1.1,
+        "weight": 33.9,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21725,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A1CAD0B6A89F4381A5636708BA3FE06C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A1CAD0B6A89F4381A5636708BA3FE06C.png",
+        "evolveText": "基础",
+        "cardName": "伊布",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "094/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P133",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "嘴叼埋藏",
+                "abilityText": "查看对手的手牌，选择其中1张物品放回对手的牌库下方。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "进化宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0133",
+        "pokedexText": "由于不稳定的遗传基因，蕴含着各种各样进化可能性的特殊宝可梦。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "Wintr Wandr"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

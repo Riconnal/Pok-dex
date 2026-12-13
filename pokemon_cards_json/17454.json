@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17454,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FB6EC2B2A042402CAF6CE2EA61124520.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FB6EC2B2A042402CAF6CE2EA61124520.png",
+        "evolveText": "1阶进化",
+        "cardName": "引梦貘人",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "077/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P097",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "白日梦",
+                "abilityText": "在下一个对手的回合，如果对手从手牌将能量附着于受到这个招式影响的宝可梦身上的话，对手的回合结束。",
+                "abilityCost": "5,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "催眠宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0097",
+        "pokedexText": "它会用固定的节奏摆动那形影不离的钟摆。一旦靠近就不由自主地昏昏欲睡。",
+        "height": 1.6,
+        "weight": 75.6,
+        "illustratorName": [
+            "Masako Tomii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

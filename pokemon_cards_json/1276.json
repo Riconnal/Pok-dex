@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1276,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1FF0E20007B84F26A7D500AED654A8F3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1FF0E20007B84F26A7D500AED654A8F3.png",
+        "evolveText": "1阶进化",
+        "cardName": "奇鲁莉安",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "189/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "9",
+        "yorenCode": "P281",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "魅惑之声",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "9,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "感情宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "281",
+        "pokedexText": "可以通过操纵精神力量扭曲周围的空间来看清未来。",
+        "height": 0.8,
+        "weight": 20.2,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

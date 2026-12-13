@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1760,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/43CFA0DB4F074756BB8E86DC2FBF4868.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/43CFA0DB4F074756BB8E86DC2FBF4868.png",
+        "evolveText": "基础",
+        "cardName": "黑眼鳄",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "175/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P551",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "威吓之牙",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手战斗宝可梦使用的招式的伤害，全部「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "啃咬",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "沙漠鳄鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "551",
+        "pokedexText": "对它来说，全年温暖的阿罗拉是很容易生活的环境。即使在沙漠以外也时常能见到。",
+        "height": 0.7,
+        "weight": 15.2,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

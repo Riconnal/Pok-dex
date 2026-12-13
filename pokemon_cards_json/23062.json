@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23062,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F98E319505A49DBBB3A7E627A986CC9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F98E319505A49DBBB3A7E627A986CC9.png",
+        "evolveText": "基础",
+        "cardName": "野蛮鲈鱼",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "021/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P550",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "群聚之牙",
+                "abilityText": "如果对手的战斗宝可梦身上没有放置伤害指示物的话，则这个招式失败。",
+                "abilityCost": "3",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "粗暴宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0550",
+        "pokedexText": "红色和蓝色的野蛮鲈鱼的关系恶劣到一见面就会打起架来。是性格非常粗暴的宝可梦。",
+        "height": 1.0,
+        "weight": 18.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

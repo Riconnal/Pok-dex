@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9684,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/328D3F6605944131869CE2C6CB8F18F3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/328D3F6605944131869CE2C6CB8F18F3.png",
+        "evolveText": "1阶进化",
+        "cardName": "妙蛙草",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "002/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P002",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "引诱香氛",
+                "abilityText": "选择自己牌库中最多2张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "飞叶快刀",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "种子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "002",
+        "pokedexText": "当背上的花苞长大之后，它似乎就无法再用两只脚站立起来了。",
+        "height": 1.0,
+        "weight": 13.0,
+        "illustratorName": [
+            "Atsuya Uki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

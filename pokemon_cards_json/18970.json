@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18970,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E9F5BF051D504EDAA70BFC2C84DFE216.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E9F5BF051D504EDAA70BFC2C84DFE216.png",
+        "evolveText": "基础",
+        "cardName": "无极汰那",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "151/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "10",
+        "yorenCode": "P0890",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "汰那爆破",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦【ex】」的话，则追加造成80伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "世界终焉",
+                "abilityText": "将场上的竞技场放于弃牌区。如果无法将卡牌放于弃牌区的话，则这个招式失败。",
+                "abilityCost": "2,7,7",
+                "abilityDamage": "230"
+            }
+        ],
+        "pokemonCategory": "超极巨宝可梦",
+        "weaknessType": "10",
+        "retreatCost": 2,
+        "pokedexCode": "0890",
+        "pokedexText": "会用胸部的核心吸收伽勒尔地区涌出的能量，借以保持自己的活力。",
+        "height": 20.0,
+        "weight": 950.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

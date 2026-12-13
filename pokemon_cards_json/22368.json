@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22368,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/67DE4421B8F84BCEB7D8FDE1F5D3A4EF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/67DE4421B8F84BCEB7D8FDE1F5D3A4EF.png",
+        "evolveText": "1阶进化",
+        "cardName": "敏捷虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "450/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/hvkuiau2uv2pAdhAwaINluT6MtVvexUx.png",
+        "commodityCode": "PROMOSVEVENT06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P617",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蜕壳毒液",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】和【混乱】状态。将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "1,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "脱壳宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0617",
+        "pokedexText": "脱壳后变得更轻巧了。为了防止干燥，会将带状的粘膜裹在身上。",
+        "height": 0.8,
+        "weight": 25.3,
+        "illustratorName": [
+            "Kazumasa Yasukuni"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第六弹",
+                "commodityCode": "PROMOSVEVENT06"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

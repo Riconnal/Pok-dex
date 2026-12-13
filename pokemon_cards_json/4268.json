@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4268,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F55CA15867C473C8749FBF6433A13F8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F55CA15867C473C8749FBF6433A13F8.png",
+        "evolveText": "2阶进化",
+        "cardName": "超甲狂犀",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "102/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "6",
+        "yorenCode": "P464",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "岩石坠落",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "岩盘震撼",
+                "abilityText": "给身上放置有伤害指示物的双方的所有备战宝可梦，也各造成60点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,6,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "钻锥宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "464",
+        "pokedexText": "用护具弹开敌人的攻击，在对手畏缩时用自己引以为傲的钻头贯穿对方。",
+        "height": 2.4,
+        "weight": 282.8,
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

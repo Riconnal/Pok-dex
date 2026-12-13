@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12940,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CD2D25CD9B1D4203B04771EFD92F0AD0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CD2D25CD9B1D4203B04771EFD92F0AD0.png",
+        "evolveText": "1阶进化",
+        "cardName": "蜂女王",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "004/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P416",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "二连突刺",
+                "abilityText": "抛掷2次硬币，造成正面次数×30伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "袭击指令",
+                "abilityText": "选择自己备战区中的1只「三蜜蜂」，将那只宝可梦，以及放于其身上的所有卡牌，放回牌库并重洗牌库。如果无法放回牌库的话，则这个招式失败。",
+                "abilityCost": "1",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "蜂巢宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0416",
+        "pokedexText": "躯体是孩子们的巢穴。释放出各种各样的费洛蒙，自由地控制孩子们。",
+        "height": 1.2,
+        "weight": 38.5,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

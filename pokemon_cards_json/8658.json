@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8658,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BAC63CAA6B524D22A8410AF96710DEFF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BAC63CAA6B524D22A8410AF96710DEFF.png",
+        "evolveText": "基础",
+        "cardName": "顽皮熊猫",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "233/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P674",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "玩痞教养",
+                "abilityText": "选择自己牌库中最多2张【恶】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "顽皮宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "674",
+        "pokedexText": "为了不被小看而一直瞪着对手，然而绷紧的神经一旦稍有放松，它就会在无意中露出笑脸。",
+        "height": 0.6,
+        "weight": 8.0,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

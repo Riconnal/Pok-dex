@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6230,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/81D2AE0417D545349B4EDD4F91DAC58C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/81D2AE0417D545349B4EDD4F91DAC58C.png",
+        "evolveText": "1阶进化",
+        "cardName": "电灯怪",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "046/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P171",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "炫目光束",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦在使用招式时，对手将抛掷1次硬币。如果为反面则那个招式失败。",
+                "abilityCost": "4,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "电球",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "灯宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "171",
+        "pokedexText": "发出强光蒙住猎物的眼睛。抓住那一瞬间的空档，使其遭受电的攻击。",
+        "height": 1.2,
+        "weight": 22.5,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

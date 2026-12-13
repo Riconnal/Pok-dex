@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22832,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/58A4769F69D645B38DCD8C35A417593F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/58A4769F69D645B38DCD8C35A417593F.png",
+        "evolveText": "基础",
+        "cardName": "石丸子",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "043/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P524",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "变硬",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到「40」及以下的招式的伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "岩石滚动",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "地幔宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0524",
+        "pokedexText": "有着六角形的耳朵。身体在地底被压缩过，硬度不输钢铁。",
+        "height": 0.4,
+        "weight": 18.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

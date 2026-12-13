@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4049,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9FAF1296767B4EE88D5D78785D5BD048.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9FAF1296767B4EE88D5D78785D5BD048.png",
+        "evolveText": "基础",
+        "cardName": "电飞鼠",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "041/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P587",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量捕捉",
+                "abilityText": "将自己弃牌区中的3张基本能量，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "伏特替换",
+                "abilityText": "将这只宝可梦与备战区的【雷】宝可梦互换。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "飞鼠宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "587",
+        "pokedexText": "用斗篷一样的膜滑翔。到处放电，让敌人和同伴都纷纷触电。",
+        "height": 0.4,
+        "weight": 5.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

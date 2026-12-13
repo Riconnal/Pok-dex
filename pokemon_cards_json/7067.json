@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7067,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C508E1A972174E2EB036EB7813B44955.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C508E1A972174E2EB036EB7813B44955.png",
+        "evolveText": "基础",
+        "cardName": "小箭雀",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "103/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "11",
+        "yorenCode": "P661",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "顺风抽取",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。如果是后攻玩家的最初回合的话，则额外抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "知更鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "661",
+        "pokedexText": "身体一直都很温暖。听说寒冷地区的训练家会和它一起睡在床上。",
+        "height": 0.3,
+        "weight": 1.7,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

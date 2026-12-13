@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4194,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6B7CCFC445DE42F2B54977A131DC4DD7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6B7CCFC445DE42F2B54977A131DC4DD7.png",
+        "evolveText": "基础",
+        "cardName": "熔蚁兽",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "028/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "2",
+        "yorenCode": "P631",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "烧焦",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "火之爪",
+                "abilityText": "none",
+                "abilityCost": "2,2",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "食蚁兽宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "631",
+        "pokedexText": "从尾部的孔洞吸入空气，燃起火焰。如果孔洞被堵住了，身体就会不舒服。",
+        "height": 1.4,
+        "weight": 58.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

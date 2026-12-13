@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21704,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0441BB4F37A146CC914A6980EEA51DD9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0441BB4F37A146CC914A6980EEA51DD9.png",
+        "evolveText": "基础",
+        "cardName": "尼多兰",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "073/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P029",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "叫声",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用的招式的伤害「-30」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "毒针宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0029",
+        "pokedexText": "对于气味比雄性更敏感。会一边用胡须确认风向，一边在下风处寻找食物。",
+        "height": 0.4,
+        "weight": 7.0,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

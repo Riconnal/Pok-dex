@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1050,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A123A161762445639BBA5F6DB01DF746.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A123A161762445639BBA5F6DB01DF746.png",
+        "evolveText": "1阶进化",
+        "cardName": "喇叭啄鸟",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "110/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P732",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "翻山",
+                "featureDesc": "如果这张卡牌在手牌的话，在自己的回合可以使用1次，如果使用了的话，则将这张卡牌放于放逐区。查看对手牌库上方1张卡牌，再放回原处。如果那张卡牌是支援者的话，若希望，则可将其放于放逐区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "喇叭喙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "732",
+        "pokedexText": "扬起鸟嘴，发出各种叫声。因为相当吵闹，所以周围的居民们很讨厌它。",
+        "height": 0.6,
+        "weight": 14.8,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

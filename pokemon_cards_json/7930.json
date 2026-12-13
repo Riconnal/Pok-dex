@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7930,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5CE62C0871E94202AD574DE61DCA5871.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5CE62C0871E94202AD574DE61DCA5871.png",
+        "evolveText": "基础",
+        "cardName": "电音婴",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "046/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P848",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "叫声",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用的招式的伤害「-30」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "小型伏特",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "婴儿宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "848",
+        "pokedexText": "通过让自身的毒素产生化学反应来发电。电力虽然弱，却能造成麻痹。",
+        "height": 0.4,
+        "weight": 11.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

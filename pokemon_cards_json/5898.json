@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5898,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C95C3D5BF4644042BC849736078985F3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C95C3D5BF4644042BC849736078985F3.png",
+        "evolveText": "基础",
+        "cardName": "贪心栗鼠",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "101/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P819",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "胡思乱撞",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "贪吃宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "819",
+        "pokedexText": "在伽勒尔随处可见。如果不往两边的颊囊里塞满树果，就会感到不安。",
+        "height": 0.3,
+        "weight": 2.5,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

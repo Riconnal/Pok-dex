@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8548,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1EA6588D4FDB4A39AB3DE7B51627D183.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1EA6588D4FDB4A39AB3DE7B51627D183.png",
+        "evolveText": "V进化",
+        "cardName": "白马蕾冠王VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "126/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "3",
+        "yorenCode": "Y710",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "皇帝骑行",
+                "abilityText": "追加造成对手备战宝可梦数量×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "极巨枪矛",
+                "abilityText": "若希望，可选择附着于这只宝可梦身上的最多2张能量，放于弃牌区。在这种情况下，追加造成其张数×120点伤害。",
+                "abilityCost": "3,3",
+                "abilityDamage": "10+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

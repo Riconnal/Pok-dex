@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10838,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C4DF56CF073E4B358B081FF44E3EC19F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C4DF56CF073E4B358B081FF44E3EC19F.png",
+        "evolveText": "基础",
+        "cardName": "卷卷耳",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "107/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P427",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "跳一下",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "兔子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "427",
+        "pokedexText": "若看到它卷起左右两只耳朵，就说明它此时身体和心理状态不佳，需要呵护。",
+        "height": 0.4,
+        "weight": 5.5,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

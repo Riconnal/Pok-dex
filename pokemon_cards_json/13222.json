@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13222,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F34D4F07DE1439A8DC70408FFB0CF02.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F34D4F07DE1439A8DC70408FFB0CF02.png",
+        "evolveText": "基础",
+        "cardName": "智挥猩",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "059/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P765",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "谋士的部署",
+                "abilityText": "选择对手战斗宝可梦所拥有的1个招式。在下一个对手的回合，受到这个招式影响的宝可梦，将无法使用被选择的招式。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "超念力",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "贤者宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0765",
+        "pokedexText": "它那对着森林的宝可梦们接二连三下达指示的样子，使其曾经被认为是人类。",
+        "height": 1.5,
+        "weight": 76.0,
+        "illustratorName": [
+            "Toshinao Aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

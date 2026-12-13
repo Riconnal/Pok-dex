@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16931,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F864B08EA083445A9D1C3F3B9959042F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F864B08EA083445A9D1C3F3B9959042F.png",
+        "evolveText": "基础",
+        "cardName": "小火龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "001/033",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/9nshP6fahPwMwh2Yt3Sblou3m7Tm2pUu.png",
+        "commodityCode": "CSVM1aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P004",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烧光",
+                "abilityText": "将场上的竞技场放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "吐火",
+                "abilityText": "none",
+                "abilityCost": "2,2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "蜥蜴宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0004",
+        "pokedexText": "生下来的时候，尾巴上就有火焰在燃烧。火焰熄灭时，它的生命也会结束。",
+        "height": 0.6,
+        "weight": 8.5,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 喷火龙ex",
+                "commodityCode": "CSVM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

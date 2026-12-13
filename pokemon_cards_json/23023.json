@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23023,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CCF0A01040B043A6939535B82F87D252.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CCF0A01040B043A6939535B82F87D252.png",
+        "evolveText": "基础",
+        "cardName": "齿轮儿",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "065/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P599",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "坚硬齿轮",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-10」。",
+                "abilityCost": "8",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0599",
+        "pokedexText": "２个身体的组合是定好了的。和别的身体不会咬合会分离。",
+        "height": 0.3,
+        "weight": 21.0,
+        "illustratorName": [
+            "Amelicart"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

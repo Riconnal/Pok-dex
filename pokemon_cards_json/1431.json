@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1431,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EDC65B9EC9DF450CBFBB64190BE52DD8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EDC65B9EC9DF450CBFBB64190BE52DD8.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛狃拉",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "008/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P461",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "恶之法则",
+                "abilityText": "给双方场上所有拥有特性的宝可梦，各造成60点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "钩爪宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "461",
+        "pokedexText": "４～５只一组进行行动。在岩石和树木上留下记号，以团队合作捕杀猎物。",
+        "height": 1.1,
+        "weight": 34.0,
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15530,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F3661033EDE41EB95525263CCAF9D0C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F3661033EDE41EB95525263CCAF9D0C.png",
+        "evolveText": "V进化",
+        "cardName": "洗翠 大剑鬼VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "094/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 270,
+        "attribute": "7",
+        "yorenCode": "Y1018",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "残忍之刃",
+                "abilityText": "如果对手的战斗宝可梦身上放置有伤害指示物的话，则追加造成110点伤害。",
+                "abilityCost": "7,7",
+                "abilityDamage": "110+"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "feature",
+                "name": "残月星耀",
+                "desc": "在自己的回合可以使用。给对手的1只宝可梦身上，放置4个伤害指示物。[对战中，己方的【VSTAR】力量只能使用1次。]"
+            }
+        ]
+    }
+}

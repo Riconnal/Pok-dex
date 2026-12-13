@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6800,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/360F73E728B94E06BEF7C6DF1C58AC10.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/360F73E728B94E06BEF7C6DF1C58AC10.png",
+        "evolveText": "基础",
+        "cardName": "妙蛙花V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "001/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "1",
+        "yorenCode": "Y491",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "绿叶吸取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "舍身冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

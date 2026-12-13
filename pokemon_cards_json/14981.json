@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14981,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BFF6C11083E5418E9F096029DFAF50B9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BFF6C11083E5418E9F096029DFAF50B9.png",
+        "evolveText": "基础",
+        "cardName": "蛋蛋",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "051/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P102",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "催眠术",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0102",
+        "pokedexText": "６只不在一起就不安心。哪怕只是少了１只，都会马上想要逃跑。",
+        "height": 0.4,
+        "weight": 2.5,
+        "illustratorName": [
+            "Kariya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

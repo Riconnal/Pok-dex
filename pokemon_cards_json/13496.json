@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13496,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BDBD15D1A96643678268231C6493C391.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BDBD15D1A96643678268231C6493C391.png",
+        "evolveText": "基础",
+        "cardName": "沙丘娃",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "060/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P769",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喃喃自语",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "泥巴射击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "沙丘宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0769",
+        "pokedexText": "如果小铲子弄丢了，就会插上树枝之类的来作为代替，好让它在找到新铲子前分散注意力。",
+        "height": 0.5,
+        "weight": 70.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

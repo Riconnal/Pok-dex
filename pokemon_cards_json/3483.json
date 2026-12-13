@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3483,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F46A8548FCE648DF9FEDC0BCE60E66EA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F46A8548FCE648DF9FEDC0BCE60E66EA.png",
+        "evolveText": "基础",
+        "cardName": "超级长耳兔&胖丁GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "077/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 240,
+        "attribute": "11",
+        "yorenCode": "Y424",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "跳跃气球",
+                "abilityText": "追加造成对手场上「宝可梦GX・EX」数量×60点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "泡芙粉碎者GX",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。如果追加附有4个能量的话，则给对手的1只备战宝可梦，造成200点伤害。[备战宝可梦不计算弱点、抗性。][对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,12",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18681,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0E3DA201088444488416C4F334CB57D3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0E3DA201088444488416C4F334CB57D3.png",
+        "evolveText": "1阶进化",
+        "cardName": "晶光花",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "111/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P0970",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "侵蚀碎片",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。在下一个对手的回合，无法从手牌将能量附着于受到这个招式影响的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "矿石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0970",
+        "pokedexText": "最近发现它的毒之能量结晶化之后所形成的花瓣与太晶的宝石类似。",
+        "height": 1.5,
+        "weight": 45.0,
+        "illustratorName": [
+            "takashi shiraishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3773,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B144DE902E8E4D15942E45827ED72091.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B144DE902E8E4D15942E45827ED72091.png",
+        "evolveText": "1阶进化",
+        "cardName": "路卡利欧",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "003/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/ch11iiC9f5PnQhu2PVngMiqQTes4hcn0.png",
+        "commodityCode": "CSMPfC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P448",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "波导预知",
+                "featureDesc": "如果自己场上有「烈咬陆鲨」的话，则在自己的回合可以使用1次。从自己牌库中抽出任意1张卡牌，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "导弹刺拳",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "波导宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "448",
+        "pokedexText": "能侦测到１公里开外生物的种类和心情。操纵波导以群体形式狩猎。",
+        "height": 1.2,
+        "weight": 54.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 斗",
+                "commodityCode": "CSMPfC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8266,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AD1D41289A274C9EAED036E9D96BDD9F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AD1D41289A274C9EAED036E9D96BDD9F.png",
+        "evolveText": "基础",
+        "cardName": "负电拍拍",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "017/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P312",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "加油宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "312",
+        "pokedexText": "有给伙伴加油的习性。如果伙伴快要输掉的话，体内迸发出的火花数量就会不断增多。",
+        "height": 0.4,
+        "weight": 4.2,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

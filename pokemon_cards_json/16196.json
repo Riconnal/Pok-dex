@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16196,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0380D2475F1C4A07A0C38A36DD85F029.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0380D2475F1C4A07A0C38A36DD85F029.png",
+        "evolveText": "基础",
+        "cardName": "虫滚泥",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "030/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P0953",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小小莽撞",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "滚动宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0953",
+        "pokedexText": "会一边滚着泥巴球，一边让进化所需的能量成熟。最终迎接进化的时刻。",
+        "height": 0.2,
+        "weight": 1.0,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

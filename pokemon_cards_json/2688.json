@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2688,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/80583C28AE034785A3B9BB619D25414B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/80583C28AE034785A3B9BB619D25414B.png",
+        "evolveText": "基础",
+        "cardName": "波波",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "116/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P016",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电光一闪",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成10点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "小鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "016",
+        "pokedexText": "大量分布在森林或树丛中。即使是在地上，有时也会用力拍打翅膀泼洒沙子。",
+        "height": 0.3,
+        "weight": 1.8,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

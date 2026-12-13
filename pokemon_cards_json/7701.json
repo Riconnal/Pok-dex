@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7701,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6F3B9158F15249189B9B79DBDB569A07.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6F3B9158F15249189B9B79DBDB569A07.png",
+        "evolveText": "基础",
+        "cardName": "土龙弟弟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "112/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P206",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "神奇巢穴",
+                "featureDesc": "只要这只宝可梦在场上，双方场上所有的【无】宝可梦的弱点，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "滚动",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "地蛇宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "206",
+        "pokedexText": "一看到人就会用尾巴挖洞逃走。如果遇到了它，就说明你很幸运哦。",
+        "height": 1.5,
+        "weight": 14.0,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

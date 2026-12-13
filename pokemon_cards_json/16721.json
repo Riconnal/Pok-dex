@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16721,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/706B16E5B8BF4A319746D7FD8E711254.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/706B16E5B8BF4A319746D7FD8E711254.png",
+        "evolveText": "基础",
+        "cardName": "猛恶菇",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "142/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P0986",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液喷吐",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "痛殴",
+                "abilityText": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×50伤害。",
+                "abilityCost": "7,7,7",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0986",
+        "pokedexText": "某本书中记载的一种叫做猛恶菇的生物有可能就是这只宝可梦。",
+        "height": 1.2,
+        "weight": 21.0,
+        "illustratorName": [
+            "danciao"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

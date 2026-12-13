@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11019,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F008F4342C754583BA6D5D55BAC1E4C7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F008F4342C754583BA6D5D55BAC1E4C7.png",
+        "evolveText": "V进化",
+        "cardName": "布莉姆温VMAX",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "085/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 320,
+        "attribute": "5",
+        "yorenCode": "Y1166",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "魔女领域",
+                "featureDesc": "在自己的回合可以使用1次。选择放置于自己场上宝可梦身上的最多2个伤害指示物，转放于对手的战斗宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨天谴雷诛",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

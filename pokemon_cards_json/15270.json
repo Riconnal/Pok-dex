@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15270,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/08F3DE293BD64A47AF8D4AD9EF221679.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/08F3DE293BD64A47AF8D4AD9EF221679.png",
+        "evolveText": "基础",
+        "cardName": "小猫怪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "074/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/jQP4ufxlT5nnL5rs6zTkGHvQrbCEMmfu.png",
+        "commodityCode": "MISSION04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P403",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "大声吼叫",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "闪光宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0403",
+        "pokedexText": "每当活动身体时，肌肉就会伸缩产生电。危机时刻，身体会发光。",
+        "height": 0.5,
+        "weight": 9.5,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第四弹",
+                "commodityCode": "MISSION04"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

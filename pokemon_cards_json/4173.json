@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4173,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E1C28588220A4B9AB952EE58ED706027.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E1C28588220A4B9AB952EE58ED706027.png",
+        "evolveText": "基础",
+        "cardName": "赫拉克罗斯",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "007/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P214",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "撞飞",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "怪力角击",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "独角宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "214",
+        "pokedexText": "会在森林中四处寻找甜甜蜜。虽然对于自己的一身怪力很是自豪，但却不怎么擅长飞行。",
+        "height": 1.5,
+        "weight": 54.0,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

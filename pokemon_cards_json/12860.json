@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12860,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/959F08A092E24F70B4689736559BD61C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/959F08A092E24F70B4689736559BD61C.png",
+        "evolveText": "基础",
+        "cardName": "布拨",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "043/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P0921",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "殴打",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "电气踢",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0921",
+        "pokedexText": "手部的肉球是放电器官。努力用后脚站立起来，然后从手掌释放出电击。",
+        "height": 0.3,
+        "weight": 2.5,
+        "illustratorName": [
+            "kantaro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

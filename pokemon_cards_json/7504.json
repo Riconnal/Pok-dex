@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7504,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8D20F885E38F4CC2B31D8A5BB5184069.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8D20F885E38F4CC2B31D8A5BB5184069.png",
+        "evolveText": "基础",
+        "cardName": "铁蚁",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "006/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P632",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "夹住",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "侵扰",
+                "abilityText": "将对手牌库上方与自己场上的「铁蚁」数量相同数量的卡牌放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "铁蚁宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "632",
+        "pokedexText": "巨大的颚部能咬碎岩石。为了不让沙螺蟒把蛋抢走，会和其他同类一起并肩战斗。",
+        "height": 0.3,
+        "weight": 33.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

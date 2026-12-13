@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14700,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1DA418CB6E9844FA9760E788E8995E8C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1DA418CB6E9844FA9760E788E8995E8C.png",
+        "evolveText": "基础",
+        "cardName": "负电拍拍",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "043/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P312",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "搭档脉冲",
+                "featureDesc": "如果自己场上有「正电拍拍」的话，则能生效。只要这只宝可梦在场上，每当对手从手牌将能量附着于宝可梦身上时，给那只宝可梦身上放置2个伤害指示物。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高速球",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "加油宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0312",
+        "pokedexText": "有给伙伴加油的习性。如果伙伴快要输掉的话，体内迸发出的火花数量就会不断增多。",
+        "height": 0.4,
+        "weight": 4.2,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

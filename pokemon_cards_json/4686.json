@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4686,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A7B1BB31846B448E8F02B18CA2FA44CE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A7B1BB31846B448E8F02B18CA2FA44CE.png",
+        "evolveText": "基础",
+        "cardName": "毛辫羊",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "118/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P831",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "鼓胀",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-10」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "绵羊宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "831",
+        "pokedexText": "要是身上的毛长得太长就会不能动弹。用毛辫羊的体毛织成的布结实得让人吃惊。",
+        "height": 0.6,
+        "weight": 6.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

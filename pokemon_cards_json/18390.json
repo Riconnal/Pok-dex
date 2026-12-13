@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18390,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF791CFFDF74461E9A77DFB5332BB003.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF791CFFDF74461E9A77DFB5332BB003.png",
+        "evolveText": "基础",
+        "cardName": "吉利蛋",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "04 03/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/17/15/pvwRPUhsrX1mH92Sqsv4E2bLSFIfQ2FN.png",
+        "commodityCode": "CBB5C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P113",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "幸运附着",
+                "abilityText": "选择自己手牌中的1张基本能量，附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "潜力",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0113",
+        "pokedexText": "不想让自己带着的蛋被打破，走起路来小心谨慎。然而逃跑时却是极为快速。",
+        "height": 1.1,
+        "weight": 34.6,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.5",
+                "commodityCode": "CBB5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19991,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B5688534FAB44B058F2410214DE689F3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B5688534FAB44B058F2410214DE689F3.png",
+        "evolveText": "基础",
+        "cardName": "N的火红不倒翁",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "040/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P0554",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "不倒翁宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0554",
+        "pokedexText": "在它睡觉的时候，无论是推是拉，它都不会倒下。因为象征着吉利而大受欢迎。",
+        "height": 0.6,
+        "weight": 37.5,
+        "illustratorName": [
+            "Gemi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

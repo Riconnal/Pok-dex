@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14974,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/090375C6D7514DC69D2539E35D3C6D52.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/090375C6D7514DC69D2539E35D3C6D52.png",
+        "evolveText": "基础",
+        "cardName": "电电虫",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "044/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P595",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "跳来跳去",
+                "abilityText": "抛掷3次硬币，造成正面次数×10伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "吸附宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0595",
+        "pokedexText": "会附在其他宝可梦身上吸取静电。经常会把自己贴在来电汪的屁股上。",
+        "height": 0.1,
+        "weight": 0.6,
+        "illustratorName": [
+            "Kedamahadaitai Yawarakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

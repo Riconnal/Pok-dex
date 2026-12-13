@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1439,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2D7A0813865E435FA0CE18C32D48049C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2D7A0813865E435FA0CE18C32D48049C.png",
+        "evolveText": "2阶进化",
+        "cardName": "索尔迦雷欧GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "004/005",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/11/03/11/PPhtHsCNmlgPeVxoEEtwcY7IMf0A8e5c.png",
+        "commodityCode": "CSMLC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 250,
+        "attribute": "8",
+        "yorenCode": "Y21",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "究极之路",
+                "featureDesc": "在自己的回合可以使用1次。将自己的战斗宝可梦与备战宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "流星闪冲",
+                "abilityText": "将附着于这只宝可梦身上的能量，全部放于弃牌区。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "230"
+            },
+            {
+                "abilityName": "日神爆诞GX",
+                "abilityText": "将自己牌库中最多5张能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "莉莉艾的声援专属礼盒",
+                "commodityCode": "CSMLC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3050,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2D81FFEB6E904B9DBCCA7C696582A896.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2D81FFEB6E904B9DBCCA7C696582A896.png",
+        "evolveText": "1阶进化",
+        "cardName": "火恐龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "003/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P005",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰牙",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "005",
+        "pokedexText": "会先挥舞尾巴扫倒对手，然后再用利爪将其撕成碎片。",
+        "height": 1.1,
+        "weight": 19.0,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

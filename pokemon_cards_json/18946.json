@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18946,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6ACA53776CC94B5C83F323ECABB6936A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6ACA53776CC94B5C83F323ECABB6936A.png",
+        "evolveText": "2阶进化",
+        "cardName": "长毛巨魔",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "124/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "7",
+        "yorenCode": "P861",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "挑衅钩爪",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换（放于战斗场的宝可梦由对手选择）。然后，给新出场的宝可梦造成160伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重锤拳",
+                "abilityText": "选择这只宝可梦身上附着的2个能量，放于弃牌区。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "健美宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0861",
+        "pokedexText": "生活在森林深处。即使进化后变得挺拔强壮，还是会继续做无聊的坏事和恶作剧。",
+        "height": 1.5,
+        "weight": 61.0,
+        "illustratorName": [
+            "Kazumasa Yasukuni"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

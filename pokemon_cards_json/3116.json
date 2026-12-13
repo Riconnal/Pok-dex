@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3116,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F75B38C476E148A8901B00FF5D364139.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F75B38C476E148A8901B00FF5D364139.png",
+        "evolveText": "基础",
+        "cardName": "胡帕",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "069/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P720",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶之惩戒",
+                "abilityText": "追加造成对手场上拥有特性的宝可梦数量×20点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "意志冲击",
+                "abilityText": "这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "魔神宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "720",
+        "pokedexText": "用扭曲空间的圆环把所有东西都击飞到远处的麻烦制造者。",
+        "height": 6.5,
+        "weight": 490.0,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20499,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D392BEAA7F8342EE821FBBA1C47DFAE4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D392BEAA7F8342EE821FBBA1C47DFAE4.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的茸茸羊",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "071/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P0180",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电击",
+                "abilityText": "抛掷1次硬币，如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "绵毛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0180",
+        "pokedexText": "由于储存了过多电力，造成它身体表面有些部分连绒毛都长不出来了。",
+        "height": 0.8,
+        "weight": 13.3,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

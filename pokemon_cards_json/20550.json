@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20550,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0B6B9BF434F549EE9BD100A1D2BE6427.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0B6B9BF434F549EE9BD100A1D2BE6427.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的大嘴蝠",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "129/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P0042",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暗中咬住",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可以使用1次。给对手的1只宝可梦身上放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "奇异之光",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "蝙蝠宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0042",
+        "pokedexText": "用小而灵活的脚走路。会悄悄接近正在睡觉的猎物，用尖牙咬住对方吸取血液。",
+        "height": 1.6,
+        "weight": 55.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

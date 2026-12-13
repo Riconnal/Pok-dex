@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14950,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CC83A6717EC248EAB597BC4E02599EAB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CC83A6717EC248EAB597BC4E02599EAB.png",
+        "evolveText": "基础",
+        "cardName": "火红不倒翁",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "016/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P554",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "不倒翁宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0554",
+        "pokedexText": "在它睡觉的时候，无论是推是拉，它都不会倒下。因为象征着吉利而大受欢迎。",
+        "height": 0.6,
+        "weight": 37.5,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

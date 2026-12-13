@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8327,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D623E02AAC284374B0F5762BBCAAE744.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D623E02AAC284374B0F5762BBCAAE744.png",
+        "evolveText": "V进化",
+        "cardName": "谜拟丘VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "078/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "13",
+        "rarityText": "CSR",
+        "hp": 300,
+        "attribute": "5",
+        "yorenCode": "Y889",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超自然数字",
+                "abilityText": "将4个伤害指示物，以任意方式放置于对手的宝可梦身上。在这个回合，如果从自己的手牌使出了「阿塞萝拉的预感」的话，放置的伤害指示物数量变为13个。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "极巨暗影",
+                "abilityText": "在不看对手手牌正面的前提下，选择其中1张放于弃牌区。",
+                "abilityCost": "5,5",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

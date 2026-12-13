@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6144,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/60B26F67E26144D1A3759381912DCAB0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/60B26F67E26144D1A3759381912DCAB0.png",
+        "evolveText": "1阶进化",
+        "cardName": "齿轮组",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "032/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P600",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "援军",
+                "abilityText": "选择自己牌库中1张【钢】宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "600",
+        "pokedexText": "如果认真起来，大齿轮外圈的齿轮会和小齿轮完全接合。此时转速将会大幅提升。",
+        "height": 0.6,
+        "weight": 51.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

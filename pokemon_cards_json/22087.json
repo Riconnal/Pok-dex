@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22087,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EC04C4636A72447184FF133043D88E94.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EC04C4636A72447184FF133043D88E94.png",
+        "evolveText": "基础",
+        "cardName": "竹兰的花岩怪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "027/054",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/sRMfzARySQ9SwEoCCrtzT2qzdHa0lazZ.png",
+        "commodityCode": "CSVH6C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P0442",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愤怒咒术",
+                "abilityText": "造成自己备战区中所有「竹兰的宝可梦」身上放置的伤害指示物数量×10伤害。这个招式的伤害不计算弱点。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "封印宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0442",
+        "pokedexText": "总是作恶多端，不料有一天本体被神奇的法术绑缚在了楔石上。",
+        "height": 1.0,
+        "weight": 108.0,
+        "illustratorName": [
+            "satoma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦",
+                "commodityCode": "CSVH6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

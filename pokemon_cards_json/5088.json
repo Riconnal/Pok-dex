@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5088,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D3C6EC30212A459F8ED8A052EC4DDE02.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D3C6EC30212A459F8ED8A052EC4DDE02.png",
+        "evolveText": "基础",
+        "cardName": "伊布",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "027/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P133",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "进化预兆",
+                "abilityText": "从自己的牌库中选择1张从「伊布」进化而来的卡牌，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "踹",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "进化宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "133",
+        "pokedexText": "伊布拥有能够为了适应周围环境而改变身体构造的能力。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

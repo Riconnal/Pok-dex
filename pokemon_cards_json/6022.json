@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6022,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5723F4E9476A4ED493D14B9318E084FF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5723F4E9476A4ED493D14B9318E084FF.png",
+        "evolveText": "基础",
+        "cardName": "斑斑马",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "070/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P522",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲刺搬运",
+                "abilityText": "将自己牌库中最多2张「电气能量管」，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "电气踢",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "带电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "522",
+        "pokedexText": "如果放电，鬃毛就会发光。通过鬃毛闪耀的次数和节奏与伙伴对话。",
+        "height": 0.8,
+        "weight": 29.8,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

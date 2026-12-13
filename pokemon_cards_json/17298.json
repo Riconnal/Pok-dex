@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17298,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6B85315281A6422FAC4E9818C926D665.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6B85315281A6422FAC4E9818C926D665.png",
+        "evolveText": "基础",
+        "cardName": "铁磐岩ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "192/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 240,
+        "attribute": "6",
+        "yorenCode": "Y1396",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "还击斧",
+                "abilityText": "在下一个对手的回合，当这只宝可梦受到招式的伤害时，将8个伤害指示物放置于使用了招式的宝可梦身上。",
+                "abilityCost": "6,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "力量重压",
+                "abilityText": "选择这只宝可梦身上附着的2个能量，放于弃牌区。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

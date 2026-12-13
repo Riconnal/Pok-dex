@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8992,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/15CAB587DCD94246AFBF089AB608219D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/15CAB587DCD94246AFBF089AB608219D.png",
+        "evolveText": "基础",
+        "cardName": "代欧奇希斯",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "005/011",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/16/10/ITeuo4G6c9olJohoT5nyC0434QGmAmBN.png",
+        "commodityCode": "CSJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P386",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光子突进",
+                "abilityText": "如果这只宝可梦身上附有「汇流能量」的话，则追加造成80点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "ＤＮＡ宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "386",
+        "pokedexText": "宇宙病毒发生突变后变成了宝可梦。出现在极光的附近。",
+        "height": 1.7,
+        "weight": 60.8,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球/高级球礼盒：宝可梦艺术插画庆典 景",
+                "commodityCode": "CSJC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1,2,3"
+    }
+}

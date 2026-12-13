@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18578,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/31F3A7DDF6814D55B067E7479FCDD8DC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/31F3A7DDF6814D55B067E7479FCDD8DC.png",
+        "evolveText": "基础",
+        "cardName": "破破舵轮",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "008/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P781",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "救援之锚",
+                "abilityText": "选择自己弃牌区中最多2张宝可梦，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "破坏之锚",
+                "abilityText": "在造成伤害前，将放于对手战斗宝可梦身上的「宝可梦道具」放于弃牌区。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "碎藻宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0781",
+        "pokedexText": "在海底飘荡的海藻吸收了沉船的零件后转生而成的幽灵宝可梦。",
+        "height": 3.9,
+        "weight": 210.0,
+        "illustratorName": [
+            "Mori Yuu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

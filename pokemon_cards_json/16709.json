@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16709,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F34D93B07C854A249A37B2996F87D0D2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F34D93B07C854A249A37B2996F87D0D2.png",
+        "evolveText": "基础",
+        "cardName": "小炭仔",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "127/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P837",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "力量宝石",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0837",
+        "pokedexText": "晴天时会在草原东奔西跑，然后吃掉被卷进它那仿佛是车轮的脚里的草。",
+        "height": 0.3,
+        "weight": 12.0,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

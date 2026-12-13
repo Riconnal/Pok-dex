@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14446,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F5511C7CB9148E69F0C8F7FA4AE5D85.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F5511C7CB9148E69F0C8F7FA4AE5D85.png",
+        "evolveText": "1阶进化",
+        "cardName": "波克基古",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "046/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P176",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "和平共处",
+                "abilityText": "双方玩家，各从牌库上方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "高速飞行",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "幸福宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0176",
+        "pokedexText": "不待在温柔的人身边就会变得没有精神。不挥动翅膀也能浮在空中。",
+        "height": 0.6,
+        "weight": 3.2,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

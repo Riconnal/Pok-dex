@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2921,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/64DA0AA396094557B0B20D00CF41C34E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/64DA0AA396094557B0B20D00CF41C34E.png",
+        "evolveText": "1阶进化",
+        "cardName": "派拉斯特",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "011/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P047",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "恐慌孢子",
+                "featureDesc": "只要这只宝可梦在场上，每当宝可梦检查时，都将2个伤害指示物放置于对手的处于【混乱】状态的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "神奇粉末",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "047",
+        "pokedexText": "底下的虫子基本上死了，真正的本体是背上的蘑菇。如果蘑菇掉下来，它就不会动了。",
+        "height": 1.0,
+        "weight": 29.5,
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

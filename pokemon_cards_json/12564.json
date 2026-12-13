@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12564,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8765841AB13E4140BA1C5AF23FCF0504.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8765841AB13E4140BA1C5AF23FCF0504.png",
+        "evolveText": "基础",
+        "cardName": "猫鼬斩",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "095/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P335",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "疾风爪",
+                "abilityText": "在这个回合，如果已经从手牌使出了「连击」支援者的话，则给对手的2只备战宝可梦，也各造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "猫鼬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "335",
+        "pokedexText": "只要闻到饭匙蛇的气味，全身的体毛就会竖立起来。会用锋利的爪子撕裂敌人。",
+        "height": 1.3,
+        "weight": 40.3,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

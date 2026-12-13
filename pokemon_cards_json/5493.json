@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5493,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B2D3D016FD6844B69A753964A033778C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B2D3D016FD6844B69A753964A033778C.png",
+        "evolveText": "基础",
+        "cardName": "拳拳蛸",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "063/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P852",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "缠人宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "852",
+        "pokedexText": "会为了寻找食物而登上陆地。拥有旺盛的好奇心，不管看到什么，都会先用触手打一打再说。",
+        "height": 0.6,
+        "weight": 4.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

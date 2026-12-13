@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15520,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6C52260477E0496EB8E723F06204F208.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6C52260477E0496EB8E723F06204F208.png",
+        "evolveText": "1阶进化",
+        "cardName": "路卡利欧",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "079/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P448",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "复仇拳斗",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的【斗】宝可梦【昏厥】的话，则追加造成120伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "加速突刺",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「加速突刺」。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "波导宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0448",
+        "pokedexText": "据说通过捕捉波导，就能看见原本无法见其身影的对手。",
+        "height": 1.2,
+        "weight": 54.0,
+        "illustratorName": [
+            "Nurikabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

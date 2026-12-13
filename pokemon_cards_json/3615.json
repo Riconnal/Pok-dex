@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3615,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AFDA4F98FE6548A98D0045409E63D154.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AFDA4F98FE6548A98D0045409E63D154.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈咬陆鲨",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "015/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/J7H7Zq2pvrcR0QfWheM5wzD2pSvIrAEg.png",
+        "commodityCode": "CSMPiC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "10",
+        "yorenCode": "P445",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速俯冲",
+                "abilityText": "给对手的1只宝可梦，造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "王者之刃",
+                "abilityText": "在这个回合，如果从手牌使出了「竹兰」的话，则追加造成100点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "音速宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "445",
+        "pokedexText": "头上长着的２个突起物是起感应器作用的。前方很远处猎物的样子也能知道。",
+        "height": 1.9,
+        "weight": 95.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 奖赏包",
+                "commodityCode": "CSMPiC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 201,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AE8C58515D4349C5ABE1C7E363DDD96C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AE8C58515D4349C5ABE1C7E363DDD96C.png",
+        "evolveText": "1阶进化",
+        "cardName": "黏美儿",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "101/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "10",
+        "yorenCode": "P705",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "分裂",
+                "abilityText": "从自己的牌库中抽出最多2张「黏美儿」，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "3,9",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "软体生物宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "705",
+        "pokedexText": "食物和伙伴的区别模糊不清。即使关系很好，有时候也会淡定地将对方溶解吸食。",
+        "height": 0.8,
+        "weight": 17.5,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

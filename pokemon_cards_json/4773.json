@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4773,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D75976E5C0834DB88BD61B4385D1CDAC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D75976E5C0834DB88BD61B4385D1CDAC.png",
+        "evolveText": "1阶进化",
+        "cardName": "怖思壶",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "070/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P855",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "茶会",
+                "abilityText": "双方玩家，各从牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "灵骚",
+                "abilityText": "查看对手的手牌，造成其中训练家张数×50点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "红茶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "855",
+        "pokedexText": "住在古董茶壶里。虽然大多数都是赝品，但偶尔也能发现真货。",
+        "height": 0.2,
+        "weight": 0.4,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

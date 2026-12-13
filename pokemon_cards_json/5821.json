@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5821,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/44D5F101641F45B5BCA616DE3387D1C9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/44D5F101641F45B5BCA616DE3387D1C9.png",
+        "evolveText": "1阶进化",
+        "cardName": "冷水猿",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "008/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P516",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "终极冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "放水宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "516",
+        "pokedexText": "喜欢水很干净的地方。一旦头上储藏的水减少，就会用尾巴吸水来补充。",
+        "height": 1.0,
+        "weight": 29.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

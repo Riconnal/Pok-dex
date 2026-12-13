@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21685,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E5AE6E03CA2345478745DFB828679726.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E5AE6E03CA2345478745DFB828679726.png",
+        "evolveText": "基础",
+        "cardName": "超梦",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "054/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P150",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "给予力量",
+                "abilityText": "选择自己弃牌区中最多2张基本能量，附着于自己的1只宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神驱动",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "基因宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0150",
+        "pokedexText": "通过梦幻的基因制造出来的宝可梦。拥有无与伦比的力量和凶暴的心灵。",
+        "height": 2.0,
+        "weight": 122.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

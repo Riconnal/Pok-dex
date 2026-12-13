@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10612,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3F17EECD701341E69B11C98937545E44.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3F17EECD701341E69B11C98937545E44.png",
+        "evolveText": "基础",
+        "cardName": "光辉甜冷美后",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "027/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "16",
+        "rarityText": "K",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "Y1116",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "优雅治愈",
+                "featureDesc": "在自己的回合可以使用1次。将自己所有宝可梦的HP，各回复「20」点。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "芳香射击",
+                "abilityText": "将这只宝可梦的特殊状态，全部恢复。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "763",
+        "pokedexText": "让人畏惧的宝可梦。拥有苗条的双腿和残忍的心，会毫不留情地狠踩敌人。",
+        "height": 1.2,
+        "weight": 21.4,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0
+    }
+}

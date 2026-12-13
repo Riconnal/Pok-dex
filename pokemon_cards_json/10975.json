@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10975,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/24DE6648CBB24381B445D4E14212A735.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/24DE6648CBB24381B445D4E14212A735.png",
+        "evolveText": "基础",
+        "cardName": "花岩怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "041/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P442",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恐惧刻印",
+                "abilityText": "在下一个自己的回合结束前，受到这个招式影响的宝可梦弱点变为【恶】属性。［弱点按「×2」计算。］",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "咒术水滴",
+                "abilityText": "将2个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "封印宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "442",
+        "pokedexText": "由１０８个灵魂聚在一起变成了宝可梦，但似乎有性格恶劣的灵魂混在里面。",
+        "height": 1.0,
+        "weight": 108.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

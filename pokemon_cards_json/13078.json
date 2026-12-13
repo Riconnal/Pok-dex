@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13078,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FE0828330A7545E5B73B7D0F93EBE0D1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FE0828330A7545E5B73B7D0F93EBE0D1.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "171/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/04/14/17/M8K9q0uzKoTAV9GeIE6gHafKmaIyGZhH.png",
+        "commodityCode": "151C2",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "充电",
+                "abilityText": "选择自己牌库中的1张「基本【雷】能量」，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "皮卡拳",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0025",
+        "pokedexText": "两颊上有储存电力的囊袋。一旦生气就会把储存的电力一口气释放出来。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

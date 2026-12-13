@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14591,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E360070965C94B3C9B7037AD259B588E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E360070965C94B3C9B7037AD259B588E.png",
+        "evolveText": "基础",
+        "cardName": "下石鸟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "080/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P0962",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "搬运口袋",
+                "abilityText": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暗黑锋刃",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "掉东西宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0962",
+        "pokedexText": "用胸部的绒毛和脱落的羽毛做成袋子，然后把东西放进去，并从高处往下丢着玩耍。",
+        "height": 1.5,
+        "weight": 42.9,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

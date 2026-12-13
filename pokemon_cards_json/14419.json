@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14419,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/56CC374C32CC423EBE034137F24F6219.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/56CC374C32CC423EBE034137F24F6219.png",
+        "evolveText": "1阶进化",
+        "cardName": "九尾",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "015/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "Y394",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "磷火",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "九尾之舞",
+                "abilityText": "给对手的1只宝可梦身上，放置9个伤害指示物。在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "2,2",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0038",
+        "pokedexText": "聪明伶俐，但爱记仇。据说如果敢乱抓它的尾巴，它就会缠着你作祟１０００年。",
+        "height": 1.1,
+        "weight": 19.9,
+        "illustratorName": [
+            "Yoshioka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

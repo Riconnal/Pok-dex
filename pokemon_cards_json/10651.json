@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10651,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A59D397314E5451B95F5A0767DC658F9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A59D397314E5451B95F5A0767DC658F9.png",
+        "evolveText": "基础",
+        "cardName": "电飞鼠",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "066/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P587",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "意外收获",
+                "abilityText": "选择自己牌库中的1张物品，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "飞鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "587",
+        "pokedexText": "一边放电一边如舞蹈般在空中飞翔。虽然很可爱，但是很难对付。",
+        "height": 0.4,
+        "weight": 5.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

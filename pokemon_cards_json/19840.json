@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19840,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/218AA31F5D1846D5B9A81241259E1A35.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/218AA31F5D1846D5B9A81241259E1A35.png",
+        "evolveText": "1阶进化",
+        "cardName": "尖牙陆鲨",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "091/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P444",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "力量爆破",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "6",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "洞穴宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0444",
+        "pokedexText": "偶尔蜕皮，鳞片会脱落。其成分中所含的药物成分可以让疲劳的身体活力四射。",
+        "height": 1.4,
+        "weight": 56.0,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

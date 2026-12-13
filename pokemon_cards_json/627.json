@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 627,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4370935289A948CE91C4C34678EEDDFA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4370935289A948CE91C4C34678EEDDFA.png",
+        "evolveText": "基础",
+        "cardName": "卡璞・鸣鸣GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "196/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "99",
+        "rarityText": "UR",
+        "hp": 170,
+        "attribute": "4",
+        "yorenCode": "Y71",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "掠空寻踪",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将任意数量的附着于自己场上宝可梦身上的【雷】能量，转附于这只宝可梦身上。\\n如果成功转附了能量的情况下，则将这只宝可梦和战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "天空之爪",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "卡璞雷电GX",
+                "abilityText": "造成对手场上宝可梦身上附有的能量数量×50点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

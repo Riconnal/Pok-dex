@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8666,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BC33928E4B21451D88FC5F51A85B0E97.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BC33928E4B21451D88FC5F51A85B0E97.png",
+        "evolveText": "2阶进化",
+        "cardName": "巨炭山",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "240/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "6",
+        "yorenCode": "P839",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "煤炭炮",
+                "abilityText": "抛掷与这只宝可梦身上附有的能量数量相同次数的硬币，造成正面次数×90点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "90×"
+            },
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成50点伤害。",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "839",
+        "pokedexText": "进入战斗状态后，它会把煤炭山燃烧得通红，飞撒火花来烧焦四周。",
+        "height": 2.8,
+        "weight": 310.5,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

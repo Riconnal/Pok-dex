@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5064,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7A7238FA4C0E4A65BA3B778085E4D71A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7A7238FA4C0E4A65BA3B778085E4D71A.png",
+        "evolveText": "1阶进化",
+        "cardName": "水伊布",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "003/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P134",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "水隐",
+                "featureDesc": "只要这只宝可梦，处于备战区，就不会受到招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附有的【水】能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "吐泡宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "134",
+        "pokedexText": "当水伊布开始微微颤动它全身上下的鳍，就表示几个小时之后要下雨了。",
+        "height": 1.0,
+        "weight": 29.0,
+        "illustratorName": [
+            "so-taro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

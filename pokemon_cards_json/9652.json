@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9652,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/888071929A49463B9467B7E63CBF384C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/888071929A49463B9467B7E63CBF384C.png",
+        "evolveText": "基础",
+        "cardName": "美录梅塔V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "148/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 220,
+        "attribute": "8",
+        "yorenCode": "Y946",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "铁臂充能",
+                "abilityText": "若希望，可选择自己手牌中的1张【钢】能量，附着于这只宝可梦身上。",
+                "abilityCost": "8,8",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "百万吨重拳",
+                "abilityText": "none",
+                "abilityCost": "8,8,8",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "sadaji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

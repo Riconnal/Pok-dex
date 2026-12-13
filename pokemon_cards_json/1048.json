@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1048,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/45D176C84257402D8CB8B647F8BBF532.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/45D176C84257402D8CB8B647F8BBF532.png",
+        "evolveText": "1阶进化",
+        "cardName": "掘地兔",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "108/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P660",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "挖洞",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "臂锤",
+                "abilityText": "将对手牌库上方的1张卡牌放于弃牌区。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "挖洞宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "660",
+        "pokedexText": "大大的耳朵拥有轻松举起超过１吨重的岩石的力量。在施工现场非常活跃。",
+        "height": 1.0,
+        "weight": 42.4,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

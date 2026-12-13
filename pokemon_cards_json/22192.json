@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22192,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9B14D59CD5B94C8D8CA40E399C2C6579.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9B14D59CD5B94C8D8CA40E399C2C6579.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 嘎啦嘎啦",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "022/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P105",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "报仇",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成90伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "磷火",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "爱骨宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0105",
+        "pokedexText": "点燃手中的骨头，为吊慰伙伴而通宵舞蹈。",
+        "height": 1.0,
+        "weight": 34.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

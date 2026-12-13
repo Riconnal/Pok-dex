@@ -1,0 +1,63 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8245,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1B8B63AF1A954058AF94345DF7A491F0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1B8B63AF1A954058AF94345DF7A491F0.png",
+        "evolveText": "V进化",
+        "cardName": "皮卡丘VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "019/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/Xr2Y2Hbhu0WzaaNdYU5YXHCvnNdkUwgH.png",
+        "commodityCode": "CS4.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 310,
+        "attribute": "4",
+        "yorenCode": "Y558",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨伏特攻击",
+                "abilityText": "若希望，可将附着于这只宝可梦身上的能量，全部放于弃牌区。在这种情况下，追加造成150点伤害。",
+                "abilityCost": "4,4,4",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "辉耀能量收藏卡册礼盒",
+                "commodityCode": "CS4.1C2"
+            },
+            {
+                "commodityName": "辉耀能量 宝可梦艺术卡套礼盒 皮卡丘",
+                "commodityCode": "CS4.1C-3"
+            },
+            {
+                "commodityName": "辉耀能量 宝可梦艺术卡套礼盒 苍响",
+                "commodityCode": "CS4.1C-2"
+            },
+            {
+                "commodityName": "辉耀能量 宝可梦艺术卡套礼盒 藏玛然特",
+                "commodityCode": "CS4.1C-1"
+            },
+            {
+                "commodityName": "辉耀能量 宝可梦艺术卡套礼盒 无极汰那",
+                "commodityCode": "CS4.1C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

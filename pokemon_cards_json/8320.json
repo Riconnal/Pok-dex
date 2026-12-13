@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8320,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9FBE3D9797E34A83A26EBBCA136E6A75.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9FBE3D9797E34A83A26EBBCA136E6A75.png",
+        "evolveText": "基础",
+        "cardName": "音波龙V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "071/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 200,
+        "attribute": "10",
+        "yorenCode": "Y895",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "爆音波",
+                "abilityText": "给对手的所有宝可梦，各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "同步高音",
+                "abilityText": "如果自己的手牌张数与对手的手牌张数相同的话，则追加造成120点伤害。",
+                "abilityCost": "5,7",
+                "abilityDamage": "60+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

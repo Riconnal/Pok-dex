@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8973,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/645E9B2926464B6BA17F02FD19B956F0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/645E9B2926464B6BA17F02FD19B956F0.png",
+        "evolveText": "1阶进化",
+        "cardName": "大嘴蝠",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "250/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P042",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "悄悄抽取",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。从自己的牌库上方抽取2张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "空气之刃",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "蝙蝠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "042",
+        "pokedexText": "一次能吸３００毫升的血液。有时会因吸血过多而无法飞行。",
+        "height": 1.6,
+        "weight": 55.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

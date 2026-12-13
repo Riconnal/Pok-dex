@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21667,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/61731F77512F48A2A4887FCA5A7A3FC3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/61731F77512F48A2A4887FCA5A7A3FC3.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "036/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "充电冲刺",
+                "abilityText": "抛掷硬币直到出现反面，选择自己牌库中最多与出现正面次数相同数量的「基本【雷】能量」，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "皮卡伏特",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0025",
+        "pokedexText": "脸颊两边有着小小的电力袋。遇到危险时就会放电。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "anniversaryCode": "20/30"
+    }
+}

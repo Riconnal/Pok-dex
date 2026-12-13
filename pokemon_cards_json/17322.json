@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17322,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/301473E98C344A7F98F98FC4F8612956.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/301473E98C344A7F98F98FC4F8612956.png",
+        "evolveText": "基础",
+        "cardName": "沙河马",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "190/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P449",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞飞",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "河马宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0449",
+        "pokedexText": "以沙子覆盖全身，让自己免受细菌侵害。会在沙漠的沙子里移动。",
+        "height": 0.8,
+        "weight": 49.5,
+        "illustratorName": [
+            "Minahamu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

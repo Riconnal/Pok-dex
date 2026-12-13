@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1713,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D64776D0FFE641D4810E780950987394.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D64776D0FFE641D4810E780950987394.png",
+        "evolveText": "1阶进化",
+        "cardName": "朽木妖",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "128/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P709",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "迷惑森林",
+                "abilityText": "若希望，可将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "暗影冲击",
+                "abilityText": "给自己的1只宝可梦身上，放置4个伤害指示物。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "老树宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "709",
+        "pokedexText": "人们惧怕它，认为它是森林的妖怪。樵夫们会带着朽木妖讨厌的火属性宝可梦再进入森林。",
+        "height": 1.5,
+        "weight": 71.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

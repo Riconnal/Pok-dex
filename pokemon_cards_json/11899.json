@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11899,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3AA2FD2906FC42479DB42EB6462615EE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3AA2FD2906FC42479DB42EB6462615EE.png",
+        "evolveText": "基础",
+        "cardName": "玛沙那",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "072/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P307",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "佯攻",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "冥想宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0307",
+        "pokedexText": "对它来说每天的瑜伽修行是不可或缺的，会通过冥想来提高精神力。",
+        "height": 0.6,
+        "weight": 11.2,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

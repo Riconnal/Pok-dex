@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10242,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/42C48D573F914A1990377FE7D7A81217.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/42C48D573F914A1990377FE7D7A81217.png",
+        "evolveText": "基础",
+        "cardName": "派拉斯",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "001/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P046",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸取",
+                "abilityText": "回复这只宝可梦「10」点HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "046",
+        "pokedexText": "是一种叫做冬虫夏草的蘑菇在控制着虫子。虫子的意志会被它忽视。",
+        "height": 0.3,
+        "weight": 5.4,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

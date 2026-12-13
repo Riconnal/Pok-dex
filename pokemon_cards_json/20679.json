@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20679,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7087A25AB6504369AA6669135DDD81A4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7087A25AB6504369AA6669135DDD81A4.png",
+        "evolveText": "基础",
+        "cardName": "咕咕",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "010/031",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/10/p7ihSAWk74Y7wZtGWXFSpxbWYav5bXLV.png",
+        "commodityCode": "CSVM2aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P163",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三刺击",
+                "abilityText": "抛掷3次硬币，造成正面次数×10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "猫头鹰宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0163",
+        "pokedexText": "因为它能够准确报时，所以在某些国家它被当成通晓世界真理的智慧之神。",
+        "height": 0.7,
+        "weight": 21.2,
+        "illustratorName": [
+            "Yukihiro Tada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 猛雷鼓ex",
+                "commodityCode": "CSVM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

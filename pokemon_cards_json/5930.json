@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5930,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/218F32D1CACA4D67A2297E8AD5D78FB1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/218F32D1CACA4D67A2297E8AD5D78FB1.png",
+        "evolveText": "基础",
+        "cardName": "大钳蟹",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "054/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P098",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "终结巨钳",
+                "abilityText": "抛掷2次硬币，只要出现1次反面，那么这个招式失败。",
+                "abilityCost": "11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "清水蟹宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "098",
+        "pokedexText": "能在海边上找到它。巨大的钳子即使断掉，今后也会再长出来。",
+        "height": 0.4,
+        "weight": 6.5,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

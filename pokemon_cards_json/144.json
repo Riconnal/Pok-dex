@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 144,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/19EBEB5B7BFD41DCAD270F5ADEFCD6F3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/19EBEB5B7BFD41DCAD270F5ADEFCD6F3.png",
+        "evolveText": "基础",
+        "cardName": "哭哭面具",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "044/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P562",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "施咒",
+                "abilityText": "给对手的战斗宝可梦身上，放置1个伤害指示物。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "魂宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "562",
+        "pokedexText": "拿着的面具是哭哭面具还是人类时的脸。偶尔会注视着面具哭泣。",
+        "height": 0.5,
+        "weight": 1.5,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2942,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/515E5C8A1BFD41D6941726BE48AF520F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/515E5C8A1BFD41D6941726BE48AF520F.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿柏怪",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "038/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P024",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "临终花纹",
+                "featureDesc": "当这只宝可梦受到对手的宝可梦的招式的伤害而【昏厥】时，在不看正面的前提下，将对手的2张手牌放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火箭尾",
+                "abilityText": "如果自己的弃牌区中有「武藏与小次郎」的话，则追加造成80点伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "眼镜蛇宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "024",
+        "pokedexText": "根据最新的研究显示，它们腹部的花纹有着２０种以上不同的图案。",
+        "height": 3.5,
+        "weight": 65.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

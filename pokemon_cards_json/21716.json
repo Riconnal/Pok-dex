@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21716,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A0BC2B4FD554771936F0AA3C0FD7189.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A0BC2B4FD554771936F0AA3C0FD7189.png",
+        "evolveText": "基础",
+        "cardName": "苍响",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "085/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P888",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "坚硬利刃",
+                "abilityText": "如果这只宝可梦身上放有「宝可梦道具」的话，则追加造成40伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "斩落",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「斩落」。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "强者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0888",
+        "pokedexText": "能斩断世间万物，因此被称为妖精王之剑，让敌友都对其敬畏不已。",
+        "height": 2.8,
+        "weight": 355.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

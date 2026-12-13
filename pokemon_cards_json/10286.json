@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10286,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5849D087179E452EBB386FDA44534F69.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5849D087179E452EBB386FDA44534F69.png",
+        "evolveText": "基础",
+        "cardName": "百变怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "055/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "Y1074",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "突然变幻",
+                "featureDesc": "这只宝可梦，可使用自己弃牌区中的【基础】宝可梦（除「拥有规则的宝可梦」外）所拥有的所有招式。[需要满足使用招式所需能量。]"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "none",
+                "abilityText": "none",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "变身宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "132",
+        "pokedexText": "能够通过重组全身的细胞，变得与看到的东西一模一样，然而一旦放松就会变回原形。",
+        "height": 0.3,
+        "weight": 4.0,
+        "illustratorName": [
+            "KIYOTAKA OSHIYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 818,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F20959341D1A40269191A945F93D5945.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F20959341D1A40269191A945F93D5945.png",
+        "evolveText": "基础",
+        "cardName": "爆肌蚊",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "063/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P794",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "巨锤",
+                "abilityText": "如果对手的剩余奖赏卡张数为4张的话，则追加造成90点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "挥舞",
+                "abilityText": "抛掷2次硬币，追加造成正面次数×20点伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "膨胀宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "794",
+        "pokedexText": "谜一般的生物究极异兽。被目击到了一拳把翻斗车打得粉碎的光景。",
+        "height": 2.4,
+        "weight": 333.6,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

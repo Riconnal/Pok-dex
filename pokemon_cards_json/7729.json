@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7729,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CB3EBE09D94F4BFDA835BF8A7C9D72BE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CB3EBE09D94F4BFDA835BF8A7C9D72BE.png",
+        "evolveText": "基础",
+        "cardName": "冰伊布V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "140/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "3",
+        "yorenCode": "Y810",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "结冰觉醒",
+                "abilityText": "从自己的牌库中选择1张从这只宝可梦进化而来的卡牌，放于这只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "白茫茫",
+                "abilityText": "将场上的竞技场放于弃牌区。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22389,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D4BF1F4CA8647629448171F34796F10.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D4BF1F4CA8647629448171F34796F10.png",
+        "evolveText": "1阶进化",
+        "cardName": "奇麒麟ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "471/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/hvkuiau2uv2pAdhAwaINluT6MtVvexUx.png",
+        "commodityCode": "PROMOSVEVENT06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 260,
+        "attribute": "7",
+        "yorenCode": "Y1397",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "尾甲",
+                "featureDesc": "这只宝可梦，不会受到对手【基础】宝可梦的「宝可梦【ex】」的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "恶劣光束",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "9,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0981",
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第六弹",
+                "commodityCode": "PROMOSVEVENT06"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": [],
+        "specialCard": "6"
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5197,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A5CC830A91914C60B3FDCB3B5A13C5F9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A5CC830A91914C60B3FDCB3B5A13C5F9.png",
+        "evolveText": "基础",
+        "cardName": "美纳斯V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "014/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "3",
+        "yorenCode": "Y578",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水流冲击",
+                "abilityText": "追加造成对手战斗宝可梦的【撤退】所需能量数量×50点伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "催眠飞溅",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "3,11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12286,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C50F6B648E8C4298A727D7D09BA976AF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C50F6B648E8C4298A727D7D09BA976AF.png",
+        "evolveText": "基础",
+        "cardName": "萨戮德",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "006/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/VYopYv5BiOChVowKpFrNR0lXcV1TkjO2.png",
+        "commodityCode": "CSVH1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P893",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "唤群之歌",
+                "abilityText": "选择自己牌库中的1张【草】宝可梦，在给对手看过之后，加入手牌。并重洗牌库。如果是后攻玩家的最初回合的话，则可加入手牌的【草】宝可梦的张数变为最多3张。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "反复鞭挞",
+                "abilityText": "追加造成这只宝可梦身上附有的【草】能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "恶猿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "893",
+        "pokedexText": "长在身上的藤蔓断掉之后会变成土壤的养分，帮助森林中的植物成长。",
+        "height": 1.8,
+        "weight": 70.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 皮卡丘&皮皮&草苗龟&索财灵",
+                "commodityCode": "CSVH1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

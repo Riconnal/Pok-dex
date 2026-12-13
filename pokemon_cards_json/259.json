@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 259,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/976C4CF9B1CF403D98FC95EFC67A2AA8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/976C4CF9B1CF403D98FC95EFC67A2AA8.png",
+        "evolveText": "基础",
+        "cardName": "毒贝比",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "159/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P803",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重获新生",
+                "abilityText": "在下一个对手的回合，即使这只宝可梦【昏厥】，对手也无法拿取奖赏卡。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "毒针宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "803",
+        "pokedexText": "在异世界是亲切的究极异兽，甚至能被选为踏上旅程的同伴。",
+        "height": 0.6,
+        "weight": 1.8,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

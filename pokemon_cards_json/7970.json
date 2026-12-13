@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7970,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D8CF68D14E1F425CA57FD91333BF3BD4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D8CF68D14E1F425CA57FD91333BF3BD4.png",
+        "evolveText": "基础",
+        "cardName": "美录坦",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "086/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "P808",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "铁质摄取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "螺帽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "808",
+        "pokedexText": "身体是融化成液状的钢铁。它能够将土壤中的铁或其它金属溶解后吸收进体内。",
+        "height": 0.2,
+        "weight": 8.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

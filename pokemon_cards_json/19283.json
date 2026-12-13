@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19283,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F10EB43C2AE9439FBCF92224F3FA65E3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F10EB43C2AE9439FBCF92224F3FA65E3.png",
+        "evolveText": "基础",
+        "cardName": "伞电蜥",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "280/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P694",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小型伏特",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "发电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0694",
+        "pokedexText": "当它张开头部的褶边用太阳光发电，就能使出威力强大的电属性招式。",
+        "height": 0.5,
+        "weight": 6.0,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

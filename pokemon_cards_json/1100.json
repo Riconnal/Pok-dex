@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1100,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1531A7C64DA243A0A60AEFA07A52FDE6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1531A7C64DA243A0A60AEFA07A52FDE6.png",
+        "evolveText": "基础",
+        "cardName": "热带龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "013/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P357",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "找朋友",
+                "abilityText": "将自己牌库中最多2张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "357",
+        "pokedexText": "脖子上的水果１年会结果２次。甘甜又美味，是南国孩子的零食。",
+        "height": 2.0,
+        "weight": 100.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

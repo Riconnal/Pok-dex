@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11044,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/276EF0E746F74ECFB6E024D7F74DE671.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/276EF0E746F74ECFB6E024D7F74DE671.png",
+        "evolveText": "1阶进化",
+        "cardName": "冰伊布",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "019/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P471",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰霜之墙",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到进化宝可梦的招式的伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "冰之爆破",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "新雪宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "471",
+        "pokedexText": "拥有高速降低体温的能力，能冻结大气，引发细碎冰晶如同宝石般闪耀飞舞的现象。",
+        "height": 0.8,
+        "weight": 25.9,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

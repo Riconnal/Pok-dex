@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7689,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DC7D0901EEA44DE2A1EE9C718B09BFF5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DC7D0901EEA44DE2A1EE9C718B09BFF5.png",
+        "evolveText": "基础",
+        "cardName": "单首龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "100/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "10",
+        "yorenCode": "P633",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "5,7",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "粗鲁宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "633",
+        "pokedexText": "因为眼睛看不见，所以会又撞又咬，来判断四周的状况。",
+        "height": 0.8,
+        "weight": 17.3,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

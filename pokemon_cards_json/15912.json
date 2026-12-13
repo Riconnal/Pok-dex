@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15912,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/45E14AA9561B493FB99C0DB186BC4323.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/45E14AA9561B493FB99C0DB186BC4323.png",
+        "evolveText": "基础",
+        "cardName": "风铃铃",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "052/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P358",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "诱眠",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，令新出场的宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神射击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "风铃宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0358",
+        "pokedexText": "拥有超音波的叫声。轻飘飘地浮起来，乘着风去远方旅行。",
+        "height": 0.6,
+        "weight": 1.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1170,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4ADC47D35AC64EB0B48B738A79E39A0D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4ADC47D35AC64EB0B48B738A79E39A0D.png",
+        "evolveText": "1阶进化",
+        "cardName": "电击魔兽",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "083/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "4",
+        "yorenCode": "P466",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电气充能",
+                "abilityText": "将自己牌库中最多2张【雷】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "高电压拳斗",
+                "abilityText": "将附着于这只宝可梦身上的3个能量，放于弃牌区。",
+                "abilityCost": "4,4,4,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "pokemonCategory": "雷电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "466",
+        "pokedexText": "兴奋的时候会捶胸鸣叫。每到那时，电火花会飞溅，雷声会在四周回响。",
+        "height": 1.8,
+        "weight": 138.6,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

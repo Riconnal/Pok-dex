@@ -1,0 +1,66 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11676,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AC1060DAF42B436E8740094C2E90858B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AC1060DAF42B436E8740094C2E90858B.png",
+        "evolveText": "1阶进化",
+        "cardName": "菊石兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "138/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "Y1218",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "触手返还",
+                "abilityText": "选择对手战斗宝可梦身上附着的1个能量，放回对手的手牌。",
+                "abilityCost": "3,3",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "漩涡宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0138",
+        "pokedexText": "已经灭绝的古代宝可梦。依靠１０只脚来划水，在水中轻盈地游曳。",
+        "height": 0.4,
+        "weight": 7.5,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

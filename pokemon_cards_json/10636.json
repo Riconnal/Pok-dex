@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10636,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5839CC95F76F4ED9A7B64F24A6A2669D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5839CC95F76F4ED9A7B64F24A6A2669D.png",
+        "evolveText": "1阶进化",
+        "cardName": "炎热喵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "051/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P726",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "坚忍之爪",
+                "abilityText": "在下一个对手的回合，在这只宝可梦的HP为全满状态下，当这只宝可梦受到招式的伤害而【昏厥】时，这只宝可梦不会【昏厥】，而会以剩余「10」点HP的状态留在场上。",
+                "abilityCost": "2,2",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2,2,2",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "火猫宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "726",
+        "pokedexText": "鬃毛竖得直直的时候，证明它状态良好。状态不好时，毛发会向后倒。",
+        "height": 0.7,
+        "weight": 25.0,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

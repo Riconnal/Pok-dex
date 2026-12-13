@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5888,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/858ACA2CD12A4D129BB70FCEADAAD0EC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/858ACA2CD12A4D129BB70FCEADAAD0EC.png",
+        "evolveText": "基础",
+        "cardName": "胡帕",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "089/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P720",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突袭之门",
+                "abilityText": "在这个回合，如果这只宝可梦没有从备战区被放于战斗场上的话，则这个招式失败。这个招式的伤害不计算弱点。",
+                "abilityCost": "7",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "魔神宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "720",
+        "pokedexText": "会使用圆环把自己喜欢的东西收集到秘密的住所中。会钻入环里瞬间移动。",
+        "height": 6.5,
+        "weight": 490.0,
+        "illustratorName": [
+            "so-taro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

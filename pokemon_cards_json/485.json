@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 485,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E5D4194148D247F793B031CB72D7B110.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E5D4194148D247F793B031CB72D7B110.png",
+        "evolveText": "2阶进化",
+        "cardName": "电龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "054/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "4",
+        "yorenCode": "P181",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "不可视闪光",
+                "featureDesc": "在自己的回合可以使用1次。将自己手牌中的2张【雷】能量，放于放逐区。然后，使对手的战斗宝可梦陷入【麻痹】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "爆裂弹",
+                "abilityText": "给对手的2只宝可梦，各造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "灯宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "181",
+        "pokedexText": "尾巴的前端闪耀着光芒。这光能传播到很远的地方，成为迷途者的路标。",
+        "height": 1.4,
+        "weight": 61.5,
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

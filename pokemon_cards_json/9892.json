@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9892,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B6FA1E0EB8CB40C5BB0A1EB5D5F3D9BC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B6FA1E0EB8CB40C5BB0A1EB5D5F3D9BC.png",
+        "evolveText": "基础",
+        "cardName": "龙卷云",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "108/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P641",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "突发旋风",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "爆破疾风",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "旋风宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "641",
+        "pokedexText": "从龙卷云的尾部喷出的能量会引起猛烈的暴风雨。有着吹飞民宅的力量。",
+        "height": 1.5,
+        "weight": 63.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

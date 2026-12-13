@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21942,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3FE984345D9346958F2891D463090F8B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3FE984345D9346958F2891D463090F8B.png",
+        "evolveText": "1阶进化",
+        "cardName": "双剑鞘",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "402/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/5jzmpowgK8i3zXKwqvteHNnHizsrchhT.png",
+        "commodityCode": "PROMOSVEVENT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P680",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "斩落",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「斩落」。",
+                "abilityCost": "8,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "刀剑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0680",
+        "pokedexText": "２把剑会用令人眼花缭乱的速度不断交替攻击和防御，借以制服猎物。",
+        "height": 0.8,
+        "weight": 4.5,
+        "illustratorName": [
+            "Bun Toujo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第五弹",
+                "commodityCode": "PROMOSVEVENT05"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

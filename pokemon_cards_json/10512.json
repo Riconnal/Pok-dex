@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10512,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/49A5F9BB22774F4DBD128F2F7A105081.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/49A5F9BB22774F4DBD128F2F7A105081.png",
+        "evolveText": "基础",
+        "cardName": "象征鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "043/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P561",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "戒备",
+                "abilityText": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。如果对手的战斗宝可梦是「宝可梦V」的话，则可放于备战区的【基础】宝可梦数量变为最多5张。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "利刃之风",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "似鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "561",
+        "pokedexText": "利用精神力量在空中飞翔，被称为古代都市的守护神。也有人认为它是守护神的使者。",
+        "height": 1.4,
+        "weight": 14.0,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

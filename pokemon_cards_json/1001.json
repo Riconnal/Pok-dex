@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1001,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/16C9B99237EC4ABDBEF83B4A3CE70860.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/16C9B99237EC4ABDBEF83B4A3CE70860.png",
+        "evolveText": "1阶进化",
+        "cardName": "海兔兽",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "044/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P423",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥汁液",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "6,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "地震",
+                "abilityText": "给自己的所有备战宝可梦，也各造成10点伤害。\n[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "海兔宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "423",
+        "pokedexText": "再生能力很高。即使被鱼宝可梦咬断，也会在几小时内恢复原状哦。",
+        "height": 0.9,
+        "weight": 29.9,
+        "illustratorName": [
+            "TOKIYA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

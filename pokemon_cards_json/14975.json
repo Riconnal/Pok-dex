@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14975,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/16955FE60FF64FCDAB521C2489B5BFC6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/16955FE60FF64FCDAB521C2489B5BFC6.png",
+        "evolveText": "1阶进化",
+        "cardName": "电蜘蛛",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "045/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "4",
+        "yorenCode": "P596",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电气子弹",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "电蜘蛛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0596",
+        "pokedexText": "为了捕捉不太会飞的幼鸟，会在鸟宝可梦的巢穴附近用带电的丝设下陷阱。",
+        "height": 0.8,
+        "weight": 14.3,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

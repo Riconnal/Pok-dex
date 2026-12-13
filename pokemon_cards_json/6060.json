@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6060,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0787687A249B49628AD56DAAB0F03C35.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0787687A249B49628AD56DAAB0F03C35.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 魔灵珊瑚V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "021/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 190,
+        "attribute": "5",
+        "yorenCode": "Y656",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "侵蚀气场",
+                "featureDesc": "只要这只宝可梦在战斗场上，每当对手从手牌将能量附着于宝可梦身上时，给那只宝可梦身上放置3个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "幽魂飞弹",
+                "abilityText": "将3个伤害指示物，以任意方式放置于对手的备战宝可梦身上。",
+                "abilityCost": "5,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16153,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5EED26D2D0C34A4E800D2B2184D9D49B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5EED26D2D0C34A4E800D2B2184D9D49B.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭雀",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "116/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/bPde7s9bOyp2QYd94rfWXKEpoGoPDMJl.png",
+        "commodityCode": "PROMO21",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P662",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高温俯冲",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "火花宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0662",
+        "pokedexText": "往可能潜伏着虫宝可梦的草丛洒出火花，接着趁它们跳出来时捕猎。",
+        "height": 0.7,
+        "weight": 16.0,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡 朱&紫",
+                "commodityCode": "PROMO21"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11612,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D2A31C6AAEB44DDF8313A9EF46ED63D7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D2A31C6AAEB44DDF8313A9EF46ED63D7.png",
+        "evolveText": "2阶进化",
+        "cardName": "大食花",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "071/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P071",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喷出",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "迟延酸液",
+                "abilityText": "在下一个对手的回合结束时，将12个伤害指示物放置于受到这个招式影响的宝可梦身上。",
+                "abilityCost": "1,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "捕蝇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0071",
+        "pokedexText": "被它吞进体内的东西不管有多硬，都会被溶解液不留痕迹地溶化掉。",
+        "height": 1.7,
+        "weight": 15.5,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

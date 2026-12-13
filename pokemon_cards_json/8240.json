@@ -1,0 +1,69 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8240,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/00FABB62DE8644C99DD059730A50D4D7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/00FABB62DE8644C99DD059730A50D4D7.png",
+        "evolveText": "基础",
+        "cardName": "焚焰蚣V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "014/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/Xr2Y2Hbhu0WzaaNdYU5YXHCvnNdkUwgH.png",
+        "commodityCode": "CS4.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "2",
+        "yorenCode": "Y471",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高热放射",
+                "abilityText": "若希望，可选择附着于这只宝可梦身上的1个能量，放于弃牌区。在这种情况下，选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "燃烧列车",
+                "abilityText": "none",
+                "abilityCost": "2,2,2,2",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "辉耀能量收藏卡册礼盒",
+                "commodityCode": "CS4.1C2"
+            },
+            {
+                "commodityName": "辉耀能量 宝可梦艺术卡套礼盒 皮卡丘",
+                "commodityCode": "CS4.1C-3"
+            },
+            {
+                "commodityName": "辉耀能量 宝可梦艺术卡套礼盒 苍响",
+                "commodityCode": "CS4.1C-2"
+            },
+            {
+                "commodityName": "辉耀能量 宝可梦艺术卡套礼盒 藏玛然特",
+                "commodityCode": "CS4.1C-1"
+            },
+            {
+                "commodityName": "辉耀能量 宝可梦艺术卡套礼盒 无极汰那",
+                "commodityCode": "CS4.1C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

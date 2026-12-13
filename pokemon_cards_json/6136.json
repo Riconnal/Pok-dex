@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6136,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C71C6D8A44E44CDF8C492899685E64ED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C71C6D8A44E44CDF8C492899685E64ED.png",
+        "evolveText": "基础",
+        "cardName": "谜拟丘",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "020/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P778",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "治愈妨碍",
+                "featureDesc": "只要这只宝可梦在场上，对手的所有备战宝可梦，无法回复HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "画皮宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "778",
+        "pokedexText": "为了让别人不要害怕自己，特意穿上了看似皮卡丘的破布，结果却变得更加令人毛骨悚然。",
+        "height": 0.2,
+        "weight": 0.7,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

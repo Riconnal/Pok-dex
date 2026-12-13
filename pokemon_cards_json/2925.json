@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2925,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4D2302B7059E4597B1B5A71A8D67A3AF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4D2302B7059E4597B1B5A71A8D67A3AF.png",
+        "evolveText": "基础",
+        "cardName": "时拉比",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "016/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P251",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "时光螺旋",
+                "abilityText": "从对手的1只已经进化的宝可梦身上，移除1张「进化卡」使其退化。将被移除的卡牌，放回对手的牌库并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神幻觉",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "时空穿越宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "251",
+        "pokedexText": "会穿越时光在各地游荡。据说在时拉比出现过的森林里，草木会生长得非常茂盛。",
+        "height": 0.6,
+        "weight": 5.0,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

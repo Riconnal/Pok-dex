@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10993,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/09BA0DB6E0784850B6E847E33F990C6D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/09BA0DB6E0784850B6E847E33F990C6D.png",
+        "evolveText": "2阶进化",
+        "cardName": "多边兽乙型",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "059/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P474",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劣化光束",
+                "abilityText": "选择对手的1只已经进化的宝可梦，将任意数量的「进化卡」移除使其退化。将被移除的卡牌，放回对手的牌库并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "力量光束",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "474",
+        "pokedexText": "在追加了能够进出异次元空间的程序之后，运行状况就不稳定了。",
+        "height": 0.9,
+        "weight": 34.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

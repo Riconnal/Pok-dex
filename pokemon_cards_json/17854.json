@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17854,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/488A5139F06F47E0B8BDD7E127F38C46.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/488A5139F06F47E0B8BDD7E127F38C46.png",
+        "evolveText": "1阶进化",
+        "cardName": "红莲铠骑",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "040/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P0936",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "红莲引爆",
+                "abilityText": "将这只宝可梦身上附着的【火】能量全部放于弃牌区，给对手的1只备战宝可梦，造成180伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "火战士宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0936",
+        "pokedexText": "身上包裹着通过超能力和火焰的能量而得到强化的铠甲。会释放灼热的火球。",
+        "height": 1.5,
+        "weight": 85.0,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

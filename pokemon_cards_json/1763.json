@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1763,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0690D5A3F62C441BB6EE7C3D40145AE5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0690D5A3F62C441BB6EE7C3D40145AE5.png",
+        "evolveText": "基础",
+        "cardName": "滑滑小子",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "178/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P559",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "虚张声势",
+                "abilityText": "抛掷1次硬币如果为正面，则将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "打倒",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "蜕皮宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "559",
+        "pokedexText": "几只为一组行动。漫无目的地到处走，会冷不丁地向视线相遇的对手施以头锤。",
+        "height": 0.6,
+        "weight": 11.8,
+        "illustratorName": [
+            "Yumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

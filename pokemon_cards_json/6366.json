@@ -1,0 +1,48 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6366,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E06B008081C64339AF13E03191101B5F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E06B008081C64339AF13E03191101B5F.png",
+        "evolveText": "V进化",
+        "cardName": "伽勒尔 呆呆王VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "182/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "7",
+        "yorenCode": "Y684",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极巨剧毒",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为12个。",
+                "abilityCost": "7,11",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "pokemonType": "2|9",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

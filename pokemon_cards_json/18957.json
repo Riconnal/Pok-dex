@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18957,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/925C93326D004DF79AB82FBDAE1245A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/925C93326D004DF79AB82FBDAE1245A8.png",
+        "evolveText": "1阶进化",
+        "cardName": "美录梅塔",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "135/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "8",
+        "yorenCode": "P809",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摔碎",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "重塑巨斧",
+                "abilityText": "在造成伤害前，将放于这只宝可梦身上的「宝可梦道具」放于弃牌区。如果无法将卡牌放于弃牌区的话，则这个招式失败。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "250"
+            }
+        ],
+        "pokemonCategory": "螺帽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0809",
+        "pokedexText": "寿命快到尽头的时候，身体就会生锈解体。到最后细小的碎片会复活为美录坦。",
+        "height": 2.5,
+        "weight": 800.0,
+        "illustratorName": [
+            "Takumi Wada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

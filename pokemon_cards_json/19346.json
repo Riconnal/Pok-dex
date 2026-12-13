@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19346,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1F541B4B6F084A029B51A38CE053111A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1F541B4B6F084A029B51A38CE053111A.png",
+        "evolveText": "基础",
+        "cardName": "敲音猴",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "009/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P810",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "木枝突刺",
+                "abilityText": "none",
+                "abilityCost": "1,1",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "小猴宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0810",
+        "pokedexText": "当它用特别的木棒敲奏时，能够给予花草活力的力量就会变成音波扩散开来。",
+        "height": 0.3,
+        "weight": 5.0,
+        "illustratorName": [
+            "Tomomi Ozaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

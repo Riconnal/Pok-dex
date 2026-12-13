@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4928,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2D0316401B5347CE8DCCE02C5F094175.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2D0316401B5347CE8DCCE02C5F094175.png",
+        "evolveText": "基础",
+        "cardName": "千针鱼",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "010/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P211",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毒刺",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，会使使用了招式的宝可梦陷入【中毒】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毒液冲击",
+                "abilityText": "如果对手的战斗宝可梦处于【中毒】状态的话，则追加造成60点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "气球宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "211",
+        "pokedexText": "全身上下的小针都是由鳞片变化而来的。如果被刺中的话，就会因中毒而昏迷。",
+        "height": 0.5,
+        "weight": 3.9,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

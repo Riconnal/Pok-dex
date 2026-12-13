@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18056,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E34C8709423E40BCB8282FFBB045DF5D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E34C8709423E40BCB8282FFBB045DF5D.png",
+        "evolveText": "基础",
+        "cardName": "古月鸟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "040/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P845",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续喷吐",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×50伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "一口吞宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0845",
+        "pokedexText": "记性相当差，会把大部分能量分配在战斗上，只留最低限度的能量给大脑。",
+        "height": 0.8,
+        "weight": 18.0,
+        "illustratorName": [
+            "Tomomi Ozaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

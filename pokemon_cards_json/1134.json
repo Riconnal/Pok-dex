@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1134,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/35C3832663204B428E39A4C09DDD23F4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/35C3832663204B428E39A4C09DDD23F4.png",
+        "evolveText": "基础",
+        "cardName": "花舞鸟",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "047/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P741",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "热情之舞",
+                "abilityText": "将自己牌库中最多3张【火】属性的【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "熊熊燃烧",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。然后，将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "741",
+        "pokedexText": "拍打翅膀生火。一边踩着华丽的步伐，一边洒下猛烈的火焰。",
+        "height": 0.6,
+        "weight": 3.4,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

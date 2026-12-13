@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20765,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A68401A0C3C4D29A0E24B7E4411779E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A68401A0C3C4D29A0E24B7E4411779E.png",
+        "evolveText": "1阶进化",
+        "cardName": "双弹瓦斯",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "333/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/13/hiqDAeUcxCXm24GhjeKlEMSqkcMGGMex.png",
+        "commodityCode": "PROMOSVEVENT04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P110",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "充斥瓦斯",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "狂热炸弹",
+                "abilityText": "在上一个自己的回合，如果这只宝可梦使用了「充斥瓦斯」的话，则追加造成120伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "毒气宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0110",
+        "pokedexText": "将它体内所含的毒瓦斯稀释到极限，就能做出最高级的香水。",
+        "height": 1.2,
+        "weight": 9.5,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第四弹",
+                "commodityCode": "PROMOSVEVENT04"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

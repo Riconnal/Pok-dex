@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10685,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/889DAAC0AC3D45F188CBC0370681DFB6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/889DAAC0AC3D45F188CBC0370681DFB6.png",
+        "evolveText": "基础",
+        "cardName": "肯泰罗",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "100/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P128",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "亢奋冲撞",
+                "abilityText": "如果这只宝可梦身上没有放置伤害指示物的话，则这个招式失败。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "暴牛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "128",
+        "pokedexText": "如果它开始用尾巴拍打自己的身体，那就危险了。它会以极快的速度猛撞过来。",
+        "height": 1.4,
+        "weight": 88.4,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

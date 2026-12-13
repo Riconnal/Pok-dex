@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16811,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/330AEC4B5EF542E7A593191C66BE9A87.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/330AEC4B5EF542E7A593191C66BE9A87.png",
+        "evolveText": "基础",
+        "cardName": "美录坦",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "040/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P808",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "螺帽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0808",
+        "pokedexText": "会溶解金属然后吃掉。通过让液态金属在体内循环来制造能量。",
+        "height": 0.2,
+        "weight": 8.0,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

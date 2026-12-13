@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3070,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8825ABB398DF45E0B848266480F17026.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8825ABB398DF45E0B848266480F17026.png",
+        "evolveText": "基础",
+        "cardName": "暖暖猪",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "023/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P498",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火种",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "滚动",
+                "abilityText": "none",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "火猪宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "498",
+        "pokedexText": "可以轻巧地躲避敌人的攻击，从鼻子里射出火球来。会用火烤树果吃。",
+        "height": 0.5,
+        "weight": 9.9,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

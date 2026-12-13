@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1427,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/83473E29A0954E54B32B746F839A6FF9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/83473E29A0954E54B32B746F839A6FF9.png",
+        "evolveText": "2阶进化",
+        "cardName": "刺龙王",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "004/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P230",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "盐水",
+                "abilityText": "给身上放置有伤害指示物的1只对手的宝可梦，造成90点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "龙卷风射击",
+                "abilityText": "将附着于这只宝可梦身上的1个【水】能量放于弃牌区，给对手的1只备战宝可梦，也造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "230",
+        "pokedexText": "平时好像会隐藏在海底洞穴中。打个哈欠就会引发潮旋。",
+        "height": 1.8,
+        "weight": 152.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

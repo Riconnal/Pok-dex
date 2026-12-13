@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16940,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A80C2826F3F54A2497582E5765C2A54F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A80C2826F3F54A2497582E5765C2A54F.png",
+        "evolveText": "2阶进化",
+        "cardName": "大比鸟ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "010/033",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/9nshP6fahPwMwh2Yt3Sblou3m7Tm2pUu.png",
+        "commodityCode": "CSVM1aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 280,
+        "attribute": "11",
+        "yorenCode": "Y1315",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "音速搜索",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中任意1张卡牌，加入手牌。并重洗牌库。在这个回合，如果已经使用了其他的「音速搜索」的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "狂风呼啸",
+                "abilityText": "若希望，可将场上的竞技场放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 喷火龙ex",
+                "commodityCode": "CSVM1aC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

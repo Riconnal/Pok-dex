@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19248,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F94ED3D78074CBD9CC3ADCA725A6C64.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F94ED3D78074CBD9CC3ADCA725A6C64.png",
+        "evolveText": "基础",
+        "cardName": "投掷猴",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "271/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P766",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "携手投掷",
+                "abilityText": "造成自己场上【基础】宝可梦数量×20伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "配合宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0766",
+        "pokedexText": "老大会选出１０只外出狩猎，并把它们带回来的食物平均分配给群体中的伙伴。",
+        "height": 2.0,
+        "weight": 82.8,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

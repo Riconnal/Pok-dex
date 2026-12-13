@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3164,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0312A809B2A144B6AF30941607821CBA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0312A809B2A144B6AF30941607821CBA.png",
+        "evolveText": "2阶进化",
+        "cardName": "长毛狗",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "117/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P508",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "嗷嗷咆哮",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，以及这只宝可梦在战斗场上受到对手的招式的伤害而【昏厥】时，各可使用1次。将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "飞驰",
+                "abilityText": "给对手的1只备战宝可梦，也造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "宽大宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "508",
+        "pokedexText": "多亏了那身又长又暖和的毛，抵御寒冷根本不在话下。阿罗拉的长毛狗看上去有点辛苦。",
+        "height": 1.2,
+        "weight": 61.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

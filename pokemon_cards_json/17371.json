@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17371,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CFA1FF5805AB47329C10DDCC59173FEA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CFA1FF5805AB47329C10DDCC59173FEA.png",
+        "evolveText": "1阶进化",
+        "cardName": "大电海燕ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "234/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/UHUgkv64xgfu8zHTWfmSW8yHbJqM8u8z.png",
+        "commodityCode": "PROMOGIFT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 260,
+        "attribute": "4",
+        "yorenCode": "Y1437",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "回转充能",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。然后，选择自己手牌中最多2张「基本【雷】能量」，附着于这只宝可梦身上。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "闪电枪矛",
+                "abilityText": "追加造成这只宝可梦身上附着的【雷】能量数量×40伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "illustratorName": [
+            "PLANETA Yamashita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动奖赏包 第二弹",
+                "commodityCode": "PROMOGIFT02"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

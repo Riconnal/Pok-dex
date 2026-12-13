@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12340,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/75277246DA9840E0BDFC0E0BDEE9DAA9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/75277246DA9840E0BDFC0E0BDEE9DAA9.png",
+        "evolveText": "2阶进化",
+        "cardName": "自爆磁怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "027/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/VYopYv5BiOChVowKpFrNR0lXcV1TkjO2.png",
+        "commodityCode": "CSVH1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "8",
+        "yorenCode": "P462",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "终极磁力",
+                "featureDesc": "在自己的回合可以使用1次。查看自己牌库上方6张卡牌，选择其中任意数量的【钢】能量，以任意方式附着于自己的宝可梦身上。将剩余的卡牌放回牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "力量光束",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "磁场宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "462",
+        "pokedexText": "据说它通过头部的天线接收来自宇宙的电波，受到未知对象的操控。",
+        "height": 1.2,
+        "weight": 180.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 皮卡丘&皮皮&草苗龟&索财灵",
+                "commodityCode": "CSVH1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

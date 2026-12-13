@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14041,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4C6F85275AC1428C88F37878B67ECDB8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4C6F85275AC1428C88F37878B67ECDB8.png",
+        "evolveText": "2阶进化",
+        "cardName": "狂欢浪舞鸭ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "114/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "3",
+        "yorenCode": "Y1248",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "振奋桑巴",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。然后，对手将其战斗宝可梦与备战宝可梦互换。",
+                "abilityCost": "3",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "螺旋射击",
+                "abilityText": "选择这只宝可梦身上附着的2个能量，放回手牌。",
+                "abilityCost": "3,11",
+                "abilityDamage": "230"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16808,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/375C10A53C354A31AF38073A340CAA60.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/375C10A53C354A31AF38073A340CAA60.png",
+        "evolveText": "2阶进化",
+        "cardName": "仆刀将军",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "037/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "7",
+        "yorenCode": "P0983",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "肘击",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "薄片利刃",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "大刀宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0983",
+        "pokedexText": "在气势磅礴的军团中，只有站上顶点的那只劈斩司令才能进化成仆刀将军。",
+        "height": 2.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

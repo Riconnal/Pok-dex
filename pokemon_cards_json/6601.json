@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6601,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C1BF8DD18B8A43C1993C5678DEFEB412.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C1BF8DD18B8A43C1993C5678DEFEB412.png",
+        "evolveText": "基础",
+        "cardName": "连击武道熊师V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "085/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "6",
+        "yorenCode": "Y682",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "折返瞬击",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "百裂突进",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

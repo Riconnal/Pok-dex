@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23192,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B04FA63C21F54B949064B4021AF07F47.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B04FA63C21F54B949064B4021AF07F47.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的果然翁",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "10 06/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/13/h5zv6GN4IoK4FTLePtExYTbNW1I75Mei.png",
+        "commodityCode": "CBB7C",
+        "rarity": "20",
+        "rarityText": "★★",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P0202",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火箭镜面",
+                "abilityText": "选择自己备战区中的1只「火箭队的宝可梦」，将被选择的宝可梦身上放置的伤害指示物全部转放于对手的战斗宝可梦身上。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "鲁莽头击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "忍耐宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0202",
+        "pokedexText": "为了隐藏漆黑的尾巴而悄悄地生活在黑暗之中。不会主动发起攻击。",
+        "height": 1.3,
+        "weight": 28.5,
+        "illustratorName": [
+            "Kazumasa Yasukuni"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.7",
+                "commodityCode": "CBB7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

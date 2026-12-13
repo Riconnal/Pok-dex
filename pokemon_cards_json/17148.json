@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17148,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FE79EEB2FB3944E3A592AA07A464796E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FE79EEB2FB3944E3A592AA07A464796E.png",
+        "evolveText": "1阶进化",
+        "cardName": "雪妖女",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "12 01/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P478",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "冻结帷幕",
+                "featureDesc": "只要这只宝可梦在场上，每当宝可梦检查时，给双方所有拥有特性的宝可梦（除「雪妖女」外）身上，各放置1个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冰霜粉碎",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "雪国宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0478",
+        "pokedexText": "据说它会吐出零下５０度的气息冻结猎物，然后将其带到秘密的地方装饰起来。",
+        "height": 1.3,
+        "weight": 26.6,
+        "illustratorName": [
+            "Makura Tami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

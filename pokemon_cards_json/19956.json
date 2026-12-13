@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19956,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/79E2B16ADB38436EA81E0624DCC5F0A2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/79E2B16ADB38436EA81E0624DCC5F0A2.png",
+        "evolveText": "1阶进化",
+        "cardName": "竹兰的罗丝雷朵",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "005/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P0407",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "荣耀声援",
+                "featureDesc": "只要这只宝可梦在场上，自己「竹兰的宝可梦」所使用的招式给对手战斗宝可梦造成的伤害「+30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "绿叶舞步",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "花束宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0407",
+        "pokedexText": "右手的毒是速效的，左手的毒则是慢性的。无论哪边的毒性都能致命。",
+        "height": 0.9,
+        "weight": 14.5,
+        "illustratorName": [
+            "En Morikura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7682,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4444411B8B894D3EA09AEC6814B72959.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4444411B8B894D3EA09AEC6814B72959.png",
+        "evolveText": "1阶进化",
+        "cardName": "诈唬魔",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "093/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P860",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "破坏一击",
+                "abilityText": "抛掷1次硬币如果为正面，则选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "7,7",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "坏心眼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "860",
+        "pokedexText": "喜欢动歪脑筋，把人们引诱到深夜的森林中。似乎拥有培育农作物的能力。",
+        "height": 0.8,
+        "weight": 12.5,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

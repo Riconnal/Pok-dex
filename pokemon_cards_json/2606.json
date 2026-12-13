@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2606,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C4F3535D77C0472F9632A047DFDDA45E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C4F3535D77C0472F9632A047DFDDA45E.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴鲤龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "025/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P130",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大吟酿",
+                "abilityText": "将自己牌库上方的7张卡牌翻到正面。追加造成其中【水】能量数量×30点伤害，然后将【水】能量放回牌库并重洗牌库。将剩余的卡牌放于弃牌区。",
+                "abilityCost": "3",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "破坏光线",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "3,3,3",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "凶恶宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "130",
+        "pokedexText": "能不断地吐出破坏光线，将周围一带燃烧殆尽。也有一些地区称其为破坏神。",
+        "height": 6.5,
+        "weight": 235.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

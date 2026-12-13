@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8146,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3749800F3EC74B7F9A8D9B801F0C52E8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3749800F3EC74B7F9A8D9B801F0C52E8.png",
+        "evolveText": "1阶进化",
+        "cardName": "苹裹龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "104/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "10",
+        "yorenCode": "P841",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强酸粘液",
+                "abilityText": "造成对手场上拥有特性的宝可梦数量×50点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "斗志冲撞",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦V」的话，则追加造成80点伤害。",
+                "abilityCost": "1,2",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "苹果翅宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "841",
+        "pokedexText": "会用苹果皮的翅膀飞翔，并吐出强酸性的唾液。可以变成苹果的形状。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

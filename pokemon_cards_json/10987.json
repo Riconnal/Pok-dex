@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10987,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BD605F59436E4E898F61E61E5511B832.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BD605F59436E4E898F61E61E5511B832.png",
+        "evolveText": "基础",
+        "cardName": "基格尔德",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "053/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "10",
+        "yorenCode": "P718",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "力量呐喊",
+                "abilityText": "选择自己弃牌区中的1张基本能量，附着于备战宝可梦身上。",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "高速攻击",
+                "abilityText": "none",
+                "abilityCost": "1,6",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "秩序宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "718",
+        "pokedexText": "在各地的基格尔德・细胞聚集到１０％时诞生。擅长近战。",
+        "height": 1.2,
+        "weight": 33.5,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

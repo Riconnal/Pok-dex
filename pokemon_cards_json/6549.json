@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6549,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B106DCAC665B463681276373CA3B48AA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B106DCAC665B463681276373CA3B48AA.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 踏冰人偶",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "033/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P866",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "球技杂耍",
+                "abilityText": "将自己手牌中任意数量的名字中带有「球」的物品放于弃牌区，追加造成其张数×40点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "冰霜粉碎",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "喜剧演员宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "866",
+        "pokedexText": "幽默的动作使它获得了众人的喜爱。能从腹部的图案释放出精神力量。",
+        "height": 1.5,
+        "weight": 58.2,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

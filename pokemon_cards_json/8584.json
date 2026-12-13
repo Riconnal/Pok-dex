@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8584,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C2429ED4006A4FC88CCC34332573C049.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C2429ED4006A4FC88CCC34332573C049.png",
+        "evolveText": "1阶进化",
+        "cardName": "颤弦蝾螈",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "158/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P849",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "庞克冲击",
+                "abilityText": "若希望，可使对手的战斗宝可梦陷入【麻痹】状态。在这种情况下，给这只宝可梦也造成70点伤害。",
+                "abilityCost": "4,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "庞克宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "849",
+        "pokedexText": "气势汹汹的急性子。会大口喝下浑浊的水，吸收其中所含的毒素。",
+        "height": 1.6,
+        "weight": 40.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

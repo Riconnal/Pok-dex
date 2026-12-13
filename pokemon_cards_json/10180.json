@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10180,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/646A20A83CFA40EF950F4501081FB8A5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/646A20A83CFA40EF950F4501081FB8A5.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬼斯通",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "028/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P093",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咒术水滴",
+                "abilityText": "将3个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "气体状宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "093",
+        "pokedexText": "能够穿墙透壁，出现在任何地方的恐怖恶灵。传说被它的舌头舔过的人将会日渐衰弱，最后丧命。",
+        "height": 1.6,
+        "weight": 0.1,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

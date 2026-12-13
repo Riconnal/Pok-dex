@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21768,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/63B2DE887EC6466097AC0528067261DD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/63B2DE887EC6466097AC0528067261DD.png",
+        "evolveText": "基础",
+        "cardName": "闪耀时拉比",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "141/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "Y404",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "治愈之水",
+                "abilityText": "选择自己的1只备战宝可梦。然后，将与这只宝可梦身上附着的「水」能量数量相同数量的伤害指示物从选择的宝可梦身上移除。（当自己没有备战宝可梦时，这个招式失败。）",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "奇迹绿叶",
+                "abilityText": "抛掷与对手的战斗宝可梦身上附着的「能量」数量相同次数的硬币。如果至少出现1次「正面」的话，则从「中毒、睡眠、混乱」中选择1个，令对手的战斗宝可梦陷入那个状态中。",
+                "abilityCost": "1,5",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入最多1张「闪耀时拉比」。",
+        "pokemonCategory": "时空穿越宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0251",
+        "pokedexText": "作为森林的神明而受人供奉。时拉比会在有美丽森林的地方现身。",
+        "height": 0.6,
+        "weight": 5.0,
+        "illustratorName": [
+            "Hironobu Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8135,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4F38F8CEF90E407CB809A6B01358BA53.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4F38F8CEF90E407CB809A6B01358BA53.png",
+        "evolveText": "1阶进化",
+        "cardName": "七夕青鸟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "091/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "10",
+        "yorenCode": "P334",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "诱惑音调",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的1张支援者，给对手查看。将剩余的牌库重洗，并将选择的卡牌放回牌库上方。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "滑翔",
+                "abilityText": "none",
+                "abilityCost": "3,8",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "哼唱宝可梦",
+        "retreatCost": 0,
+        "pokedexCode": "334",
+        "pokedexText": "在晴朗日子里会混在棉花云里自由地在空中飞来飞去，会用优美的高音歌唱。",
+        "height": 1.1,
+        "weight": 20.6,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

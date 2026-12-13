@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16241,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1845510B9FD143F68A6BF86BFE3F7049.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1845510B9FD143F68A6BF86BFE3F7049.png",
+        "evolveText": "基础",
+        "cardName": "电击兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "075/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P125",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈击",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "霹雳电拳",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "电击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0125",
+        "pokedexText": "很多发电站为了防止电击兽来偷电，会放一些地面属性的宝可梦对付它们。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

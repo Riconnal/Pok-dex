@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1725,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0C508CE7B42543C6A448B40E422E4970.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0C508CE7B42543C6A448B40E422E4970.png",
+        "evolveText": "基础",
+        "cardName": "树才怪",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "140/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P185",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "加倍奉还",
+                "abilityText": "在上一个对手的回合，如果这只宝可梦在战斗场上受到了招式的伤害的话，则追加造成80点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "模仿宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "185",
+        "pokedexText": "在老年人当中很受欢迎。听说绿色的部分越大，爱好者们的评价就越高。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

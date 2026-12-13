@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22611,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D56B08B1B1AF43A6B2E69538A5B68C62.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D56B08B1B1AF43A6B2E69538A5B68C62.png",
+        "evolveText": "基础",
+        "cardName": "差不多娃娃",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "156/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P0531",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "报恩",
+                "abilityText": "若希望，可以从牌库上方抽取卡牌，直到自己的手牌变为6张为止。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "听力宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0531",
+        "pokedexText": "用耳朵上的触角碰到对方的话，就能通过心跳声了解对方的身体状况和情绪。",
+        "height": 1.1,
+        "weight": 31.0,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

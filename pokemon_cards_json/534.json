@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 534,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6BB5CB06A2D64B49A1489BEF04954FD9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6BB5CB06A2D64B49A1489BEF04954FD9.png",
+        "evolveText": "2阶进化",
+        "cardName": "快龙GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "103/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 250,
+        "attribute": "10",
+        "yorenCode": "Y80",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "终极冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "3,4,11,11",
+                "abilityDamage": "200"
+            },
+            {
+                "abilityName": "龙转乾坤GX",
+                "abilityText": "将自己弃牌区中的3张【龙】宝可梦，放于备战区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

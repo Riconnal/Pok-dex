@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22488,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1869EA41B707480999F634BCE158EC31.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1869EA41B707480999F634BCE158EC31.png",
+        "evolveText": "基础",
+        "cardName": "麻麻小鱼",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "033/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P602",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呆呆",
+                "abilityText": "回复这只宝可梦「10」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0602",
+        "pokedexText": "１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。",
+        "height": 0.2,
+        "weight": 0.3,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

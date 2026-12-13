@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16790,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BBD8EC42C9624510A6B7325772B001A1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BBD8EC42C9624510A6B7325772B001A1.png",
+        "evolveText": "基础",
+        "cardName": "咩利羊",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "019/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P179",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "光亮弹",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "绵毛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0179",
+        "pokedexText": "摩擦体毛就能储存静电。积蓄的电力越多，尾巴前端上的灯泡就会越亮。",
+        "height": 0.6,
+        "weight": 7.8,
+        "illustratorName": [
+            "Orca"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

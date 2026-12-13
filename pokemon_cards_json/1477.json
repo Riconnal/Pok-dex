@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1477,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F942598E253F4D2E8FCF81A64F689D81.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F942598E253F4D2E8FCF81A64F689D81.png",
+        "evolveText": "基础",
+        "cardName": "奈克洛兹玛 黄昏之鬃",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "034/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P800",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "黄昏枪弹",
+                "abilityText": "给对手的1只「宝可梦GX・EX」，造成60点伤害。这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "锈迹锐爪",
+                "abilityText": "如果对手的剩余奖赏卡张数为1张的话，则追加造成100点伤害。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "棱镜宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "800",
+        "pokedexText": "不断吞食索尔迦雷欧的光的样子。会扑向敌人，用背上和四肢的爪子将对手劈开。",
+        "height": 3.8,
+        "weight": 460.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

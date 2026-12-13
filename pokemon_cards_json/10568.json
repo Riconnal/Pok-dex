@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10568,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FA14162377C44533A4AD8652464D9EEC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FA14162377C44533A4AD8652464D9EEC.png",
+        "evolveText": "1阶进化",
+        "cardName": "音波龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "110/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "10",
+        "yorenCode": "P715",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "狩猎辉光",
+                "abilityText": "选择对手场上的1只「光辉宝可梦」，使其【昏厥】。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "七弦回响",
+                "abilityText": "从牌库上方抽取卡牌，直到自己的手牌变为7张为止。",
+                "abilityCost": "5,7",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "音波宝可梦",
+        "retreatCost": 0,
+        "pokedexCode": "715",
+        "pokedexText": "会对在黑暗中无计可施的对手痛加打击。好勇斗狠，性格残忍。",
+        "height": 1.5,
+        "weight": 85.0,
+        "illustratorName": [
+            "aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

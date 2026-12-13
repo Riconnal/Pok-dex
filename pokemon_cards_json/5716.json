@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5716,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4C92BB1463924680AE4717EB5F3DF700.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4C92BB1463924680AE4717EB5F3DF700.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷鸟海兽",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "045/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P881",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "冻僵漩涡",
+                "featureDesc": "只要这只宝可梦在场上，每当对手从手牌将能量附着于宝可梦身上时，给那只宝可梦身上放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "电球",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "化石宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "881",
+        "pokedexText": "它冻成冰的上半身在颤抖后可以产生电能。非常不擅长走路。",
+        "height": 2.3,
+        "weight": 150.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

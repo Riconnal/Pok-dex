@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5472,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9804E7A40B854B70B0556F0825DC8A87.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9804E7A40B854B70B0556F0825DC8A87.png",
+        "evolveText": "基础",
+        "cardName": "小小象",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "042/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P231",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "返还攻击",
+                "abilityText": "造成放置于这只宝可梦身上的伤害指示物数量×30点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "长鼻宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "231",
+        "pokedexText": "身体虽小却充满了力量。能轻轻松松地将成年人驮在背上行走。",
+        "height": 0.5,
+        "weight": 33.5,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

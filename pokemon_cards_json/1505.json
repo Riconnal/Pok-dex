@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1505,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/76E3752015404B52A9A6194A2E7693A6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/76E3752015404B52A9A6194A2E7693A6.png",
+        "evolveText": "2阶进化",
+        "cardName": "刺龙王GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "062/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 230,
+        "attribute": "3",
+        "yorenCode": "Y239",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附有的【水】能量数量×50点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "逆向喷射",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "大漩涡GX",
+                "abilityText": "给对手的所有宝可梦，各造成40点伤害。[备战宝可梦不计算弱点、抗性。][对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

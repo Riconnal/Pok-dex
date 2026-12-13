@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10909,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/77F8E2AC2F2F4548844CE1C0F08AE740.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/77F8E2AC2F2F4548844CE1C0F08AE740.png",
+        "evolveText": "基础",
+        "cardName": "阿勃梭鲁",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "184/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P359",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "放逐利爪",
+                "abilityText": "在不看正面的前提下选择对手1张手牌，放于放逐区。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "灾祸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "359",
+        "pokedexText": "如风一般在山野中奔跑。能用它像弓一样的角来感知自然灾害的预兆。",
+        "height": 1.2,
+        "weight": 47.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

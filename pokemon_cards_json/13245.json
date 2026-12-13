@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13245,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BF2B0BB177D04167A39BEA89EB40DAD0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BF2B0BB177D04167A39BEA89EB40DAD0.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛狃拉",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "082/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P461",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "突袭狩猎",
+                "featureDesc": "在自己的回合，当这只宝可梦从备战区被放入战斗场时，可使用1次。选择对手备战区中的1只【基础】宝可梦，将其与战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "利爪挥砍",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "钩爪宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0461",
+        "pokedexText": "进化后变得更加狡猾，会通过用爪子在石头上留下记号来与伙伴交流。",
+        "height": 1.1,
+        "weight": 34.0,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

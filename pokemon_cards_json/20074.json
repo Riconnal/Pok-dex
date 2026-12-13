@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20074,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5D9B2C7037024EAAB0B56E53DFFEFE49.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5D9B2C7037024EAAB0B56E53DFFEFE49.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的尼多娜",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "123/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P0030",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶之觉醒",
+                "abilityText": "选择自己最多2只【恶】宝可梦，从自己牌库中选择从被选择的宝可梦进化而来的卡牌各1张，各放于其身上进行进化。并重洗牌库。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "7,7",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "毒针宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0030",
+        "pokedexText": "如果族群遇到了危险，会和伙伴们团结起来，施展出超音波大合唱。",
+        "height": 0.8,
+        "weight": 20.0,
+        "illustratorName": [
+            "Taiga Kasai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

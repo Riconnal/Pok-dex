@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7739,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6909CADE5B7B4DCBA0F76F34A1888B6B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6909CADE5B7B4DCBA0F76F34A1888B6B.png",
+        "evolveText": "基础",
+        "cardName": "恰雷姆V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "150/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "6",
+        "yorenCode": "Y819",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瑜伽循环",
+                "abilityText": "给对手的1只宝可梦身上，放置2个伤害指示物。如果因为这个招式对手的宝可梦【昏厥】的话，则当这个回合结束时，自己的回合会再开始1次。在上一个自己的回合，如果自己的宝可梦使用了「瑜伽循环」的话，则无法使用这个招式。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲天粉碎",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "KIYOTAKA OSHIYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

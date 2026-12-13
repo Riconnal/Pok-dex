@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15936,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/05BF041E9FCB48B78883D86F48192C0A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/05BF041E9FCB48B78883D86F48192C0A.png",
+        "evolveText": "基础",
+        "cardName": "原野水母",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "078/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P0948",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "掷泥",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "木耳宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0948",
+        "pokedexText": "栖息在潮湿的森林里。它身上脱落的薄片富有嚼劲，非常美味。",
+        "height": 0.9,
+        "weight": 33.0,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

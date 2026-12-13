@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22405,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B2504974CE364E5BB30F530FEC0D3E00.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B2504974CE364E5BB30F530FEC0D3E00.png",
+        "evolveText": "2阶进化",
+        "cardName": "火焰鸡",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "458/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/hvkuiau2uv2pAdhAwaINluT6MtVvexUx.png",
+        "commodityCode": "PROMOSVEVENT06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "2",
+        "yorenCode": "P257",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "业火连踢",
+                "abilityText": "将这只宝可梦身上附着的2个能量放于弃牌区，给对手的1只备战宝可梦也造成120伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "猛火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0257",
+        "pokedexText": "遇到强敌时会从手腕喷出火焰。有着能够跃过大楼的脚力。",
+        "height": 1.9,
+        "weight": 52.0,
+        "illustratorName": [
+            "Kazumasa Yasukuni"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第六弹",
+                "commodityCode": "PROMOSVEVENT06"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

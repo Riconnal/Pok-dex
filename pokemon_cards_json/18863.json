@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18863,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D5C337EB8FA9464CA65ACA574C12E26B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D5C337EB8FA9464CA65ACA574C12E26B.png",
+        "evolveText": "1阶进化",
+        "cardName": "炙烫鳄",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "031/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "2",
+        "yorenCode": "P0910",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高温吐息",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成50伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "火鳄宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0910",
+        "pokedexText": "声带和火囊的阀紧邻在一起。会一边发出嘶哑的声音，一边喷洒火焰。",
+        "height": 1.0,
+        "weight": 30.7,
+        "illustratorName": [
+            "Atsuya Uki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

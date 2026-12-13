@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16187,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D796D41F082245B8A401F53AD4E63DC1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D796D41F082245B8A401F53AD4E63DC1.png",
+        "evolveText": "基础",
+        "cardName": "谢米",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "021/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P492",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精准俯冲",
+                "abilityText": "给对手备战区中的1只「宝可梦【ex】・V」，造成60伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "后踢",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "感谢宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0492",
+        "pokedexText": "拥有分解大气中的毒素，让荒芜大地瞬间变成花圃的力量。",
+        "height": 0.4,
+        "weight": 5.2,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

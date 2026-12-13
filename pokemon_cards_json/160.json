@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 160,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EF89C2EA2E3D4787A0D828C57F045883.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EF89C2EA2E3D4787A0D828C57F045883.png",
+        "evolveText": "基础",
+        "cardName": "玛夏多",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "060/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P802",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "破罐破摔",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。双方玩家，各将所有手牌放回牌库并重洗牌库。然后，各从牌库上方抽取4张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗影拳",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "栖影宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "802",
+        "pokedexText": "可以潜入影子中，因为不会在人的面前展露身姿，所以其存在曾是个幻想。",
+        "height": 0.7,
+        "weight": 22.2,
+        "illustratorName": [
+            "Emi Ando"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

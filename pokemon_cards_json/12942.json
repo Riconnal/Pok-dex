@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12942,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/243578848CA34296B757950DC1D93B4E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/243578848CA34296B757950DC1D93B4E.png",
+        "evolveText": "1阶进化",
+        "cardName": "败露球菇",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "006/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P591",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "危险孢子",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【中毒】和【麻痹】状态。",
+                "abilityCost": "1,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0591",
+        "pokedexText": "小心它喷出的带毒的孢子。被喷到的地方会长出蘑菇，就像是败露球菇的菌伞。",
+        "height": 0.6,
+        "weight": 10.5,
+        "illustratorName": [
+            "Nobuhiro Imagawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

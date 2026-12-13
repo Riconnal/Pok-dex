@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14401,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/51E6A92F326D471F97A54BA5795FAC8C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/51E6A92F326D471F97A54BA5795FAC8C.png",
+        "evolveText": "1阶进化",
+        "cardName": "赛富豪ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "162/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "99",
+        "rarityText": "UR",
+        "hp": 260,
+        "attribute": "8",
+        "yorenCode": "Y1313",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "嘉奖硬币",
+                "featureDesc": "在自己的回合可以使用1次。从自己牌库上方抽取1张卡牌。如果这只宝可梦在战斗场上的话，则额外抽取1张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "淘金潮",
+                "abilityText": "将自己手牌中任意数量的基本能量放于弃牌区，造成其张数×50伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "1000",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

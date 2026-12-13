@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20544,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F47987F7A0BE45AA961C6733887C38BE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F47987F7A0BE45AA961C6733887C38BE.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的尼多兰",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "122/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P0029",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币，如果为反面，则这个招式失败。",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "毒针宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0029",
+        "pokedexText": "用坚硬的门牙咬碎树果吃。和雄性相比，角的尖端稍圆一些。",
+        "height": 0.4,
+        "weight": 7.0,
+        "illustratorName": [
+            "REND"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

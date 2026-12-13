@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13092,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/53F7AB4ECB044BD1A0E8C40279850A12.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/53F7AB4ECB044BD1A0E8C40279850A12.png",
+        "evolveText": "基础",
+        "cardName": "雷吉艾勒奇",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "051/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/04/14/18/vHG4ADpI1k4Ok2d68E5W0e9x23FtwPPy.png",
+        "commodityCode": "CSVE1C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P894",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "兆级电光",
+                "abilityText": "将附着于这只宝可梦身上的所有【雷】能量放于弃牌区，给对手的2只备战宝可梦，也各造成40点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "电子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "894",
+        "pokedexText": "整个身体是制造电能的器官。可以制造出伽勒尔全域所需的电力。",
+        "height": 1.2,
+        "weight": 145.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

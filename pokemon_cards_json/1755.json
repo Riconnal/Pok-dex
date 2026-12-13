@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1755,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2ED05D3BBB0A49109808FA07952A1931.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2ED05D3BBB0A49109808FA07952A1931.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨牙鲨",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "170/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P319",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "强欲进化",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。查看自己牌库上方6张卡牌，将其中任意数量的【恶】能量，附着于这只宝可梦身上。将剩余的卡牌放回牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "恶棍獠牙",
+                "abilityText": "追加造成这只宝可梦身上附有的【恶】能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "凶暴宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "319",
+        "pokedexText": "人们相信，如果带着它脱落的牙齿就不会在海上遭遇事故，因此会将牙齿加工为饰品等。",
+        "height": 1.8,
+        "weight": 88.8,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

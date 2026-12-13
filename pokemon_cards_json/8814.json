@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8814,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6FC9ED3CECCE49379F42A8098CB09B1F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6FC9ED3CECCE49379F42A8098CB09B1F.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈箭鹰",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "355/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "11",
+        "yorenCode": "P663",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "紧抓",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "爆烈俯冲",
+                "abilityText": "如果这只宝可梦身上附有【火】能量的话，则追加造成80点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "烈火宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "663",
+        "pokedexText": "鸟宝可梦是它的主要猎物。用迅速接近后的强力踢将对方打落到地面。",
+        "height": 1.2,
+        "weight": 24.5,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7960,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/08AA71F141FD4ABF9251880BB589D4B9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/08AA71F141FD4ABF9251880BB589D4B9.png",
+        "evolveText": "2阶进化",
+        "cardName": "伽勒尔 堵拦熊",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "076/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "7",
+        "yorenCode": "P862",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "封口",
+                "abilityText": "选择1个对手战斗宝可梦所拥有的招式。在下一个对手的回合，受到这个招式影响的宝可梦，将无法使用被选择的招式。",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "残忍一击",
+                "abilityText": "如果对手的战斗宝可梦身上放置有伤害指示物的话，则追加造成90点伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "停止宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "862",
+        "pokedexText": "在不断的斗争中得到了进化。它交叉着双臂发出的怒吼能让一切对手都为之胆怯。",
+        "height": 1.6,
+        "weight": 46.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

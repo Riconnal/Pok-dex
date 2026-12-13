@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1638,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2B6F701CED7840928A74D6799F3402DD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2B6F701CED7840928A74D6799F3402DD.png",
+        "evolveText": "1阶进化",
+        "cardName": "哥达鸭",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "053/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P055",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "能量环",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放回手牌。",
+                "abilityCost": "3,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "鸭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "055",
+        "pokedexText": "即便是游得很快的鱼宝可梦，它也能用定身法定住其行动，并轻易地进行捕捉。",
+        "height": 1.7,
+        "weight": 76.6,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

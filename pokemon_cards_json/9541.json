@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9541,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D8B9930522AF425B8EB0DBC8C40F219D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D8B9930522AF425B8EB0DBC8C40F219D.png",
+        "evolveText": "1阶进化",
+        "cardName": "天罩虫",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "037/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P825",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "屏障攻击",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "天线罩宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "825",
+        "pokedexText": "虽然几乎从来不动但还是活着的。它的超能力似乎是在缩在壳里不吃不喝的过程中觉醒的。",
+        "height": 0.4,
+        "weight": 19.5,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

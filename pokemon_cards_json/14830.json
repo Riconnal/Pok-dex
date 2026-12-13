@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14830,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8BE5498725574278890F55162DCB6E14.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8BE5498725574278890F55162DCB6E14.png",
+        "evolveText": "1阶进化",
+        "cardName": "陆地水母",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "009/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P0949",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "黏菌聚落",
+                "featureDesc": "只要这只宝可梦在场上，对手弃牌区中的卡牌，就无法因为对手的特性或训练家的效果，被加入对手的手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "蘑菇吸取",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "木耳宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0949",
+        "pokedexText": "会用１０根触手缠住敌人并吸取养分来折磨对方。下摆的褶皱是很受欢迎的珍味佳肴。",
+        "height": 1.9,
+        "weight": 58.0,
+        "illustratorName": [
+            "Toshinao Aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

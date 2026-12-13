@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22834,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7309501F5BE9408BBB956ADF2CA41061.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7309501F5BE9408BBB956ADF2CA41061.png",
+        "evolveText": "2阶进化",
+        "cardName": "庞岩怪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "045/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "6",
+        "yorenCode": "P526",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "复仇加农炮",
+                "abilityText": "造成自己备战区中所有【斗】宝可梦身上放置的伤害指示物数量×20伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "高压宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0526",
+        "pokedexText": "用体内的核心将能量压缩后再将其射出进行攻击，威力足以吹飞山岳。",
+        "height": 1.7,
+        "weight": 260.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

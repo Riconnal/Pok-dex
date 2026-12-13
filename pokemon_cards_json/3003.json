@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3003,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5193291A4C684C10BE6142329E304617.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5193291A4C684C10BE6142329E304617.png",
+        "evolveText": "基础",
+        "cardName": "固拉多",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "102/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P383",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "日照",
+                "abilityText": "将自己手牌中最多2张【斗】能量，附着于自己的1只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "大地震颤",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「大地震颤」。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "大陆宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "383",
+        "pokedexText": "据说能用高温蒸发水分扩张大地。曾与盖欧卡激烈交战。",
+        "height": 3.5,
+        "weight": 950.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

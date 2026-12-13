@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20496,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AA0F1632FD22403893EEAE18129512C1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AA0F1632FD22403893EEAE18129512C1.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的闪电鸟",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "068/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P0145",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "阻碍之翼",
+                "abilityText": "若希望，可以选择对手战斗宝可梦身上附着的1个能量，转附于对手的备战宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "狂徒闪电",
+                "abilityText": "如果这只宝可梦身上附着了「火箭队能量」的话，则追加造成60伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "电击宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0145",
+        "pokedexText": "传说的鸟宝可梦。据说只要它一摩擦翅膀，就会立刻发生落雷。",
+        "height": 1.6,
+        "weight": 52.6,
+        "illustratorName": [
+            "Nurikabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20344,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/51C225BE006742A8984FD75F5AF05A68.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/51C225BE006742A8984FD75F5AF05A68.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的阿柏蛇",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "120/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P0023",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "扯后腿",
+                "abilityText": "抛掷1次硬币，如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "啃咬",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "蛇宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0023",
+        "pokedexText": "能自由地让颚部脱臼，因此很大的猎物也能吞下，但会因为变重而无法动弹。",
+        "height": 2.0,
+        "weight": 6.9,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

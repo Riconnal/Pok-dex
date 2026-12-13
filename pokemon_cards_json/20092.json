@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20092,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DA3DDD5A2EF44630990239DD8D2BB2E3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DA3DDD5A2EF44630990239DD8D2BB2E3.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛俐的酷豹",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "141/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P0510",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "锋利锐爪",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦【ex】」的话，则追加造成70伤害。",
+                "abilityCost": "7,7",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "冷酷宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0510",
+        "pokedexText": "和猾大狐争抢地盘。能够悄无声息地从背后偷偷靠近猎物。",
+        "height": 1.1,
+        "weight": 37.5,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

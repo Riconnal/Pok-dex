@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19033,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E3A50FCF3F2E45D193A1A007B31DDD42.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E3A50FCF3F2E45D193A1A007B31DDD42.png",
+        "evolveText": "基础",
+        "cardName": "比克提尼",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "023/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P494",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "胜利声援",
+                "featureDesc": "只要这只宝可梦在场上，自己【火】属性的进化宝可梦所使用的招式，给对手战斗宝可梦造成的伤害「+10」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "胜利宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0494",
+        "pokedexText": "是会带来胜利的宝可梦。据说带着比克提尼的训练家会赢得任何对战。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

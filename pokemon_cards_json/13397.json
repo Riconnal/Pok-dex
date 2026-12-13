@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13397,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0061EC4E13864D6FB40F1EA9DBC6D83B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0061EC4E13864D6FB40F1EA9DBC6D83B.png",
+        "evolveText": "1阶进化",
+        "cardName": "晶光花",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "079/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P0970",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "碎裂结晶",
+                "featureDesc": "当这只宝可梦【昏厥】时，自己抛掷1次硬币。如果为正面，则对手无法拿取奖赏卡。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毒性花瓣",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为6个。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "矿石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0970",
+        "pokedexText": "只要感应到危险，就会张开结晶的花瓣，从圆锥形的身体发射光束。",
+        "height": 1.5,
+        "weight": 45.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7332,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/02220EBD031A4F34886321ED68E255C3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/02220EBD031A4F34886321ED68E255C3.png",
+        "evolveText": "基础",
+        "cardName": "毕力吉翁",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "003/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/bQdIPs3viMOqHytETHd1jQPEyyThPCLv.png",
+        "commodityCode": "CSMPjC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P640",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "裹风",
+                "abilityText": "若希望，可将自己手牌中的1张基本能量，附着于这只宝可梦身上。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "长枪",
+                "abilityText": "给对手的1只备战宝可梦，也造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "草原宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "640",
+        "pokedexText": "头上的角是锋利的刀刃。用旋风般的动作戏弄敌人，迅速切斩。",
+        "height": 2.0,
+        "weight": 200.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 草",
+                "commodityCode": "CSMPjC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

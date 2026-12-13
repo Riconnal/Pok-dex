@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1123,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/82C26BF060644926B0E8B4915C64823A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/82C26BF060644926B0E8B4915C64823A.png",
+        "evolveText": "基础",
+        "cardName": "煤炭龟",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "036/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "2",
+        "yorenCode": "P324",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高压酷热",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「高压酷热」的伤害「+50」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "喷射火焰",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "324",
+        "pokedexText": "煤炭是其能量的来源。在煤炭龟栖息着的山里，沉睡着大量的煤炭。",
+        "height": 0.5,
+        "weight": 80.4,
+        "illustratorName": [
+            "Suwama Chiaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

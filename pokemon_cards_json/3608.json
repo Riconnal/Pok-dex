@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3608,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E9F9E83E43A64E02A74F684EB32D9FC5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E9F9E83E43A64E02A74F684EB32D9FC5.png",
+        "evolveText": "1阶进化",
+        "cardName": "月亮伊布GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "008/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/J7H7Zq2pvrcR0QfWheM5wzD2pSvIrAEg.png",
+        "commodityCode": "CSMPiC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "7",
+        "yorenCode": "Y75",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "折返瞬击",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "暗影子弹",
+                "abilityText": "给对手的1只备战宝可梦，也造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "黑夜哭喊GX",
+                "abilityText": "将附着于对手场上宝可梦身上的2个能量，放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "7,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 奖赏包",
+                "commodityCode": "CSMPiC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

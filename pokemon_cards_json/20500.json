@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20500,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F85E98B53C5643E7AF6D48F11B686F26.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F85E98B53C5643E7AF6D48F11B686F26.png",
+        "evolveText": "2阶进化",
+        "cardName": "火箭队的电龙",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "072/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "4",
+        "yorenCode": "P0181",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "黑暗脉冲",
+                "featureDesc": "只要这只宝可梦在场上，每当对手从手牌使出宝可梦并进行进化时，就给那只宝可梦身上放置4个伤害指示物。无论拥有这个特性的宝可梦有多少只，这个效果都不会重复。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "伏特头击",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "灯宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0181",
+        "pokedexText": "尾巴上的光能传到远处，因此从很早以前就被当作篝火而受到重视。",
+        "height": 1.4,
+        "weight": 61.5,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5933,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5CE960B1B35E476496E233EB96145FED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5CE960B1B35E476496E233EB96145FED.png",
+        "evolveText": "基础",
+        "cardName": "小小象",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "057/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P231",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "返还攻击",
+                "abilityText": "造成放置于这只宝可梦身上的伤害指示物数量×30点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "长鼻宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "231",
+        "pokedexText": "身体虽小却充满了力量。能轻轻松松地将成年人驮在背上行走。",
+        "height": 0.5,
+        "weight": 33.5,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

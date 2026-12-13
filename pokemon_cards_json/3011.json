@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3011,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A0C10A10D1C54C1E9F51A5B27D13EE91.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A0C10A10D1C54C1E9F51A5B27D13EE91.png",
+        "evolveText": "基础",
+        "cardName": "垒磊石",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "111/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P805",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "岩石栅栏",
+                "featureDesc": "如果对手的剩余奖赏卡张数在3张以下（包含3张），则这只宝可梦的最大HP变为「200」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "落山",
+                "abilityText": "抛掷硬币直到出现反面，从对手的牌库上方将与出现正面次数相同数量的卡牌放于弃牌区。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "石墙宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "805",
+        "pokedexText": "从究极之洞里出现。好像是复数的生命累积起来，形成了１只。",
+        "height": 5.5,
+        "weight": 820.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

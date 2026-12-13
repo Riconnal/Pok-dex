@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15945,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3E7152ECBEA24EAC8140E7E90DA55642.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3E7152ECBEA24EAC8140E7E90DA55642.png",
+        "evolveText": "1阶进化",
+        "cardName": "帕底亚 土王",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "089/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "7",
+        "yorenCode": "P0980",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液圆阵",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "满泥重锤",
+                "abilityText": "将对手牌库上方1张卡牌放于弃牌区。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "刺鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0980",
+        "pokedexText": "一旦遭到敌人袭击，就会从躯体伸出粗粗的刺来反击。此招式很危险，需有切断身体的觉悟。",
+        "height": 1.8,
+        "weight": 223.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

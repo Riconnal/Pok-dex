@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21821,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/ED44C814EB80492CA29B40AC1CF99087.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/ED44C814EB80492CA29B40AC1CF99087.png",
+        "evolveText": "基础",
+        "cardName": "克雷色利亚",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "015/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/08/aI50fjjI2zH4y7b1LaBYuK0wow001OVK.png",
+        "commodityCode": "30thDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P488",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极光增辉",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "月光爆破",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "新月宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0488",
+        "pokedexText": "飞行的时候，会从薄纱一样的翅膀中发出闪光粒子。被称为新月的化身。",
+        "height": 1.5,
+        "weight": 85.6,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30 周年庆典 豪华卡组套装",
+                "commodityCode": "30thDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

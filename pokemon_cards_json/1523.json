@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1523,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BEB8345D883A43579F5DBA9CE1A96F04.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BEB8345D883A43579F5DBA9CE1A96F04.png",
+        "evolveText": "基础",
+        "cardName": "洛奇亚GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "080/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 190,
+        "attribute": "11",
+        "yorenCode": "Y243",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "海神之刃",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「海神之刃」。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "170"
+            },
+            {
+                "abilityName": "放逐净化GX",
+                "abilityText": "将对手的战斗宝可梦，以及放于其身上的所有卡牌，放于放逐区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

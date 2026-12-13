@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20323,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/46EA97F817BB4B31AAAEB45B091E4C56.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/46EA97F817BB4B31AAAEB45B091E4C56.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的天罩虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "096/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P0825",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "搅乱雷达",
+                "abilityText": "查看对手牌库上方5张卡牌后，以任意顺序重新排列，放回牌库上方。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "超念力",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "天线罩宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0825",
+        "pokedexText": "正在壳里成长着。用精神力量掌握外界的状况，做好进化的准备。",
+        "height": 0.4,
+        "weight": 19.5,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

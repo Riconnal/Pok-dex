@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10256,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E6E4A0565A494688A494D07F1178D002.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E6E4A0565A494688A494D07F1178D002.png",
+        "evolveText": "基础",
+        "cardName": "吼吼鲸",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "019/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P320",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大口吞下",
+                "abilityText": "回复这只宝可梦与给对手战斗宝可梦造成的伤害相同数值的HP。",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "球鲸宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "320",
+        "pokedexText": "把喝入的海水从眼睛上方的鼻孔中喷出来吸引他人。每天要吃１吨弱丁鱼。",
+        "height": 2.0,
+        "weight": 130.0,
+        "illustratorName": [
+            "Jiro Sasumo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

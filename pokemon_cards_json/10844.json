@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10844,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/594E4CDD632F41C2B7CB3610720C31BE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/594E4CDD632F41C2B7CB3610720C31BE.png",
+        "evolveText": "2阶进化",
+        "cardName": "始祖大鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "113/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P567",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "原始涡轮",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中最多2张特殊能量，附着于自己的1只宝可梦身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高速之翼",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "远古鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "567",
+        "pokedexText": "会为了飞翔而助跑。助跑的距离大约为４公里，跑步的速度为每小时４０公里。",
+        "height": 1.4,
+        "weight": 32.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

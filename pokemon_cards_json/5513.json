@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5513,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2728290D842F4EEEBFB165381BCBF023.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2728290D842F4EEEBFB165381BCBF023.png",
+        "evolveText": "基础",
+        "cardName": "铝钢龙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "083/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P884",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愤怒之爪",
+                "abilityText": "追加造成放置于这只宝可梦身上的伤害指示物数量×10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "力量爆破",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "合金宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "884",
+        "pokedexText": "身体犹如打磨过的金属，虽然轻而坚硬，却有着容易生锈的弱点。",
+        "height": 1.8,
+        "weight": 40.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

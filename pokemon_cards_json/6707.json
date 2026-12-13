@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6707,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1688877951D142B3BE13CCA4507F707D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1688877951D142B3BE13CCA4507F707D.png",
+        "evolveText": "2阶进化",
+        "cardName": "甜冷美后",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "012/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "P763",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "践踏",
+                "abilityText": "追加造成对手战斗宝可梦的【撤退】所需能量数量×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "763",
+        "pokedexText": "用又尖又硬的脚尖施展脚踢，朝对手的身体和心灵留下无法磨灭的创伤。",
+        "height": 1.2,
+        "weight": 21.4,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

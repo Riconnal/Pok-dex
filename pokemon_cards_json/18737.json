@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18737,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/60DBE6940BB94518B0B9B746FBF384AB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/60DBE6940BB94518B0B9B746FBF384AB.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈箭鹰",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "167/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "11",
+        "yorenCode": "P663",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "气旋追击",
+                "abilityText": "如果对手战斗宝可梦【撤退】所需能量在2个及以上的话，则追加造成110伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "110+"
+            }
+        ],
+        "pokemonCategory": "烈火宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0663",
+        "pokedexText": "一旦兴奋就会从羽毛的空隙间喷出火花。它的羽毛不会烧焦，因此会被当成防火材料使用。",
+        "height": 1.2,
+        "weight": 24.5,
+        "illustratorName": [
+            "Nurikabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

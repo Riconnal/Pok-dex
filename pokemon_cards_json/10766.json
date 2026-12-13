@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10766,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E6A0EDE1E6AF4D68AAADA8884B4B4C17.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E6A0EDE1E6AF4D68AAADA8884B4B4C17.png",
+        "evolveText": "1阶进化",
+        "cardName": "向日花怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "013/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P192",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "灿烂光束",
+                "abilityText": "若希望，可从自己的手牌将最多3张能量放于弃牌区，追加造成其张数×70点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "太阳宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "192",
+        "pokedexText": "温暖的阳光就是它的能量。以追着太阳移动的习性闻名。",
+        "height": 0.8,
+        "weight": 8.5,
+        "illustratorName": [
+            "zig"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

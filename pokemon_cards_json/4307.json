@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4307,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F53AF082582B45288E1585543E4DC357.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F53AF082582B45288E1585543E4DC357.png",
+        "evolveText": "基础",
+        "cardName": "美录坦",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "141/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "P808",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "螺帽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "808",
+        "pokedexText": "会溶解金属然后吃掉。通过让液态金属在体内循环来制造能量。",
+        "height": 0.2,
+        "weight": 8.0,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

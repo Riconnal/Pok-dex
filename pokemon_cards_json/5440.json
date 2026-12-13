@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5440,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0C9FE2C3CA164D5DA3FA5E8F30FB49FE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0C9FE2C3CA164D5DA3FA5E8F30FB49FE.png",
+        "evolveText": "基础",
+        "cardName": "榛果球",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "010/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P204",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "铁壁",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "蓑衣虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "204",
+        "pokedexText": "会用唾液将树皮粘在自己身上，从而让自己变得又厚又大。上了年纪的榛果球是无比巨大的。",
+        "height": 0.6,
+        "weight": 7.2,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

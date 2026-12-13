@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4765,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5DFB33BD9184BCFB37754585A3EFC3A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5DFB33BD9184BCFB37754585A3EFC3A.png",
+        "evolveText": "基础",
+        "cardName": "食梦梦",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "062/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P517",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "月光",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "念动弹",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "食梦宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "517",
+        "pokedexText": "在吃掉梦之后会吐出烟雾。吃了快乐的梦时，烟雾是粉红色的；如果是噩梦，烟雾则是黑灰色的。",
+        "height": 0.6,
+        "weight": 23.3,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

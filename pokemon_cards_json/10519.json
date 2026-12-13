@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10519,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2A3614EEF6464F08ACA1E3A51E6BFD7F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2A3614EEF6464F08ACA1E3A51E6BFD7F.png",
+        "evolveText": "1阶进化",
+        "cardName": "胖甜妮",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "050/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P685",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸取之吻",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "泡沫奶油宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "685",
+        "pokedexText": "能从人们身上的气味里嗅出他们的身心状态。在医疗领域的实际应用备受瞩目。",
+        "height": 0.8,
+        "weight": 5.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

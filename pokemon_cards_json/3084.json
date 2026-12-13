@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3084,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8219D4335ED24004A0FB698A25AFE584.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8219D4335ED24004A0FB698A25AFE584.png",
+        "evolveText": "基础",
+        "cardName": "火斑喵",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "037/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P725",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猫日和",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。然后，使这只宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "啃住",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "火猫宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "725",
+        "pokedexText": "如果被纠缠不休，就不会再打开心扉。即使亲近起来，过多的亲密接触也是禁忌。",
+        "height": 0.4,
+        "weight": 4.3,
+        "illustratorName": [
+            "Atsuko Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

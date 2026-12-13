@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22341,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5E5D14C996A849B58870922F6B03C4F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5E5D14C996A849B58870922F6B03C4F5.png",
+        "evolveText": "基础",
+        "cardName": "伊布ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "006/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/PPQ40prR8aj01A5J35teb3ByOAH5tg4s.png",
+        "commodityCode": "CSVH6pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "11",
+        "yorenCode": "Y1562",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "虹色因子",
+                "featureDesc": "这只宝可梦，可以从手牌中使出从「伊布」进化而来的「宝可梦【ex】」，放于这只宝可梦身上进行进化。（在自己最初的回合，以及刚出场的回合无法进化。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "石英闪耀",
+                "abilityText": "none",
+                "abilityCost": "2,3,4",
+                "abilityDamage": "200"
+            }
+        ],
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 奖赏包",
+                "commodityCode": "CSVH6pC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

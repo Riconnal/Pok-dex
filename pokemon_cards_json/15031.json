@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15031,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A25867F2FA5047ECBE04697FC3501C33.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A25867F2FA5047ECBE04697FC3501C33.png",
+        "evolveText": "基础",
+        "cardName": "贪心栗鼠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "108/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P819",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "偷吃",
+                "abilityText": "将对手牌库上方1张卡牌放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "贪吃宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0819",
+        "pokedexText": "会把树果囤积在脸颊。嘴馋却又没有树果时，会含着小石子忍过去。",
+        "height": 0.3,
+        "weight": 2.5,
+        "illustratorName": [
+            "Taiga Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

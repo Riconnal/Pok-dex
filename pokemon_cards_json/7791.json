@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7791,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D0F7D52828FD409BBC2390B67DE88342.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D0F7D52828FD409BBC2390B67DE88342.png",
+        "evolveText": "1阶进化",
+        "cardName": "爆香猿",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "023/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "2",
+        "yorenCode": "P514",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "殴打",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "火焰投掷",
+                "abilityText": "从自己的手牌将最多2张基本能量放于弃牌区，造成其张数×60点伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "火花宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "514",
+        "pokedexText": "兴奋的时候，从头和尾巴飞扬起火花，身体变热。不知为何，很喜欢吃甜的东西。",
+        "height": 1.0,
+        "weight": 28.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

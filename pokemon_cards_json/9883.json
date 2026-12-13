@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9883,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/783C0852357049B2A9754215F4561918.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/783C0852357049B2A9754215F4561918.png",
+        "evolveText": "基础",
+        "cardName": "惊角鹿",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "099/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P234",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "大角宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "234",
+        "pokedexText": "形状怪异的犄角蕴含迷惑他人之力。从角上脱落的黑珠在磨碎后可以入药，用以治疗失眠。",
+        "height": 1.4,
+        "weight": 71.2,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

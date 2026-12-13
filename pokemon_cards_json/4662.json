@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4662,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6B75E45854AC473C9B82406FC4926899.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6B75E45854AC473C9B82406FC4926899.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 泥巴鱼",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "090/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "Y544",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "捕兽夹",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，选择附着于使用了招式的宝可梦身上的1个能量，放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "伤害冲刺",
+                "abilityText": "抛掷硬币直到出现反面，追加造成正面次数×30点伤害。",
+                "abilityCost": "8,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "618",
+        "pokedexText": "栖息于富含铁质的泥巴里，因此获得了结实坚固的钢铁身躯。",
+        "height": 0.7,
+        "weight": 20.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

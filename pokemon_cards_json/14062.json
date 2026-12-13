@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14062,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/218CFF77B63445E69AF1095E1BCD2FFF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/218CFF77B63445E69AF1095E1BCD2FFF.png",
+        "evolveText": "1阶进化",
+        "cardName": "狠辣椒",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "020/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/MalTQZ7bnGcRky30eq55J3NdnmOkv6uf.png",
+        "commodityCode": "PROMOSV04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P0952",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高热撕咬",
+                "abilityText": "令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "辛辣尖叫",
+                "abilityText": "如果这只宝可梦身上附着了【火】能量的话，则追加造成90伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "热辣宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0952",
+        "pokedexText": "绿色的头会变得凶暴，是因为脑部受到了辣味成分的刺激。一旦暴怒起来就会一发不可收拾。",
+        "height": 0.9,
+        "weight": 15.0,
+        "illustratorName": [
+            "KIYOTAKA OSHIYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦金属卡组收纳盒套装",
+                "commodityCode": "PROMOSV04"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

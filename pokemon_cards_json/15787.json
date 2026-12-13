@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15787,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/53EEBBE0C08243FB9F54DB41E3FD9CF7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/53EEBBE0C08243FB9F54DB41E3FD9CF7.png",
+        "evolveText": "1阶进化",
+        "cardName": "三海地鼠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "040/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P0961",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "登场选择",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择自己牌库中最多3张「宝可梦道具」，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "三连鞭",
+                "abilityText": "抛掷3次硬币，造成正面次数×70伤害。",
+                "abilityCost": "3,3",
+                "abilityDamage": "70×"
+            }
+        ],
+        "pokemonCategory": "糯鳗宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0961",
+        "pokedexText": "不同于外表，它性格很粗暴。会用长长的身体勒住猎物，然后将其拖进自己的巢穴里。",
+        "height": 1.2,
+        "weight": 5.4,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

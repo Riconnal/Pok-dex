@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22467,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2AFB116C1C049A19EAAA0A5D6B9E884.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2AFB116C1C049A19EAAA0A5D6B9E884.png",
+        "evolveText": "基础",
+        "cardName": "比克提尼",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "012/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P494",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "胜利之力",
+                "abilityText": "如果自己的备战宝可梦数量在4只及以下的话，则这个招式失败。",
+                "abilityCost": "2,2",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "胜利宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0494",
+        "pokedexText": "是会带来胜利的宝可梦。据说带着比克提尼的训练家会赢得任何对战。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "Natsumi Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3161,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1830D8169EC54891A441EA737CDB9619.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1830D8169EC54891A441EA737CDB9619.png",
+        "evolveText": "2阶进化",
+        "cardName": "请假王",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "114/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "11",
+        "yorenCode": "P289",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "反击",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，将4个伤害指示物放置于使用了招式的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "强劲挥打",
+                "abilityText": "若希望，追加造成100点伤害。在这种情况下，在下一个对手的回合，这只宝可梦所受到的招式的伤害「+100」。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "怕麻烦宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "289",
+        "pokedexText": "世界上最吊儿郎当的宝可梦。如果吃光了触手能及范围内的食物，就会换个地方居住。",
+        "height": 2.0,
+        "weight": 130.5,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

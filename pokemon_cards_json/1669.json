@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1669,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5C6FBD4FE6A4EE9B2E411A3893B1EEB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5C6FBD4FE6A4EE9B2E411A3893B1EEB.png",
+        "evolveText": "1阶进化",
+        "cardName": "三合一磁怪",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "084/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P082",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光亮弹",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "三重攻击",
+                "abilityText": "抛掷3次硬币，造成正面次数×40点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40×"
+            }
+        ],
+        "pokemonCategory": "磁铁宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "082",
+        "pokedexText": "会发出神秘的电波，在三合一磁怪栖息的地方，精密机器会发生故障。",
+        "height": 1.0,
+        "weight": 60.0,
+        "illustratorName": [
+            "Yumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

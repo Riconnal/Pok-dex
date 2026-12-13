@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3309,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E02FD00F288541C29DFB83C94BED7DC5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E02FD00F288541C29DFB83C94BED7DC5.png",
+        "evolveText": "1阶进化",
+        "cardName": "波克基古",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "080/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "9",
+        "yorenCode": "P176",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量礼物",
+                "abilityText": "将自己手牌中1张能量，附着于备战宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "9,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "幸福宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "176",
+        "pokedexText": "不待在温柔的人身边就会变得没有精神。不挥动翅膀也能浮在空中。",
+        "height": 0.6,
+        "weight": 3.2,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

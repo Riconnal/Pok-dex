@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2950,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AA1A0763AD1541C9A80708E723DAB6E9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AA1A0763AD1541C9A80708E723DAB6E9.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬼斯通",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "046/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P093",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥之雾",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。给对手的所有备战宝可梦身上，各放置1个伤害指示物。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "气体状宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "093",
+        "pokedexText": "在没有月亮的晚上，鬼斯通会寻找可以诅咒的对象，所以不要外出走动比较好哦。",
+        "height": 1.6,
+        "weight": 0.1,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

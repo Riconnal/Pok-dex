@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17624,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4D05FCB1150243988D1F7C6BBF3241F7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4D05FCB1150243988D1F7C6BBF3241F7.png",
+        "evolveText": "基础",
+        "cardName": "够赞狗ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "247/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 250,
+        "attribute": "7",
+        "yorenCode": "Y1453",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液肌力",
+                "abilityText": "选择自己牌库中最多2张「基本【恶】能量」，附着于这只宝可梦身上。并重洗牌库。如果成功附着了的情况下，则令这只宝可梦陷入【中毒】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "狂热锁链",
+                "abilityText": "如果这只宝可梦处于【中毒】状态的话，则追加造成130伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "130+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "kantaro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

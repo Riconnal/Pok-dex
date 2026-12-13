@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 507,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5C4B0A04FB874D32AD08953E7821751F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5C4B0A04FB874D32AD08953E7821751F.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 拉达GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "076/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 200,
+        "attribute": "7",
+        "yorenCode": "Y73",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "胡乱丢弃",
+                "abilityText": "将最多2张自己的手牌放于弃牌区，造成其张数×40点伤害。",
+                "abilityDamage": "40×"
+            },
+            {
+                "abilityName": "终结门牙",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "150"
+            },
+            {
+                "abilityName": "物品爱好者GX",
+                "abilityText": "将自己牌库中最多6张物品，在给对手看过之后，加入手牌。并重洗牌库。[对战中，己方的GX招式只能使用1次。]",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4|6",
+        "collectionFlag": 0
+    }
+}

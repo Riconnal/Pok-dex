@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11679,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/38346F9D554547E7917CD9E6F192B8E7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/38346F9D554547E7917CD9E6F192B8E7.png",
+        "evolveText": "2阶进化",
+        "cardName": "镰刀盔",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "141/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "6",
+        "yorenCode": "P141",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "远古恒理",
+                "featureDesc": "只要这只宝可梦在场上，对手战斗宝可梦的弱点按「×4」进行伤害计算。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "吸取之刃",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "甲壳宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0141",
+        "pokedexText": "灭绝的原因尚不明确。曾经栖息在温暖的大海，是性格残暴的古代宝可梦。",
+        "height": 1.3,
+        "weight": 40.5,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

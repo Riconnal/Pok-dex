@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9572,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8127131CE2BB4F77B483CA6B76420F05.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8127131CE2BB4F77B483CA6B76420F05.png",
+        "evolveText": "1阶进化",
+        "cardName": "头盖龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "068/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P408",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "尖石攻击",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成40点伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "40+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "头锤宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "408",
+        "pokedexText": "坚硬的头盖骨是其特征。会用头锤撞断树木，吃树上结的树果。",
+        "height": 0.9,
+        "weight": 31.5,
+        "illustratorName": [
+            "Hataya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

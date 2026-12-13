@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10089,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7759B3E21ADA47FCAA8AC058630753AA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7759B3E21ADA47FCAA8AC058630753AA.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿利多斯",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "008/012",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/18/15/NuPfC3IQWgPsaczO9EWxymM1733sErFo.png",
+        "commodityCode": "CSMC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P168",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "蜘蛛网",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择对手备战区中的1只进化宝可梦，将其与战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毒针",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "长腿宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "168",
+        "pokedexText": "会通过吐丝来捕捉猎物。到了晚上，就会离开巢穴并积极地狩猎。",
+        "height": 1.1,
+        "weight": 33.5,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌展示套礼盒",
+                "commodityCode": "CSMC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

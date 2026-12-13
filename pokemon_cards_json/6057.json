@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6057,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B7EA78DC381D4CDABB8EDBFBE8A0F6C4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B7EA78DC381D4CDABB8EDBFBE8A0F6C4.png",
+        "evolveText": "1阶进化",
+        "cardName": "彷徨夜灵",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "018/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P356",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "奇异之光",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神拳",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "招手宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "356",
+        "pokedexText": "身体内部是空的。只要一张开嘴就会像黑洞一样吸入所有东西。",
+        "height": 1.6,
+        "weight": 30.6,
+        "illustratorName": [
+            "Kazuma Koda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

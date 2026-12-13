@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22997,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/41125F23898A4A14ACC92A18761BEFD0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/41125F23898A4A14ACC92A18761BEFD0.png",
+        "evolveText": "1阶进化",
+        "cardName": "迭失棺",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "037/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P563",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "协摆伤害棺",
+                "abilityText": "选择自己的1只备战宝可梦，将被选择的宝可梦身上放置的伤害指示物全部转放于对手的1只宝可梦身上。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "迷惑",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "棺木宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0563",
+        "pokedexText": "有传言说，它会吞掉接近它的人类，做成木乃伊。喜欢吃金块。",
+        "height": 1.7,
+        "weight": 76.5,
+        "illustratorName": [
+            "Bun Toujo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

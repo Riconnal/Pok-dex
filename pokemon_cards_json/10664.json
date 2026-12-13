@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10664,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF12AA2F32894C9EB0A367548C9CA7AE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF12AA2F32894C9EB0A367548C9CA7AE.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨钳螳螂",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "079/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P212",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "十字剪",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "危险钳爪",
+                "abilityText": "如果对手的战斗宝可梦是【基础】宝可梦的话，则追加造成80点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "钳子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "212",
+        "pokedexText": "大大的钳子占了身体重量的３分之１。就算是岩石也能一击砸个粉碎。",
+        "height": 1.8,
+        "weight": 118.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

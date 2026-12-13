@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14544,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F5C61D302CC64921836F773F2DB66341.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F5C61D302CC64921836F773F2DB66341.png",
+        "evolveText": "基础",
+        "cardName": "胆小虫",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "025/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P767",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暗中偷吃",
+                "abilityText": "抛掷1次硬币如果为正面，则在不看对手手牌正面的前提下，选择其中1张放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "疾行宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0767",
+        "pokedexText": "成群聚集，随时提高警惕。只要察觉到有敌人，就会分散开来四处逃窜。",
+        "height": 0.5,
+        "weight": 12.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

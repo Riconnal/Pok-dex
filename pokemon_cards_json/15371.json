@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15371,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A88EAAB2C5047A1B623A635C64CF479.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A88EAAB2C5047A1B623A635C64CF479.png",
+        "evolveText": "1阶进化",
+        "cardName": "梦妖魔",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "09 07/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/12/14/H7gH44foH9kEBIaBRU3eiaORGsCpcavj.png",
+        "commodityCode": "CBB3C",
+        "rarity": "21",
+        "rarityText": "★★★",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P429",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "魔法轻弹",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择对手战斗宝可梦身上附着的1个能量，转附于对手的备战宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "念动弹",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "魔法宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0429",
+        "pokedexText": "叫声如同咒语一般，但据说也蕴藏着偶尔会让对手变得幸福的效果。",
+        "height": 0.9,
+        "weight": 4.4,
+        "illustratorName": [
+            "aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.3",
+                "commodityCode": "CBB3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

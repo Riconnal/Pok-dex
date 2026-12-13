@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14260,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5C4D4DBEC84481C92E0FE949062701A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5C4D4DBEC84481C92E0FE949062701A.png",
+        "evolveText": "1阶进化",
+        "cardName": "浮潜鼬",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "021/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P419",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附着的【水】能量数量×20伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "海鼬宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0419",
+        "pokedexText": "浮囊膨胀起来后，就能让人乘坐在背上。会排出浮囊的气来潜水。",
+        "height": 1.1,
+        "weight": 33.5,
+        "illustratorName": [
+            "Gemi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

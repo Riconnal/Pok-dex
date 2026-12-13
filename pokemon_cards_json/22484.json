@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22484,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DEB4D2468C9A48019ACCDE5A35CF72D6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DEB4D2468C9A48019ACCDE5A35CF72D6.png",
+        "evolveText": "1阶进化",
+        "cardName": "冻原熊",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "029/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P614",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续头锤",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×50伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "绝对零度",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦无法使用招式。",
+                "abilityCost": "3,3,3,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "冻结宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0614",
+        "pokedexText": "能够随意冻结吐出的气息。擅长游泳，会在北方的海中四处游动来捕捉猎物。",
+        "height": 2.6,
+        "weight": 260.0,
+        "illustratorName": [
+            "OOYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8712,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/157E1E8DB82748029A6A3578AE681F2D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/157E1E8DB82748029A6A3578AE681F2D.png",
+        "evolveText": "1阶进化",
+        "cardName": "头巾混混",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "278/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P560",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "强取豪夺",
+                "abilityText": "在不看对手手牌正面的前提下，选择其中1张放于弃牌区。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "恶党宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "560",
+        "pokedexText": "虽然性格非常粗鲁，但也有重视家族、伙伴和领地的另一面。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Yukiko Baba"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

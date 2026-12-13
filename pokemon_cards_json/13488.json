@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13488,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B19C0F2FBC57464E9A69BEAB966ED46A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B19C0F2FBC57464E9A69BEAB966ED46A.png",
+        "evolveText": "基础",
+        "cardName": "啪嚓海胆",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "051/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P871",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "麻痹针刺",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "啪啪追击",
+                "abilityText": "这个招式，只有在上一个自己的回合，这只宝可梦使用了「麻痹针刺」的情况下才可以使用。",
+                "abilityCost": "4",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "海胆宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0871",
+        "pokedexText": "消化食物时会制造电力。５颗坚硬的牙齿能把海藻连根拔起来吃。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8313,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CCE4F6104BC24CA99CD8F933B908FADF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CCE4F6104BC24CA99CD8F933B908FADF.png",
+        "evolveText": "基础",
+        "cardName": "火神蛾V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "064/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "2",
+        "yorenCode": "Y885",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "翻卷火焰",
+                "abilityText": "将自己弃牌区中的所有基本能量给对手查看，追加造成其张数×20点伤害。然后，将给对手查看过的能量放回牌库并重洗牌库。",
+                "abilityCost": "2",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "大字爆炎",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

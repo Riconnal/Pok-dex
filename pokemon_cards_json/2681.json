@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2681,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E74D882D49F2409FB4F8723431844E68.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E74D882D49F2409FB4F8723431844E68.png",
+        "evolveText": "1阶进化",
+        "cardName": "美录梅塔",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "106/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "8",
+        "yorenCode": "P809",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "金属吞噬者",
+                "featureDesc": "在自己的回合可以使用1次。将自己手牌中的1张【钢】宝可梦放于弃牌区。然后，回复这只宝可梦「100」点HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "8,11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "螺帽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "809",
+        "pokedexText": "因为拥有产出铁的力量而受到崇拜。不知为何，经过3000年后突然苏醒了过来。",
+        "height": 2.5,
+        "weight": 800.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

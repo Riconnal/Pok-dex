@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1575,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F14EFD47B4054FFE990C47F39C371BE2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F14EFD47B4054FFE990C47F39C371BE2.png",
+        "evolveText": "基础",
+        "cardName": "时拉比◇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "016/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P251",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "时间扭曲",
+                "abilityText": "选择自己备战区中任意数量的已经进化的宝可梦。然后，从所有被选择的宝可梦身上，各移除任意数量的「进化卡」使其退化。将被移除的卡牌，放回手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "寄生种子",
+                "abilityText": "回复这只宝可梦「20」点HP。",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            }
+        ],
+        "ruleText": "在1副卡组中只能放入1张同名的◇（棱镜之星）卡。这张卡牌不会被放入弃牌区，而会被放入放逐区。",
+        "pokemonCategory": "时空穿越宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "251",
+        "pokedexText": "能够使用穿越时光的力量。据说只会出现在和平的时代。",
+        "height": 0.6,
+        "weight": 5.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "4"
+    }
+}

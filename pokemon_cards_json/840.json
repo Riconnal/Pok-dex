@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 840,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B063B687092F492C9F5EDD21221BE3F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B063B687092F492C9F5EDD21221BE3F5.png",
+        "evolveText": "基础",
+        "cardName": "哲尔尼亚斯◇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "085/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "4",
+        "rarityText": "PR",
+        "hp": 160,
+        "attribute": "9",
+        "yorenCode": "P716",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "生命之路",
+                "featureDesc": "在自己的回合，当这只宝可梦从备战区被放入战斗场时，可使用1次。将附着于自己场上宝可梦身上的任意数量的能量，转附于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "光明角击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「光明角击」。",
+                "abilityCost": "9,9,9",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "在1副卡组中只能放入1张同名的◇（棱镜之星）卡。这张卡牌不会被放入弃牌区，而会被放入放逐区。",
+        "pokemonCategory": "生命宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "716",
+        "pokedexText": "据说，当头上的角闪着七色光时，会分享永恒的生命。",
+        "height": 3.0,
+        "weight": 215.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "4"
+    }
+}

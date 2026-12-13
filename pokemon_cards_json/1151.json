@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1151,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/36EB2E1DEDD0406BBD6A3EF0B5DF9CED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/36EB2E1DEDD0406BBD6A3EF0B5DF9CED.png",
+        "evolveText": "1阶进化",
+        "cardName": "波皇子",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "064/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P394",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泡沫光线",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "企鹅宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "394",
+        "pokedexText": "不结交伙伴，独自生活。翅膀的强烈一击能把大树一劈两半。",
+        "height": 0.8,
+        "weight": 23.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

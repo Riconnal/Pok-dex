@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20332,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/05CB48EDB20F4849AEC47BF7E8A68156.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/05CB48EDB20F4849AEC47BF7E8A68156.png",
+        "evolveText": "1阶进化",
+        "cardName": "沙基拉斯",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "106/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P247",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猛撞",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "子弹宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0247",
+        "pokedexText": "这种蛹会猛烈地喷出在体内压缩好的气体，让自己飞起来搞破坏。",
+        "height": 1.2,
+        "weight": 152.0,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

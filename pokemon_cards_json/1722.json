@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1722,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D607A15B25ED4619BE88717B9C859F1A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D607A15B25ED4619BE88717B9C859F1A.png",
+        "evolveText": "基础",
+        "cardName": "大岩蛇GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "137/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "6",
+        "yorenCode": "Y279",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "绑紧",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "6,11,11,11,11",
+                "abilityDamage": "150"
+            },
+            {
+                "abilityName": "巨岩塌陷GX",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-100」。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "6,11,11,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

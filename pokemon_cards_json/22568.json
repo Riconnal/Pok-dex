@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22568,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1F336B51036449E6861FFA721A847418.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1F336B51036449E6861FFA721A847418.png",
+        "evolveText": "基础",
+        "cardName": "喷嚏熊",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "113/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P613",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "鼻涕满身",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦无法使用招式。",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "结冰宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0613",
+        "pokedexText": "身体不舒服时，鼻涕就会变稀，冰属性招式的威力也会随之降低。",
+        "height": 0.5,
+        "weight": 8.5,
+        "illustratorName": [
+            "osare"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

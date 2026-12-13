@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13447,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E0E3D442B099418E98185DB8BE7B5509.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E0E3D442B099418E98185DB8BE7B5509.png",
+        "evolveText": "2阶进化",
+        "cardName": "毽子棉",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "003/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P189",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "轻飘躲避",
+                "featureDesc": "当这只宝可梦受到招式的伤害时，自己抛掷1次硬币。如果为正面，则这只宝可梦不受到该伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "棉絮之风",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "棉草宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0189",
+        "pokedexText": "会随季风到处旅行。当毽子棉的棉孢子掉光的时候，就是它的旅行和生命终结之时。",
+        "height": 0.8,
+        "weight": 3.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

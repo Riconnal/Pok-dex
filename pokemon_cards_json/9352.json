@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9352,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7CA6A8A778754088B95AE18214CCD764.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7CA6A8A778754088B95AE18214CCD764.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌鸦头头",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "077/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P430",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "暗夜旋风",
+                "abilityText": "将所有附着于这只宝可梦身上的能量，以任意方式转附于备战宝可梦身上。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "大头目宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "430",
+        "pokedexText": "和敌人战斗的基本都是跟班。只有在最后刺入对手的致命一击才会弄脏自己的手。",
+        "height": 0.9,
+        "weight": 27.3,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

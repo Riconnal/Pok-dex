@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16211,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/723AE364F0A14CE8BDD251B648C5E3C7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/723AE364F0A14CE8BDD251B648C5E3C7.png",
+        "evolveText": "基础",
+        "cardName": "火斑喵",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "045/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P725",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "击掌奇袭",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "火猫宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0725",
+        "pokedexText": "一有时间就会去舔身体整理毛发。会燃烧积在腹中的落毛来使出火属性招式。",
+        "height": 0.4,
+        "weight": 4.3,
+        "illustratorName": [
+            "REND"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5289,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2CBFD9B9FC464594AD3CD133243AF965.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2CBFD9B9FC464594AD3CD133243AF965.png",
+        "evolveText": "1阶进化",
+        "cardName": "美纳斯",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "013/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P350",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "光明治愈",
+                "featureDesc": "在自己的回合可以使用1次。将自己所有宝可梦的HP，各回复「20」点。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "慈爱宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "350",
+        "pokedexText": "也被称为最美的宝可梦，一直给予许多艺术家灵感。",
+        "height": 6.2,
+        "weight": 162.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

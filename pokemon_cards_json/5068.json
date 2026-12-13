@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5068,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/969A4B70A02C4A1B80E9462D185F77A4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/969A4B70A02C4A1B80E9462D185F77A4.png",
+        "evolveText": "1阶进化",
+        "cardName": "勒克猫",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "007/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P404",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "首发进场",
+                "featureDesc": "在自己的回合开始，从牌库上方抽取到这张卡牌时，如果自己的备战区有空位的话，在将卡牌加入手牌前可使用1次。将这张卡牌放于自己的备战区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "电气踢",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "电光宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "404",
+        "pokedexText": "在锐利的爪子尖端有强烈的电流流过，只要稍稍碰擦到，就能让对手晕厥。",
+        "height": 0.9,
+        "weight": 30.5,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

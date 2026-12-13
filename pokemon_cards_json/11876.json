@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11876,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8F91F336D3524E47A99C508C69129297.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8F91F336D3524E47A99C508C69129297.png",
+        "evolveText": "1阶进化",
+        "cardName": "颤弦蝾螈",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "049/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P849",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强夺",
+                "abilityText": "在不看正面的前提下选择对手2张手牌，查看该卡牌的正面后，放回对手牌库并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "打雷",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "庞克宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0849",
+        "pokedexText": "会凶暴地弹奏胸部的突起物。弹奏时释放出的电击可轻易超过１５０００伏特。",
+        "height": 1.6,
+        "weight": 40.0,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

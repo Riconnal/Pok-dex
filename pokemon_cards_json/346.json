@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 346,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DB84D8DE20814B9091E3284CC959013D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DB84D8DE20814B9091E3284CC959013D.png",
+        "evolveText": "1阶进化",
+        "cardName": "灰尘山",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "047/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P569",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "垃圾崩塌",
+                "abilityText": "造成对手弃牌区中的物品张数×20点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "酸液炸弹",
+                "abilityText": "抛掷1次硬币如果为正面，则将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "垃圾场宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "569",
+        "pokedexText": "要注意从右臂喷出的毒液。只要沾到一点点，就会被未知的毒素侵袭。",
+        "height": 1.9,
+        "weight": 107.3,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

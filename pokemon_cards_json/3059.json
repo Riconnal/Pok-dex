@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3059,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/44C3B0223E4C4A80A04D26A7C3E632A3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/44C3B0223E4C4A80A04D26A7C3E632A3.png",
+        "evolveText": "基础",
+        "cardName": "鸭嘴火兽",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "012/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P126",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烟爆",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦在使用招式时，对手将抛掷1次硬币。如果为反面则那个招式失败。",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "吐火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "126",
+        "pokedexText": "全身都在燃烧，光是呼出的气息就带着高温，打喷嚏时会同时喷出火焰。",
+        "height": 1.3,
+        "weight": 44.5,
+        "illustratorName": [
+            "Hiroki Asanuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

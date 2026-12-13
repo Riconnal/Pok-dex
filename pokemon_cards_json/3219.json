@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3219,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9AF8D97A25514C5983B0704540314FBB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9AF8D97A25514C5983B0704540314FBB.png",
+        "evolveText": "基础",
+        "cardName": "火焰鸟&闪电鸟&急冻鸟GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "172/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 300,
+        "attribute": "11",
+        "yorenCode": "Y373",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三重燃烧",
+                "abilityText": "none",
+                "abilityCost": "2,3,4,11",
+                "abilityDamage": "210"
+            },
+            {
+                "abilityName": "穹天传说GX",
+                "abilityText": "将这只宝可梦，以及放于其身上的所有卡牌，放回自己的牌库并重洗牌库。如果追加附有【火】【水】【雷】能量各1个的话，则给对手的3只宝可梦，各造成110点伤害。[备战宝可梦不计算弱点、抗性。][对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,12",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

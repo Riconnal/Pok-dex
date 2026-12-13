@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1756,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A56A9C6B33DD4024892CBF98E5E79569.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A56A9C6B33DD4024892CBF98E5E79569.png",
+        "evolveText": "基础",
+        "cardName": "阿勃梭鲁",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "171/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P359",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "预知未来",
+                "abilityText": "查看自己或者对手牌库上方4张卡牌，以任意顺序重新排列，放回牌库上方。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "破灭预兆",
+                "abilityText": "将附着于这只宝可梦身上的所有能量，放回手牌。在下一个对手的回合结束时，受到这个招式影响的宝可梦会【昏厥】。",
+                "abilityCost": "7,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "灾祸宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "359",
+        "pokedexText": "在迷信盛行的过去，因被认为会招来灾祸而遭到厌恶，并被赶到深山中去。",
+        "height": 1.2,
+        "weight": 47.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

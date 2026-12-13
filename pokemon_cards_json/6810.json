@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6810,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/21B7365931B441DEABD7C5C1BA7371EA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/21B7365931B441DEABD7C5C1BA7371EA.png",
+        "evolveText": "1阶进化",
+        "cardName": "梦歌仙人掌",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "011/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P332",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "拖拽",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "多刺拳",
+                "abilityText": "如果这只宝可梦身上附有【恶】能量的话，则追加造成70点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "稻草人宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "332",
+        "pokedexText": "会成群结队跟在沙漠旅行者的身后，并一直等到他累得无法动弹为止。",
+        "height": 1.3,
+        "weight": 77.4,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

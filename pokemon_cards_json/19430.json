@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19430,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7D5038215237452BAE8138F9E1A2180B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7D5038215237452BAE8138F9E1A2180B.png",
+        "evolveText": "1阶进化",
+        "cardName": "河马兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "093/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P450",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沙沫",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "大地粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "重量宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0450",
+        "pokedexText": "嘴巴张得大大的，炫耀自己的强大。向上卷起大量的沙子进行攻击。",
+        "height": 2.0,
+        "weight": 300.0,
+        "illustratorName": [
+            "Kurata So"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

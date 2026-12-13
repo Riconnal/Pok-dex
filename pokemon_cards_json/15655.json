@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15655,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/40E3942C49AB49E1A6A675197ADA4EDF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/40E3942C49AB49E1A6A675197ADA4EDF.png",
+        "evolveText": "基础",
+        "cardName": "幼基拉斯",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "068/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P246",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "推打",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "正面对决",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "岩石肤宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0246",
+        "pokedexText": "诞生于地下深处。它吃完整座山的土壤后，就会为了成长而变成蛹。",
+        "height": 0.6,
+        "weight": 72.0,
+        "illustratorName": [
+            "KYUPIYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

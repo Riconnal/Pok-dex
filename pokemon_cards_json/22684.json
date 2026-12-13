@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22684,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C342A5CCF7DC48F7AE51E19B3BDCA065.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C342A5CCF7DC48F7AE51E19B3BDCA065.png",
+        "evolveText": "基础",
+        "cardName": "黑眼鳄",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "060/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P551",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "教训",
+                "abilityText": "对手选择对手自己的1张手牌，放于弃牌区。",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "沙漠鳄鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0551",
+        "pokedexText": "在沙漠的沙子里生活。被太阳烘得暖暖的沙子会防止体温降低。",
+        "height": 0.7,
+        "weight": 15.2,
+        "illustratorName": [
+            "Gapao"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

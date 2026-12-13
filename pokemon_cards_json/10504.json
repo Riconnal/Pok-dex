@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10504,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1222B9659C7C4625AAF4425D9DF3C2AA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1222B9659C7C4625AAF4425D9DF3C2AA.png",
+        "evolveText": "基础",
+        "cardName": "超梦",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "033/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P150",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神注入",
+                "abilityText": "选择自己弃牌区中最多2张【超】能量，附着于自己的1只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "界限破坏",
+                "abilityText": "如果对手的剩余奖赏卡张数在3张以下（包含3张）的话，则追加造成90点伤害。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "基因宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "150",
+        "pokedexText": "因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。",
+        "height": 2.0,
+        "weight": 122.0,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

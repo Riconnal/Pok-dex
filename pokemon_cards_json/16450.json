@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16450,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF798D65FF524302933047A5F87F536C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF798D65FF524302933047A5F87F536C.png",
+        "evolveText": "基础",
+        "cardName": "强颚鸡母虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "026/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P736",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "结群",
+                "abilityText": "选择自己牌库中最多2张「强颚鸡母虫」，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "夹住",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "幼虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0736",
+        "pokedexText": "强颚鸡母虫大大的颚部拥有能够折断粗壮树枝的威力。连天敌稚山雀都会因此逃跑。",
+        "height": 0.4,
+        "weight": 4.4,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

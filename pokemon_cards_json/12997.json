@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12997,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/79A65AFC78344122A7DAF6DD64ABCB7F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/79A65AFC78344122A7DAF6DD64ABCB7F.png",
+        "evolveText": "1阶进化",
+        "cardName": "怖思壶",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "067/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P855",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "古董收集",
+                "abilityText": "选择自己弃牌区中的「物品」和「宝可梦道具」合计最多2张，在给对手看过之后，加入手牌。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "斟茶",
+                "abilityText": "给对手的战斗宝可梦身上，放置5个伤害指示物。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "红茶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0855",
+        "pokedexText": "由红茶组成的身体风味独特又不失美味，但饮用过量可能会致死。",
+        "height": 0.2,
+        "weight": 0.4,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

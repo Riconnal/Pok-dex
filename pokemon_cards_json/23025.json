@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23025,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/309E6169AFDF47AAB5584821D4B01A6B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/309E6169AFDF47AAB5584821D4B01A6B.png",
+        "evolveText": "2阶进化",
+        "cardName": "齿轮怪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "067/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "8",
+        "yorenCode": "P601",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "齿轮涂层",
+                "featureDesc": "只要这只宝可梦在场上，自己所有身上附着了【钢】能量的宝可梦所受到的对手宝可梦的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0601",
+        "pokedexText": "红色核心担当着能量罐的角色。填充好的能量会从尖刺射向周围。",
+        "height": 0.6,
+        "weight": 81.0,
+        "illustratorName": [
+            "Amelicart"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

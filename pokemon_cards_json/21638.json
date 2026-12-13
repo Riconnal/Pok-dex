@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21638,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/81C0896B904747C8930FA8BB31DE6202.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/81C0896B904747C8930FA8BB31DE6202.png",
+        "evolveText": "基础",
+        "cardName": "凤王",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "007/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P250",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "神圣气息",
+                "abilityText": "将这只宝可梦身上附着的能量全部放于弃牌区。回复自己1只备战宝可梦的全部HP。",
+                "abilityCost": "2,2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火焰之翼",
+                "abilityText": "none",
+                "abilityCost": "2,2,2",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "虹色宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0250",
+        "pokedexText": "记载于神话中的宝可梦。说其身体闪耀着七彩光芒，飞过的地方会形成彩虹。",
+        "height": 3.8,
+        "weight": 199.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17676,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/831EEC85BDBD43FF974901854DE7752A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/831EEC85BDBD43FF974901854DE7752A.png",
+        "evolveText": "1阶进化",
+        "cardName": "火神蛾",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "037/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P637",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "汲取",
+                "abilityText": "回复这只宝可梦与给对手战斗宝可梦造成的伤害相同数值的HP。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "怒涛展翼",
+                "abilityText": "给这只宝可梦也造成50伤害。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "太阳宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0637",
+        "pokedexText": "会撒出火焰鳞粉。最危险的不是高温，而是会耗尽周围的氧气。",
+        "height": 1.6,
+        "weight": 46.0,
+        "illustratorName": [
+            "matazo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

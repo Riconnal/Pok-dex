@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10676,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/341D15A7671D4F18B053B4F64028D9D6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/341D15A7671D4F18B053B4F64028D9D6.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 泥巴鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "091/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "8",
+        "yorenCode": "Y544",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "场地陷阱",
+                "abilityText": "将场上对手的竞技场放于弃牌区。如果成功放于弃牌区的话，则选择附着于对手战斗宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "8",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "618",
+        "pokedexText": "栖息于富含铁质的泥巴里，因此获得了结实坚固的钢铁身躯。",
+        "height": 0.7,
+        "weight": 20.5,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

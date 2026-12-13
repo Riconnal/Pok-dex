@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16692,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/95CC8900D56A4AF980CBAFB9EA8C6ACE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/95CC8900D56A4AF980CBAFB9EA8C6ACE.png",
+        "evolveText": "基础",
+        "cardName": "吼叫尾",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "107/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P0985",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "歌唱激励",
+                "abilityText": "回复自己备战区中的1只「古代」宝可梦「100」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "巨声",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0985",
+        "pokedexText": "过去只有１次目击纪录。这只宝可梦与古老的探险记所记载的神秘生物长得很像。",
+        "height": 1.2,
+        "weight": 8.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

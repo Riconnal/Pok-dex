@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10004,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7B904E3BFC0644429E725773B37AA9D8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7B904E3BFC0644429E725773B37AA9D8.png",
+        "evolveText": "1阶进化",
+        "cardName": "诡角鹿",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "061/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P899",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "急步",
+                "featureDesc": "在自己的回合可以使用1次。从自己的牌库上方抽取1张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "神通力",
+                "abilityText": "如果自己的手牌张数与对手的手牌张数相同的话，则追加造成80点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "大角宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "899",
+        "pokedexText": "制造肉眼不可见的障壁时，黑珠会发出妖异的光辉。从它身上脱落的胡须是用来制作温暖冬衣的实用原料。",
+        "height": 1.8,
+        "weight": 95.1,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9810,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D3265DF63A0C4C479FBDC0A9D44AAF6E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D3265DF63A0C4C479FBDC0A9D44AAF6E.png",
+        "evolveText": "基础",
+        "cardName": "洛托姆",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "026/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P479",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超越之洞",
+                "abilityText": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取6张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "音速伏特",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "等离子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "479",
+        "pokedexText": "某位少年的发明促使人们开始制造各种活用洛托姆的机器 。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

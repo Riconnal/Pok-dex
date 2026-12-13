@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17588,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4DC777B57CC643539BFEA96328C4781D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4DC777B57CC643539BFEA96328C4781D.png",
+        "evolveText": "1阶进化",
+        "cardName": "彷徨夜灵",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "211/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P356",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "咒怨炸弹",
+                "featureDesc": "在自己的回合可以使用1次，如果使用了，则令这只宝可梦【昏厥】。给对手的1只宝可梦身上，放置5个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "磷火",
+                "abilityText": "none",
+                "abilityCost": "5,5",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "招手宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0356",
+        "pokedexText": "据说在体内燃烧着的鲜红独眼才是彷徨夜灵的真身，但并没有人亲眼见过。",
+        "height": 1.6,
+        "weight": 30.6,
+        "illustratorName": [
+            "James Turner"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

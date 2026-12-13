@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5842,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DE7C0D3B661F4F6D86B5B8A8CED73D6B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DE7C0D3B661F4F6D86B5B8A8CED73D6B.png",
+        "evolveText": "1阶进化",
+        "cardName": "电蜘蛛",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "035/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P596",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "麻痹针刺",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "追打冲击",
+                "abilityText": "造成放置于对手战斗宝可梦身上的伤害指示物数量×20点伤害。",
+                "abilityCost": "4,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "电蜘蛛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "596",
+        "pokedexText": "发射腹部带电的毛来攻击。要是被它的毛刺中，就会全身麻痹三天三夜。",
+        "height": 0.8,
+        "weight": 14.3,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

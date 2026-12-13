@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10913,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E358FA76BAE44F43BB5A3EA28B2B2AE8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E358FA76BAE44F43BB5A3EA28B2B2AE8.png",
+        "evolveText": "基础",
+        "cardName": "小火马",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "188/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P077",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猛撞",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "火马宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "077",
+        "pokedexText": "刚出生的时候不擅长奔跑，但随着和伙伴们不断地赛跑，会逐渐锻炼出强健的脚力。",
+        "height": 1.0,
+        "weight": 30.0,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

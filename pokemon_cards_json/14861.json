@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14861,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1EE3509BA98C42919F5B93FEEFBF8D46.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1EE3509BA98C42919F5B93FEEFBF8D46.png",
+        "evolveText": "基础",
+        "cardName": "麻麻小鱼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "046/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P602",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "小型伏特",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0602",
+        "pokedexText": "１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。",
+        "height": 0.2,
+        "weight": 0.3,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

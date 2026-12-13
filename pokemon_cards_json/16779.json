@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16779,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5BDFA34D573C43F9A24C6735C75CE2EF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5BDFA34D573C43F9A24C6735C75CE2EF.png",
+        "evolveText": "1阶进化",
+        "cardName": "烈焰马",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "008/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P078",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "燃烧狂奔",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成60伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "火马宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0078",
+        "pokedexText": "奔跑时速为２４０公里。鬃毛上的火焰会剧烈燃烧，能像箭一样地飞驰而去。",
+        "height": 1.7,
+        "weight": 95.0,
+        "illustratorName": [
+            "danciao"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

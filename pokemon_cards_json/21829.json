@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21829,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/31F64B74310743E18D150E7E299EB465.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/31F64B74310743E18D150E7E299EB465.png",
+        "evolveText": "2阶进化",
+        "cardName": "三首恶龙",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "023/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/08/aI50fjjI2zH4y7b1LaBYuK0wow001OVK.png",
+        "commodityCode": "30thDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "7",
+        "yorenCode": "P635",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三首撕咬",
+                "abilityText": "抛掷3次硬币，选择对手战斗宝可梦身上附着的与出现正面次数相同数量的能量，放于弃牌区。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "漆黑之牙",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "凶暴宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0635",
+        "pokedexText": "据说以前被视为邪恶的化身，不断遭受人们的厌恶与攻击，因此性情才会变得凶暴。",
+        "height": 1.8,
+        "weight": 160.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30 周年庆典 豪华卡组套装",
+                "commodityCode": "30thDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

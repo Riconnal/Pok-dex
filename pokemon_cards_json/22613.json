@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22613,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/40082583E94F4CADA0FDB764D8D0BB2F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/40082583E94F4CADA0FDB764D8D0BB2F.png",
+        "evolveText": "1阶进化",
+        "cardName": "奇诺栗鼠",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "158/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P573",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "朋友环",
+                "abilityText": "追加造成自己备战宝可梦数量×20伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "围巾宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0573",
+        "pokedexText": "白色的体毛上覆盖着特别的油脂，因此能让敌人的攻击落空。",
+        "height": 0.5,
+        "weight": 7.5,
+        "illustratorName": [
+            "tono"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

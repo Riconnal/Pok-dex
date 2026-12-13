@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15277,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/052209D698B34CA8BB7F060C8663D2F8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/052209D698B34CA8BB7F060C8663D2F8.png",
+        "evolveText": "1阶进化",
+        "cardName": "黑鲁加ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "081/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/jQP4ufxlT5nnL5rs6zTkGHvQrbCEMmfu.png",
+        "commodityCode": "MISSION04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 270,
+        "attribute": "7",
+        "yorenCode": "Y1283",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "邪恶爪",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的【基础】宝可梦，无法使用招式。",
+                "abilityCost": "7,7",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "猎犬獠牙",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "7,7,7",
+                "abilityDamage": "220"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第四弹",
+                "commodityCode": "MISSION04"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

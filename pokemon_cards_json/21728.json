@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21728,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/31F856F769094726BE313DC62F01EC71.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/31F856F769094726BE313DC62F01EC71.png",
+        "evolveText": "基础",
+        "cardName": "洛奇亚",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "097/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P249",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "元素爆破",
+                "abilityText": "选择这只宝可梦身上附着的【火】【水】【雷】能量各1个，放于弃牌区。",
+                "abilityCost": "2,3,4",
+                "abilityDamage": "250"
+            }
+        ],
+        "pokemonCategory": "潜水宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0249",
+        "pokedexText": "沉睡在很深的海沟底部。据说洛奇亚挥动翅膀的话，就会引起长达４０天的暴风雨。",
+        "height": 5.2,
+        "weight": 216.0,
+        "illustratorName": [
+            "Kazuki Minami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

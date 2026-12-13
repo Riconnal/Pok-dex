@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10441,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/281AB3BF11A143D39DB82ED2B6923451.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/281AB3BF11A143D39DB82ED2B6923451.png",
+        "evolveText": "基础",
+        "cardName": "酋雷姆V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "138/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 220,
+        "attribute": "3",
+        "yorenCode": "Y1086",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "急剧冷冻",
+                "abilityText": "选择自己手牌中任意数量的【水】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冰霜粉碎",
+                "abilityText": "none",
+                "abilityCost": "3,3,3",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5185,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/31B8092F45384533B9A2F1D4FA06E1B7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/31B8092F45384533B9A2F1D4FA06E1B7.png",
+        "evolveText": "V进化",
+        "cardName": "破破舵轮VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "002/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 330,
+        "attribute": "1",
+        "yorenCode": "Y576",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "嗡嗡锁链",
+                "abilityText": "给对手的1只宝可梦，造成这只宝可梦身上附有的【草】能量数量×30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "极巨船锚",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「极巨船锚」。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

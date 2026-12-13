@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22995,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/30C3424AF11B49BA8EBE5B6AF2F38AAC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/30C3424AF11B49BA8EBE5B6AF2F38AAC.png",
+        "evolveText": "基础",
+        "cardName": "象征鸟",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "035/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P561",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "反射壁",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-40」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "意念移物",
+                "abilityText": "给对手的1只宝可梦造成70伤害。这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "似鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0561",
+        "pokedexText": "由于残留着曾经守护古代都市的记忆，似乎总会沿着相同的路线飞行。",
+        "height": 1.4,
+        "weight": 14.0,
+        "illustratorName": [
+            "Krgc"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

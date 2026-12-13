@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9826,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0250F79B044F49D6B3D79B6FEB3F2F4B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0250F79B044F49D6B3D79B6FEB3F2F4B.png",
+        "evolveText": "1阶进化",
+        "cardName": "梦妖魔",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "042/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P429",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥言灵",
+                "abilityText": "查看对手的手牌。如果对手的手牌数量为4张以上（包含4张）的话，则选择对手的手牌放回其牌库并重洗牌库，直到对手的剩余手牌变为3张为止。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幻象光线",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "魔法宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "429",
+        "pokedexText": "会吟诵诅咒的语言，让对方极度头疼，或是看到恐怖的幻觉，深受折磨。",
+        "height": 0.9,
+        "weight": 4.4,
+        "illustratorName": [
+            "Ligton"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

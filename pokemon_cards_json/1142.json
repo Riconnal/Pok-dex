@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1142,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5A1F9C18D63E40BF8696F435639F988C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5A1F9C18D63E40BF8696F435639F988C.png",
+        "evolveText": "1阶进化",
+        "cardName": "毒刺水母",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "055/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P073",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒针",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "暴乱触手",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成40点伤害。如果为反面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "pokemonCategory": "水母宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "073",
+        "pokedexText": "有毒的触手通常是８０根。活得越久，触手的数量就越会减少。",
+        "height": 1.6,
+        "weight": 55.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

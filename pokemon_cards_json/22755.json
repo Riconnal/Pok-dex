@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22755,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/31832BAB6C2C448FB01D236A9E819806.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/31832BAB6C2C448FB01D236A9E819806.png",
+        "evolveText": "1阶进化",
+        "cardName": "铁骨土人",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "051/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P0533",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢倒",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "臂锤",
+                "abilityText": "将对手牌库上方1张卡牌放于弃牌区。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "筋骨宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0533",
+        "pokedexText": "身体经过锻炼充满了肌肉，即使是职业摔角手一拥而上进行攻击，也是纹丝不动。",
+        "height": 1.2,
+        "weight": 40.0,
+        "illustratorName": [
+            "Shinya Mizuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

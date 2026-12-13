@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 146,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D48933DF054B4767A8CF0CBDA2E20867.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D48933DF054B4767A8CF0CBDA2E20867.png",
+        "evolveText": "基础",
+        "cardName": "破破袋",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "046/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P568",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踏平",
+                "abilityText": "将对手牌库上方的1张卡牌放于弃牌区。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "口水",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "垃圾袋宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "568",
+        "pokedexText": "喜欢不卫生的场所。在阿罗拉经常可以发现被臭泥追着到处跑的样子。",
+        "height": 0.6,
+        "weight": 31.0,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

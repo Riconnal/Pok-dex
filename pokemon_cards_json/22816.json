@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22816,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5A4D82EA80342A9BAD31725CA541E1A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5A4D82EA80342A9BAD31725CA541E1A.png",
+        "evolveText": "基础",
+        "cardName": "凯路迪欧ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "027/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "3",
+        "yorenCode": "Y1683",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "疾风突刺",
+                "abilityText": "在这个回合，如果这只宝可梦从备战区被放于战斗场上的话，则追加造成90伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "音速利刃",
+                "abilityText": "这个招式的伤害不计算对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Yamashita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

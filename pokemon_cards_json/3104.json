@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3104,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CFBF3666F03C41E58C559E4B770934A5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CFBF3666F03C41E58C559E4B770934A5.png",
+        "evolveText": "基础",
+        "cardName": "扒手猫",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "057/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P509",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "扫除",
+                "abilityText": "将放于对手场上宝可梦身上的1张「宝可梦道具」，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "坏心眼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "509",
+        "pokedexText": "用可爱的动作让对手疏忽，抓住那个空当抢夺持有物。一旦生气，就会竖起爪子反击。",
+        "height": 0.4,
+        "weight": 10.1,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

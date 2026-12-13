@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4224,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F1801508D5194019B59795229E0B2673.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F1801508D5194019B59795229E0B2673.png",
+        "evolveText": "1阶进化",
+        "cardName": "变涩蜥",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "058/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P817",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "泼水",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "水蜥宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "817",
+        "pokedexText": "很有战略头脑，会把手掌分泌出的水分做成水弹攻击敌人。",
+        "height": 0.7,
+        "weight": 11.5,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

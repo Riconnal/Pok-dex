@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23013,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B6835BA1DCE342ACB0938668EEE1FAF8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B6835BA1DCE342ACB0938668EEE1FAF8.png",
+        "evolveText": "基础",
+        "cardName": "滑滑小子",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "054/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P559",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "攻入",
+                "abilityText": "none",
+                "abilityCost": "7,7",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "蜕皮宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0559",
+        "pokedexText": "把皮拉到颈部，摆出防御的姿势。橡胶般有弹力的皮能减少伤害。",
+        "height": 0.6,
+        "weight": 11.8,
+        "illustratorName": [
+            "osare"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

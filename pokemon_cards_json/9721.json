@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9721,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F328F9C39BC843B9A55848F0910A97FC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F328F9C39BC843B9A55848F0910A97FC.png",
+        "evolveText": "基础",
+        "cardName": "巨翅飞鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "045/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P226",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "搬运上岸",
+                "abilityText": "选择自己或对手弃牌区中的1张【基础】宝可梦，放于持有者的备战区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水流利刃",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "风筝宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "226",
+        "pokedexText": "性情温和，悠游于大海之中。游泳速度增快时会跃出海面，人们常将其误认为鸟宝可梦。",
+        "height": 2.1,
+        "weight": 220.0,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

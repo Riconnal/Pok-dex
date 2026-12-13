@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10189,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3F263B42C8FF44D4B7E2B931F1EF1600.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3F263B42C8FF44D4B7E2B931F1EF1600.png",
+        "evolveText": "基础",
+        "cardName": "象征鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "037/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P561",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三角充能",
+                "abilityText": "抛掷3次硬币，选择自己弃牌区中最多与出现正面次数相同数量的基本能量，以任意方式附着于备战宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "似鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "561",
+        "pokedexText": "利用精神力量在空中飞翔，被称为古代都市的守护神。也有人认为它是守护神的使者。",
+        "height": 1.4,
+        "weight": 14.0,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

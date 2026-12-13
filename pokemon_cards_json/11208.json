@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11208,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0F6E4D7E216B4476B97058E2F9B5C8BF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0F6E4D7E216B4476B97058E2F9B5C8BF.png",
+        "evolveText": "基础",
+        "cardName": "新叶喵",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "01 06/09",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/03/13/Ga2jU9KS6RXn0kVC5tVNueiPXHVmfiEQ.png",
+        "commodityCode": "CBB1C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P0906",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "日光收集",
+                "abilityText": "选择自己牌库中最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "种子炸弹",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "草猫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0906",
+        "pokedexText": "毛茸茸的体毛有着近似于植物的成分。\n会勤于洗脸以防止干燥。",
+        "height": 0.4,
+        "weight": 4.1,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.1",
+                "commodityCode": "CBB1C"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

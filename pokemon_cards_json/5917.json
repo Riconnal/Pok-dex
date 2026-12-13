@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5917,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B37954A5C3764BDD8761B68262635AE2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B37954A5C3764BDD8761B68262635AE2.png",
+        "evolveText": "基础",
+        "cardName": "巨翅飞鱼",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "041/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P226",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蓄水",
+                "abilityText": "选择自己牌库中最多3张【水】能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,3",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "风筝宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "226",
+        "pokedexText": "游动时速度上来后，甚至会从波浪上起飞，然后就这样滑翔１００米。",
+        "height": 2.1,
+        "weight": 220.0,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

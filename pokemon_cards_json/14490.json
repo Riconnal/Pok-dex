@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14490,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/408058F50DDD42528CC5539AFDAF91FF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/408058F50DDD42528CC5539AFDAF91FF.png",
+        "evolveText": "基础",
+        "cardName": "米立龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "098/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "10",
+        "yorenCode": "P0978",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "生存战略",
+                "abilityText": "选择自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "拟态宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "0978",
+        "pokedexText": "非常狡猾奸诈的宝可梦。会假装虚弱来吸引猎物接近，接着让自己同伙的宝可梦发动攻击。",
+        "height": 0.3,
+        "weight": 8.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

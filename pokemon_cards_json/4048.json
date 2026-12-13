@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4048,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5B312621A4F74E8CBD31BF6544CFE7BC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5B312621A4F74E8CBD31BF6544CFE7BC.png",
+        "evolveText": "2阶进化",
+        "cardName": "阿罗拉 隆隆岩GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "040/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 250,
+        "attribute": "4",
+        "yorenCode": "Y469",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "超电磁冲撞",
+                "abilityText": "给这只宝可梦也造成50点伤害。",
+                "abilityCost": "4,4,11,11",
+                "abilityDamage": "200"
+            },
+            {
+                "abilityName": "重磅岩石GX",
+                "abilityText": "在下一个对手的回合，对手无法从手牌使出卡牌。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4,4,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "pokemonType": "6|4",
+        "collectionFlag": 0
+    }
+}

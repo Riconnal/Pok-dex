@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8726,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CEFB130C463E44A8B3F146D30241B94A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CEFB130C463E44A8B3F146D30241B94A.png",
+        "evolveText": "2阶进化",
+        "cardName": "长毛巨魔",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "288/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "7",
+        "yorenCode": "P861",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "长毛射击",
+                "abilityText": "给对手的1只宝可梦，造成这只宝可梦身上附有的【恶】能量数量×30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暗之牙",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "健美宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "861",
+        "pokedexText": "通过用头发裹住全身，让肌肉的力量向上提升。能发挥出足以压倒怪力的力量。",
+        "height": 1.5,
+        "weight": 61.0,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

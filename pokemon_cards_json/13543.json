@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13543,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/05FC99550D0B45E89E94E8CE3E172188.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/05FC99550D0B45E89E94E8CE3E172188.png",
+        "evolveText": "基础",
+        "cardName": "摩托蜥",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "113/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P0967",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猛烈冲刺",
+                "abilityText": "抛掷硬币直到出现反面，从自己牌库上方抽取与出现正面次数相同数量的卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "力量冲撞",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "坐骑宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0967",
+        "pokedexText": "似乎自古以来就会让人类坐在背上。１万年前的壁画里描绘着那样的情景。",
+        "height": 1.6,
+        "weight": 63.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

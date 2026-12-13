@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10939,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/06AE0136A4894A519F4CD2E402E89749.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/06AE0136A4894A519F4CD2E402E89749.png",
+        "evolveText": "基础",
+        "cardName": "尖牙笼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "005/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P455",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "溃烂唾液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】和【灼伤】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "束缚",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "捕虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "455",
+        "pokedexText": "缠绕在潮湿地带生长的树木上，用甜香的唾液不断引诱猎物，再一口吃掉。",
+        "height": 1.4,
+        "weight": 27.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4422,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4445C70738C544E7B2111B6E46B80BAC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4445C70738C544E7B2111B6E46B80BAC.png",
+        "evolveText": "基础",
+        "cardName": "九尾V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "034/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 200,
+        "attribute": "2",
+        "yorenCode": "Y534",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "九尾变幻",
+                "abilityText": "选择对手战斗宝可梦所拥有的1个招式，作为这个招式使用。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "喷射火焰",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Saki Hayashiro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8931,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/95361641358D4B479A6D7A8A6AB8ABFF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/95361641358D4B479A6D7A8A6AB8ABFF.png",
+        "evolveText": "1阶进化",
+        "cardName": "熔岩蜗牛",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "054/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P219",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "飞溅身躯",
+                "abilityText": "抛掷3次硬币，选择与出现反面次数相同数量的附着于这只宝可梦身上的能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "熔岩宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "219",
+        "pokedexText": "身体总在不断起伏着，像熔岩一样灼热。时不时地会从壳里冒出火花。",
+        "height": 0.8,
+        "weight": 55.0,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

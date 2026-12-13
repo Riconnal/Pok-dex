@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1596,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F17D56F6E12E4D43B46F234E0B1B04B8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F17D56F6E12E4D43B46F234E0B1B04B8.png",
+        "evolveText": "1阶进化",
+        "cardName": "摩鲁蛾GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "011/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "1",
+        "yorenCode": "Y269",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "忍术精髓",
+                "abilityText": "在这个回合，如果从手牌使出了「阿桔的陷阱」的话，则追加造成90点伤害。如果使出了「阿杏」的话，则在下一个对手的回合，这只宝可梦不会受到【基础】宝可梦的招式的伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "110+"
+            },
+            {
+                "abilityName": "十枚返GX",
+                "abilityText": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取10张卡牌。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11",
+                "abilityDamage": "60"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

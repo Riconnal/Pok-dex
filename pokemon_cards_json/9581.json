@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9581,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D1B7DEAAC0EB4754A17EFAEC0D1AE0E5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D1B7DEAAC0EB4754A17EFAEC0D1AE0E5.png",
+        "evolveText": "基础",
+        "cardName": "修建老匠V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "077/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 230,
+        "attribute": "6",
+        "yorenCode": "Y980",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双倍奉还",
+                "abilityText": "追加造成在上一个对手的回合，这只宝可梦所受到的招式的伤害相同数值的伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "爆裂拳",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成90点伤害，使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 157,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F0C22D2C25CA46C69C47A6767AF828B7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F0C22D2C25CA46C69C47A6767AF828B7.png",
+        "evolveText": "2阶进化",
+        "cardName": "露奈雅拉GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "057/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 250,
+        "attribute": "5",
+        "yorenCode": "Y12",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "精神移行",
+                "featureDesc": "在自己的回合可以使用任意次。将1个附着于自己场上宝可梦身上的【超】能量，转附于自己其他宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗影之光",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法回复HP。",
+                "abilityCost": "5,5,5,5",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "月神降临GX",
+                "abilityText": "使对手的1只【基础】宝可梦（除「宝可梦GX」外）【昏厥】。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

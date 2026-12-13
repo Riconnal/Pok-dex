@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7054,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F761A8D3FF56454D9A798643A4108527.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F761A8D3FF56454D9A798643A4108527.png",
+        "evolveText": "1阶进化",
+        "cardName": "黑鲁加",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "085/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P229",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "一击咆哮",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的1张「一击能量」，附着于自己的「一击」宝可梦身上。并重洗牌库。然后，在被附着的宝可梦身上放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗之牙",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "阴暗宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "229",
+        "pokedexText": "恐怖的长嚎是其特征。过去人们曾认为它是来自地狱的使者而对其心存畏惧。",
+        "height": 1.4,
+        "weight": 35.0,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

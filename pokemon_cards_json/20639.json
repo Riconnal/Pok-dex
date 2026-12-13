@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20639,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/97C34C54D0424EA3B394969C892D02DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/97C34C54D0424EA3B394969C892D02DE.png",
+        "evolveText": "基础",
+        "cardName": "吉雉鸡ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "004/034",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/10/MD4uEItqJfoPaEdNqFuo8FXxcLhlteHz.png",
+        "commodityCode": "CSVM2bC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "7",
+        "yorenCode": "Y1455",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "化危为吉",
+                "featureDesc": "在上一个对手的回合，如果自己的宝可梦【昏厥】的话，则在自己的回合可以使用1次。从自己牌库上方抽取3张卡牌。在这个回合，如果已经使用了其他的「化危为吉」的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "残忍箭矢",
+                "abilityText": "给对手的1只宝可梦，造成100伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 多龙巴鲁托ex",
+                "commodityCode": "CSVM2bC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

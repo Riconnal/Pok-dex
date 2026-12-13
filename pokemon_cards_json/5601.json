@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5601,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/803BE68B358B4A9985F984A37E99F3B2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/803BE68B358B4A9985F984A37E99F3B2.png",
+        "evolveText": "1阶进化",
+        "cardName": "熔岩蜗牛",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "033/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P219",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "红莲火焰",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "2,2,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "熔岩宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "219",
+        "pokedexText": "身体总在不断起伏着，像熔岩一样灼热。时不时地会从壳里冒出火花。",
+        "height": 0.8,
+        "weight": 55.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

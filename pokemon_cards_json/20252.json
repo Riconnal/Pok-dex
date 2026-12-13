@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20252,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6031CC55242D4A9B9E70029A81BE934B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6031CC55242D4A9B9E70029A81BE934B.png",
+        "evolveText": "基础",
+        "cardName": "新叶喵",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "015/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P0906",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱踩",
+                "abilityText": "抛掷3次硬币，造成正面次数×10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "草猫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0906",
+        "pokedexText": "毛茸茸的体毛有着近似于植物的成分。会勤于洗脸以防止干燥。",
+        "height": 0.4,
+        "weight": 4.1,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

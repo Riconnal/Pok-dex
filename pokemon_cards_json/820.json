@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 820,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/37D7B941E1DD47E8B8EDEDBF7EE5563D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/37D7B941E1DD47E8B8EDEDBF7EE5563D.png",
+        "evolveText": "基础",
+        "cardName": "玛夏多GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "065/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "Y132",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暗影狩猎",
+                "featureDesc": "这只宝可梦，可使用自己弃牌区中的【基础】宝可梦所拥有的所有招式。[需要满足使用招式所需能量。]"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "正拳突刺",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "百裂无双GX",
+                "abilityText": "造成这只宝可梦身上附有的基本能量数量×50点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "6",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22238,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/61CFC2BFA2A14F8F95263AC749B8DB7A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/61CFC2BFA2A14F8F95263AC749B8DB7A.png",
+        "evolveText": "基础",
+        "cardName": "托戈德玛尔",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "019/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P777",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "尖刺电光",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "4,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "蜷缩宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0777",
+        "pokedexText": "用背上的长毛来接收闪电和电气宝可梦释放的电击，然后将之储存在电囊中。",
+        "height": 0.3,
+        "weight": 3.3,
+        "illustratorName": [
+            "Susumu Maeya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

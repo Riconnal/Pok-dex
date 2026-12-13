@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18958,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BB4C1C038C9F4FDC88DA09B19ED91CC8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BB4C1C038C9F4FDC88DA09B19ED91CC8.png",
+        "evolveText": "基础",
+        "cardName": "铝钢龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "136/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P884",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "正面对决",
+                "abilityText": "none",
+                "abilityCost": "8,8",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "铝钢光束",
+                "abilityText": "选择这只宝可梦身上附着的2个能量，放于弃牌区。",
+                "abilityCost": "8,8,8",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "合金宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0884",
+        "pokedexText": "金属的身体虽然坚固，但由于会封闭热量，因此会从尾巴缝隙排热。",
+        "height": 1.8,
+        "weight": 40.0,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

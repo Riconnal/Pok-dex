@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10003,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F95CAE1D5F4741EAA8110EEEDE15A589.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F95CAE1D5F4741EAA8110EEEDE15A589.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌贼王",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "060/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P687",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "同步强念",
+                "abilityText": "双方互相展示手牌，如果对手手牌中有和自己手牌中同名的卡牌，则追加造成90点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "念动弹",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "倒转宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "687",
+        "pokedexText": "要是盯着乌贼王的发光体看，就会马上陷入催眠状态，并且受到它的控制。",
+        "height": 1.5,
+        "weight": 47.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3231,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/343874B21F9043AEA6BA13C2778B8AC5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/343874B21F9043AEA6BA13C2778B8AC5.png",
+        "evolveText": "基础",
+        "cardName": "甲贺忍蛙&索罗亚克GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "184/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "99",
+        "rarityText": "UR",
+        "hp": 250,
+        "attribute": "7",
+        "yorenCode": "Y368",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶之波动",
+                "abilityText": "追加造成自己场上宝可梦身上附有的【恶】能量数量×30点伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "暗夜同盟GX",
+                "abilityText": "将自己弃牌区中的2张【恶】属性的「宝可梦GX・EX」，放于备战区。如果追加附有1个能量的话，则给新出场的宝可梦身上，各附着2张弃牌区中的能量。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "7,11,12",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

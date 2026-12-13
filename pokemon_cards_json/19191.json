@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19191,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1C519EEFBDFD436C85BFD197C2B8112D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1C519EEFBDFD436C85BFD197C2B8112D.png",
+        "evolveText": "1阶进化",
+        "cardName": "裹蜜虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "001/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/ZTYtkmFEbLThafqWmJ9UJs8RhEyKTFOw.png",
+        "commodityCode": "CSVNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P1011",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "涂层攻击",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到【基础】宝可梦的招式的伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "糖苹果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "1011",
+        "pokedexText": "露出脑袋的外头虫与露出尾巴的里头虫互相帮助，一起生活在苹果里面。",
+        "height": 0.4,
+        "weight": 4.4,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "北上乡专题包（5张装）",
+                "commodityCode": "CSVNC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

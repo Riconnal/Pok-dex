@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1095,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2B8EC69B149441FDADDF590D7A60B39A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2B8EC69B149441FDADDF590D7A60B39A.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨蔓藤",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "008/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "P465",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "终极吸取",
+                "abilityText": "回复这只宝可梦与给对手战斗宝可梦造成的伤害相同数值的HP。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "十字鞭打",
+                "abilityText": "抛掷4次硬币，造成正面次数×50点伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "藤蔓状宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "465",
+        "pokedexText": "伸出由植物的藤蔓长成的手臂缠住猎物。即便手臂被吃掉也毫不在意。",
+        "height": 2.0,
+        "weight": 128.6,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

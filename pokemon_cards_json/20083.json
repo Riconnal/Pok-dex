@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20083,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/377F0C700A8F48D791206DA2916FD2FF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/377F0C700A8F48D791206DA2916FD2FF.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的臭臭泥",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "132/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "7",
+        "yorenCode": "P0089",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "臭臭满身",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。在下一个对手的回合，受到这个招式影响的宝可梦无法撤退。",
+                "abilityCost": "7,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "毒液危机",
+                "abilityText": "造成对手战斗宝可梦所处于的特殊状态数量×100伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "100×"
+            }
+        ],
+        "pokemonCategory": "污泥宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0089",
+        "pokedexText": "全身上下沾满污泥。光是碰到它的足迹都会遭到毒素的侵袭。",
+        "height": 1.2,
+        "weight": 30.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

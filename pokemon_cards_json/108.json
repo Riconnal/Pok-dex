@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 108,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A819DB0A3251459E8C2D426143E13449.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A819DB0A3251459E8C2D426143E13449.png",
+        "evolveText": "1阶进化",
+        "cardName": "火岩鼠",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "008/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P156",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "火焰灼烧",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,2,2",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "火山宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "156",
+        "pokedexText": "如果它在战斗中背过身去，那就要注意了。这是它即将用背上的火焰发动攻击的前兆。",
+        "height": 0.9,
+        "weight": 19.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

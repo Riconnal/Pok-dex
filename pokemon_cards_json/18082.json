@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18082,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/14C7B8C37D794B1695D2E11D850FC3EF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/14C7B8C37D794B1695D2E11D850FC3EF.png",
+        "evolveText": "1阶进化",
+        "cardName": "大电海燕",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "017/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P0941",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滑翔",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "风暴伏特",
+                "abilityText": "将这只宝可梦身上附着的所有能量，以任意方式转附于备战宝可梦身上。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "军舰鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0941",
+        "pokedexText": "会把翅膀制造的电储存到喉囊里。由于羽毛所含的油脂非常少，因此它不是很擅长游泳。",
+        "height": 1.4,
+        "weight": 38.6,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

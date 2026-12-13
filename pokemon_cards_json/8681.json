@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8681,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F022C325D8754BE2A1D385CC9AA003D0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F022C325D8754BE2A1D385CC9AA003D0.png",
+        "evolveText": "基础",
+        "cardName": "耿鬼V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "253/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "7",
+        "yorenCode": "Y849",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "黑色微寐",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "7,7",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "伤痛爆发",
+                "abilityText": "给这只宝可梦身上，放置3个伤害指示物。",
+                "abilityCost": "7,7,7",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

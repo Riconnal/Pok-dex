@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22878,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/95D6D4EF5AAE42FCA5761A7BD0ED97A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/95D6D4EF5AAE42FCA5761A7BD0ED97A8.png",
+        "evolveText": "2阶进化",
+        "cardName": "保姆虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "089/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P542",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "治愈襁褓",
+                "abilityText": "回复自己所有【基础】宝可梦的HP各「100」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "十字剪",
+                "abilityText": "抛掷1次硬币，如果为正面，则追加造成40伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "育儿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0542",
+        "pokedexText": "有着一旦发现小小的宝可梦，就会用手臂的利刃和粘丝为它缝制叶子衣服的习性。",
+        "height": 1.2,
+        "weight": 20.5,
+        "illustratorName": [
+            "mashu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

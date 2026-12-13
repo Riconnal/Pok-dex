@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8529,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FDC4A9EE948047EAB51C85C249C9820E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FDC4A9EE948047EAB51C85C249C9820E.png",
+        "evolveText": "基础",
+        "cardName": "甲贺忍蛙V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "107/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "3",
+        "yorenCode": "Y752",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "打水漂",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "手里剑乱舞",
+                "abilityText": "抛掷3次硬币，造成正面次数×80点伤害。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "80×"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

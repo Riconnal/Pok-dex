@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15024,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4D8053361D514543BF48EE997A130D3B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4D8053361D514543BF48EE997A130D3B.png",
+        "evolveText": "基础",
+        "cardName": "独剑鞘",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "099/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P679",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "刀剑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0679",
+        "pokedexText": "独剑鞘剑格上的蓝色眼珠是它的本体。会用陈旧的布吸取人类的精气。",
+        "height": 0.8,
+        "weight": 2.0,
+        "illustratorName": [
+            "Nagomi Nijo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

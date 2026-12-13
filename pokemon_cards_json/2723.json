@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2723,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E2AA9ED7EE114E639B8114B6196A4958.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E2AA9ED7EE114E639B8114B6196A4958.png",
+        "evolveText": "基础",
+        "cardName": "费洛美螂&爆肌蚊GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "003/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 260,
+        "attribute": "1",
+        "yorenCode": "Y342",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喷射重拳",
+                "abilityText": "给对手的1只备战宝可梦，也造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "优雅之踢",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「优雅之踢」的伤害变为「60」。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "190"
+            },
+            {
+                "abilityName": "异兽游戏GX",
+                "abilityText": "如果因为这个招式的伤害，对手的宝可梦【昏厥】的话，则多拿取1张奖赏卡。如果追加附有7个能量的话，则多拿取的奖赏卡变为3张。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "1,12",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

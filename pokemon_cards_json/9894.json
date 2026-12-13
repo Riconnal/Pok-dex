@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9894,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F9BDF93B4DA14329B55521080A64E505.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F9BDF93B4DA14329B55521080A64E505.png",
+        "evolveText": "1阶进化",
+        "cardName": "藏饱栗鼠",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "110/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P820",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "倾倒一空",
+                "abilityText": "将自己的手牌全部放于弃牌区，如果将5张以上（包含5张）卡牌放于弃牌区的话，则追加造成150点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "贪欲宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "820",
+        "pokedexText": "在尾巴里囤积树果。虽然囤过头了就会掉出来，但是迟钝的它不会发现。",
+        "height": 0.6,
+        "weight": 6.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

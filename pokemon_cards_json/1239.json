@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1239,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/41F74E2C63944D9BB90320909EEDA902.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/41F74E2C63944D9BB90320909EEDA902.png",
+        "evolveText": "1阶进化",
+        "cardName": "大狼犬",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "152/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P262",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "暗黑之牙",
+                "abilityText": "在不看对手手牌正面的前提下，将其中1张放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "紧咬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "262",
+        "pokedexText": "会组成一个１０只左右的群体，凭借有条不紊的团队合作追击并解决猎物。",
+        "height": 1.0,
+        "weight": 37.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

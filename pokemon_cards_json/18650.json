@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18650,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FD2C39FD99E24504B5BE63832F6A431A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FD2C39FD99E24504B5BE63832F6A431A.png",
+        "evolveText": "基础",
+        "cardName": "飘飘球",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "080/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P425",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "鼓胀",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-10」。",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "气球宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0425",
+        "pokedexText": "漫无目的地浮在空中的样子，使它在某些民间故事里被相传为迷途灵魂的路标。",
+        "height": 0.4,
+        "weight": 1.2,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

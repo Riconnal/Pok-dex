@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1215,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CBA2EEA0BE7C4C7C85FBA90697D56330.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CBA2EEA0BE7C4C7C85FBA90697D56330.png",
+        "evolveText": "1阶进化",
+        "cardName": "天蝎王",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "128/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P472",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "终结刺针",
+                "abilityText": "如果对手的战斗宝可梦身上没有放置伤害指示物的话，则这个招式失败。",
+                "abilityCost": "6",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "极落钳",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "牙蝎宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "472",
+        "pokedexText": "用尾巴倒挂在树枝上观察猎物。瞅准空当就从上空发动袭击。",
+        "height": 2.0,
+        "weight": 42.5,
+        "illustratorName": [
+            "Yoshinobu Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2684,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C9BE35950B03430C9AD1EB8AD9AFB651.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C9BE35950B03430C9AD1EB8AD9AFB651.png",
+        "evolveText": "2阶进化",
+        "cardName": "快龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "111/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "10",
+        "yorenCode": "P149",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "飓风充能",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中的【水】能量和【雷】能量各最多1张，以任意方式附着于自己宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "龙之冲击",
+                "abilityText": "将附着于这只宝可梦身上的3个能量，放于弃牌区。",
+                "abilityCost": "3,4,11,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "149",
+        "pokedexText": "即便是狂风暴雨的海上，它也能波澜不惊地飞过。目睹过它那身姿的船长称其为大海的化身。",
+        "height": 2.2,
+        "weight": 210.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21209,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/65243D73E7FD44C8BB183535C9D0060E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/65243D73E7FD44C8BB183535C9D0060E.png",
+        "evolveText": "1阶进化",
+        "cardName": "章鱼桶",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "014/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P224",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水流清洗",
+                "abilityText": "若希望，可以选择对手战斗宝可梦身上附着的1个能量，放回对手的手牌。",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "章鱼殴打",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×90伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "90×"
+            }
+        ],
+        "pokemonCategory": "喷射宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0224",
+        "pokedexText": "有着结实的坚硬脑袋。会用带吸盘的脚缠住对手，然后再一个劲地用头猛撞。",
+        "height": 0.9,
+        "weight": 28.5,
+        "illustratorName": [
+            "Toshinao Aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

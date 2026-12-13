@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4236,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B53579A676B94176B25ABEFDC65DC882.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B53579A676B94176B25ABEFDC65DC882.png",
+        "evolveText": "2阶进化",
+        "cardName": "电龙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "070/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "4",
+        "yorenCode": "P181",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "闪光弹",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "雷电球",
+                "abilityText": "none",
+                "abilityCost": "4,4",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "灯宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "181",
+        "pokedexText": "尾巴会发出很强的亮光。从以前起，它就被船员们当做路标而深受重视。",
+        "height": 1.4,
+        "weight": 61.5,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

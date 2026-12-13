@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5015,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CF3E392041794E29A2C09208E105D16B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CF3E392041794E29A2C09208E105D16B.png",
+        "evolveText": "基础",
+        "cardName": "童偶熊",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "118/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P759",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "飞扑",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成40点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "pokemonCategory": "抓狂宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "759",
+        "pokedexText": "毛茸茸的毛皮摸上去触感超群，但粗心大意地向它伸出手的人基本上都会遭到它的剧烈反击。",
+        "height": 0.5,
+        "weight": 6.8,
+        "illustratorName": [
+            "so-taro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 978,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3E141FB113A84270B59100AB467F6E4E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3E141FB113A84270B59100AB467F6E4E.png",
+        "evolveText": "基础",
+        "cardName": "鲤鱼王",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "012/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P129",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "下潜",
+                "featureDesc": "只要这只宝可梦，处于备战区，就不会受到招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "攀瀑进化",
+                "abilityText": "从自己的牌库中选择1张从这只宝可梦进化而来的卡牌，放于这只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "129",
+        "pokedexText": "力量很弱，派不上用场，但就只有繁殖力惊人。多得简直要看腻了。",
+        "height": 0.9,
+        "weight": 10.0,
+        "illustratorName": [
+            "TOKIYA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

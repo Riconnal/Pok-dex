@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16333,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EFF5B5A598FF4E8B976A26A10CA03A14.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EFF5B5A598FF4E8B976A26A10CA03A14.png",
+        "evolveText": "基础",
+        "cardName": "豆豆鸽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "167/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P519",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "紧急进化",
+                "featureDesc": "如果这只宝可梦的剩余HP在「30」及以下的话，则在自己的回合可以使用1次。选择自己牌库中的1张「高傲雉鸡（包含『宝可梦【ex】』）」，放于这只「豆豆鸽」身上进行进化。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "起风",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "小鸽宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0519",
+        "pokedexText": "会出现在人类生活的地方。一旦撒出饲料就会有好几百只豆豆鸽聚集而来，千万要小心。",
+        "height": 0.3,
+        "weight": 2.1,
+        "illustratorName": [
+            "Mékayu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

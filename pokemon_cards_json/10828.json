@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10828,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5215154F04244D91927752EC3820A35D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5215154F04244D91927752EC3820A35D.png",
+        "evolveText": "基础",
+        "cardName": "种子铁球",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "089/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P597",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "刺果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "597",
+        "pokedexText": "会发射尖刺来保护自己。需要反复训练才能将尖刺准确地射中目标。",
+        "height": 0.6,
+        "weight": 18.8,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

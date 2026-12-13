@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19214,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DC624EED67794D06BEA488EAD4D79F2E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DC624EED67794D06BEA488EAD4D79F2E.png",
+        "evolveText": "基础",
+        "cardName": "厄诡椪 础石面具ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "024/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/ZTYtkmFEbLThafqWmJ9UJs8RhEyKTFOw.png",
+        "commodityCode": "CSVNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "6",
+        "yorenCode": "Y1452",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "础石之姿",
+                "featureDesc": "这只宝可梦，不受到对手拥有特性的宝可梦的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "打爆",
+                "abilityText": "这个招式的伤害，不计算弱点、抗性以及对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "北上乡专题包（5张装）",
+                "commodityCode": "CSVNC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

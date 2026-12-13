@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23260,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2BD9B9682D1747629FF30C858E4646A6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2BD9B9682D1747629FF30C858E4646A6.png",
+        "evolveText": "1阶进化",
+        "cardName": "莉莉艾的蝶结萌虻",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "20 04/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/13/h5zv6GN4IoK4FTLePtExYTbNW1I75Mei.png",
+        "commodityCode": "CBB7C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P0743",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "引诱眨眼",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可以使用1次。查看对手的手牌，选择其中任意数量的【基础】宝可梦放于对手的备战区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "蜂虻宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0743",
+        "pokedexText": "只要感受到人和宝可梦失落的情绪，便会送上自制的花粉团来为其打气。",
+        "height": 0.2,
+        "weight": 0.5,
+        "illustratorName": [
+            "mashu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.7",
+                "commodityCode": "CBB7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

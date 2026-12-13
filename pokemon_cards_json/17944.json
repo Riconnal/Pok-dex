@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17944,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/22D18B07DA7642A68F918268EEE2F8C3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/22D18B07DA7642A68F918268EEE2F8C3.png",
+        "evolveText": "2阶进化",
+        "cardName": "齿轮怪",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "145/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P601",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "紧急回转",
+                "featureDesc": "在自己的回合，如果这张卡牌在手牌中，对手场上有【2阶进化】宝可梦的话，则可使用1次。将这张卡牌放于备战区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高能光束",
+                "abilityText": "将这只宝可梦身上附着的能量，全部放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0601",
+        "pokedexText": "会从尖刺的前端发出强力电击。红色核心里填充着非常多的能量。",
+        "height": 0.6,
+        "weight": 81.0,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

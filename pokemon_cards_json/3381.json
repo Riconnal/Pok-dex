@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3381,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E2EED173253C48FBBDA2795498F37279.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E2EED173253C48FBBDA2795498F37279.png",
+        "evolveText": "1阶进化",
+        "cardName": "梦妖魔",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "026/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P429",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "幻象光线",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "九难灾祸",
+                "abilityText": "如果对手战斗宝可梦身上放置有9个伤害指示物的话，则使该宝可梦【昏厥】。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "魔法宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "429",
+        "pokedexText": "因为四处作祟，播撒诅咒而被人们所恐惧。也会随性地使用帮助人类的咒文。",
+        "height": 0.9,
+        "weight": 4.4,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

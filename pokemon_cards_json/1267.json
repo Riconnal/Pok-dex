@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1267,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5E4CE9FF74484217A1C6FD4478500A34.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5E4CE9FF74484217A1C6FD4478500A34.png",
+        "evolveText": "基础",
+        "cardName": "玛机雅娜",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "180/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P801",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小使者",
+                "abilityText": "将自己牌库中的最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "能量压制",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "8,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "人造宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "801",
+        "pokedexText": "机械结构的身体只是一个容器。被称为魂心的人造魂魄才是它的本体。",
+        "height": 1.0,
+        "weight": 80.5,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

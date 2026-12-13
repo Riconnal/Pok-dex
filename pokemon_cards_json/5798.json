@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5798,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/806E6901F42A4DB8A198CAAF8C18132C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/806E6901F42A4DB8A198CAAF8C18132C.png",
+        "evolveText": "基础",
+        "cardName": "叉字蝠V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "127/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 180,
+        "attribute": "7",
+        "yorenCode": "Y637",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暗夜资产",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。从牌库上方抽取卡牌，直到自己的手牌变为6张为止。在这个回合，如果已经使用了其他的「暗夜资产」了的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毒牙",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

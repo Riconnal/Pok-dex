@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9163,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6D5ECA6A75E048F5AEB3E5C268712743.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6D5ECA6A75E048F5AEB3E5C268712743.png",
+        "evolveText": "基础",
+        "cardName": "劈斧螳螂V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "006/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/CbD7LoyFEtR0xgq0relVykvqWxJeTVbG.png",
+        "commodityCode": "CSNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "6",
+        "yorenCode": "Y929",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "居合劈",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "阔斧之刃",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。然后，选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 卡组构筑礼盒",
+                "commodityCode": "CSNC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

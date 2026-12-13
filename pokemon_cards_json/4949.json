@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4949,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C2E2D8A086E84A8483233BAB97C9A637.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C2E2D8A086E84A8483233BAB97C9A637.png",
+        "evolveText": "1阶进化",
+        "cardName": "虫电宝",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "035/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P737",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "充电",
+                "abilityText": "选择自己牌库中最多2张【雷】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "光亮弹",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "蓄电池宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "737",
+        "pokedexText": "用结实的外壳保护自己。会从颚部的尖端放出电流反击对手。",
+        "height": 0.5,
+        "weight": 10.5,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

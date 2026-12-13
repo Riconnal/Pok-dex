@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1711,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/97B98076C05145F896367BEB1CAE1FAC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/97B98076C05145F896367BEB1CAE1FAC.png",
+        "evolveText": "1阶进化",
+        "cardName": "心蝙蝠",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "126/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P528",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超音波",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "魅惑印章",
+                "abilityText": "对手选择对手自己的1只宝可梦。给该宝可梦造成90点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "求爱宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "528",
+        "pokedexText": "发出连混凝土都能破坏的强力超音波时，尾巴会激烈地振动。",
+        "height": 0.9,
+        "weight": 10.5,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

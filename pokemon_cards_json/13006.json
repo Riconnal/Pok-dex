@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13006,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9CE2CA260D56461CA2D6D4DB71C01A5D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9CE2CA260D56461CA2D6D4DB71C01A5D.png",
+        "evolveText": "基础",
+        "cardName": "利欧路",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "076/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P447",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "重拳",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "波纹宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0447",
+        "pokedexText": "伙伴之间会通过发出波导来进行与彼此的沟通。可以持续奔跑一整晚。",
+        "height": 0.7,
+        "weight": 20.2,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18583,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1B293F96E7A54B989D058BA2A90FDD6D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1B293F96E7A54B989D058BA2A90FDD6D.png",
+        "evolveText": "2阶进化",
+        "cardName": "蜜集大蛇ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "013/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 330,
+        "attribute": "1",
+        "yorenCode": "Y1500",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "熟成充能",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中的1张「基本【草】能量」，附着于自己的宝可梦身上。然后，回复被附着能量的宝可梦「30」HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "蜜糖风暴",
+                "abilityText": "追加造成自己所有宝可梦身上附着的【草】能量数量×30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

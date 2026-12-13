@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22080,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF317F88E98D4BE780A84F7C6ADA2762.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF317F88E98D4BE780A84F7C6ADA2762.png",
+        "evolveText": "2阶进化",
+        "cardName": "竹兰的烈咬陆鲨ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "020/054",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/sRMfzARySQ9SwEoCCrtzT2qzdHa0lazZ.png",
+        "commodityCode": "CSVH6C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 330,
+        "attribute": "6",
+        "yorenCode": "Y1587",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "螺旋俯冲",
+                "abilityText": "若希望，可以从牌库上方抽取卡牌，直到自己的手牌变为6张为止。",
+                "abilityCost": "6",
+                "abilityDamage": "100"
+            },
+            {
+                "abilityName": "龙之爆破",
+                "abilityText": "将这只宝可梦身上附着的能量全部放于弃牌区。",
+                "abilityCost": "6,6",
+                "abilityDamage": "260"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦",
+                "commodityCode": "CSVH6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1008,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7835658284D74380B05A746A7B6F4457.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7835658284D74380B05A746A7B6F4457.png",
+        "evolveText": "2阶进化",
+        "cardName": "怪颚龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "052/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "6",
+        "yorenCode": "P697",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暴龙之心",
+                "featureDesc": "如果自己场上宝可梦的数量，比对手少或与对手相同的话，这只宝可梦使用的招式的伤害「+60」，这只宝可梦受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "咬碎",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "暴君宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "697",
+        "pokedexText": "在１亿年前的世界里，以无敌而自豪，像国王一样行动的宝可梦。",
+        "height": 2.5,
+        "weight": 270.0,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

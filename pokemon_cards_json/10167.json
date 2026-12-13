@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10167,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CC661B3A131F45048B8E89DA8E98439A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CC661B3A131F45048B8E89DA8E98439A.png",
+        "evolveText": "基础",
+        "cardName": "光辉水箭龟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "015/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "16",
+        "rarityText": "K",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "Y1065",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "水泵射击",
+                "featureDesc": "在自己的回合，如果从自己的手牌将1张【水】能量放于弃牌区的话，则可使用1次。给对手的1只备战宝可梦身上，放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "激流炮",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「激流炮」。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "甲壳宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "009",
+        "pokedexText": "身体很重，压住对手后就能让对手昏厥。遇到危险时会躲进壳里。",
+        "height": 1.6,
+        "weight": 85.5,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0
+    }
+}

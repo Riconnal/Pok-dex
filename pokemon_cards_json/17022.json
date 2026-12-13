@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17022,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C0244B03F0CD459FBEF7010E19F88824.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C0244B03F0CD459FBEF7010E19F88824.png",
+        "evolveText": "1阶进化",
+        "cardName": "烈焰马",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "130/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/hxaNb6SBtkyB6PeWxN2k5d8IZGS7dhpd.png",
+        "commodityCode": "PROMOSVEVENT01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "2",
+        "yorenCode": "P078",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "猛火猛撞",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "火马宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0078",
+        "pokedexText": "任由燃烧的鬃毛随风飘扬，以每小时２４０公里的速度在大草原自由地驰骋。",
+        "height": 1.7,
+        "weight": 95.0,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第一弹",
+                "commodityCode": "PROMOSVEVENT01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

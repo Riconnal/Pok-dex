@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12060,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0C6729D03617445A9D72C5591601DE3A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0C6729D03617445A9D72C5591601DE3A.png",
+        "evolveText": "1阶进化",
+        "cardName": "恰雷姆",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "073/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P308",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精准击穴",
+                "abilityText": "选择对手战斗宝可梦所拥有的1个招式。在下一个对手的回合，受到这个招式影响的宝可梦，将无法使用被选择的招式。",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "单回踢",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "6",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "冥想宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0308",
+        "pokedexText": "能够使用通过瑜伽修行锻炼出来的精神力量来预测对手的行动。",
+        "height": 1.3,
+        "weight": 31.5,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

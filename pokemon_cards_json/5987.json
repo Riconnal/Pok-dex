@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5987,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B34E839098F24F49A433C9AE5324AD51.PNG",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B34E839098F24F49A433C9AE5324AD51.PNG",
+        "evolveText": "基础",
+        "cardName": "卡璞・哞哞GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "046/045",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/04/21/9yKro5QAwJJtH1n1Y6Ry5Fe5w6iIEzQY.png",
+        "commodityCode": "CSM2.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "1",
+        "yorenCode": "Y65",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "角撞",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "自然制裁",
+                "abilityText": "若希望，可将附着于这只宝可梦身上的能量，全部放于弃牌区。这种情况下，追加造成60点伤害。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "120+"
+            },
+            {
+                "abilityName": "卡璞野性GX",
+                "abilityText": "将这只宝可梦的HP，全部回复。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "辉金能量礼盒&辉金能量进阶礼盒",
+                "commodityCode": "CSM2.1C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

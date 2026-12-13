@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5672,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/241C328D1A914DA798B1B8FE56D9424B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/241C328D1A914DA798B1B8FE56D9424B.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 达摩狒狒",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "001/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "Y555",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "冻结高温",
+                "abilityText": "若希望，可将附着于这只宝可梦身上的【水】能量，全部放于弃牌区。在这种情况下，追加造成60点伤害。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "110+"
+            }
+        ],
+        "pokemonCategory": "爆燃宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "555",
+        "pokedexText": "原本已经退化的火囊因愤怒而重生。在所到之处胡乱喷火大闹一番。",
+        "height": 1.7,
+        "weight": 120.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

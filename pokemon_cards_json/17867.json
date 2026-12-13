@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17867,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C6F2E4BB1676436EB45D6DEEB7838E57.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C6F2E4BB1676436EB45D6DEEB7838E57.png",
+        "evolveText": "1阶进化",
+        "cardName": "铁螯龙虾",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "055/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P342",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喀嚓剪断",
+                "abilityText": "抛掷2次硬币，从对手牌库上方将与出现正面次数相同数量的卡牌放于弃牌区。",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "暴走重锤",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "流氓宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0342",
+        "pokedexText": "不停挥舞自己巨大的钳子，是个性格粗暴的家伙。被认为是很难培育的宝可梦。",
+        "height": 1.1,
+        "weight": 32.8,
+        "illustratorName": [
+            "Kurata So"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19713,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5B24AB57FDE040F2BF67F971E50D5A80.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5B24AB57FDE040F2BF67F971E50D5A80.png",
+        "evolveText": "1阶进化",
+        "cardName": "土龙节节",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "144/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "11",
+        "yorenCode": "P0982",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "逃跑抽取",
+                "featureDesc": "在自己的回合可以使用1次。从自己牌库上方抽取3张卡牌。然后，将这只宝可梦，以及放于其身上的所有卡牌，放回牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "大地粉碎",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "地蛇宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0982",
+        "pokedexText": "会用坚硬的尾巴来挖穿地下深处的岩盘来筑巢。巢穴长达１０公里。",
+        "height": 3.6,
+        "weight": 39.2,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

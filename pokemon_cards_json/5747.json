@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5747,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/40F7701BD1214319B78069BC0C2220B8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/40F7701BD1214319B78069BC0C2220B8.png",
+        "evolveText": "基础",
+        "cardName": "土狼犬",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "076/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P261",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "后踢",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "紧咬宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "261",
+        "pokedexText": "有着敏锐的嗅觉，绝对不会放跑被它盯上的猎物。性格非常执着。",
+        "height": 0.5,
+        "weight": 13.6,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

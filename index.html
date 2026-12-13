@@ -18,6 +18,9 @@
         <div class="header-stats">
           <span id="card-count">0</span>
           <span class="stats-label">张卡牌</span>
+          <a class="opening-link" href="simulator.html">开包模拟</a>
+          <a class="opening-link" href="zh-cn.html">简中卡牌</a>
+          <a class="opening-link" href="match.html">卡图匹配</a>
         </div>
       </div>
     </div>
@@ -27,30 +30,49 @@
   <main class="main-content">
     <div class="container">
       <section id="view-grid" class="view active">
-        <div class="filters-bar">
-          <div class="search-box">
-            <input type="text" id="search-input" placeholder="搜索卡牌名称、描述..." autocomplete="off">
+        <div class="filter-dock" id="filter-dock">
+          <div class="filters-bar" id="filters-bar">
+            <div class="search-box" role="search">
+              <input type="search" id="search-input" aria-label="搜索卡牌" placeholder="搜索卡牌名称、描述..." autocomplete="off">
+            </div>
+            <button class="filter-toggle" id="filter-toggle" type="button" aria-controls="filter-panel" aria-expanded="false" hidden>
+              <span id="filter-summary">筛选</span>
+            </button>
           </div>
-          <div class="filters-group" id="filters-group"></div>
-          <button class="reset-btn" id="reset-btn">重置筛选</button>
+          <section class="filter-panel" id="filter-panel" aria-label="卡牌筛选与排序">
+            <div class="filter-panel-inner" id="filter-panel-inner">
+              <div class="filters-group" id="filters-group"></div>
+              <div class="filter-settings">
+                <div class="view-sort" role="group" aria-label="排序">
+                  <span class="sort-label">排序</span>
+                  <div class="sort-rules" id="sort-rules"></div>
+                  <button class="add-sort-btn" id="add-sort-btn" type="button">添加排序</button>
+                </div>
+                <label class="collapse-toggle">
+                  <input type="checkbox" id="collapse-toggle">
+                  <span>折叠同名卡</span>
+                </label>
+                <label class="collapse-toggle">
+                  <input type="checkbox" id="collapse-artwork-toggle">
+                  <span>折叠同卡图</span>
+                </label>
+                <label class="collapse-toggle">
+                  <input type="checkbox" id="zh-cn-edit-toggle" aria-controls="cards-grid">
+                  <span>录入简中卡包</span>
+                </label>
+                <button class="reset-btn" id="reset-btn" type="button">重置筛选</button>
+              </div>
+            </div>
+          </section>
         </div>
+        <div class="filter-space" id="filter-space" aria-hidden="true"></div>
 
         <div class="grid-toolbar">
           <div class="result-count">
             显示 <span id="result-count">0</span> / <span id="total-count">0</span> 张
             <span class="filter-tags" id="filter-tags"></span>
           </div>
-          <div class="toolbar-right">
-            <label class="collapse-toggle">
-              <input type="checkbox" id="collapse-toggle">
-              <span class="collapse-toggle-label">折叠同名卡</span>
-            </label>
-            <div class="view-sort">
-              <label>排序：</label>
-              <div class="sort-rules" id="sort-rules"></div>
-              <button class="add-sort-btn" id="add-sort-btn" title="添加排序规则">+</button>
-            </div>
-          </div>
+          <button class="zh-cn-action" id="export-zh-cn-sets" type="button" hidden>导出简中卡包</button>
         </div>
 
         <div class="cards-grid" id="cards-grid"></div>
@@ -66,6 +88,24 @@
       </section>
     </div>
   </main>
+
+  <dialog class="zh-cn-editor" id="zh-cn-editor" aria-labelledby="zh-cn-editor-title">
+    <form id="zh-cn-form">
+      <h2 id="zh-cn-editor-title">编辑简中卡包</h2>
+      <label for="zh-cn-input">简中卡包名</label>
+      <textarea id="zh-cn-input" rows="4" aria-describedby="zh-cn-hint" autofocus></textarea>
+      <p id="zh-cn-hint">每行一个卡包名，也可用逗号分隔。保存后会应用到所有相同卡图的卡牌；清空后保存可删除标签。</p>
+      <section class="zh-cn-quick-pick" id="zh-cn-quick-pick" aria-labelledby="zh-cn-quick-title" hidden>
+        <h3 id="zh-cn-quick-title">快速选择已录入的卡包</h3>
+        <div class="zh-cn-pack-options" id="zh-cn-pack-options"></div>
+      </section>
+      <p class="zh-cn-error" id="zh-cn-error" role="alert"></p>
+      <div class="zh-cn-editor-actions">
+        <button class="zh-cn-action" id="cancel-zh-cn-editor" type="button">取消</button>
+        <button class="zh-cn-action zh-cn-save" type="submit">保存到此浏览器</button>
+      </div>
+    </form>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container">

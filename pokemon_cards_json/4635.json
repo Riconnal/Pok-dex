@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4635,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/43BCA38D5DA74C86894EF764A2E2F403.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/43BCA38D5DA74C86894EF764A2E2F403.png",
+        "evolveText": "1阶进化",
+        "cardName": "臭臭泥",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "058/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "7",
+        "yorenCode": "Y540",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三倍毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为3个。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "污泥漩涡",
+                "abilityText": "none",
+                "abilityCost": "7,11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "污泥宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "089",
+        "pokedexText": "因为它会播撒病原菌，所以一直遭到人们的驱逐，结果它的数量也急剧减少了。",
+        "height": 1.2,
+        "weight": 30.0,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

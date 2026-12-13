@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1678,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B22264156FFC478099CDA3BB44C8E7EB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B22264156FFC478099CDA3BB44C8E7EB.png",
+        "evolveText": "基础",
+        "cardName": "闪电鸟",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "093/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P145",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飓风呼唤",
+                "abilityText": "抛掷4次硬币，从自己牌库中将最多与出现正面次数相同数量的【雷】能量，附着于自己的1只「宝可梦GX・EX」身上。并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "天空之爪",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "电击宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "145",
+        "pokedexText": "会从云端落下巨大闪电，并随之现身的传说的鸟宝可梦。",
+        "height": 1.6,
+        "weight": 52.6,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

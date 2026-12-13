@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9863,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/727D563A42434DF2943E49D6D885F5BA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/727D563A42434DF2943E49D6D885F5BA.png",
+        "evolveText": "基础",
+        "cardName": "光辉洗翠 大狃拉",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "079/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "16",
+        "rarityText": "K",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "Y1015",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "巅峰毒性",
+                "featureDesc": "只要这只宝可梦在场上，对手的战斗宝可梦，因【中毒】而放置的伤害指示物数量增加2个。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毒击",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "攀崖宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "903",
+        "pokedexText": "拥有凌驾其他物种之上的身体能力以及剧毒。在寒冷的高地上所向无敌。偏好独自行动，而不会集结成群。",
+        "height": 1.3,
+        "weight": 43.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "7|10",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

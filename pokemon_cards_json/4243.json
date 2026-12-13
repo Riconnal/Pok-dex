@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4243,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/374AC93E12864059A39B206606CFED7E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/374AC93E12864059A39B206606CFED7E.png",
+        "evolveText": "1阶进化",
+        "cardName": "逐电犬",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "077/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P836",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "啃住",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "斗志之牙",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦V・GX」的话，则追加造成90点伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "狗宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "836",
+        "pokedexText": "会制造电能，并传送到脚上作为奔跑时的辅助动力。可以不眠不休地奔跑三天三夜。",
+        "height": 1.0,
+        "weight": 34.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

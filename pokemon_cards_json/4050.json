@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4050,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5BBB4E7F810544CFA2690741237AA75B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5BBB4E7F810544CFA2690741237AA75B.png",
+        "evolveText": "基础",
+        "cardName": "麻麻小鱼",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "042/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P602",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水流冲击",
+                "abilityText": "如果对手的战斗宝可梦身上附有【水】能量的话，则追加造成30点伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "602",
+        "pokedexText": "１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。",
+        "height": 0.2,
+        "weight": 0.3,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

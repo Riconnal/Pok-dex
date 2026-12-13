@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22652,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E924ADEEE1D8419FB107C1FB7B242E61.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E924ADEEE1D8419FB107C1FB7B242E61.png",
+        "evolveText": "2阶进化",
+        "cardName": "蟾蜍王",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "024/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "3",
+        "yorenCode": "P537",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "轮唱",
+                "abilityText": "造成自己场上的拥有招式「轮唱」的宝可梦数量×70伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70×"
+            },
+            {
+                "abilityName": "巨声",
+                "abilityText": "none",
+                "abilityCost": "3,11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "振动宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0537",
+        "pokedexText": "从头上的瘤里喷出令神经麻痹的液体。通过震动折磨对手。",
+        "height": 1.5,
+        "weight": 62.0,
+        "illustratorName": [
+            "Yukihiro Tada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

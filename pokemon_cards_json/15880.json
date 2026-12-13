@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15880,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D9ACCD94D08E44D4B767240D7FE7FE5D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D9ACCD94D08E44D4B767240D7FE7FE5D.png",
+        "evolveText": "基础",
+        "cardName": "鸭嘴火兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "017/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P126",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己牌库上方抽取1张卡牌。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "吐火",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "吐火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0126",
+        "pokedexText": "全身时刻都在燃烧。大家认为它是引发火灾的原因之一，非常惧怕它。",
+        "height": 1.3,
+        "weight": 44.5,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

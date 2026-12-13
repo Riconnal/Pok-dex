@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9365,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6D391695620D41CCBCDE4DD0B0A9CE13.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6D391695620D41CCBCDE4DD0B0A9CE13.png",
+        "evolveText": "1阶进化",
+        "cardName": "大朝北鼻",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "090/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P476",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "牵引磁力",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，给新出场的宝可梦造成40点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "钢铁撞击",
+                "abilityText": "给这只宝可梦也造成20点伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "罗盘宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "476",
+        "pokedexText": "使用３个小部件获取食物，或是和敌人战斗。本体基本上只负责下命令。",
+        "height": 1.4,
+        "weight": 340.0,
+        "illustratorName": [
+            "Pani Kobayashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2633,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B87DE83E004D450990C470C3F43D85D3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B87DE83E004D450990C470C3F43D85D3.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "056/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蹭蹭脸颊",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "伏特攻击",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "025",
+        "pokedexText": "有积存电力的特质。在皮卡丘群居的森林里会落雷不断，十分危险。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16977,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A53D22808574897ACBE70ACFCBABD95.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A53D22808574897ACBE70ACFCBABD95.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷电斑马",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "139/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/hxaNb6SBtkyB6PeWxN2k5d8IZGS7dhpd.png",
+        "commodityCode": "PROMOSVEVENT01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P523",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "全速前进",
+                "abilityText": "将自己的手牌全部放于弃牌区，从牌库上方抽取6张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "伏特头击",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "雷电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0523",
+        "pokedexText": "一旦听到雷鸣声，就会为了让群体中的斑斑马能通过雷电充电而成群地追赶雷雨云。",
+        "height": 1.6,
+        "weight": 79.5,
+        "illustratorName": [
+            "Krgc"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第一弹",
+                "commodityCode": "PROMOSVEVENT01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19968,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CD227CCE00BB4DE7A70036CCE927071A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CD227CCE00BB4DE7A70036CCE927071A.png",
+        "evolveText": "2阶进化",
+        "cardName": "魔幻假面喵",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "017/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "1",
+        "yorenCode": "P0908",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "表演时间",
+                "featureDesc": "如果这只宝可梦在备战区的话，则在自己的回合可以使用1次。将这只宝可梦与战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "上升绽放",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦【ex】」的话，则追加造成90伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "魔术师宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0908",
+        "pokedexText": "花看似浮在空中，其实它是通过斗篷内的毛的反射来隐藏住了茎。",
+        "height": 1.5,
+        "weight": 31.2,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4564,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/496A3B3F20F24F69A4EB10D3513FEC9D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/496A3B3F20F24F69A4EB10D3513FEC9D.png",
+        "evolveText": "基础",
+        "cardName": "轰擂金刚猩V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "176/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "9",
+        "rarityText": "SSR",
+        "hp": 220,
+        "attribute": "1",
+        "yorenCode": "Y470",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "森林宴会",
+                "abilityText": "选择自己牌库中最多2张【草】属性的【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "木槌",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "1,1,1,11",
+                "abilityDamage": "220"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

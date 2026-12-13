@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7066,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/41AC43D64B9F4A078FC84EACA1C0A753.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/41AC43D64B9F4A078FC84EACA1C0A753.png",
+        "evolveText": "2阶进化",
+        "cardName": "长毛狗",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "100/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "11",
+        "yorenCode": "P508",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "威吓之牙",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手战斗宝可梦使用的招式的伤害，全部「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "弹飞",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成100点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "宽大宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "508",
+        "pokedexText": "拥有又长又厚实的体毛。过去在寒冷的地方，每家都会养１只长毛狗。",
+        "height": 1.2,
+        "weight": 61.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

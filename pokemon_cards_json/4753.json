@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4753,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5D1E73A9281C412AA356228393E1E388.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5D1E73A9281C412AA356228393E1E388.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 烈焰马",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "050/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "Y502",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "粉彩护幕",
+                "featureDesc": "只要这只宝可梦在场上，自己的所有宝可梦，不会陷入特殊状态，已经存在的特殊状态，也会全部恢复。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "一角宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "078",
+        "pokedexText": "勇猛果敢，自尊心强。会在蹄子上的毛里储存精神力量，在森林中轻快地奔跑。",
+        "height": 1.7,
+        "weight": 80.0,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

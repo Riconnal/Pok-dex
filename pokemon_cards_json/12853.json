@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12853,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1D8EF24E07524BCAB3133234E9B23D02.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1D8EF24E07524BCAB3133234E9B23D02.png",
+        "evolveText": "基础",
+        "cardName": "小磁怪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "036/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P081",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "高速球",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "磁铁宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0081",
+        "pokedexText": "用左右的组件放出的电磁波来屏蔽重力，使自己浮在空中。",
+        "height": 0.3,
+        "weight": 6.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

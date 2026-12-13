@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13660,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/35D92F03DAEE432B82015EC72C252790.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/35D92F03DAEE432B82015EC72C252790.png",
+        "evolveText": "基础",
+        "cardName": "投掷猴",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "015/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/BF26VcCOoSRchOKfkBasEFswQRW1gtEi.png",
+        "commodityCode": "CSVH2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P766",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "辅助传递",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，转附于备战宝可梦身上。",
+                "abilityCost": "6,6",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "配合宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0766",
+        "pokedexText": "投出坚硬的树果战斗。若是投球技术差的训练家来下指示，它不会听从。",
+        "height": 2.0,
+        "weight": 82.8,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 路卡利欧&甲贺忍蛙&藏玛然特&獒教父",
+                "commodityCode": "CSVH2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

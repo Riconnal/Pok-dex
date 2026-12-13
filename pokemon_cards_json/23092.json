@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23092,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9E4EBB4B877F4BD189D2670A9232E663.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9E4EBB4B877F4BD189D2670A9232E663.png",
+        "evolveText": "1阶进化",
+        "cardName": "酷豹",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "053/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P510",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "拍落",
+                "abilityText": "在不看对手手牌正面的前提下，选择其中1张，放于弃牌区。",
+                "abilityCost": "7",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "冷酷宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0510",
+        "pokedexText": "神出鬼没的宝可梦。它美丽的身姿和毛发吸引了许多训练家。",
+        "height": 1.1,
+        "weight": 37.5,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

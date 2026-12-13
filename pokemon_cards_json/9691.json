@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9691,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/091D4C89034B4542A1A46D9FF65574E6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/091D4C89034B4542A1A46D9FF65574E6.png",
+        "evolveText": "基础",
+        "cardName": "飞天螳螂",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "010/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P123",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速攻击",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "螳螂宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "123",
+        "pokedexText": "双臂的大镰刀锋利程度堪比神兵利器。动作迅捷灵敏，没有猎物能逃出其指掌。",
+        "height": 1.5,
+        "weight": 56.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

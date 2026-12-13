@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5612,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/685813DC5A1C4450A65C55164542A087.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/685813DC5A1C4450A65C55164542A087.png",
+        "evolveText": "1阶进化",
+        "cardName": "超音波幼虫",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "046/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P329",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沙尘脉冲",
+                "abilityText": "给对手的所有备战宝可梦，也各造成10点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "震动宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "329",
+        "pokedexText": "２根翅膀高速振动产生的超音波会引起剧烈的头痛。",
+        "height": 1.1,
+        "weight": 15.3,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

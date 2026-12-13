@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14948,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/726C32C31CE54CB1A48A2F7F4EE5C2DB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/726C32C31CE54CB1A48A2F7F4EE5C2DB.png",
+        "evolveText": "基础",
+        "cardName": "小火龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "014/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P004",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高温冲撞",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "蜥蜴宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0004",
+        "pokedexText": "生下来的时候，尾巴上就有火焰在燃烧。火焰熄灭时，它的生命也会结束。",
+        "height": 0.6,
+        "weight": 8.5,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

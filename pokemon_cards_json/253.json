@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 253,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/066721ED73124373858CA0834E23CC5A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/066721ED73124373858CA0834E23CC5A.png",
+        "evolveText": "基础",
+        "cardName": "小火龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "153/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P004",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰牙",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "蜥蜴宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "004",
+        "pokedexText": "尾巴上的火焰是小火龙生命力的象征。如果精神不错，火焰就会熊熊燃烧。",
+        "height": 0.6,
+        "weight": 8.5,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

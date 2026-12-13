@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 436,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5F71AD5245DE4E249E6DB77339A1487E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5F71AD5245DE4E249E6DB77339A1487E.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 椰蛋树",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "005/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "1",
+        "yorenCode": "P103",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "热带摇晃",
+                "abilityText": "追加造成自己弃牌区中基本能量的属性种类数量×20点伤害。伤害最多可增加相当于5种属性的数值。",
+                "abilityCost": "1",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "椰子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "103",
+        "pokedexText": "悠然惬意地长大之后，它便不再需要原来的精神力量，沉睡于体内的龙之力量已经觉醒。",
+        "height": 10.9,
+        "weight": 415.6,
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

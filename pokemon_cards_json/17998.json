@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17998,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/36C71313E3E34E6F849B7403F2546F98.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/36C71313E3E34E6F849B7403F2546F98.png",
+        "evolveText": "基础",
+        "cardName": "小火焰猴",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "011/30th-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/03/10/JDkMlms2Jjz4NZBPOdu3kJVa1qGbe4M9.png",
+        "commodityCode": "30th-P-01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P390",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱抓",
+                "abilityText": "抛掷3次硬币，造成正面次数×20伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "小猴宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0390",
+        "pokedexText": "在悬崖峭壁间也能穿梭自如。生活在岩山之上。睡觉时会将火焰熄灭。",
+        "height": 0.5,
+        "weight": 6.2,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30周年庆典 最初的伙伴特别插画闪卡套装 Vol.1",
+                "commodityCode": "30th-P-01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

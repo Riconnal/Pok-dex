@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20509,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EF4265E521E04A9BAA70111D2292AC43.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EF4265E521E04A9BAA70111D2292AC43.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的催眠貘",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "083/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P0096",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "催眠光线",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "催眠宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0096",
+        "pokedexText": "记得所有自己吃过的梦。由于小孩子的梦比较美味，因此几乎不吃大人的梦。",
+        "height": 1.0,
+        "weight": 32.4,
+        "illustratorName": [
+            "matazo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

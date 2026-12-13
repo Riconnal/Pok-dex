@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3378,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E36E1DE2CF41442A88D9C46191B125D3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E36E1DE2CF41442A88D9C46191B125D3.png",
+        "evolveText": "基础",
+        "cardName": "泥巴鱼",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "023/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P618",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "陷阱伏特",
+                "abilityText": "如果对手战斗宝可梦的剩余HP，比这只宝可梦的剩余HP多的话，则追加造成30点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "618",
+        "pokedexText": "皮肤坚硬，所以即使被相扑力士踩踏也照样淡定自如。释放电流时，会喜笑颜开。",
+        "height": 0.7,
+        "weight": 11.0,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

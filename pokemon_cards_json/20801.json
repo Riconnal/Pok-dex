@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20801,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/93E208C6642E49F69F1D4DD57397E741.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/93E208C6642E49F69F1D4DD57397E741.png",
+        "evolveText": "1阶进化",
+        "cardName": "远古巨蜓",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "314/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/13/hiqDAeUcxCXm24GhjeKlEMSqkcMGGMex.png",
+        "commodityCode": "PROMOSVEVENT04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P469",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "音速陀螺",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "勾蜓宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0469",
+        "pokedexText": "颚部的力量异常强大。擅长在高速飞行中咬碎与自己擦身而过的对手。",
+        "height": 1.9,
+        "weight": 51.5,
+        "illustratorName": [
+            "Dsuke"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第四弹",
+                "commodityCode": "PROMOSVEVENT04"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

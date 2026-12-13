@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4278,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2E50CB375B6941769C172E4C272D54A4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2E50CB375B6941769C172E4C272D54A4.png",
+        "evolveText": "1阶进化",
+        "cardName": "沙螺蟒",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "112/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P844",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "盘蜷",
+                "abilityText": "在下一个自己的回合，这只宝可梦所使用的招式，给对手战斗宝可梦造成的伤害「+120」。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "火箭头锤",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "沙蛇宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "844",
+        "pokedexText": "它之所以会以独特的方式盘绕自己的身体，是为了能更高效地喷射砂囊中的沙子。",
+        "height": 3.8,
+        "weight": 65.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

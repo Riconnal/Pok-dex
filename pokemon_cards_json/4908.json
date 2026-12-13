@@ -1,0 +1,48 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4908,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/06E40017E67548CAAA2047DFC3D0AC4B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/06E40017E67548CAAA2047DFC3D0AC4B.png",
+        "evolveText": "V进化",
+        "cardName": "沙奈朵VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "205/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 320,
+        "attribute": "5",
+        "yorenCode": "Y564",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "极巨治愈",
+                "abilityText": "回复这只宝可梦「50」点HP。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9698,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2BA857325AB84FE5BC1961ECBEE180EA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2BA857325AB84FE5BC1961ECBEE180EA.png",
+        "evolveText": "2阶进化",
+        "cardName": "毒粉蛾",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "017/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "P269",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劣化粉末",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】和【混乱】状态。因这个【中毒】而放置的伤害指示物数量变为8个。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "利刃之风",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "毒蛾宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "269",
+        "pokedexText": "有着被黑暗中的篝火吸引的习性。会散布毒性猛烈的鳞粉，令人们为了将它们驱离村落而煞费苦心。",
+        "height": 1.2,
+        "weight": 31.6,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

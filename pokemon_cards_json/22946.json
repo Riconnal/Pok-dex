@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22946,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F3CB12CB24E14C32B11679684DC6E34C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F3CB12CB24E14C32B11679684DC6E34C.png",
+        "evolveText": "1阶进化",
+        "cardName": "勇士雄鹰",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "157/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 140,
+        "attribute": "11",
+        "yorenCode": "P628",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "燕返",
+                "abilityText": "抛掷1次硬币，如果为正面，则追加造成40伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "40+"
+            },
+            {
+                "abilityName": "高速之翼",
+                "abilityText": "none",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "勇猛宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0628",
+        "pokedexText": "为了伙伴，会不顾危险战斗。能抓住汽车在天空飞舞。",
+        "height": 1.5,
+        "weight": 41.0,
+        "illustratorName": [
+            "kamonabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

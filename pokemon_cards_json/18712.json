@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18712,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C2A4763259EB48A781FF74A2CB72F100.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C2A4763259EB48A781FF74A2CB72F100.png",
+        "evolveText": "1阶进化",
+        "cardName": "赛富豪",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "142/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P1000",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "富裕打击",
+                "abilityText": "在这个回合，如果这只宝可梦从「索财灵」进化而来的话，则追加造成90伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "冲浪回转",
+                "abilityText": "若希望，可将这只宝可梦，以及放于其身上的所有卡牌，放回自己的牌库并重洗牌库。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "宝者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "1000",
+        "pokedexText": "硬币堆叠起来而形成的身体非常结实。会连续发射硬币来压制敌人。",
+        "height": 1.2,
+        "weight": 30.0,
+        "illustratorName": [
+            "Dsuke"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

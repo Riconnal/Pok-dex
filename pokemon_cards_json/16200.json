@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16200,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E102DEBA92A040DCA07E0A57698DEB8F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E102DEBA92A040DCA07E0A57698DEB8F.png",
+        "evolveText": "基础",
+        "cardName": "熔岩虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "034/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P218",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "炽热熔岩",
+                "abilityText": "令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "熔岩宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0218",
+        "pokedexText": "据说在火山活动频繁的太古时代，世界上生活着比现在还多的熔岩虫。",
+        "height": 0.7,
+        "weight": 35.0,
+        "illustratorName": [
+            "Gapao"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

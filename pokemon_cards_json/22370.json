@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22370,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C19AD090D7AF4B17BAEAD767DC7D188E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C19AD090D7AF4B17BAEAD767DC7D188E.png",
+        "evolveText": "1阶进化",
+        "cardName": "风速狗",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "452/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/hvkuiau2uv2pAdhAwaINluT6MtVvexUx.png",
+        "commodityCode": "PROMOSVEVENT06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P059",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "惩戒獠牙",
+                "abilityText": "如果对手的战斗宝可梦为【恶】宝可梦的话，则追加造成100伤害。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "传说宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0059",
+        "pokedexText": "根据过去的画卷记载，它在草原上奔驰的姿态俘虏了众多人心。",
+        "height": 1.9,
+        "weight": 155.0,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第六弹",
+                "commodityCode": "PROMOSVEVENT06"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

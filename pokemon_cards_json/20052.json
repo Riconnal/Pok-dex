@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20052,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/37CBF8138A324040AC9A23DCC40E6127.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/37CBF8138A324040AC9A23DCC40E6127.png",
+        "evolveText": "基础",
+        "cardName": "阿响的树才怪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "101/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P0185",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "包围",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦无法撤退。",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "试图模仿",
+                "abilityText": "抛掷1次硬币，如果为正面，则选择对手战斗宝可梦所拥有的1个招式，作为这个招式使用。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "模仿宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0185",
+        "pokedexText": "总是伪装成树的样子。身体构造比起植物来，好像更接近石头或岩石一类的东西。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

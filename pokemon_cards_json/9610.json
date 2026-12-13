@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9610,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/75F90D19A22A4519B8413B234376BE4B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/75F90D19A22A4519B8413B234376BE4B.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 黏美儿",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "106/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "10",
+        "yorenCode": "Y986",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "硬直",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-50」。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "3,8",
+                "abilityDamage": "40"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "蜗牛宝可梦",
+        "retreatCost": 3,
+        "pokedexCode": "705",
+        "pokedexText": "性情阴沉。据考察，洗翠地区的水中含有的铁质对皮肤的黏液产生作用，使其变化成了金属外壳。",
+        "height": 0.7,
+        "weight": 68.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "10",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

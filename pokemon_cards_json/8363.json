@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8363,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5E9AD270EDCC497BA19BCAB19F83834A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5E9AD270EDCC497BA19BCAB19F83834A.png",
+        "evolveText": "基础",
+        "cardName": "吉利蛋",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "041/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P113",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸取巴掌",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "113",
+        "pokedexText": "经历了一段以夺取它腹部的蛋为目标的滥捕历史后，它的数量已经变得非常稀少。",
+        "height": 1.1,
+        "weight": 34.6,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19598,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8613A81CC2FF48ECB4F8B39D2A7143CC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8613A81CC2FF48ECB4F8B39D2A7143CC.png",
+        "evolveText": "1阶进化",
+        "cardName": "椰蛋树",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "002/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "Y402",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超级吸取",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "椰子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0103",
+        "pokedexText": "据说在极少数的情况下，当有其中一个头掉落到地面，就会变成蛋蛋动起来。",
+        "height": 2.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Dsuke"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

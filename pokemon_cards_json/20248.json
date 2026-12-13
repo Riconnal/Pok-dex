@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20248,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D0E8C2EB35B7421C8B2C237315DD326E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D0E8C2EB35B7421C8B2C237315DD326E.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的索侦虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "011/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P0824",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "搜索之眼",
+                "abilityText": "选择对手反面朝上的1张奖赏卡，查看那张卡牌的正面后放回原处。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "幼虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0824",
+        "pokedexText": "经常出现在田地里的宝可梦。会通过长在身体上的毛来感应周围发生的事。",
+        "height": 0.4,
+        "weight": 8.0,
+        "illustratorName": [
+            "buchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

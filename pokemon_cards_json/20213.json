@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20213,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/457E67B3FF8746A3B4539B8D1D46B188.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/457E67B3FF8746A3B4539B8D1D46B188.png",
+        "evolveText": "1阶进化",
+        "cardName": "远古巨蜓ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "262/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 280,
+        "attribute": "1",
+        "yorenCode": "Y1569",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "嗡鸣突进",
+                "featureDesc": "在自己的回合，当这只宝可梦从备战区被放入战斗场时，可以使用1次。选择自己牌库中最多3张「基本【草】能量」，附着于这只宝可梦身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "喷射旋风",
+                "abilityText": "选择这只宝可梦身上附着的3个能量，转附于1只备战宝可梦身上。",
+                "abilityCost": "1,1,1,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

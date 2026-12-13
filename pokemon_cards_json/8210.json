@@ -1,0 +1,94 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8210,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/27FF846F00D84448AE53D9E65C648CB4.PNG",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/27FF846F00D84448AE53D9E65C648CB4.PNG",
+        "evolveText": "1阶进化",
+        "cardName": "音波龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "019/021",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/NtNqVWPhYGtg4j0wakNN9G9N2OR5IeZa.png",
+        "commodityCode": "CSFC4",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P715",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超音波",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "共振",
+                "abilityText": "如果对手的战斗宝可梦处于【混乱】状态的话，则追加造成70点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "音波宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "715",
+        "pokedexText": "用耳朵发出的超音波连巨大的岩石都能粉碎。混在黑暗中发动袭击。",
+        "height": 1.5,
+        "weight": 85.0,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 黏美龙",
+                "commodityCode": "CSFC10"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 焰白酋雷姆",
+                "commodityCode": "CSFC9"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 拉帝亚斯&拉帝欧斯",
+                "commodityCode": "CSFC8"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 快龙",
+                "commodityCode": "CSFC7"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 铝钢龙",
+                "commodityCode": "CSFC6"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 阿罗拉椰蛋树",
+                "commodityCode": "CSFC5"
+            },
+            {
+                "commodityName": "龙之再临进阶礼盒 辉光",
+                "commodityCode": "CSFC4"
+            },
+            {
+                "commodityName": "龙之再临进阶礼盒 凛烈",
+                "commodityCode": "CSFC3"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 究极奈克洛兹玛",
+                "commodityCode": "CSFC2"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 烈空坐",
+                "commodityCode": "CSFC1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

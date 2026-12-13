@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20874,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BB29C1476A124F11A13F884AA1DBFE8B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BB29C1476A124F11A13F884AA1DBFE8B.png",
+        "evolveText": "基础",
+        "cardName": "古玉鱼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "009/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/SzX0m6oyd6s6tpfnITA1JQtfDOcXq94x.png",
+        "commodityCode": "CSVH5C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "2",
+        "yorenCode": "P1004",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闪焰生成",
+                "abilityText": "选择自己弃牌区中最多2张「基本【火】能量」，附着于自己的1只宝可梦身上。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "嫉妒业火",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成90伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "灾厄宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1004",
+        "pokedexText": "会操控３０００度的火焰。熔化岩石和沙砾来做成熔岩海，并在里边悠闲自在地游泳。",
+        "height": 0.4,
+        "weight": 4.9,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 快龙&超梦&喷火驼&来悲粗茶",
+                "commodityCode": "CSVH5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

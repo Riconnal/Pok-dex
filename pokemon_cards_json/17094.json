@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17094,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0A9298D9C15C4ABF945B9F1AD7E1DDC6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0A9298D9C15C4ABF945B9F1AD7E1DDC6.png",
+        "evolveText": "基础",
+        "cardName": "伊布",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "04 03/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P133",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "觉醒",
+                "abilityText": "从自己牌库中选择1张从这只宝可梦进化而来的卡牌，放于这只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "电光一闪",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "进化宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0133",
+        "pokedexText": "拥有不规则的基因。石头散发出的射线会让它的身体发生突变。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "satoma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

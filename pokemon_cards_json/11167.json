@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11167,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D4E19DEB5EA24BFD9665F5656777B553.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D4E19DEB5EA24BFD9665F5656777B553.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "005/011",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/12/05/11/gPqAIEdHJTm5EeIKzu819LL5LCbP4gXx.png",
+        "commodityCode": "CSYC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "皮卡冲刺",
+                "featureDesc": "如果这只宝可梦身上附有能量的话，则这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "胡思乱撞",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "025",
+        "pokedexText": "越是能制造出强大电流的皮卡丘，脸颊上的囊就越柔软，同时也越有伸展性。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球/等级球礼盒：宝可梦艺术插画庆典 聚",
+                "commodityCode": "CSYC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

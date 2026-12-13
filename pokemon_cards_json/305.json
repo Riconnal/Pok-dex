@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 305,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/09B18698D4754D2E8F5CFC3D6FB3D5ED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/09B18698D4754D2E8F5CFC3D6FB3D5ED.png",
+        "evolveText": "基础",
+        "cardName": "究极奈克洛兹玛GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "205/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "99",
+        "rarityText": "UR",
+        "hp": 190,
+        "attribute": "10",
+        "yorenCode": "Y25",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光子喷涌",
+                "abilityText": "将附着于这只宝可梦身上的基本【超】能量全部放于弃牌区，追加造成其张数×80点伤害。",
+                "abilityCost": "5,8",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "终焉之光GX",
+                "abilityText": "这个招式，只有在双方的合计剩余奖赏卡，在6张以下（包含6张）时才可使用。给对手的所有宝可梦身上，各放置6个伤害指示物。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,8",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0
+    }
+}

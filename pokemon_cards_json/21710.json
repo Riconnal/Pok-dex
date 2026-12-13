@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21710,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B4D7B0B4C7DE491EBB8EFDB8B17A81F3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B4D7B0B4C7DE491EBB8EFDB8B17A81F3.png",
+        "evolveText": "基础",
+        "cardName": "伊裴尔塔尔",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "079/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P717",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "生命制约",
+                "featureDesc": "只要这只宝可梦在场上，对手的战斗宝可梦无法回复HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗黑利刃",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "破坏宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0717",
+        "pokedexText": "听说，寿命终结时，会吸光所有生物的生命，返回到茧的样子。",
+        "height": 5.8,
+        "weight": 203.0,
+        "illustratorName": [
+            "hncl"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

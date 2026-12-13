@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11645,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/41014BB7636B484198936CC857CCB701.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/41014BB7636B484198936CC857CCB701.png",
+        "evolveText": "1阶进化",
+        "cardName": "嘎啦嘎啦",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "105/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "Y712",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "骨棒投掷",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "潜力",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "爱骨宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0105",
+        "pokedexText": "进化后，与原本戴在头上的母亲头骨完全融为一体，而且性格也变得十分凶暴。",
+        "height": 1.0,
+        "weight": 45.0,
+        "illustratorName": [
+            "Shinya Komatsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

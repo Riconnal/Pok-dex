@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9614,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0BA4CB566D384A0F9F7036778670AA01.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0BA4CB566D384A0F9F7036778670AA01.png",
+        "evolveText": "基础",
+        "cardName": "请假王V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "110/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 230,
+        "attribute": "11",
+        "yorenCode": "Y988",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "懒惰成性",
+                "featureDesc": "如果自己的剩余奖赏卡张数为6张、4张、2张的话，则这只宝可梦无法使用招式。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "260"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "Saki Hayashiro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

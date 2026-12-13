@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10836,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9A89BF59EACE48B8BF4679D373B81F39.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9A89BF59EACE48B8BF4679D373B81F39.png",
+        "evolveText": "基础",
+        "cardName": "青绵鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "105/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P333",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续旋转",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×20点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "绵鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "333",
+        "pokedexText": "像丝绵一样的翅膀中含有空气，触感蓬松。绝不会忽视对翅膀精细地保养。",
+        "height": 0.4,
+        "weight": 1.2,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

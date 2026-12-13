@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1232,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6F68F0397A534653A887C92DDDBAF1EF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6F68F0397A534653A887C92DDDBAF1EF.png",
+        "evolveText": "1阶进化",
+        "cardName": "穿着熊",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "145/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P760",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毛茸茸",
+                "featureDesc": "这只宝可梦，受到对手宝可梦（除【火】宝可梦外）的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "挥落",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成60点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "强臂宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "760",
+        "pokedexText": "拥有压倒性的肌肉力量，是非常危险的宝可梦。栖息地基本是禁止进入。",
+        "height": 2.1,
+        "weight": 135.0,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

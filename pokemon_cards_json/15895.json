@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15895,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1C918F992DC54AB8892CD67488AE403E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1C918F992DC54AB8892CD67488AE403E.png",
+        "evolveText": "基础",
+        "cardName": "雪童子",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "032/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P361",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰砾",
+                "abilityText": "如果对手的战斗宝可梦为【斗】宝可梦的话，则追加造成30伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "雪笠宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0361",
+        "pokedexText": "据说，好几只雪童子会聚集在大大的叶片底下，融洽地生活在一起。",
+        "height": 0.7,
+        "weight": 16.8,
+        "illustratorName": [
+            "satoma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

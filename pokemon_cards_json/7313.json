@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7313,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3525142B86764A5DA7FE6A79E3CD4DEA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3525142B86764A5DA7FE6A79E3CD4DEA.png",
+        "evolveText": "基础",
+        "cardName": "伊裴尔塔尔",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "012/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P717",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "破坏嘶吼",
+                "abilityText": "选择附着于对手场上宝可梦身上最多3张特殊能量，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "黑暗之羽",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "破坏宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "717",
+        "pokedexText": "听说，寿命终结时，会吸光所有生物的生命，返回到茧的样子。",
+        "height": 5.8,
+        "weight": 203.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

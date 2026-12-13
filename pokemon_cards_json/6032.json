@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6032,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/718A484CBB574038B5DCCE0B14E99777.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/718A484CBB574038B5DCCE0B14E99777.png",
+        "evolveText": "1阶进化",
+        "cardName": "电灯怪",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "069/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P171",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "能量大地",
+                "featureDesc": "每当自己的宝可梦，受到对手的招式的伤害而【昏厥】时，可使用1次。将附着于【昏厥】了的宝可梦身上的1张基本能量，转附于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "电气炮",
+                "abilityText": "若希望，可将附着于这只宝可梦身上的【雷】能量全部放于弃牌区。在这种情况下，追加造成70点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "灯宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "171",
+        "pokedexText": "发出强光蒙住猎物的眼睛。抓住那一瞬间的空档，使其遭受电的攻击。",
+        "height": 1.2,
+        "weight": 22.5,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1504,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1A8516BA7B3447B387C84A742E575832.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1A8516BA7B3447B387C84A742E575832.png",
+        "evolveText": "基础",
+        "cardName": "砰头小丑GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "061/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 180,
+        "attribute": "2",
+        "yorenCode": "Y238",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "炸裂燃烧",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】和【混乱】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "惊爆大头",
+                "abilityText": "将附着于自己场上宝可梦身上的任意数量的【火】能量放于放逐区，造成其张数×50点伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "爆破GX",
+                "abilityText": "将自己的1张奖赏卡放于弃牌区，如果该奖赏卡是能量的话，则将其附着于自己的宝可梦身上。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0
+    }
+}

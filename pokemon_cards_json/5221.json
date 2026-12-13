@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5221,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DA05FE424EEF4640B6A0E00B29A93982.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DA05FE424EEF4640B6A0E00B29A93982.png",
+        "evolveText": "1阶进化",
+        "cardName": "蓝鸦",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "038/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P822",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "乱击",
+                "abilityText": "抛掷3次硬币，造成正面次数×40点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40×"
+            }
+        ],
+        "pokemonCategory": "乌鸦宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "822",
+        "pokedexText": "头脑聪明，懂得使用工具。会用爪子抓起小石头投向敌人，或是用绳子把敌人捆住。",
+        "height": 0.8,
+        "weight": 16.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

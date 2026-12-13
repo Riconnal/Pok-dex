@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1229,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/54FF9E70FC1549608837C86304ABCA19.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/54FF9E70FC1549608837C86304ABCA19.png",
+        "evolveText": "基础",
+        "cardName": "岩狗狗",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "142/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P744",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "744",
+        "pokedexText": "非常容易亲近，因此据说是适合推荐给新手训练家的宝可梦。可一旦成长，脾气就会变粗暴。",
+        "height": 0.5,
+        "weight": 9.2,
+        "illustratorName": [
+            "match"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

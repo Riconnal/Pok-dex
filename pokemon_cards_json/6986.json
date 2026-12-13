@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6986,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4F95113D93D24C02BA5514063492A54A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4F95113D93D24C02BA5514063492A54A.png",
+        "evolveText": "2阶进化",
+        "cardName": "大食花",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "005/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P071",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恐慌蔓藤",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "1",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "捕蝇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "071",
+        "pokedexText": "被它吞进体内的东西不管有多硬，都会被溶解液不留痕迹地溶化掉。",
+        "height": 1.7,
+        "weight": 15.5,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

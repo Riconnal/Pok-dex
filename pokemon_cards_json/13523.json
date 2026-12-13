@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13523,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/12E38AC92038443A9A0A968745F3FC3B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/12E38AC92038443A9A0A968745F3FC3B.png",
+        "evolveText": "1阶进化",
+        "cardName": "龙头地鼠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "091/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P530",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "地底宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0530",
+        "pokedexText": "别名钻头王。在地底下挖掘前进的速度达到了每小时１５０公里。",
+        "height": 0.7,
+        "weight": 40.4,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

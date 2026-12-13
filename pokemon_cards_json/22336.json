@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22336,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0D1B1CCED1924503801F94D2D1EE864C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0D1B1CCED1924503801F94D2D1EE864C.png",
+        "evolveText": "基础",
+        "cardName": "拉普拉斯ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "001/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/PPQ40prR8aj01A5J35teb3ByOAH5tg4s.png",
+        "commodityCode": "CSVH6pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "3",
+        "yorenCode": "Y1504",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "力量飞溅",
+                "abilityText": "造成这只宝可梦身上附着的能量数量×40伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "40×"
+            },
+            {
+                "abilityName": "海纹石之雨",
+                "abilityText": "查看自己牌库上方20张卡牌，选择其中任意数量的能量，以任意方式附着于自己的宝可梦身上。将剩余的卡牌放回牌库并重洗牌库。",
+                "abilityCost": "3,5,8",
+                "abilityDamage": "none"
+            }
+        ],
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 奖赏包",
+                "commodityCode": "CSVH6pC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

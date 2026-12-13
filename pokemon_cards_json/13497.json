@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13497,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BECBD3A861B04D64B7AE59B113D8B5D2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BECBD3A861B04D64B7AE59B113D8B5D2.png",
+        "evolveText": "1阶进化",
+        "cardName": "噬沙堡爷",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "061/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "5",
+        "yorenCode": "P770",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "幽魂射击",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "大地力量",
+                "abilityText": "如果场上有自己的竞技场的话，则追加造成80伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "沙堡宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "0770",
+        "pokedexText": "把小型宝可梦吸进由沙子构成的身体里，然后任意吸取对方的精气，是非常恐怖的宝可梦。",
+        "height": 1.3,
+        "weight": 250.0,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

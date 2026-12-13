@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10492,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E39192FA447040B5BFDAB214ABF9E77A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E39192FA447040B5BFDAB214ABF9E77A.png",
+        "evolveText": "基础",
+        "cardName": "霏欧纳",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "018/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P489",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大海之宴",
+                "abilityText": "选择自己牌库中最多3张【水】属性的【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "海洋宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "489",
+        "pokedexText": "漂浮在温暖的海上。无论漂得多远，都一定会回到出生的地方。",
+        "height": 0.4,
+        "weight": 3.1,
+        "illustratorName": [
+            "Jiro Sasumo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

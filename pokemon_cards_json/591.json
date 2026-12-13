@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 591,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BF4539B78B2641EB8A57A192D77EC6DF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BF4539B78B2641EB8A57A192D77EC6DF.png",
+        "evolveText": "基础",
+        "cardName": "嗡蝠",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "160/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P714",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高速移动",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "音波宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "714",
+        "pokedexText": "在一片漆黑的洞窟里生活。从大大的耳朵里发射出２０万赫兹的超音波。",
+        "height": 0.5,
+        "weight": 8.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

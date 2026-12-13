@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8179,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/143752DFD6B44562A1D7C6A5758CD505.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/143752DFD6B44562A1D7C6A5758CD505.png",
+        "evolveText": "1阶进化",
+        "cardName": "隆隆石",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "119/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "Y400",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "岩石粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "岩石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "075",
+        "pokedexText": "会从悬崖上滚下来移动。如果不慎落入河里，就会来个大爆炸以作最后挣扎。",
+        "height": 1.0,
+        "weight": 105.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2404,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6EF2C108736D4D6ABBA7C401C503E916.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6EF2C108736D4D6ABBA7C401C503E916.png",
+        "evolveText": "1阶进化",
+        "cardName": "哥达鸭",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "012/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P055",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瞬间失忆",
+                "abilityText": "选择1个对手战斗宝可梦所拥有的招式。在下一个对手的回合，受到这个招式影响的宝可梦，将无法使用被选择的招式。",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "游泳",
+                "abilityText": "当对手的场上宝可梦身上附有【水】能量时，若希望，可将这个招式的伤害，给予对手的1只备战宝可梦而不是战斗宝可梦。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "鸭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "055",
+        "pokedexText": "即便是游得很快的鱼宝可梦，它也能用定身法定住其行动，并轻易地进行捕捉。",
+        "height": 1.7,
+        "weight": 76.6,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

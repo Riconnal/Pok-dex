@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3114,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2A4FA0325C3C452889D252FDB3B4F717.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2A4FA0325C3C452889D252FDB3B4F717.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌贼王",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "067/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P687",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "催眠支配",
+                "abilityText": "查看对手的手牌。若希望，将其中的1张宝可梦，放于弃牌区。在这种情况下，选择该宝可梦所拥有的1个招式（除GX招式外），作为这个招式使用。\n",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "黑暗压迫",
+                "abilityText": "将对手牌库上方的1张卡牌放于弃牌区。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "倒转宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "687",
+        "pokedexText": "会使用强力的催眠术。用此来做坏事者源源不断。",
+        "height": 1.5,
+        "weight": 47.0,
+        "illustratorName": [
+            "Yusuke Ohmura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

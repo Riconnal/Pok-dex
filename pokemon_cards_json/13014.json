@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13014,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D8562C7FF8F4BF2A99BFDBFBBB9E773.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D8562C7FF8F4BF2A99BFDBFBBB9E773.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌鸦头头",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "087/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P430",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "振翅",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "恶劣投掷",
+                "abilityText": "将自己的1张手牌放于弃牌区。如果无法将卡牌放于弃牌区的话，则这个招式失败。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "大头目宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0430",
+        "pokedexText": "性格冷酷，不留情面。据说绝对不会容许跟班黑暗鸦犯下失败。",
+        "height": 0.9,
+        "weight": 27.3,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

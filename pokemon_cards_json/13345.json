@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13345,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/691D97227BD2448B9526FBA073F627DF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/691D97227BD2448B9526FBA073F627DF.png",
+        "evolveText": "1阶进化",
+        "cardName": "喷火驼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "020/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P323",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喷火",
+                "abilityText": "双方各将牌库上方1张卡牌放于弃牌区，追加造成其中能量张数×100伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "50+"
+            },
+            {
+                "abilityName": "爆热重压",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "喷火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0323",
+        "pokedexText": "平时生活在火山口。它背上的驼峰每１０年都会大爆发一次，便因而闻名。",
+        "height": 1.9,
+        "weight": 220.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14066,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AB61C59DE9A647FE8DC0F20126EDE17B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AB61C59DE9A647FE8DC0F20126EDE17B.png",
+        "evolveText": "基础",
+        "cardName": "鲤鱼王",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "024/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/MalTQZ7bnGcRky30eq55J3NdnmOkv6uf.png",
+        "commodityCode": "PROMOSV04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P129",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "跳跃高手",
+                "abilityText": "抛掷2次硬币，如果全为正面的话，则追加造成20伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0129",
+        "pokedexText": "没力量的可怜宝可梦。即使偶尔跳得比较高，也只能勉强超过2米。",
+        "height": 0.9,
+        "weight": 10.0,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦金属卡组收纳盒套装",
+                "commodityCode": "PROMOSV04"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

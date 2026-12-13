@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10561,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F9A952D2CAF04CA4937233091D0B426E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F9A952D2CAF04CA4937233091D0B426E.png",
+        "evolveText": "1阶进化",
+        "cardName": "毒藻龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "098/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P691",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火箭毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。在这个回合，如果这只宝可梦从「垃垃藻」进化而来的话，则因这个【中毒】而放置的伤害指示物数量变为8个。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "鳍之利刃",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "似草宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "691",
+        "pokedexText": "将能够腐蚀金属的毒液喷向进入自己领地的油轮，使其化为碎屑，葬身海底。",
+        "height": 1.8,
+        "weight": 81.5,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

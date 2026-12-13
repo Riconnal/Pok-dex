@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 638,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5A783E8DEBDF4A3B834F7AEA52BF11D7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5A783E8DEBDF4A3B834F7AEA52BF11D7.png",
+        "evolveText": "2阶进化",
+        "cardName": "霸王花",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "003/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "P045",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "苦味花粉",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手的【基础】宝可梦无法使用招式。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "镇静一击",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【睡眠】状态。如果为反面，则使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "花宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "045",
+        "pokedexText": "虽然花瓣越大，就能放出越多的花粉，但这样脑袋会变沉，容易疲倦。",
+        "height": 1.2,
+        "weight": 18.6,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

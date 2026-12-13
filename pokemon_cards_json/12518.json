@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12518,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5B2512BF172148C985345AE9FAE4DD39.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5B2512BF172148C985345AE9FAE4DD39.png",
+        "evolveText": "1阶进化",
+        "cardName": "卡咪龟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "025/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P008",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "潜入巢中",
+                "abilityText": "选择自己弃牌区中最多3张「基本【水】能量」，在给对手看过之后，加入手牌。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "3,3",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "龟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0008",
+        "pokedexText": "会灵巧地摆动自己毛茸茸的耳朵和尾巴，借此在水中保持平衡。",
+        "height": 1.0,
+        "weight": 22.5,
+        "illustratorName": [
+            "kantaro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

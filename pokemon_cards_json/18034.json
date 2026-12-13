@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18034,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/16C75DC78FC3436C9320701FD2F66A21.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/16C75DC78FC3436C9320701FD2F66A21.png",
+        "evolveText": "基础",
+        "cardName": "玛力露",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "018/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P183",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚球",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            },
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "水鼠宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0183",
+        "pokedexText": "全身的体毛有着能将水弹开的特性，所以就算碰到水也不会弄湿。",
+        "height": 0.4,
+        "weight": 8.5,
+        "illustratorName": [
+            "yuu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

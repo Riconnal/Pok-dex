@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1717,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/980105696A2E4727A8768C06916EC95A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/980105696A2E4727A8768C06916EC95A.png",
+        "evolveText": "基础",
+        "cardName": "小拳石",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "132/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "Y399",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "变圆",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "岩石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "074",
+        "pokedexText": "活了很久的小拳石在身上的角被磨平后会变得圆滚滚的。性格也非常的冷静平稳。",
+        "height": 0.4,
+        "weight": 20.0,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

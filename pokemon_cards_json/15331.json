@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15331,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E422FE69F3D14A7CAC9CD952DF45D4CC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E422FE69F3D14A7CAC9CD952DF45D4CC.png",
+        "evolveText": "基础",
+        "cardName": "卡拉卡拉",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "04 02/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/12/14/H7gH44foH9kEBIaBRU3eiaORGsCpcavj.png",
+        "commodityCode": "CBB3C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P104",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "声援之骨",
+                "featureDesc": "只要这只宝可梦在备战区，自己的「嘎啦嘎啦」所使用的招式，给对手的战斗宝可梦造成的伤害「+30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "二连敲",
+                "abilityText": "抛掷2次硬币，造成正面次数×10伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "孤独宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0104",
+        "pokedexText": "它头上戴着死去母亲的头骨。虽然也会因悲伤的梦境而哭泣，但每流一次泪，都会变得更加坚强。",
+        "height": 0.4,
+        "weight": 6.5,
+        "illustratorName": [
+            "Shinya Komatsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.3",
+                "commodityCode": "CBB3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

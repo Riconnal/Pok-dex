@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7447,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/58C67907246B4EFC88F2D1DC19288312.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/58C67907246B4EFC88F2D1DC19288312.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 哭哭面具",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "038/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "Y567",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "狂舞挥打",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "魂宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "562",
+        "pokedexText": "据说它是古代黏土板被带有强烈怨念的灵魂吸引后诞生的宝可梦。",
+        "height": 0.5,
+        "weight": 1.5,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

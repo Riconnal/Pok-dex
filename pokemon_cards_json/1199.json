@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1199,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1237DCFCE2FB48BEAA950578692D86D4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1237DCFCE2FB48BEAA950578692D86D4.png",
+        "evolveText": "2阶进化",
+        "cardName": "水晶灯火灵",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "112/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P609",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咒术水滴",
+                "abilityText": "将4个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "伤痛螺旋",
+                "abilityText": "造成对手场上宝可梦身上放置的伤害指示物数量×20点伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "引诱宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "609",
+        "pokedexText": "被怪异的火焰燃烧过的灵魂无处可去，只能永远游荡在这个世界上。",
+        "height": 1.0,
+        "weight": 34.3,
+        "illustratorName": [
+            "so-taro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

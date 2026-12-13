@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9310,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C7BE4517BDD0475296E40B4D806BF3EF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C7BE4517BDD0475296E40B4D806BF3EF.png",
+        "evolveText": "基础",
+        "cardName": "雪笠怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "035/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P459",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "推打",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "冰柱导弹",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "树冰宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "459",
+        "pokedexText": "在雪中遇见它的可能性很高。传说它即使出现在人类村落中也不会带来危害，反而会成为孩童们的好朋友。",
+        "height": 1.0,
+        "weight": 50.5,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

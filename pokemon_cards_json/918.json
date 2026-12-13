@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 918,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/24ADBE5DBF94409891D8C9DA9765A576.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/24ADBE5DBF94409891D8C9DA9765A576.png",
+        "evolveText": "1阶进化",
+        "cardName": "奇鲁莉安",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "163/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 80,
+        "attribute": "9",
+        "yorenCode": "P281",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "掌击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "9,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "感情宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "281",
+        "pokedexText": "训练家开朗的情绪是精神力量的源泉。开心时会旋转着跳舞。",
+        "height": 0.8,
+        "weight": 20.2,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

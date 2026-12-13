@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2797,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/700F70A7938E49EEAD2D2E4E2166E18F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/700F70A7938E49EEAD2D2E4E2166E18F.png",
+        "evolveText": "基础",
+        "cardName": "奈克洛兹玛",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "077/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P800",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "屏障攻击",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "特别镭射",
+                "abilityText": "如果这只宝可梦身上附有特殊能量的话，则追加造成60点伤害。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "棱镜宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "800",
+        "pokedexText": "为了寻找作为能量的光而发狂的样子看上去有些痛苦。好像存在于其他世界。",
+        "height": 2.4,
+        "weight": 230.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

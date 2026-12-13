@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14758,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3AC7C5B088F24E80A954479EDA0D64A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3AC7C5B088F24E80A954479EDA0D64A8.png",
+        "evolveText": "2阶进化",
+        "cardName": "坚盾剑怪ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "101/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 330,
+        "attribute": "8",
+        "yorenCode": "Y1340",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "无畏利刃",
+                "abilityText": "造成自己已经获得的奖赏卡张数×70伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "70×"
+            },
+            {
+                "abilityName": "双刃斩",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "8,8",
+                "abilityDamage": "220"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "illustratorName": [
+            "toriyufu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

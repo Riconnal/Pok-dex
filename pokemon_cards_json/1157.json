@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1157,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F6547B6F17F943E2B4C0237BF358DD3D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F6547B6F17F943E2B4C0237BF358DD3D.png",
+        "evolveText": "基础",
+        "cardName": "凯路迪欧",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "070/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P647",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "救出",
+                "abilityText": "将自己弃牌区中的1张【水】宝可梦，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "觉悟之剑",
+                "abilityText": "追加造成对手备战宝可梦数量×20点伤害。",
+                "abilityCost": "3,3",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "幼马宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "647",
+        "pokedexText": "在江河湖海的水面奔跑，驰骋全世界。会出现在美丽的水边。",
+        "height": 1.4,
+        "weight": 48.5,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

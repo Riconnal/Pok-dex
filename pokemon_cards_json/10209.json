@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10209,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C299AD071CCC40A8A94FB78494D8AEB0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C299AD071CCC40A8A94FB78494D8AEB0.png",
+        "evolveText": "基础",
+        "cardName": "洗翠 索罗亚克V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "057/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "11",
+        "yorenCode": "Y1075",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "虚无折返",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "暗影旋风",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，转附于备战宝可梦身上。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "pokemonType": "1|10",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1441,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9FF8C6126E3F4095A951FA2AAFFCCA93.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9FF8C6126E3F4095A951FA2AAFFCCA93.png",
+        "evolveText": "基础",
+        "cardName": "火斑喵",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "013/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P725",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "火花",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "火猫宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "725",
+        "pokedexText": "喜欢不流露感情，独自生活。要取得它的信任，得花点时间。",
+        "height": 0.4,
+        "weight": 4.3,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

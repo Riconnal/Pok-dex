@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21776,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FAE14BDFC40B4C20887FF673403F27D5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FAE14BDFC40B4C20887FF673403F27D5.png",
+        "evolveText": "基础",
+        "cardName": "叉字蝠（银河）",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "149/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "Y1659",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "闪现咬（宝可力量）",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可以使用1次。给对手的1只宝可梦身上放置1个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "剧毒牙",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。在宝可梦检查时，因这个【中毒】而放置的伤害指示物数量变为2个。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "illustratorName": [
+            "Makoto Imai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

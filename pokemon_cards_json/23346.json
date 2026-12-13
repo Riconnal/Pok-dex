@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23346,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/560CFAFEEE69430293CE62931C360281.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/560CFAFEEE69430293CE62931C360281.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘ex",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "030/30th-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/11/11/14/B7tKJOIVLnt6NIsMFZRFvua95QBH8QbH.png",
+        "commodityCode": "30thC_Pikachu",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "4",
+        "yorenCode": "Y1223",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "皮卡巡游",
+                "abilityText": "选择自己牌库中任意数量的【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "十万伏特",
+                "abilityText": "将这只宝可梦身上附着的能量全部放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "YOSHIROTTEN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30周年庆典 幻彩未来纪念礼盒",
+                "commodityCode": "30thC_Pikachu"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

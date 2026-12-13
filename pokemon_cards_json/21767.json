@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21767,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/20D72A98FCAA4FF7A96D3172CF7C2DBD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/20D72A98FCAA4FF7A96D3172CF7C2DBD.png",
+        "evolveText": "基础",
+        "cardName": "狃拉",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "140/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P215",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱抓",
+                "abilityText": "抛掷3次硬币，造成「正面」次数×10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            },
+            {
+                "abilityName": "围攻",
+                "abilityText": "抛掷与自己场上宝可梦数量相同次数的硬币，造成「正面」次数×20伤害。",
+                "abilityCost": "7,7",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "钩爪宝可梦",
+        "resistanceType": "5",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0215",
+        "pokedexText": "手指中藏有锋利的爪子。会突然伸出那利爪，让袭击过来的对手心生怯意。",
+        "height": 0.9,
+        "weight": 28.0,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

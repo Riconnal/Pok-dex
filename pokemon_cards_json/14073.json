@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14073,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/156FF5091FDD404490A584560E2A8EF6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/156FF5091FDD404490A584560E2A8EF6.png",
+        "evolveText": "基础",
+        "cardName": "密勒顿",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "031/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/MalTQZ7bnGcRky30eq55J3NdnmOkv6uf.png",
+        "commodityCode": "PROMOSV04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P1008",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之牙",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "雷电镭射",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1008",
+        "pokedexText": "关于它的详情尚且不明。与摩托蜥有着相似的印象，但强大与冷酷的程度远超摩托蜥。",
+        "height": 3.5,
+        "weight": 240.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦金属卡组收纳盒套装",
+                "commodityCode": "PROMOSV04"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

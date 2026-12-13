@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3375,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E39CE7DAF0824445990161C59A521107.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E39CE7DAF0824445990161C59A521107.png",
+        "evolveText": "1阶进化",
+        "cardName": "向日花怪",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "020/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P192",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "太阳之力",
+                "abilityText": "在下一个自己的回合，【草】或【火】宝可梦使用招式所需能量，全部消除。（也包括新出场的宝可梦）。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "太阳宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "192",
+        "pokedexText": "随着炎热季节的临近，脸上的花瓣会变得更加鲜艳，同时它也会活动得更加频繁。",
+        "height": 0.8,
+        "weight": 8.5,
+        "illustratorName": [
+            "Yumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

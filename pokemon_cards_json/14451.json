@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14451,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9F66B459B60A4EE38E4CB3F5A76033BE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9F66B459B60A4EE38E4CB3F5A76033BE.png",
+        "evolveText": "基础",
+        "cardName": "月石",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "051/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P337",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "新月",
+                "featureDesc": "如果自己场上有「太阳岩」的话则能生效。只要这只宝可梦在场上，自己所有的宝可梦，不会受到竞技场的效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "月之压制",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "陨石宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0337",
+        "pokedexText": "第一次发现它是在４０年前陨石坠落的地方。只要注视敌人就能使其入睡。",
+        "height": 1.0,
+        "weight": 168.0,
+        "illustratorName": [
+            "Tetsu Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

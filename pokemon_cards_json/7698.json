@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7698,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C50D79AA113547FBBF860EA1AE48217B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C50D79AA113547FBBF860EA1AE48217B.png",
+        "evolveText": "1阶进化",
+        "cardName": "猫老大",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "109/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "Y398",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "聚宝功",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "暹罗猫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "053",
+        "pokedexText": "拥有优雅高贵的身姿。与野蛮的喵头目性格不合，互相看不起对方。",
+        "height": 1.0,
+        "weight": 32.0,
+        "illustratorName": [
+            "Lee HyunJung"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 447,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5FC44BD1F4B34BD497807CE7B3FBDFB8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5FC44BD1F4B34BD497807CE7B3FBDFB8.png",
+        "evolveText": "1阶进化",
+        "cardName": "森林蜥蜴",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "016/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P253",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "太阳之恩",
+                "featureDesc": "在自己的回合可以使用1次。将自己牌库中1张【草】宝可梦，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "薄片利刃",
+                "abilityText": "none",
+                "abilityCost": "1,1",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "林蜥宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "253",
+        "pokedexText": "栖息在密林里。会在枝头间跳跃移动着接近猎物。",
+        "height": 0.9,
+        "weight": 21.6,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

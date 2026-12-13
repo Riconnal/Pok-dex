@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10196,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/01B55C98854046AF97A967EC129E8952.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/01B55C98854046AF97A967EC129E8952.png",
+        "evolveText": "1阶进化",
+        "cardName": "豪力",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "044/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P067",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怪力",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "地球上投",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "怪力宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "067",
+        "pokedexText": "兼具强健肉体与持久耐力的强者。热爱锻炼，会主动协助进行开垦、建筑等工作。",
+        "height": 1.5,
+        "weight": 70.5,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

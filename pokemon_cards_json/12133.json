@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12133,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AD3C00DE1B5141B2B5C347D4DE41913C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AD3C00DE1B5141B2B5C347D4DE41913C.png",
+        "evolveText": "基础",
+        "cardName": "呆呆兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "029/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P079",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "睡觉",
+                "abilityText": "令这只宝可梦陷入【睡眠】状态。回复这只宝可梦「30」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "憨憨宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0079",
+        "pokedexText": "总是在发呆，不知道它在想些什么。很擅长用尾巴来钓食物。",
+        "height": 1.2,
+        "weight": 36.0,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

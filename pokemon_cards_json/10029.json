@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10029,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/95170CBF19994682BF48F46F75338F8B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/95170CBF19994682BF48F46F75338F8B.png",
+        "evolveText": "基础",
+        "cardName": "咕咕",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "094/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P163",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "站岗",
+                "featureDesc": "只要这只宝可梦在场上，附着于自己备战宝可梦身上的基本能量，不会受到因对手的物品或支援者而造成的放于弃牌区的效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "振翅",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "猫头鹰宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "163",
+        "pokedexText": "一直用单脚站立。由于换脚的瞬间过快，基本上无法看清。",
+        "height": 0.7,
+        "weight": 21.2,
+        "illustratorName": [
+            "Pani Kobayashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3274,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/47E260920C114276AAFBF747D1A20108.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/47E260920C114276AAFBF747D1A20108.png",
+        "evolveText": "2阶进化",
+        "cardName": "炽焰咆哮虎",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "039/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "2",
+        "yorenCode": "P727",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "强力声援",
+                "featureDesc": "只要这只宝可梦在场上，自己的宝可梦使用的招式，给对手的战斗宝可梦造成的伤害「+30」。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "喷射火焰",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "反派宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "727",
+        "pokedexText": "性格暴躁又任性，但讨厌欺凌弱小这类无聊的事。对于强大的对手会拿出干劲来。",
+        "height": 1.8,
+        "weight": 83.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

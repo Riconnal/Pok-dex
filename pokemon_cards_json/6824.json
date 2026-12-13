@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6824,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/947B0A8645724CFA8007B220D14D4DFC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/947B0A8645724CFA8007B220D14D4DFC.png",
+        "evolveText": "1阶进化",
+        "cardName": "哥达鸭",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "025/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P055",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "幻象光线",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "鸭宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "055",
+        "pokedexText": "游泳专家。能灵活地摇摆长尾巴，游上整整２天。",
+        "height": 1.7,
+        "weight": 76.6,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

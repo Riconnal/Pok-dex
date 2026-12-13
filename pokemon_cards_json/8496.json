@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8496,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF6285E782354541BFF5A6DEF7596E09.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF6285E782354541BFF5A6DEF7596E09.png",
+        "evolveText": "1阶进化",
+        "cardName": "焚焰蚣",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "075/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P851",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "超频加热器",
+                "featureDesc": "只要这只宝可梦在场上，对手处于【灼伤】状态的宝可梦，在宝可梦检查时抛掷的硬币即使为正面，其【灼伤】状态也不会恢复。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "爆破炼狱",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "发热宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "851",
+        "pokedexText": "性格极具攻击性。危险的不只是它烧烫的身体，大大的獠牙也锐利无比。",
+        "height": 3.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

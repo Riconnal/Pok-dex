@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1298,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4875610FEF6242F093FCA9C562943CC8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4875610FEF6242F093FCA9C562943CC8.png",
+        "evolveText": "基础",
+        "cardName": "晃晃斑",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "211/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P327",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "晃晃重拳",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "斑点熊猫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "327",
+        "pokedexText": "晃晃悠悠，步伐不稳健，但晃晃斑自己是打算要笔直走路的哦。",
+        "height": 1.1,
+        "weight": 5.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

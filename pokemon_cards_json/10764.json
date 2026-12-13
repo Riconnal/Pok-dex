@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10764,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CA482D7B12F840DF8E40048846B2923A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CA482D7B12F840DF8E40048846B2923A.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿利多斯",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "011/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P168",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "阴暗丝线",
+                "featureDesc": "只要这只宝可梦在场上，对手的「宝可梦【VSTAR】」使用招式所需能量，就会增加1个【无】能量。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "长腿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "168",
+        "pokedexText": "会通过吐丝来捕捉猎物。到了晚上，就会离开巢穴并积极地狩猎。",
+        "height": 1.1,
+        "weight": 33.5,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

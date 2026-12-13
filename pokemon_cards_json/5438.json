@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5438,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/23A7BB46832644BDB8BF2C32C9642BDB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/23A7BB46832644BDB8BF2C32C9642BDB.png",
+        "evolveText": "基础",
+        "cardName": "蜻蜻蜓",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "008/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P193",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "急速折返",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "利刃之风",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "薄翼宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "193",
+        "pokedexText": "如果高速挥动翅膀，就会产生冲击波依次震碎周围的玻璃窗。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5757,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/650AA7FB1CE64E8D8C1551092FCC4557.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/650AA7FB1CE64E8D8C1551092FCC4557.png",
+        "evolveText": "1阶进化",
+        "cardName": "灰尘山",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "086/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P569",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "灰尘旋风",
+                "abilityText": "将自己弃牌区中的所有「宝可梦道具」给对手查看，造成其张数×30点伤害。然后，将给对手查看过的「宝可梦道具」放回牌库并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "毒液喷吐",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "垃圾场宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "569",
+        "pokedexText": "吃掉的垃圾会在体内转化为毒素。毒素的成分会随着吃掉的垃圾而不同。",
+        "height": 1.9,
+        "weight": 107.3,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

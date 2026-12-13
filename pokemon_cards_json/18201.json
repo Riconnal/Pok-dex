@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18201,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0BF300C8C3EB4BCCA06455032EAECD92.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0BF300C8C3EB4BCCA06455032EAECD92.png",
+        "evolveText": "基础",
+        "cardName": "拉帝亚斯",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "008/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/yqIIR4IwIhp5XCgiSLSbdwWehPkFCybD.png",
+        "commodityCode": "CSVH4C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P380",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸引",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "礁湖飞行",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "无限宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0380",
+        "pokedexText": "通过心灵感应交流情感。用能令光发生折射的羽毛包裹身体来让自己隐形。",
+        "height": 1.4,
+        "weight": 40.0,
+        "illustratorName": [
+            "Takumi Wada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿",
+                "commodityCode": "CSVH4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

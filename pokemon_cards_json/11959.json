@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11959,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BEFCD52E205D49FA8DFF310E97120C83.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BEFCD52E205D49FA8DFF310E97120C83.png",
+        "evolveText": "基础",
+        "cardName": "吃吼霸",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "132/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P0977",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泄怒",
+                "abilityText": "造成自己弃牌区中的「米立龙」张数×50伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "重磅飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "大鲶宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0977",
+        "pokedexText": "虽然是个大胃王，却不怎么擅长捕食。会和米立龙联手捕捉猎物。",
+        "height": 12.0,
+        "weight": 220.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="手动对照主站与简中站的宝可梦卡图，并整理简中卡包编号。">
+  <title>卡图匹配工作台 - CARDEX</title>
+  <link rel="stylesheet" href="css/match.css">
+</head>
+<body>
+  <header class="match-header">
+    <div class="match-header-inner">
+      <a class="match-brand" href="index.html">
+        <span class="match-brand-title">CARDEX</span>
+        <span class="match-brand-subtitle">卡图匹配工作台</span>
+      </a>
+      <nav aria-label="站点导航">
+        <a href="index.html">主站</a>
+        <a href="zh-cn.html">简中卡牌</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="match-main">
+    <section class="match-intro">
+      <div>
+        <p class="eyebrow">MANUAL ARTWORK MATCHER</p>
+        <h1>对照主站与简中卡图</h1>
+        <p>宝可梦按全国图鉴编号查看两边折叠后的同卡图组；训练家与能量卡可自由筛选并手动对应。每个简中折叠组的全部商品编号会一起加入匹配结果。</p>
+      </div>
+      <div class="match-stats" aria-live="polite">
+        <div><strong id="species-total">—</strong><span>宝可梦</span></div>
+        <div><strong id="reviewed-total">—</strong><span>已核对</span></div>
+        <div><strong id="mapped-total">—</strong><span>已有对应</span></div>
+      </div>
+    </section>
+
+    <section class="mode-tabs" aria-label="匹配类型">
+      <button type="button" data-mode="pokemon" aria-pressed="true">宝可梦（按图鉴编号）</button>
+      <button type="button" data-mode="manual" aria-pressed="false">物品 / 宝可梦道具 / 支援者 / 竞技场 / 能量（自由匹配）</button>
+    </section>
+
+    <section class="match-toolbar" aria-label="匹配工具">
+      <div id="species-controls" class="species-controls">
+        <label class="search-field">
+          <span>查找宝可梦</span>
+          <input id="species-search" type="search" placeholder="名称或图鉴编号" autocomplete="off">
+        </label>
+        <label class="status-field">
+          <span>显示</span>
+          <select id="species-status">
+            <option value="pending">待核对</option>
+            <option value="all">全部宝可梦</option>
+            <option value="reviewed">已核对</option>
+            <option value="matched">已有对应</option>
+            <option value="main-only">仅主站有卡图</option>
+            <option value="zh-only">仅简中有卡图</option>
+            <option value="missing-dex">简中缺少图鉴号</option>
+          </select>
+        </label>
+      </div>
+      <label class="top-filter-field">
+        <span>共同属性 / 类别</span>
+        <select id="shared-category-filter"><option value="">全部</option></select>
+      </label>
+      <label class="top-filter-field">
+        <span>简中赛制标记</span>
+        <select id="zh-regulation-filter"><option value="">全部</option></select>
+      </label>
+      <div class="toolbar-actions">
+        <button id="export-progress" class="button button-quiet" type="button">备份进度</button>
+        <button id="import-progress-button" class="button button-quiet" type="button">导入进度</button>
+        <input id="import-progress" type="file" accept="application/json,.json" hidden>
+      </div>
+    </section>
+
+    <div id="match-layout" class="match-layout">
+      <aside class="species-sidebar" aria-label="宝可梦列表">
+        <div class="sidebar-heading">
+          <h2 id="species-list-title">待核对</h2>
+          <span id="species-list-count">0</span>
+        </div>
+        <div id="species-list" class="species-list"></div>
+      </aside>
+
+      <section id="workbench" class="workbench" aria-live="polite">
+        <div class="loading-state">正在读取两站卡牌索引…</div>
+      </section>
+    </div>
+
+    <section class="rules-dock" aria-label="简中卡包规则写入">
+      <div class="rules-summary">
+        <strong>简中卡包规则</strong>
+        <span id="rules-preview">读取现有规则中…</span>
+      </div>
+      <div class="rules-actions">
+        <button id="download-rules" class="button button-quiet" type="button" disabled>下载更新后的规则</button>
+        <button id="write-rules" class="button button-primary" type="button" disabled>写回 data/zh-cn-sets.json</button>
+      </div>
+    </section>
+    <p id="toast" class="toast" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="js/match.js" defer></script>
+</body>
+</html>

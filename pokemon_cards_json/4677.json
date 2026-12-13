@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4677,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4FC220E7E12B4E80ADC2F940E1E7DCF4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4FC220E7E12B4E80ADC2F940E1E7DCF4.png",
+        "evolveText": "1阶进化",
+        "cardName": "咕咕鸽",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "109/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P520",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之羽",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "起风",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "野鸽宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "520",
+        "pokedexText": "飞行速度不可小觑。无论飞到多远的地方，都会记得自己的主人和巢。",
+        "height": 0.6,
+        "weight": 15.0,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

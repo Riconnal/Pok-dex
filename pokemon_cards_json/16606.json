@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16606,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EE0D030834254C13AA75AC23890ADD82.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EE0D030834254C13AA75AC23890ADD82.png",
+        "evolveText": "1阶进化",
+        "cardName": "向日花怪",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "008/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P192",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "日光反射",
+                "abilityText": "造成对手所有宝可梦身上附着的【火】能量数量×60伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "60×"
+            },
+            {
+                "abilityName": "超级吸取",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "太阳宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0192",
+        "pokedexText": "由于要把沐浴到的阳光转换成能量，因此白天总是面朝着太阳的方向。",
+        "height": 0.8,
+        "weight": 8.5,
+        "illustratorName": [
+            "Ounishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

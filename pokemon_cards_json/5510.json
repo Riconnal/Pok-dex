@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5510,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0BE2CD8E26FB433181C16C233A0ED075.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0BE2CD8E26FB433181C16C233A0ED075.png",
+        "evolveText": "1阶进化",
+        "cardName": "坚果哑铃",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "080/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "8",
+        "yorenCode": "P598",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "嗡嗡挥打",
+                "abilityText": "造成这只宝可梦身上附有的【钢】能量数量×30点伤害。将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "8",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "刺球宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "598",
+        "pokedexText": "用尖刺刺裂岩壁之后，它会用触手的尖端接触裂缝吸收营养。",
+        "height": 1.0,
+        "weight": 110.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19296,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0077040AE9AC49B792AFD3702565E8FA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0077040AE9AC49B792AFD3702565E8FA.png",
+        "evolveText": "基础",
+        "cardName": "玛沙那",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "266/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P307",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冥想",
+                "abilityText": "回复这只宝可梦「20」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈击",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "冥想宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0307",
+        "pokedexText": "通过冥想提高精神力量后，就能让自己浮在空中。１天吃１个树果。",
+        "height": 0.6,
+        "weight": 11.2,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16204,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B743CC5ABD934E8DBBDCC914F49D7C65.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B743CC5ABD934E8DBBDCC914F49D7C65.png",
+        "evolveText": "2阶进化",
+        "cardName": "火焰鸡ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "038/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 320,
+        "attribute": "2",
+        "yorenCode": "Y1385",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "沸腾斗志",
+                "featureDesc": "在自己的回合可以使用1次。选择自己弃牌区中的1张基本能量，附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "燃烧旋踢",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "2,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

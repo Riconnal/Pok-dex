@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15801,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/87D5D6935D884FB7BFAA2C397AC59D06.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/87D5D6935D884FB7BFAA2C397AC59D06.png",
+        "evolveText": "基础",
+        "cardName": "哭哭面具",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "056/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P562",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥之眼",
+                "abilityText": "给对手的1只宝可梦身上，放置3个伤害指示物。",
+                "abilityCost": "5,5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "魂宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0562",
+        "pokedexText": "古代人的灵魂变成了宝可梦。为了寻找认得自己长相的人而在遗迹里徘徊。",
+        "height": 0.5,
+        "weight": 1.5,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

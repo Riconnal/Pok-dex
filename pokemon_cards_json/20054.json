@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20054,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/810F15F60ABC4951A0256506E55838FE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/810F15F60ABC4951A0256506E55838FE.png",
+        "evolveText": "1阶进化",
+        "cardName": "长毛猪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "103/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P221",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怪力",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "獠牙突刺",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "野猪宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0221",
+        "pokedexText": "全身被长长的体毛覆盖着，非常耐寒。它的冰牙在下雪时会变得更粗。",
+        "height": 1.1,
+        "weight": 55.8,
+        "illustratorName": [
+            "Aliya Chen"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

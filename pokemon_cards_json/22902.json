@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22902,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/93907347D31D4F428D7E2F6BB86480F7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/93907347D31D4F428D7E2F6BB86480F7.png",
+        "evolveText": "基础",
+        "cardName": "电电虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "113/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P595",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币，如果为反面，则这个招式失败。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "吸附宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0595",
+        "pokedexText": "生活在街上的电电虫学会了从民宅的插座吸取电力的方法。",
+        "height": 0.1,
+        "weight": 0.6,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

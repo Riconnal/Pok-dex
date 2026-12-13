@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18879,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C16D5D87864D42D6829C944A08B86ECD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C16D5D87864D42D6829C944A08B86ECD.png",
+        "evolveText": "2阶进化",
+        "cardName": "狂欢浪舞鸭",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "050/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "3",
+        "yorenCode": "P0914",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "快节奏",
+                "featureDesc": "在自己的回合，如果将自己的1张手牌放回牌库下方的话，则可使用1次。从牌库上方抽取卡牌，直到自己的手牌变为5张为止。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水炮飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "舞者宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0914",
+        "pokedexText": "会用充满异国风情的舞蹈来迷倒看者，然后挥舞以水构成的羽饰将其劈裂。",
+        "height": 1.8,
+        "weight": 61.9,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

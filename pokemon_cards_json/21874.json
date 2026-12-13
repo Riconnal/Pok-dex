@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21874,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5E8EF7F7B5DC4071A705BC4948FC99A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5E8EF7F7B5DC4071A705BC4948FC99A8.png",
+        "evolveText": "基础",
+        "cardName": "古剑豹",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "385/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/5jzmpowgK8i3zXKwqvteHNnHizsrchhT.png",
+        "commodityCode": "PROMOSVEVENT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P1002",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "埋入雪中",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将场上的竞技场放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冰柱环",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放回手牌。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "灾厄宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1002",
+        "pokedexText": "很久以前，丧命于剑下者的憎恨之情缠绕在雪上，变成了宝可梦。",
+        "height": 1.9,
+        "weight": 152.2,
+        "illustratorName": [
+            "toi8"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第五弹",
+                "commodityCode": "PROMOSVEVENT05"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

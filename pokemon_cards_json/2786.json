@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2786,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/796550C02A3B40CAB995FAF2E74699DB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/796550C02A3B40CAB995FAF2E74699DB.png",
+        "evolveText": "基础",
+        "cardName": "骑拉帝纳",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "066/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P487",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "次元钩爪",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将附着于对手战斗宝可梦身上的1个特殊能量，放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗黑",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "反抗宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "487",
+        "pokedexText": "据说栖息在位于这个世界背面的毁坏的世界里。那里所有的常规都与这个世界不同。",
+        "height": 6.9,
+        "weight": 650.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

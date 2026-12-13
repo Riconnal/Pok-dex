@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21688,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6550D4FAE4CE46E393CF328E61BA9330.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6550D4FAE4CE46E393CF328E61BA9330.png",
+        "evolveText": "基础",
+        "cardName": "梦幻ex",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "057/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "Y1191",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "记忆螺旋",
+                "featureDesc": "这只宝可梦可以使用自己备战宝可梦所拥有的全部招式。[需要满足使用招式所需能量。]"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "‌瞬移破坏",
+                "abilityText": "若希望，可以将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1476,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3B35F1F4918B48BCAC1CCC41A7841895.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3B35F1F4918B48BCAC1CCC41A7841895.png",
+        "evolveText": "基础",
+        "cardName": "索尔迦雷欧◇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "033/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "4",
+        "rarityText": "PR",
+        "hp": 160,
+        "attribute": "8",
+        "yorenCode": "Y391",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "璀璨星辰",
+                "abilityText": "将自己弃牌区中，与对手场上宝可梦数量相同个数的【钢】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "日冕冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "8,8,8,8",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "在1副卡组中只能放入1张同名的◇（棱镜之星）卡。这张卡牌不会被放入弃牌区，而会被放入放逐区。",
+        "pokemonCategory": "日轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "791",
+        "pokedexText": "据说是科斯莫古进化后的♂。当第３只眼浮现时，就会奔向其他世界。",
+        "height": 3.4,
+        "weight": 230.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "4"
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20827,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D3220337A964416CA881A3BC17ABFBE4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D3220337A964416CA881A3BC17ABFBE4.png",
+        "evolveText": "1阶进化",
+        "cardName": "虫甲圣ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "345/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/13/AvnBtAq4aLjSxp5npX4kIF7PHuRHNBnj.png",
+        "commodityCode": "PROMOGIFT04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 250,
+        "attribute": "1",
+        "yorenCode": "Y1639",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "颠倒抽取",
+                "abilityText": "从自己牌库下方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附着的能量数量×90伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动奖赏包 第四弹",
+                "commodityCode": "PROMOGIFT04"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

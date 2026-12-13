@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18001,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D42AB4FA78D1408B8C6E001A84D86608.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D42AB4FA78D1408B8C6E001A84D86608.png",
+        "evolveText": "基础",
+        "cardName": "火斑喵",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "020/30th-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/03/10/JDkMlms2Jjz4NZBPOdu3kJVa1qGbe4M9.png",
+        "commodityCode": "30th-P-01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P725",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰牙",
+                "abilityText": "令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,2",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "火猫宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0725",
+        "pokedexText": "通过理毛然后将积在腹中的落毛燃烧，喷出火焰。根据吐毛的方式不同，火焰也会变化。",
+        "height": 0.4,
+        "weight": 4.3,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30周年庆典 最初的伙伴特别插画闪卡套装 Vol.1",
+                "commodityCode": "30th-P-01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

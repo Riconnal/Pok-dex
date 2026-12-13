@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17751,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FA7374B82A394B679F3706CB2C2DBF1E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FA7374B82A394B679F3706CB2C2DBF1E.png",
+        "evolveText": "1阶进化",
+        "cardName": "大嘴蝠",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "123/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P042",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高速飞行",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "漆黑之刃",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "7,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "蝙蝠宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0042",
+        "pokedexText": "喜欢吸食生物的血液。据说也会把自己吸到的血分给肚子饿扁了的伙伴。",
+        "height": 1.6,
+        "weight": 55.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

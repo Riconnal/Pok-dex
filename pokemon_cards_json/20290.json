@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20290,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F287C965A03C4E549BF72684CC1CB31B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F287C965A03C4E549BF72684CC1CB31B.png",
+        "evolveText": "基础",
+        "cardName": "珍珠贝",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "057/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P366",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "贝壳压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-10」。",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "双壳贝宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0366",
+        "pokedexText": "珍珠贝的珍珠非常贵重。据说，其价值或许是大舌贝珍珠的１０倍以上。",
+        "height": 0.4,
+        "weight": 52.5,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

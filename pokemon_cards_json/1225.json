@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1225,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/488450E06A4F41138E413218C60E99E0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/488450E06A4F41138E413218C60E99E0.png",
+        "evolveText": "基础",
+        "cardName": "龟脚脚",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "138/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P688",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "分担",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "双手宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "688",
+        "pokedexText": "利用拉伸身体的反作用力提着岩石走路。在波浪拍打的海滩上吃冲上来的海藻。",
+        "height": 0.5,
+        "weight": 31.0,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

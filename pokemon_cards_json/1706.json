@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1706,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8CC00D6FF9D847F1A40E0F7CEF64A26B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8CC00D6FF9D847F1A40E0F7CEF64A26B.png",
+        "evolveText": "基础",
+        "cardName": "代欧奇希斯",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "121/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P386",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瞬移破坏",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "长矛俯冲",
+                "abilityText": "给对手的1只宝可梦，造成50点伤害。这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "ＤＮＡ宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "386",
+        "pokedexText": "宇宙病毒发生突变后变成了宝可梦。出现在极光的附近。",
+        "height": 1.7,
+        "weight": 60.8,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

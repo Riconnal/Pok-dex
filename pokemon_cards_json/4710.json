@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4710,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6E295E5781BA4956B13FB1403BC76E90.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6E295E5781BA4956B13FB1403BC76E90.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 踏冰人偶",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "007/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P866",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "除障",
+                "featureDesc": "只要这只宝可梦在场上，身上附有能量的自己所有的宝可梦，不受到对手宝可梦使用的招式的效果影响。（已经受到的效果，不会消失。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "三重旋转",
+                "abilityText": "抛掷3次硬币，造成正面次数×50点伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "喜剧演员宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "866",
+        "pokedexText": "踢踏舞的达人。会挥动手中的冰杖，向观众表演轻快的舞步。",
+        "height": 1.5,
+        "weight": 58.2,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

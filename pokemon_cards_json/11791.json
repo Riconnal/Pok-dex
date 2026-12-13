@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11791,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7AF44C95FCB4432F8F5EF33E017950CB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7AF44C95FCB4432F8F5EF33E017950CB.png",
+        "evolveText": "1阶进化",
+        "cardName": "钻角犀兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "112/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P112",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摔碎",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "领导力冲钻",
+                "abilityText": "在这个回合，如果从手牌使出了「坂木的领导力」的话，则追加造成140伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "pokemonCategory": "钻锥宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0112",
+        "pokedexText": "全身被铠甲般的皮肤保护着。甚至能在２０００度的熔岩里生存。",
+        "height": 1.9,
+        "weight": 120.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

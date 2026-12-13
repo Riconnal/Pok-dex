@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4313,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8830FC8368704B61A47E6F0D25E23908.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8830FC8368704B61A47E6F0D25E23908.png",
+        "evolveText": "基础",
+        "cardName": "苍响",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "147/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P888",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "咬碎",
+                "abilityText": "抛掷1次硬币如果为正面，则选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "金属利刃",
+                "abilityText": "选择附着于这只宝可梦身上的3个能量，放于弃牌区。",
+                "abilityCost": "8,8,8,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "强者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "888",
+        "pokedexText": "用过去使用的兵器武装自己。即使是超极巨化宝可梦，也能以一剑将之拿下。",
+        "height": 2.8,
+        "weight": 355.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

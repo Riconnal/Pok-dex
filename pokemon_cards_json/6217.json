@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6217,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CED58A10D2734296BFB96CC26F1361B2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CED58A10D2734296BFB96CC26F1361B2.png",
+        "evolveText": "2阶进化",
+        "cardName": "帝牙海狮",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "033/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "3",
+        "yorenCode": "P365",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极光束",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "冰雹牢笼",
+                "abilityText": "将附着于这只宝可梦身上的2个能量放于弃牌区，使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "破冰宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "365",
+        "pokedexText": "用强壮的獠牙粉碎浮冰。丰厚的脂肪可以反弹敌人的攻击。",
+        "height": 1.4,
+        "weight": 150.6,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

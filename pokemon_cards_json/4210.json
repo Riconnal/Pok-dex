@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4210,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F9270B6C069A4C1EB41FC7A7E5744BF6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F9270B6C069A4C1EB41FC7A7E5744BF6.png",
+        "evolveText": "基础",
+        "cardName": "鲤鱼王",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "044/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P129",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "跃起逃脱",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "129",
+        "pokedexText": "力量和速度几乎都不行。是世界上最弱最可怜的宝可梦。",
+        "height": 0.9,
+        "weight": 10.0,
+        "illustratorName": [
+            "kanahei"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11154,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4C6281EFC4FD4F5CBF9380245A55E4A9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4C6281EFC4FD4F5CBF9380245A55E4A9.png",
+        "evolveText": "1阶进化",
+        "cardName": "音箱蟀",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "067/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/15/09/8YtXN9qIqxbZKlInneidlD2RlyFhekFp.png",
+        "commodityCode": "CSZC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P402",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "弥漫旋律",
+                "featureDesc": "只要这只宝可梦在场上，自己场上的所有【草】宝可梦（除「音箱蟀」外）的最大HP，各增加「40」点。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "蟋蟀宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "402",
+        "pokedexText": "用旋律表达感情。学者们正在研究旋律的规律性。",
+        "height": 1.0,
+        "weight": 25.5,
+        "illustratorName": [
+            "Nurikabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收藏周边礼盒 百变宝盒",
+                "commodityCode": "CSZC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

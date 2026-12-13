@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15512,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/648D2A6B7445459BA0CC9E9D535381C8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/648D2A6B7445459BA0CC9E9D535381C8.png",
+        "evolveText": "1阶进化",
+        "cardName": "胖可丁",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "058/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P040",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "气球治疗",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中的1张「治疗能量」，附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "气球宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0040",
+        "pokedexText": "拥有细腻的毛皮。注意别惹它生气，否则它会不断膨胀并向你压过来。",
+        "height": 1.0,
+        "weight": 12.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

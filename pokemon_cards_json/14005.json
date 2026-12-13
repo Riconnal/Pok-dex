@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14005,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D59B154BB3374734B12086D0BAE9C282.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D59B154BB3374734B12086D0BAE9C282.png",
+        "evolveText": "基础",
+        "cardName": "黑暗鸦",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "078/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P198",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "旋转折返",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "团结之翼",
+                "abilityText": "造成自己弃牌区中，拥有招式「团结之翼」的宝可梦的张数×20伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "黑暗宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0198",
+        "pokedexText": "人们相信晚上看到它就会发生不吉利的事。因此，它是受人忌讳的宝可梦。",
+        "height": 0.5,
+        "weight": 2.1,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

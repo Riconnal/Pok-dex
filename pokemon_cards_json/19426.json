@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19426,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A8D148F56CEF4C98874A3610F8FE8198.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A8D148F56CEF4C98874A3610F8FE8198.png",
+        "evolveText": "基础",
+        "cardName": "固拉多",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "089/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P383",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "力量暴涨",
+                "abilityText": "选择自己手牌中的1张「基本【斗】能量」，附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "熔岩净化",
+                "abilityText": "将自己场上宝可梦身上附着的最多4张能量放于弃牌区，造成其张数×60伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "大陆宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0383",
+        "pokedexText": "与盖欧卡殊死战斗后，便一直沉睡着。被称为大地化身的传说的宝可梦。",
+        "height": 3.5,
+        "weight": 950.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

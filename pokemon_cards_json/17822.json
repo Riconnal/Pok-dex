@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17822,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BFBDB3BD187841BE9406E20C47ACBDD1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BFBDB3BD187841BE9406E20C47ACBDD1.png",
+        "evolveText": "基础",
+        "cardName": "电萤虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "005/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P0313",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速信号",
+                "abilityText": "这个招式，即使是先攻玩家的最初回合也可以使用。选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "合作攻击",
+                "abilityText": "如果自己的备战区中有「甜甜萤」的话，则追加造成60伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "萤火虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0313",
+        "pokedexText": "会闪烁臀部的光来和伙伴交流。非常喜欢甜甜萤放出的甜甜香气。",
+        "height": 0.7,
+        "weight": 17.7,
+        "illustratorName": [
+            "Orca"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

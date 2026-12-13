@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21222,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B3AA18150B43445DB107671DD8C7CB5A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B3AA18150B43445DB107671DD8C7CB5A.png",
+        "evolveText": "1阶进化",
+        "cardName": "诅咒娃娃",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "027/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P354",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咒术言语",
+                "abilityText": "对手选择对手自己的3张手牌，放回牌库并重洗牌库。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幽魂射击",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "布偶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0354",
+        "pokedexText": "怨念积存在被丢弃的布偶里，从而变为了宝可梦。可以在昏暗的巷子里发现它。",
+        "height": 1.1,
+        "weight": 12.5,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

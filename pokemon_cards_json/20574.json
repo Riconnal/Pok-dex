@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20574,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A6EA63F3FBD840D3A6D96DF2423BA005.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A6EA63F3FBD840D3A6D96DF2423BA005.png",
+        "evolveText": "2阶进化",
+        "cardName": "N的齿轮怪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "158/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "8",
+        "yorenCode": "P0601",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "磁力爆破",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "三重粉碎",
+                "abilityText": "抛掷3次硬币，造成正面次数×120伤害。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "120×"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0601",
+        "pokedexText": "会从尖刺的前端发出强力电击。红色核心里填充着非常多的能量。",
+        "height": 0.6,
+        "weight": 81.0,
+        "illustratorName": [
+            "matazo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

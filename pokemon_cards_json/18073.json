@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18073,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8AAE6E8D84974F668768A487830C3E54.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8AAE6E8D84974F668768A487830C3E54.png",
+        "evolveText": "基础",
+        "cardName": "花舞鸟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "008/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P741",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量辅助",
+                "abilityText": "选择自己弃牌区中最多2张基本能量，附着于1只备战宝可梦身上。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火苗",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0741",
+        "pokedexText": "吸食了朱红色花蜜的样子。会踩着热情的舞步，卷起猛烈的火焰。",
+        "height": 0.6,
+        "weight": 3.4,
+        "illustratorName": [
+            "Heisuke Kitazawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

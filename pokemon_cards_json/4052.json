@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4052,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/64CD0D7CFF8A4B1CACC0352D8D8A6802.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/64CD0D7CFF8A4B1CACC0352D8D8A6802.png",
+        "evolveText": "2阶进化",
+        "cardName": "麻麻鳗鱼王",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "044/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "4",
+        "yorenCode": "P604",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "紧咬不放",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "真空伏特",
+                "abilityText": "若希望，追加造成80点伤害。在这种情况下，给自己的1只宝可梦，也造成80点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "604",
+        "pokedexText": "用吸盘一样的嘴巴吸住猎物，并从刺入的牙齿中释放电流，使对方触电。",
+        "height": 2.1,
+        "weight": 80.5,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

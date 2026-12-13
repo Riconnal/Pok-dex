@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 800,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A6A24ACD5A84E5A96C0FDF64568E7CB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A6A24ACD5A84E5A96C0FDF64568E7CB.png",
+        "evolveText": "基础",
+        "cardName": "圆陆鲨",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "045/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "6",
+        "yorenCode": "P443",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "觉醒",
+                "abilityText": "从自己的牌库中选择1张从这只宝可梦进化而来的卡牌，放于这只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "陆鲨宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "443",
+        "pokedexText": "潜伏在地洞内，如果有猎物或敌人经过，就会扑出来咬住。有时会用力过猛牙齿豁掉。",
+        "height": 0.7,
+        "weight": 20.5,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4192,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E92C5256F9B84AEC91A5599249632A13.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E92C5256F9B84AEC91A5599249632A13.png",
+        "evolveText": "基础",
+        "cardName": "席多蓝恩",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "026/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P485",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰牙",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "愤怒闪焰",
+                "abilityText": "追加造成放置于这只宝可梦身上的伤害指示物数量×10点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "火山口宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "485",
+        "pokedexText": "像熔岩般沸腾的血液在体内流动着。栖息在火山的洞穴里。",
+        "height": 1.7,
+        "weight": 430.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

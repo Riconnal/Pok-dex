@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21865,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DC461C471ADB48B8AEC444875CEE2C58.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DC461C471ADB48B8AEC444875CEE2C58.png",
+        "evolveText": "2阶进化",
+        "cardName": "象牙猪ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "376/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/13/dDv2Mkfxrt9r8Rs97A99FQQQbvMFZ9jj.png",
+        "commodityCode": "MISSION10",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 340,
+        "attribute": "6",
+        "yorenCode": "Y1585",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "猛犸搬运",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的1张宝可梦，在给对手看过之后加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "轰隆行进",
+                "abilityText": "追加造成自己备战区中的【2阶进化】宝可梦数量×40伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "180+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0473",
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第十弹",
+                "commodityCode": "MISSION10"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2491,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E0ADE81E73CD48D58A2170D11244D934.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E0ADE81E73CD48D58A2170D11244D934.png",
+        "evolveText": "2阶进化",
+        "cardName": "波士可多拉",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "099/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "8",
+        "yorenCode": "P306",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "坚硬压制",
+                "abilityText": "在下一个对手的回合，当这只宝可梦受到招式的伤害时，将8个伤害指示物放置于使用了招式的宝可梦身上。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "终极冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "8,11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "铁铠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "306",
+        "pokedexText": "会把一整座山都当做自己领地。伤痕越多的波士可多拉经历的战斗就越多，所以不能轻视。",
+        "height": 2.1,
+        "weight": 360.0,
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

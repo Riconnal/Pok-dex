@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12943,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B6E330B9E7C94C5D8952F602034FC935.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B6E330B9E7C94C5D8952F602034FC935.png",
+        "evolveText": "基础",
+        "cardName": "粉蝶虫",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "007/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "1",
+        "yorenCode": "P664",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "适应进化",
+                "featureDesc": "这只宝可梦，即使是最初的自己的回合，以及刚被放出的回合也可进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "喷粉宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0664",
+        "pokedexText": "会撒出毒粉赶走敌人。依据栖息的土地不同，它吃的植物也会不同。",
+        "height": 0.3,
+        "weight": 2.5,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10394,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CA9C0EC352764A3A858F36751C0C605A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CA9C0EC352764A3A858F36751C0C605A.png",
+        "evolveText": "基础",
+        "cardName": "扒手猫",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "091/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P509",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱抓",
+                "abilityText": "抛掷3次硬币，造成正面次数×10点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "坏心眼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "509",
+        "pokedexText": "为了要看见人们困扰的样子而去偷盗他们的物品。和狡小狐是竞争对手。",
+        "height": 0.4,
+        "weight": 10.1,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

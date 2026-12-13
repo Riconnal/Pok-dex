@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2814,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6F190AAC462F4459A93FF165BD2C589D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6F190AAC462F4459A93FF165BD2C589D.png",
+        "evolveText": "1阶进化",
+        "cardName": "化石翼龙GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "094/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "6",
+        "yorenCode": "Y348",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "原始之风",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手的【基础】宝可梦使用招式所需能量，就会增加1个【无】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "岩石粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "疯狂俯冲GX",
+                "abilityText": "造成对手战斗宝可梦身上附有的能量数量×50点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "6",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

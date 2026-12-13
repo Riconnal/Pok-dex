@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13364,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3EA7F94009F84EBAB76A332B8D546E45.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3EA7F94009F84EBAB76A332B8D546E45.png",
+        "evolveText": "1阶进化",
+        "cardName": "冻脊龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "041/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P0997",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之鳍",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "冰霜粉碎",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "冰鳍宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0997",
+        "pokedexText": "会冻结周围的空气，以冰之面罩来保护脸部，并将背鳍变为冰剑。",
+        "height": 0.8,
+        "weight": 30.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

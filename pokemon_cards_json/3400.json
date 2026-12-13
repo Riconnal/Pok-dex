@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3400,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9BD19295735845F0963E287F30A58FD3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9BD19295735845F0963E287F30A58FD3.png",
+        "evolveText": "基础",
+        "cardName": "闪耀阿尔宙斯",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "009/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/1VhamQKpG01wsr5I9pu35ZEkamXlFY8L.png",
+        "commodityCode": "CSMJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "Y412",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "神话守护",
+                "featureDesc": "只要这只宝可梦在战斗场上，自己所有的备战宝可梦，不会受到对手招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "终极箭矢",
+                "abilityText": "给对手的所有宝可梦，各造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "创造宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "493",
+        "pokedexText": "神奥神话里说，它从蛋中现身，并创造出了整个世界。",
+        "height": 3.2,
+        "weight": 320.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒：闪耀宝可梦",
+                "commodityCode": "CSMJC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10703,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF10875DA1474DFC97C528A8EEE34B82.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF10875DA1474DFC97C528A8EEE34B82.png",
+        "evolveText": "1阶进化",
+        "cardName": "猫鼬探长",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "118/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P735",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蹲守头击",
+                "abilityText": "在上一个对手的回合，如果对手的战斗宝可梦，是从备战区被放于战斗场上的话，则追加造成120点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "撞倒",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "蹲守宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "735",
+        "pokedexText": "忍耐力非常强，但如果见到它爱吃的小拉达，就会忘乎所以地扑过去。",
+        "height": 0.7,
+        "weight": 14.2,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19856,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A671F92838043A0A1EAE3A3FDE8AA78.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A671F92838043A0A1EAE3A3FDE8AA78.png",
+        "evolveText": "基础",
+        "cardName": "索罗亚",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "110/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P570",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "双重抓",
+                "abilityText": "抛掷2次硬币，造成正面次数×20伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "恶狐宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0570",
+        "pokedexText": "会幻化成人类或其他宝可梦。通过隐藏自己的本来面貌来保护自己不受危险侵害。",
+        "height": 0.7,
+        "weight": 12.5,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

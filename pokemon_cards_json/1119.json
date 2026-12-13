@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1119,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2992126E97684C429EB3BE0870DD018D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2992126E97684C429EB3BE0870DD018D.png",
+        "evolveText": "1阶进化",
+        "cardName": "风速狗",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "032/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P059",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烧焦",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "火焰风暴",
+                "abilityText": "将附着于这只宝可梦身上的3个【火】能量，放于弃牌区。",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "pokemonCategory": "传说宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "059",
+        "pokedexText": "在东方的古代传说中也会出现。充满威严，强壮而又美丽的宝可梦。",
+        "height": 1.9,
+        "weight": 155.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

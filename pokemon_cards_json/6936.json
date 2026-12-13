@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6936,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/13BAD2F97BFB4760A6105D75FB24DD1D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/13BAD2F97BFB4760A6105D75FB24DD1D.png",
+        "evolveText": "基础",
+        "cardName": "黑马蕾冠王V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "137/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "5",
+        "yorenCode": "Y680",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暗影迷雾",
+                "abilityText": "在下一个对手的回合，对手无法从手牌使出并附着「特殊能量」也无法放置「竞技场」。",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "星碎",
+                "abilityText": "给对手的2只宝可梦身上，各放置5个伤害指示物。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

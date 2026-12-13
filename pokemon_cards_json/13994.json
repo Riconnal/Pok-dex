@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13994,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/82565E1D34754441AF48253A834C7668.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/82565E1D34754441AF48253A834C7668.png",
+        "evolveText": "1阶进化",
+        "cardName": "奇鲁莉安",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "067/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P281",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附着的能量数量×20伤害。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "感情宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0281",
+        "pokedexText": "可以通过操纵精神力量扭曲周围的空间来看清未来。",
+        "height": 0.8,
+        "weight": 20.2,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

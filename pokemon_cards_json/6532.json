@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6532,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8A0A4C7E92BB40EB91E6C96CFFFC6320.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8A0A4C7E92BB40EB91E6C96CFFFC6320.png",
+        "evolveText": "2阶进化",
+        "cardName": "轰擂金刚猩",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "016/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "1",
+        "yorenCode": "P812",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "树木吸取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "怒涛连打",
+                "abilityText": "将附着于自己场上宝可梦身上的任意数量的能量放于弃牌区，追加造成其张数×30点伤害。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "鼓手宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "812",
+        "pokedexText": "打鼓技巧最高超的那一只会成为首领。性情温和，重视族群的和谐相处。",
+        "height": 2.1,
+        "weight": 90.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

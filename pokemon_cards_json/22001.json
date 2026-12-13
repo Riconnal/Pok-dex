@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22001,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E12F80D47DD543EBBD5E2E1E8C4041DD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E12F80D47DD543EBBD5E2E1E8C4041DD.png",
+        "evolveText": "基础",
+        "cardName": "竹兰的圆陆鲨",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "018/054",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/sRMfzARySQ9SwEoCCrtzT2qzdHa0lazZ.png",
+        "commodityCode": "CSVH6C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P0443",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩石投射",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "陆鲨宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0443",
+        "pokedexText": "潜伏在地洞内，如果有猎物或敌人经过，就会扑出来咬住。有时会用力过猛牙齿豁掉。",
+        "height": 0.7,
+        "weight": 20.5,
+        "illustratorName": [
+            "Tomomi Ozaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦",
+                "commodityCode": "CSVH6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

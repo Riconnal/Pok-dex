@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20490,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/02049E7FDE084C8B854957920BB54D65.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/02049E7FDE084C8B854957920BB54D65.png",
+        "evolveText": "1阶进化",
+        "cardName": "樱花鱼",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "059/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P368",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "渐强波",
+                "abilityText": "造成这只宝可梦身上附着的【水】能量数量×30伤害。若希望，可以在造成伤害前，选择自己手牌中任意数量的「基本【水】能量」，附着于这只宝可梦身上。",
+                "abilityCost": "3",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "南海宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0368",
+        "pokedexText": "吸食猎物的体液。剩下的肉会沉入海底，成为其他宝可梦的食物。",
+        "height": 1.8,
+        "weight": 22.6,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

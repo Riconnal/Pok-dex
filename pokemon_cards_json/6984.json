@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6984,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9DEE6F2852DC475F9A00CD3033A34430.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9DEE6F2852DC475F9A00CD3033A34430.png",
+        "evolveText": "基础",
+        "cardName": "喇叭芽",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "003/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P069",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液冲击",
+                "abilityText": "如果对手的战斗宝可梦处于【中毒】状态的话，则追加造成40点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "花宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "069",
+        "pokedexText": "因为花苞长得像人脸，所以私底下它被说成是某种传说中的风茄。",
+        "height": 0.7,
+        "weight": 4.0,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

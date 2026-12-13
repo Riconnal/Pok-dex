@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22891,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8D181D2B2FE04E7C83B957449A7BDF27.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8D181D2B2FE04E7C83B957449A7BDF27.png",
+        "evolveText": "基础",
+        "cardName": "水水獭",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "102/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P501",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3,3",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "海獭宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0501",
+        "pokedexText": "用腹部的扇贝贝战斗。抵挡住攻击后，会立马切斩反击。",
+        "height": 0.5,
+        "weight": 5.9,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

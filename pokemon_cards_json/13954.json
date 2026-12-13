@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13954,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B0D0CEB0E558446BB61E988E0C50D771.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B0D0CEB0E558446BB61E988E0C50D771.png",
+        "evolveText": "基础",
+        "cardName": "花岩怪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "027/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P442",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "漆黑灾祸",
+                "featureDesc": "只要这只宝可梦在场上，双方场上【基础】宝可梦的「宝可梦【V】」的特性，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "瞬间消失",
+                "abilityText": "将这只宝可梦，以及放于其身上的所有卡牌，放回手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "封印宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0442",
+        "pokedexText": "总是作恶多端，不料有一天本体被神奇的法术绑缚在了楔石上。",
+        "height": 1.0,
+        "weight": 108.0,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

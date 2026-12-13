@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2631,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EF805F1B6E6A45DFA6A6EDD22C340565.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EF805F1B6E6A45DFA6A6EDD22C340565.png",
+        "evolveText": "基础",
+        "cardName": "拳海参",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "052/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P771",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "将自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "惊愕拳",
+                "abilityText": "与对手玩家猜拳，如果自己赢了则追加造成60点伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "海参宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "771",
+        "pokedexText": "扔拳海参的文化始于将冲上岸的拳海参扔回海里这个习俗。",
+        "height": 0.3,
+        "weight": 1.2,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

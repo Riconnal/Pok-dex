@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7316,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F44DDBA908334CE3854307401FBD4044.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F44DDBA908334CE3854307401FBD4044.png",
+        "evolveText": "2阶进化",
+        "cardName": "索尔迦雷欧",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "015/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "8",
+        "yorenCode": "P791",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "疾赴",
+                "featureDesc": "如果这只宝可梦在备战区的话，则在自己的回合可以使用1次。将这只宝可梦与自己的战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "日光喷涌",
+                "abilityText": "选择自己弃牌区中最多2张基本能量，附着于1只备战宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "日轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "791",
+        "pokedexText": "在遥远过去的文献里，以吞食太阳之兽为名留下了记录。",
+        "height": 3.4,
+        "weight": 230.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

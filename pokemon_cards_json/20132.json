@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20132,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/45839CE6E9534F54AB204ED98417634B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/45839CE6E9534F54AB204ED98417634B.png",
+        "evolveText": "1阶进化",
+        "cardName": "音波龙",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "181/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P715",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "调谐回响",
+                "featureDesc": "如果自己的手牌与对手的手牌张数相同的话，则将这只宝可梦使用「恐慌嗥鸣」所需能量全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "恐慌嗥鸣",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "音波宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0715",
+        "pokedexText": "发出的超音波连巨大的岩石都能碎成粉末。是性情残忍的宝可梦。",
+        "height": 1.5,
+        "weight": 85.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

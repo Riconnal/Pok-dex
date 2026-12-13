@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10168,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8898A60B6A6941F4B3BE1B3E14A37641.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8898A60B6A6941F4B3BE1B3E14A37641.png",
+        "evolveText": "基础",
+        "cardName": "蚊香蝌蚪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "016/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P060",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "跃起躲避",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "蝌蚪宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "060",
+        "pokedexText": "比起走路更擅长游泳。腹部旋涡状的花纹其实是透过皮肤看到的部分内脏。",
+        "height": 0.6,
+        "weight": 12.4,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "绘梦点睛 水生态手办套装",
+                "commodityCode": "151PROMOf2"
+            },
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

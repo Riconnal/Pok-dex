@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17109,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/912490902533422FB8847F6345B732BF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/912490902533422FB8847F6345B732BF.png",
+        "evolveText": "基础",
+        "cardName": "煤炭龟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "06 04/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P324",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "甲壳冲撞",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "火焰旋涡",
+                "abilityText": "选择这只宝可梦身上附着的2个能量，放于弃牌区。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0324",
+        "pokedexText": "煤炭是其能量的来源。在煤炭龟栖息着的山里，沉睡着大量的煤炭。",
+        "height": 0.5,
+        "weight": 80.4,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

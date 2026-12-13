@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10423,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7E919F39D09144BD8FFCFC134278BD07.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7E919F39D09144BD8FFCFC134278BD07.png",
+        "evolveText": "基础",
+        "cardName": "树枕尾熊",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "120/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P775",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "空欢喜",
+                "featureDesc": "如果这只宝可梦处于【睡眠】状态的话，则即使受到对手宝可梦的招式的伤害而【昏厥】，对手也无法拿取奖赏卡。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "瘫倒",
+                "abilityText": "使这只宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "半梦半醒宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "775",
+        "pokedexText": "到死都一直是睡着的状态，是因为吃的叶子里含有类似麻醉药的成分。",
+        "height": 0.4,
+        "weight": 19.9,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 759,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/47908FA7A95C4DE5AF99168A22E1AF39.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/47908FA7A95C4DE5AF99168A22E1AF39.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 九尾",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "004/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P038",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "光之结界",
+                "featureDesc": "这只宝可梦，不会受到对手「宝可梦GX・EX」的招式的伤害和效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "极光束",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "038",
+        "pokedexText": "从体毛中生出冰粒，泼向敌人。如果惹恼它，一瞬间就会被冰镇。",
+        "height": 1.1,
+        "weight": 19.9,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

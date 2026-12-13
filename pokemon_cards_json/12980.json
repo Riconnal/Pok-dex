@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12980,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/374B59BF0B5E4C699FF08C8801CD577A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/374B59BF0B5E4C699FF08C8801CD577A.png",
+        "evolveText": "基础",
+        "cardName": "电海燕",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "048/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P0940",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "扬风",
+                "abilityText": "对手将其所有的手牌放回牌库并重洗牌库。然后，对手从牌库上方抽取4张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "振翅",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "海燕宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0940",
+        "pokedexText": "当翅膀的骨头受到风吹时，就能制造电力。会冲进海里让猎物触电后将其捕获。",
+        "height": 0.4,
+        "weight": 3.6,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

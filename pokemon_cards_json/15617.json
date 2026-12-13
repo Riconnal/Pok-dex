@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15617,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/87FA81E69BB849BEB68EEB7FCDED7B99.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/87FA81E69BB849BEB68EEB7FCDED7B99.png",
+        "evolveText": "基础",
+        "cardName": "丑丑鱼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "030/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P349",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抽上",
+                "abilityText": "选择自己牌库中1张能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0349",
+        "pokedexText": "虽然外表丑陋，但拥有顽强的生命力，只要少量的水就能存活。",
+        "height": 0.6,
+        "weight": 7.4,
+        "illustratorName": [
+            "Tetsu Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17504,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8A2BF69E62514ED4B6E28CE69DB350C0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8A2BF69E62514ED4B6E28CE69DB350C0.png",
+        "evolveText": "基础",
+        "cardName": "阿勃梭鲁",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "127/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P359",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "狂徒坠落",
+                "abilityText": "如果自己场上有3个及以上【恶】能量的话，则追加造成50伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "灾祸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0359",
+        "pokedexText": "如风一般在山野中奔跑。能用它像弓一样的角来感知自然灾害的预兆。",
+        "height": 1.2,
+        "weight": 47.0,
+        "illustratorName": [
+            "rika"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

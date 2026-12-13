@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15268,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/554E87D0E69943899198B56CA594C459.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/554E87D0E69943899198B56CA594C459.png",
+        "evolveText": "2阶进化",
+        "cardName": "巴布土拨",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "006/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HkGgdxKqFsA3H9Kb8ryTuLlfmDRodfn4.png",
+        "commodityCode": "CSVH3pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P0923",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "起电",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的1张「基本【雷】能量」，附着于这只宝可梦身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "电气肉球",
+                "abilityText": "将这只宝可梦身上附着的能量，全部放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "230"
+            }
+        ],
+        "pokemonCategory": "押掌宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0923",
+        "pokedexText": "蓬松的体毛是蓄电池。可以储存与电动汽车等量的电力。",
+        "height": 0.9,
+        "weight": 41.0,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠 奖赏包",
+                "commodityCode": "CSVH3pC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

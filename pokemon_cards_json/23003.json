@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23003,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EA8EE87D290F4D7B8B1494B3506A1BB6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EA8EE87D290F4D7B8B1494B3506A1BB6.png",
+        "evolveText": "1阶进化",
+        "cardName": "地幔岩",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "044/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P525",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "击落",
+                "abilityText": "如果对手战斗宝可梦的抗性为【斗】属性的话，则追加造成50伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "力量宝石",
+                "abilityText": "none",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "矿石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0525",
+        "pokedexText": "充满能量时，橙色的结晶会闪闪发光。会在洞穴中寻找地下水。",
+        "height": 0.9,
+        "weight": 102.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

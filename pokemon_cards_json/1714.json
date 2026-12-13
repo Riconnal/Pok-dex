@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1714,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/963F4672A15E4A21A4D37DD002729EC7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/963F4672A15E4A21A4D37DD002729EC7.png",
+        "evolveText": "基础",
+        "cardName": "破破舵轮",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "129/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P781",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "海藻打捞",
+                "abilityText": "将自己的弃牌区中的1张训练家，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "狂乱挥打",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "碎藻宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "781",
+        "pokedexText": "缠绕着绿色的海藻，抢夺并吸取生命气息。光喜欢吃吼鲸王那样的大型生物，会攻击它们。",
+        "height": 3.9,
+        "weight": 210.0,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

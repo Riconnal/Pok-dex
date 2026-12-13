@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13474,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3FFED0061E88425AA22045922FE0970B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3FFED0061E88425AA22045922FE0970B.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛力露丽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "035/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P184",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泡沫吸取",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "3,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "摔打",
+                "abilityText": "抛掷2次硬币，造成正面次数×100伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "100×"
+            }
+        ],
+        "pokemonCategory": "水兔宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0184",
+        "pokedexText": "长长的耳朵是灵敏的感应器。通过聆听水中的声音，能分辨出是什么在动。",
+        "height": 0.8,
+        "weight": 28.5,
+        "illustratorName": [
+            "En Morikura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

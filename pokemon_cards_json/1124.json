@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1124,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AD5C13F222524A078EEEAAEC9B9362A4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AD5C13F222524A078EEEAAEC9B9362A4.png",
+        "evolveText": "基础",
+        "cardName": "席多蓝恩",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "037/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P485",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "火球",
+                "abilityText": "给对手的1只备战宝可梦，也造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "高温火箭炮",
+                "abilityText": "将自己牌库上方5张卡牌放于弃牌区。",
+                "abilityCost": "2,2,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "火山口宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "485",
+        "pokedexText": "像熔岩般沸腾的血液在体内流动着。栖息在火山的洞穴里。",
+        "height": 1.7,
+        "weight": 430.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

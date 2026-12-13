@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22521,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8409C68DB931447296C8BBDBCFA2B3AD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8409C68DB931447296C8BBDBCFA2B3AD.png",
+        "evolveText": "基础",
+        "cardName": "驹刀小兵",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "066/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P624",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "穷追不舍",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦无法撤退。",
+                "abilityCost": "8",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "利器宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0624",
+        "pokedexText": "全身都是刀的宝可梦。如果在战斗中损伤了刀刃，就会用河滩的石头打磨。",
+        "height": 0.5,
+        "weight": 10.2,
+        "illustratorName": [
+            "Oku"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

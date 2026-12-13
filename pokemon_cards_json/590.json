@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 590,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4D3453661F794E5CB9B17ADF5CA8EFB8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4D3453661F794E5CB9B17ADF5CA8EFB8.png",
+        "evolveText": "基础",
+        "cardName": "恶食大王",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "159/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 160,
+        "attribute": "7",
+        "yorenCode": "P799",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "国王山谷",
+                "abilityText": "如果自己的剩余奖赏卡张数为6张、4张、2张的话，则将自己牌库上方10张卡牌放于弃牌区。",
+                "abilityCost": "7,7,7,7",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "异食宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "799",
+        "pokedexText": "危险生物，究极异兽的一种。好像一直都在吃着什么，但不知为何从没发现过粪便。",
+        "height": 5.5,
+        "weight": 888.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

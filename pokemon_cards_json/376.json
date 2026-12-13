@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 376,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/09519080CF4247D1AF1A7B115E7C55C7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/09519080CF4247D1AF1A7B115E7C55C7.png",
+        "evolveText": "1阶进化",
+        "cardName": "双剑鞘",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "088/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P680",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "道具击落",
+                "abilityText": "造成双方场上宝可梦身上放有的「宝可梦道具」数量×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "刀剑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "680",
+        "pokedexText": "要抵挡住２把剑发出的复杂的连续攻击，即便是用剑高手也不可能。",
+        "height": 0.8,
+        "weight": 4.5,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

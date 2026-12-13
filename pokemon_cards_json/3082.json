@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3082,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/91F07796CA05415F94F4F77F4E1A7AD7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/91F07796CA05415F94F4F77F4E1A7AD7.png",
+        "evolveText": "基础",
+        "cardName": "小狮狮",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "035/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P667",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "火之尾",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "幼狮宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "667",
+        "pokedexText": "小时候会与伙伴们群居生活。一旦自己能捕猎后，就会被赶出群体独立生活。",
+        "height": 0.6,
+        "weight": 13.5,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

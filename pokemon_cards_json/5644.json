@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5644,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/52AB8D2815AC4BABB565D0E654BD1C77.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/52AB8D2815AC4BABB565D0E654BD1C77.png",
+        "evolveText": "基础",
+        "cardName": "藏玛然特",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "085/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P889",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-20」。",
+                "abilityCost": "8,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "力量突进",
+                "abilityText": "抛掷1次硬币如果为反面，则在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "强者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "889",
+        "pokedexText": "能够反弹一切的攻击，因此被称为格斗王之盾，受到人们的畏惧与尊崇。",
+        "height": 2.9,
+        "weight": 785.0,
+        "illustratorName": [
+            "Hideki Ishikawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

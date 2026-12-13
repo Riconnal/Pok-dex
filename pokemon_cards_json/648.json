@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 648,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5BAA7841CF4A43CBBFC91BF3E103AADB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5BAA7841CF4A43CBBFC91BF3E103AADB.png",
+        "evolveText": "基础",
+        "cardName": "壶壶",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "013/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P213",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "生榨",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将自己牌库中最多3张基本能量，放于弃牌区。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "能量饮料",
+                "abilityText": "将自己弃牌区中的2张基本能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "发酵宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "213",
+        "pokedexText": "甲壳里储存着树果。为了避免受到袭击，它会一动不动地躲在岩石下面。",
+        "height": 0.6,
+        "weight": 20.5,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

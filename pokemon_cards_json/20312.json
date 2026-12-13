@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20312,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A72C616606DB4957A61EF8E1633BC31D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A72C616606DB4957A61EF8E1633BC31D.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的引梦貘人",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "084/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P0097",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神射击",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "备战操纵",
+                "abilityText": "对手抛掷与对手自己备战宝可梦数量相同次数的硬币。给对手的战斗宝可梦造成反面次数×80伤害。这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "80×"
+            }
+        ],
+        "pokemonCategory": "催眠宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0097",
+        "pokedexText": "据说对手与它视线相对时，它就会使出催眠术等多种多样的超能力。",
+        "height": 1.6,
+        "weight": 75.6,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

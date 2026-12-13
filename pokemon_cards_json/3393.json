@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3393,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/10F44C87849A490398A5FB6603BDDF81.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/10F44C87849A490398A5FB6603BDDF81.png",
+        "evolveText": "基础",
+        "cardName": "闪耀盖诺赛克特",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "002/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/1VhamQKpG01wsr5I9pu35ZEkamXlFY8L.png",
+        "commodityCode": "CSMJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "Y405",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "能量重载",
+                "featureDesc": "在自己的回合可以使用1次。将1个附着于自己场上宝可梦身上的【草】能量，转附于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "盖诺爆破",
+                "abilityText": "追加造成这只宝可梦身上附有的【草】能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "古生代宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "649",
+        "pokedexText": "被等离子队改造过的古代的虫宝可梦。背上的大炮力量得到了提升。",
+        "height": 1.5,
+        "weight": 82.5,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒：闪耀宝可梦",
+                "commodityCode": "CSMJC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

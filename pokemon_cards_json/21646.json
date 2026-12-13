@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21646,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/63F15CB3DF40472AA7BE62B800E1593F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/63F15CB3DF40472AA7BE62B800E1593F.png",
+        "evolveText": "2阶进化",
+        "cardName": "甲贺忍蛙ex",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "015/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 300,
+        "attribute": "3",
+        "yorenCode": "Y1247",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "隐秘斩",
+                "abilityText": "给对手的1只宝可梦造成其身上放置的伤害指示物数量×30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水流利刃",
+                "abilityText": "none",
+                "abilityCost": "3,3",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2919,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1526D7EFB2364A898EC56F27FBB05BCD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1526D7EFB2364A898EC56F27FBB05BCD.png",
+        "evolveText": "2阶进化",
+        "cardName": "大针蜂",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "009/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P015",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "同命针刺",
+                "abilityText": "这个招式，只有在这只宝可梦身上放置有伤害指示物时才可使用。使双方的战斗宝可梦【昏厥】。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "毒蜂宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "015",
+        "pokedexText": "会用双手及尾部的３根毒针刺击、刺击、不断地刺击对手。",
+        "height": 1.0,
+        "weight": 29.5,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

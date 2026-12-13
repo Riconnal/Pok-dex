@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12147,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/712BE70C07A441AD9C344AE02C964ACF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/712BE70C07A441AD9C344AE02C964ACF.png",
+        "evolveText": "1阶进化",
+        "cardName": "三合一磁怪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "043/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P082",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光亮弹",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "大爆炸",
+                "abilityText": "给这只宝可梦也造成90伤害。",
+                "abilityCost": "4,4",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "磁铁宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0082",
+        "pokedexText": "听说这种连在一起的小磁怪会在太阳黑子多的时候大量地出现。",
+        "height": 1.0,
+        "weight": 60.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

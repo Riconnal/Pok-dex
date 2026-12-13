@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12305,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FAE9B5B68CFB4CBE84F3F86ADE49443A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FAE9B5B68CFB4CBE84F3F86ADE49443A.png",
+        "evolveText": "基础",
+        "cardName": "小磁怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "025/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/VYopYv5BiOChVowKpFrNR0lXcV1TkjO2.png",
+        "commodityCode": "CSVH1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P081",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "磁力捕捉",
+                "abilityText": "选择自己弃牌区中最多3张【钢】能量，在给对手看过之后，放回牌库并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "滚球攻击",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "磁铁宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "081",
+        "pokedexText": "铁球上长着一只眼睛的相貌可谓惊世骇俗。据推测，它是靠着马蹄形磁铁般的双臂发出的磁力让自己保持悬浮。",
+        "height": 0.3,
+        "weight": 6.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 皮卡丘&皮皮&草苗龟&索财灵",
+                "commodityCode": "CSVH1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

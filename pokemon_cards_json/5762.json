@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5762,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A87C37E162024D0193B42589569E19F3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A87C37E162024D0193B42589569E19F3.png",
+        "evolveText": "1阶进化",
+        "cardName": "猾大狐",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "091/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P828",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "诡计",
+                "abilityText": "选择自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "锐利之牙",
+                "abilityText": "none",
+                "abilityCost": "7,7",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "828",
+        "pokedexText": "会偷偷在看中的猎物身上留下标记，追踪目标的气味，在对方放松警戒时偷盗。",
+        "height": 1.2,
+        "weight": 19.9,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

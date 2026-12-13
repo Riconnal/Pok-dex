@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3863,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2237980FCE2442AFA31F12419C818E3B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2237980FCE2442AFA31F12419C818E3B.png",
+        "evolveText": "基础",
+        "cardName": "电飞鼠",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "004/021",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/wiajoAGIsC9FB8PZhtQGb69b1IMNtwfZ.png",
+        "commodityCode": "CSMPdC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P587",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "蹭脸集会",
+                "featureDesc": "在自己的回合可以使用1次。将自己牌库中1张拥有「蹭蹭脸颊」招式的宝可梦，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "蹭蹭脸颊",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "飞鼠宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "587",
+        "pokedexText": "用电击将树果和虫宝可梦烧得刚刚好后再吃掉。以小笃儿啄空的树洞为主要巢穴。",
+        "height": 0.4,
+        "weight": 5.0,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 雷",
+                "commodityCode": "CSMPdC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

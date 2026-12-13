@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4839,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DBD92A9E61D34FFCA847F98F0CF69934.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DBD92A9E61D34FFCA847F98F0CF69934.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 火红不倒翁",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "136/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "Y554",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰冻拳",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "不倒翁宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "554",
+        "pokedexText": "由于居住在积雪深厚的地域，火囊也因受到冷却而退化了。取而代之的是制造冷气的器官。",
+        "height": 0.7,
+        "weight": 40.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

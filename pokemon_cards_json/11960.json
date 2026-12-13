@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11960,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9F702B4C1F57428D976B15D7E252A582.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9F702B4C1F57428D976B15D7E252A582.png",
+        "evolveText": "基础",
+        "cardName": "小锻匠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "133/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P0957",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "铁屑捡拾",
+                "abilityText": "选择自己弃牌区中的1张物品，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "妖精之风",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "锤炼宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0957",
+        "pokedexText": "挥动手工制造的锤子来保护自己，但却经常被会吃金属的宝可梦抢走锤子。",
+        "height": 0.4,
+        "weight": 8.9,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

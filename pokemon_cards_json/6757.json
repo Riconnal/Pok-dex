@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6757,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7921E43879B04E91AB065C81343A9F44.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7921E43879B04E91AB065C81343A9F44.png",
+        "evolveText": "2阶进化",
+        "cardName": "艾路雷朵",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "073/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "6",
+        "yorenCode": "P475",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "佯攻",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "5",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "强劲利刃",
+                "abilityText": "造成对手场上「宝可梦V」的数量×60点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "利刃宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "475",
+        "pokedexText": "能够敏锐地感知到寻求帮助的感情，并且火速赶去援助对方。",
+        "height": 1.6,
+        "weight": 52.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

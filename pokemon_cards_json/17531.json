@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17531,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/91BDEFF089B34ABB9860E2DD2756F867.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/91BDEFF089B34ABB9860E2DD2756F867.png",
+        "evolveText": "基础",
+        "cardName": "爆焰龟兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "154/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P776",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "完全烧焦",
+                "abilityText": "选择对手战斗场上的「宝可梦【ex】」身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "爆热重压",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "爆炸龟宝可梦",
+        "retreatCost": 3,
+        "pokedexCode": "0776",
+        "pokedexText": "背上的甲壳上敷了炸药。会用大爆炸去回击来攻击自己的敌人。",
+        "height": 2.0,
+        "weight": 212.0,
+        "illustratorName": [
+            "Rianti Hidayat"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

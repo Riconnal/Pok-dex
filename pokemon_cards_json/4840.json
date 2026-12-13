@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4840,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3B368F8A73F04C4FBA09D2EF4E47EC71.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3B368F8A73F04C4FBA09D2EF4E47EC71.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 达摩狒狒",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "137/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "Y555",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暴风雪",
+                "abilityText": "给对手的所有备战宝可梦，也各造成10点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "碎冰头击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「碎冰头击」。",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "不倒翁宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "555",
+        "pokedexText": "会把食物装到头顶的雪球里带回家。在暴风雪的日子会下山来到人类居住的村落。",
+        "height": 1.7,
+        "weight": 120.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

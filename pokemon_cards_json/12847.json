@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12847,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DC766035D3974CA7831527962BF4A919.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DC766035D3974CA7831527962BF4A919.png",
+        "evolveText": "基础",
+        "cardName": "呱呱泡蛙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "028/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P656",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "跳一下",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "泡蛙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0656",
+        "pokedexText": "用细腻的泡泡包住身体，保护皮肤。装得无忧无虑的，实则很精明地窥视着四周。",
+        "height": 0.3,
+        "weight": 7.0,
+        "illustratorName": [
+            "Atsuya Uki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

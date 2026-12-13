@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4609,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4802D53231AC4FFCA49E0C7D676932C6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4802D53231AC4FFCA49E0C7D676932C6.png",
+        "evolveText": "2阶进化",
+        "cardName": "甜冷美后",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "024/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P763",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力鞭打",
+                "abilityText": "给对手的1只宝可梦，造成这只宝可梦身上附有的能量数量×20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "延后踢",
+                "abilityText": "若希望，可选择附着于对手战斗宝可梦身上的1个能量，放回对手的手牌。",
+                "abilityCost": "1,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "763",
+        "pokedexText": "让人畏惧的宝可梦。拥有苗条的双腿和残忍的心，会毫不留情地狠踩敌人。",
+        "height": 1.2,
+        "weight": 21.4,
+        "illustratorName": [
+            "so-taro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

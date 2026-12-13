@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10450,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FC7BFD55AB044A688DE503ADF88D8A72.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FC7BFD55AB044A688DE503ADF88D8A72.png",
+        "evolveText": "基础",
+        "cardName": "洗翠 大狃拉V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "147/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 190,
+        "attribute": "7",
+        "yorenCode": "Y1096",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒爪",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "克命爪",
+                "abilityText": "造成对手战斗宝可梦所处于的特殊状态数量×80点伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "80×"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8338,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BA26B1A23DCA4883AE74AAB5A16941E3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BA26B1A23DCA4883AE74AAB5A16941E3.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛力露丽",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "007/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P184",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "下潜协助",
+                "abilityText": "选择自己弃牌区中的宝可梦和支援者合计最多3张，在给对手看过之后，加入手牌。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "水兔宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "184",
+        "pokedexText": "肚子上像泡泡一样的花纹会成为自己在水中时的伪装。",
+        "height": 0.8,
+        "weight": 28.5,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

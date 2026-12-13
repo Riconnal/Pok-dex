@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3476,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6766F9715AD1473CA31B200C034CF8A7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6766F9715AD1473CA31B200C034CF8A7.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 猫老大GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "070/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 200,
+        "attribute": "7",
+        "yorenCode": "Y419",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "得意脸",
+                "featureDesc": "这只宝可梦，不会受到对手的「TAG TEAM」、「究极异兽」或附有特殊能量的宝可梦的，招式的伤害和效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "潜近爪GX",
+                "abilityText": "给对手的1只宝可梦，造成120点伤害。这个招式的伤害，不计算弱点、抗性，以及受到伤害的宝可梦身上所附加的效果。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "4|6",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10362,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/44EF2DF93B0F4D5985904C235FE54629.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/44EF2DF93B0F4D5985904C235FE54629.png",
+        "evolveText": "基础",
+        "cardName": "灵幽马",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "059/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P897",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "夜半足音",
+                "abilityText": "给对手的2只宝可梦身上，各放置2个伤害指示物。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幻影打击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「幻影打击」。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "骏马宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "897",
+        "pokedexText": "使用视觉以外的五感探索周围的情况。据说如果被它踢到，就会灵魂出窍。",
+        "height": 2.0,
+        "weight": 44.5,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

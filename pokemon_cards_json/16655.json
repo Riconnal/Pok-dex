@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16655,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/582D7490E7F9437FBE084973E6CC542A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/582D7490E7F9437FBE084973E6CC542A.png",
+        "evolveText": "基础",
+        "cardName": "呱呱泡蛙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "064/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P656",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "结群",
+                "abilityText": "选择自己牌库中最多2张「呱呱泡蛙」，放于备战区。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "活蹦乱跳",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "泡蛙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0656",
+        "pokedexText": "从胸部和背部发出泡泡。用具有弹力的泡泡抵挡攻击，减少伤害。",
+        "height": 0.3,
+        "weight": 7.0,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

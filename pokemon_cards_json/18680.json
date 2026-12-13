@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18680,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/65DF0ECC6EF04E95A19FEC0F4508E144.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/65DF0ECC6EF04E95A19FEC0F4508E144.png",
+        "evolveText": "基础",
+        "cardName": "晶光芽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "110/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P0969",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩石投射",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "矿石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0969",
+        "pokedexText": "成分为毒的结晶看起来就像是花瓣。会像撒花粉一样撒出毒粉来保护自身安全。",
+        "height": 0.7,
+        "weight": 8.0,
+        "illustratorName": [
+            "Eri Kamei"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18854,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4E619EA99C7847628736AE18984EEAB6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4E619EA99C7847628736AE18984EEAB6.png",
+        "evolveText": "基础",
+        "cardName": "凤王",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "021/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P250",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "振翅",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "闪耀烈焰",
+                "abilityText": "如果自己的备战区中有「太晶」宝可梦的话，则追加造成100伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "虹色宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0250",
+        "pokedexText": "记载于神话中的宝可梦。说其身体闪耀着七彩光芒，飞过的地方会形成彩虹。",
+        "height": 3.8,
+        "weight": 199.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 270,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C53890A6CFEB4231BE4491C6B17875A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C53890A6CFEB4231BE4491C6B17875A8.png",
+        "evolveText": "基础",
+        "cardName": "莱希拉姆GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "170/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 180,
+        "attribute": "2",
+        "yorenCode": "Y6",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蓄能焰袭",
+                "abilityText": "将自己牌库中最多2张【火】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "灼热之柱",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "110"
+            },
+            {
+                "abilityName": "朱红印记GX",
+                "abilityText": "若希望，可将自己手牌中最多5张【火】能量，以任意方式附着于自己的宝可梦身上。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

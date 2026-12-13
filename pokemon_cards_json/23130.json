@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23130,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/92A12A9ABE4C4783841385253D374F04.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/92A12A9ABE4C4783841385253D374F04.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的拉达",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "01 07/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/13/h5zv6GN4IoK4FTLePtExYTbNW1I75Mei.png",
+        "commodityCode": "CBB7C",
+        "rarity": "21",
+        "rarityText": "★★★",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "Y1601",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冒失",
+                "abilityText": "抛掷2次硬币，如果全部为反面，则给这只宝可梦也造成90伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0020",
+        "pokedexText": "胡须是用来保持平衡的重要器官。即使感情再好，只要摸了它的胡须，它就会发火咬你。",
+        "height": 0.7,
+        "weight": 18.5,
+        "illustratorName": [
+            "Mékayu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.7",
+                "commodityCode": "CBB7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

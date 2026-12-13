@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 374,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FE98FFDCDC394F4785A3EDA976728A56.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FE98FFDCDC394F4785A3EDA976728A56.png",
+        "evolveText": "基础",
+        "cardName": "铁蚁",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "084/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "8",
+        "yorenCode": "P632",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "击溃",
+                "abilityText": "若希望，可将场上的竞技场放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "啃食山野",
+                "abilityText": "将对手牌库上方的2张卡牌放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "铁蚁宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "632",
+        "pokedexText": "身上裹着钢铁的铠甲。以群体之力防御并反击天敌熔蚁兽的攻击。",
+        "height": 0.3,
+        "weight": 33.0,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

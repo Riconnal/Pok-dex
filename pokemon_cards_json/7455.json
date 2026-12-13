@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7455,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/330D3BBD9EC34192A217BC2BDCBCC574.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/330D3BBD9EC34192A217BC2BDCBCC574.png",
+        "evolveText": "1阶进化",
+        "cardName": "双剑鞘",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "046/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "8",
+        "yorenCode": "P680",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈落",
+                "abilityText": "抛掷1次硬币如果为正面，则选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "8,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "刀剑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "680",
+        "pokedexText": "２把剑会用令人眼花缭乱的速度不断交替攻击和防御，借以制服猎物。",
+        "height": 0.8,
+        "weight": 4.5,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

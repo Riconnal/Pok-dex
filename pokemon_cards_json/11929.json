@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11929,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/62C2BB13DAEA49768E775944248AB162.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/62C2BB13DAEA49768E775944248AB162.png",
+        "evolveText": "基础",
+        "cardName": "一对鼠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "102/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "11",
+        "yorenCode": "P0924",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "二连击",
+                "abilityText": "抛掷2次硬币，造成正面次数×30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "成对宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0924",
+        "pokedexText": "无论何时２只都待在一起。会把寻获的食物均分成两半，亲密无间地一起进食。",
+        "height": 0.3,
+        "weight": 1.8,
+        "illustratorName": [
+            "yuu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

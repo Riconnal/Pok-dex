@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4230,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FBCA7093F3BD47168159C76943751BE3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FBCA7093F3BD47168159C76943751BE3.png",
+        "evolveText": "基础",
+        "cardName": "电击兽",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "064/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P125",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "握紧拳头",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "电气猛击",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "电击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "125",
+        "pokedexText": "虽然引起停电的原因多被归咎于它们身上，但其实很多是电力公司的过失。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13321,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/23EF028F6D6C4B2B82E5118B39C087FB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/23EF028F6D6C4B2B82E5118B39C087FB.png",
+        "evolveText": "基础",
+        "cardName": "古鼎鹿ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "158/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 240,
+        "attribute": "6",
+        "yorenCode": "Y1282",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "咒缚大地",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手场上的身上放置有伤害指示物的宝可梦（除宝可梦【ex】外）的特性，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "掬弄大地",
+                "abilityText": "给对手的1只备战宝可梦身上，放置2个伤害指示物。",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

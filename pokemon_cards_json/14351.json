@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14351,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/256B8C90690A49F9A0750DB92CE51330.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/256B8C90690A49F9A0750DB92CE51330.png",
+        "evolveText": "基础",
+        "cardName": "一对鼠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "112/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "11",
+        "yorenCode": "P0924",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "成对宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0924",
+        "pokedexText": "凭借默契十足的团队合作，用门牙切断能当作巢穴的材料的东西，并将其搬走。",
+        "height": 0.3,
+        "weight": 1.8,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

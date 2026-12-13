@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10016,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/20FA137178E94FBEB0116A5C50B88CA1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/20FA137178E94FBEB0116A5C50B88CA1.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 万针鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "074/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P904",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "剧痛毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为5个。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "扎针",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "7,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "剑山宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "904",
+        "pokedexText": "身上如同枪尖般的针以及凶暴的性情使这种宝可梦得到了海鬼的外号。会吞下毒物作为自身粮食。",
+        "height": 2.5,
+        "weight": 60.5,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "10",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

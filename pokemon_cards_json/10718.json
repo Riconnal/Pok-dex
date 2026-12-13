@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10718,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8C01727E6AC240EB9FA0A91E023D9F86.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8C01727E6AC240EB9FA0A91E023D9F86.png",
+        "evolveText": "1阶进化",
+        "cardName": "电击魔兽",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "133/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 140,
+        "attribute": "4",
+        "yorenCode": "P466",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "爆炎伏特",
+                "abilityText": "如果自己备战区的「鸭嘴炎兽」身上放置有伤害指示物的话，则追加造成90点伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "高压电流",
+                "abilityText": "给对手的所有宝可梦，各造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "雷电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "466",
+        "pokedexText": "发电量和心率成比例。一到战斗的时候，电压就会急速上升。",
+        "height": 1.8,
+        "weight": 138.6,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

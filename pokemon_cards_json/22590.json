@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22590,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D8165756F97D4C75B6375926022073BD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D8165756F97D4C75B6375926022073BD.png",
+        "evolveText": "基础",
+        "cardName": "石居蟹",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "135/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P557",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓狂",
+                "abilityText": "造成这只宝可梦身上放置的伤害指示物数量×10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            },
+            {
+                "abilityName": "亮爪",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "石居宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0557",
+        "pokedexText": "会从口中分泌能够溶解岩石的液体，因此就算在坚硬的岩石上也能轻易开洞。",
+        "height": 0.3,
+        "weight": 14.5,
+        "illustratorName": [
+            "Shimaris Yukichi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

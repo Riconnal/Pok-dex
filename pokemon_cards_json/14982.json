@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14982,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F85A4BC71BE140F686C895A44721A2FF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F85A4BC71BE140F686C895A44721A2FF.png",
+        "evolveText": "1阶进化",
+        "cardName": "椰蛋树",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "052/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "Y402",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "催眠波动",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "超能环",
+                "abilityText": "选择这只宝可梦身上附着的2个能量，放回手牌。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "椰子宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0103",
+        "pokedexText": "３个脑袋联合起来能使出强大的精神力量。天气变阴时动作会变得迟钝。",
+        "height": 2.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Yoriyuki Ikegami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

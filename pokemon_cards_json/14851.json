@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14851,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/59111B81C00A49A9BE13EBD60F3947D2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/59111B81C00A49A9BE13EBD60F3947D2.png",
+        "evolveText": "1阶进化",
+        "cardName": "具甲武者",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "035/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P768",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "十字力量",
+                "abilityText": "造成对手手牌张数×20伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "攀瀑",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "装甲宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0768",
+        "pokedexText": "生活在海底的洞窟或沉船里。会去和八爪武师决战，输掉的一方便会成为对方的食物。",
+        "height": 2.0,
+        "weight": 108.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19210,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6AB45A028CD74B918E486DAA689BCB84.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6AB45A028CD74B918E486DAA689BCB84.png",
+        "evolveText": "基础",
+        "cardName": "吉雉鸡",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "020/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/ZTYtkmFEbLThafqWmJ9UJs8RhEyKTFOw.png",
+        "commodityCode": "CSVNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P1016",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "亢奋费洛蒙",
+                "featureDesc": "如果这只宝可梦身上附着了【恶】能量的话，则当这只宝可梦受到招式的伤害时，自己抛掷1次硬币。如果为正面，则这只宝可梦不受到该伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "能量之羽",
+                "abilityText": "造成这只宝可梦身上附着的能量数量×30伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "随从宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1016",
+        "pokedexText": "扇动艳丽的翅膀抛撒费洛蒙让人和宝可梦为其神魂颠倒。",
+        "height": 1.4,
+        "weight": 30.1,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "北上乡专题包（5张装）",
+                "commodityCode": "CSVNC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

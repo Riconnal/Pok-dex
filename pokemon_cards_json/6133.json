@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6133,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F9ADD6AB87974A1FAEC9FBD4D880A8DA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F9ADD6AB87974A1FAEC9FBD4D880A8DA.png",
+        "evolveText": "基础",
+        "cardName": "夜巡灵",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "017/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P355",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "预知未来",
+                "abilityText": "查看自己或者对手牌库上方4张卡牌，以任意顺序重新排列，放回牌库上方。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "渡魂宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "355",
+        "pokedexText": "据说，一旦发现不听话的孩子，就会在深夜将其带去某个地方。",
+        "height": 0.8,
+        "weight": 15.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

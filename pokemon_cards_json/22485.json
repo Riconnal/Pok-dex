@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22485,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/903BA9F5213A4BB68F891F6BABDF680D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/903BA9F5213A4BB68F891F6BABDF680D.png",
+        "evolveText": "基础",
+        "cardName": "几何雪花",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "030/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P615",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强行拖出",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，给新出场的宝可梦造成20伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冰柱",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "结晶宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0615",
+        "pokedexText": "体温上升就会化为水蒸气消失不见。体温下降就会变回原本的冰。",
+        "height": 1.1,
+        "weight": 148.0,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

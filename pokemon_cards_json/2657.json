@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2657,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A9BFB83B68D45EF87A2B93E4DD13540.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A9BFB83B68D45EF87A2B93E4DD13540.png",
+        "evolveText": "基础",
+        "cardName": "捷拉奥拉",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "081/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P807",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "粉碎爪",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个特殊能量，放于弃牌区。",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "放电",
+                "abilityText": "将附着于这只宝可梦身上的【雷】能量全部放于弃牌区，造成其张数×50点伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "奔雷宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "807",
+        "pokedexText": "让双手双脚的爪子带电，将对手撕得稀碎。即使被躲开，也会用飞散的电击让其触电。",
+        "height": 1.5,
+        "weight": 44.5,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

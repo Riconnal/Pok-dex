@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5624,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/355306A0C4D6413EA08483BCCEDB2BBD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/355306A0C4D6413EA08483BCCEDB2BBD.png",
+        "evolveText": "1阶进化",
+        "cardName": "重泥挽马",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "059/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P750",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泥巴炸弹",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "重磅冲撞",
+                "abilityText": "这个招式的伤害，会被减少相当于对手战斗宝可梦【撤退】所需能量数量×30点伤害的数值。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "180-"
+            }
+        ],
+        "pokemonCategory": "挽马宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "750",
+        "pokedexText": "泥巴使它的蹄子变得比岩石还要坚硬，只要一击就能产生能够破坏卡车的威力。",
+        "height": 2.5,
+        "weight": 920.0,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

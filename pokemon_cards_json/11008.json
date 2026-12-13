@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11008,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/418745F69F294FCD9E30E397A0C48CEC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/418745F69F294FCD9E30E397A0C48CEC.png",
+        "evolveText": "基础",
+        "cardName": "布里卡隆V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "074/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 230,
+        "attribute": "1",
+        "yorenCode": "Y1156",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "尖刺锋线",
+                "featureDesc": "只要这只宝可梦在场上，自己战斗场上的「布里卡隆【V】」受到对手宝可梦的招式的伤害时，给使用了招式的宝可梦身上放置3个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "达阵",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

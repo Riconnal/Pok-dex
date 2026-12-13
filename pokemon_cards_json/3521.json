@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3521,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8733A3E533F94F48855A8CB5F863835B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8733A3E533F94F48855A8CB5F863835B.png",
+        "evolveText": "基础",
+        "cardName": "迷唇姐",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "019/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P124",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "奇异腰姿",
+                "featureDesc": "在自己的回合可以使用1次。将放置于自己场上宝可梦身上的1个伤害指示物，转放于自己其他宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "迷人攻击",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "人形宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "124",
+        "pokedexText": "会按独特的节奏扭动腰部。栖息在阿罗拉的迷唇姐，那动作更是妙不可言。",
+        "height": 1.4,
+        "weight": 40.6,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

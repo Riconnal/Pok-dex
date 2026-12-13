@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6242,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9333915D995F47C8837D7E6F5A8B325A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9333915D995F47C8837D7E6F5A8B325A.png",
+        "evolveText": "2阶进化",
+        "cardName": "耿鬼",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "058/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P094",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "临终赠礼",
+                "featureDesc": "当这只宝可梦，受到对手宝可梦的招式的伤害而【昏厥】时，选择自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "伤痛爆破",
+                "abilityText": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×40点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "影子宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "094",
+        "pokedexText": "据说它会为了夺取山中遇难者的生命而从黑暗中出现。",
+        "height": 1.5,
+        "weight": 40.5,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

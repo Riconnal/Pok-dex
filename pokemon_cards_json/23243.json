@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23243,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A65B8858FB6B4DDC9CB07A0F7B823ED8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A65B8858FB6B4DDC9CB07A0F7B823ED8.png",
+        "evolveText": "1阶进化",
+        "cardName": "岩殿居蟹",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "18 01/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/13/h5zv6GN4IoK4FTLePtExYTbNW1I75Mei.png",
+        "commodityCode": "CBB7C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P558",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "神秘石居",
+                "featureDesc": "这只宝可梦不会受到对手「宝可梦【ex】」的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超强剪",
+                "abilityText": "这个招式的伤害不计算对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "岩居宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0558",
+        "pokedexText": "厚实的钳子是它最大的武器。硬度高到甚至能让超甲狂犀的护具裂开。",
+        "height": 1.4,
+        "weight": 200.0,
+        "illustratorName": [
+            "Po-Suzuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.7",
+                "commodityCode": "CBB7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

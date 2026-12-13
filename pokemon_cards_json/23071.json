@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23071,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/591195D4CD0644CC81DDED2348F4F1FD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/591195D4CD0644CC81DDED2348F4F1FD.png",
+        "evolveText": "1阶进化",
+        "cardName": "电蜘蛛",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "031/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P596",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "放电",
+                "abilityText": "将这只宝可梦身上附着的【雷】能量全部放于弃牌区，造成其张数×50伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "电蜘蛛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0596",
+        "pokedexText": "被敌人袭击的话，会吐出大量带电的丝，制作成电的屏障。",
+        "height": 0.8,
+        "weight": 14.3,
+        "illustratorName": [
+            "Shimaris Yukichi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

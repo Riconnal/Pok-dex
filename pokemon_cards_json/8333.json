@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8333,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C9C4EDED6EF6428DB132B22E499810B1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C9C4EDED6EF6428DB132B22E499810B1.png",
+        "evolveText": "基础",
+        "cardName": "炎帝",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "001/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P244",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愤怒之牙",
+                "abilityText": "造成自己备战区中所有「一击」宝可梦身上放置的伤害指示物数量×10点伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "10×"
+            },
+            {
+                "abilityName": "高温冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "火山宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "244",
+        "pokedexText": "据说如果炎帝吼叫的话，世界上的某处火山就会喷发。",
+        "height": 2.1,
+        "weight": 198.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

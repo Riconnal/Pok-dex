@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3094,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/76C7E39D014545B0AE80FBD526FC1C49.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/76C7E39D014545B0AE80FBD526FC1C49.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 臭泥",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "047/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P088",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "溶解",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "黏糊糊",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "7,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "污泥宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "088",
+        "pokedexText": "在阿罗拉的垃圾处理场，大约栖息着１００只左右的臭泥。它们很能干，会吃掉很多垃圾。",
+        "height": 0.7,
+        "weight": 42.0,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1625,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3B5F3E87252C40DEB724D26B59FB0B7B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3B5F3E87252C40DEB724D26B59FB0B7B.png",
+        "evolveText": "基础",
+        "cardName": "熔岩虫",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "040/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P218",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "致焦",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "熔岩宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "218",
+        "pokedexText": "大量出现在火山地带。为了寻找温暖的地方，会慢吞吞地爬来爬去。",
+        "height": 0.7,
+        "weight": 35.0,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

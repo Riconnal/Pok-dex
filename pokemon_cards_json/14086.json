@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14086,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A6D2EDD185514CB29A31CC77981DF52F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A6D2EDD185514CB29A31CC77981DF52F.png",
+        "evolveText": "基础",
+        "cardName": "卡蒂狗",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "052/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/jcyFLr5M4XaUO0YHSihUyxxYLLMaU6Vl.png",
+        "commodityCode": "MISSION03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P058",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续火焰",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×30伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0058",
+        "pokedexText": "性格诚实，容易和人亲近。对于敌人，它会吼叫追咬，并试着把其赶跑。",
+        "height": 0.7,
+        "weight": 19.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第三弹",
+                "commodityCode": "MISSION03"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

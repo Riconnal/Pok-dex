@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4205,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3759960CAA0047338B57B4955AED8D2F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3759960CAA0047338B57B4955AED8D2F.png",
+        "evolveText": "2阶进化",
+        "cardName": "闪焰王牌",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "039/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "2",
+        "yorenCode": "P815",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰球",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "燃烧踢",
+                "abilityText": "将附着于这只宝可梦身上的能量，全部放于弃牌区。",
+                "abilityCost": "2,2",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "前锋宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "815",
+        "pokedexText": "会将小石头像足球般用脚挑起，制造出缠绕着火焰的足球。会用猛烈的踢射来燃烧对手。",
+        "height": 1.4,
+        "weight": 33.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23096,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F1FD26CC4BC34D528284084DEE8B73CA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F1FD26CC4BC34D528284084DEE8B73CA.png",
+        "evolveText": "1阶进化",
+        "cardName": "灰尘山",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "057/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "7",
+        "yorenCode": "P569",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瓦斯包围",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "垃圾射击",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "垃圾场宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0569",
+        "pokedexText": "用左臂勒住对手，并用嘴里吐出的恶臭毒瓦斯置对手于绝境。",
+        "height": 1.9,
+        "weight": 107.3,
+        "illustratorName": [
+            "OKUBO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

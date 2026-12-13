@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6519,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3CB372D3A92E4BC69296619DA68504CD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3CB372D3A92E4BC69296619DA68504CD.png",
+        "evolveText": "基础",
+        "cardName": "尖牙笼",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "003/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P455",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "啃住",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "三连鞭",
+                "abilityText": "抛掷3次硬币，造成正面次数×60点伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "捕虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "455",
+        "pokedexText": "缠绕在潮湿地带生长的树木上，用甜香的唾液不断引诱猎物，再一口吃掉。",
+        "height": 1.4,
+        "weight": 27.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

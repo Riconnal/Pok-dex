@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1236,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B6A3CF4BCC6D43BFB0879D8965E7A95E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B6A3CF4BCC6D43BFB0879D8965E7A95E.png",
+        "evolveText": "1阶进化",
+        "cardName": "黑鲁加",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "149/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P229",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰牙",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "贯穿之牙",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "阴暗宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "229",
+        "pokedexText": "过去人们把黑鲁加恐怖的长嚎想象成是从地狱传来的死神呼唤。",
+        "height": 1.4,
+        "weight": 35.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

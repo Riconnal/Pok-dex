@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3508,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2BB72C2C279746839170FF28A6F15CD8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2BB72C2C279746839170FF28A6F15CD8.png",
+        "evolveText": "1阶进化",
+        "cardName": "甜舞妮",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "004/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P762",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连环巴掌",
+                "abilityText": "抛掷2次硬币，造成正面次数×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "绿叶舞步",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "762",
+        "pokedexText": "因为被坚硬的壳盖保护着，所以和鸟宝可梦都能淡定地玩耍。就算反复被啄也不会在意。",
+        "height": 0.7,
+        "weight": 8.2,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

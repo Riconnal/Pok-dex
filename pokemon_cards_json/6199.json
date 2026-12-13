@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6199,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/27AC81539E634B60A43FB4A78DED89F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/27AC81539E634B60A43FB4A78DED89F5.png",
+        "evolveText": "基础",
+        "cardName": "萨戮德",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "015/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P893",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸附蔓藤",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "丛林轰炸",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "恶猿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "893",
+        "pokedexText": "长在身上的藤蔓断掉之后会变成土壤的养分，帮助森林中的植物成长。",
+        "height": 1.8,
+        "weight": 70.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

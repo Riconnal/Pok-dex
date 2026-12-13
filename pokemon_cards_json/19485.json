@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19485,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9DF3B8F2A109452A8531CC582024A14E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9DF3B8F2A109452A8531CC582024A14E.png",
+        "evolveText": "基础",
+        "cardName": "旋转洛托姆",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "148/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P479",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "风扇呼唤",
+                "featureDesc": "只有在最初的自己的回合可以使用1次。选择自己牌库中，最多3张HP在「100」及以下的【无】宝可梦，在给对手看过之后，加入手牌。并重洗牌库。在这个回合，如果已经使用了其他的「风扇呼唤」的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "突击登陆",
+                "abilityText": "如果场上没有竞技场的话，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "等离子宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0479",
+        "pokedexText": "虽然能让洛托姆钻进去的家电产品有好几种，但最先被研发出来的是电风扇。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "Toshinao Aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

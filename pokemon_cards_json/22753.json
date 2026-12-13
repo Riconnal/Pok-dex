@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22753,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5C882F36DFF043C28D57ABFA68A14D98.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5C882F36DFF043C28D57ABFA68A14D98.png",
+        "evolveText": "基础",
+        "cardName": "螺钉地鼠",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "048/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P529",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "掷泥",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "推打",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "鼹鼠宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0529",
+        "pokedexText": "在地底挖掘前进的速度高达时速５０公里以上，能和在地上行驶的汽车一决高下。",
+        "height": 0.3,
+        "weight": 8.5,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

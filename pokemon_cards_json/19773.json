@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19773,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3875FDD877494CDA89D073986E38C9D8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3875FDD877494CDA89D073986E38C9D8.png",
+        "evolveText": "基础",
+        "cardName": "木棉球",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "007/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P546",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三重旋转",
+                "abilityText": "抛掷3次硬币，造成正面次数×10伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "棉球宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0546",
+        "pokedexText": "会喷出棉花保护身体。有时会被台风吹到地球的另一边。",
+        "height": 0.3,
+        "weight": 0.6,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

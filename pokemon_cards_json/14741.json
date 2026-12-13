@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14741,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C651A5F99D4348F3AB2BBB89FED335DF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C651A5F99D4348F3AB2BBB89FED335DF.png",
+        "evolveText": "基础",
+        "cardName": "达克莱伊",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "084/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P491",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "黑色微寐",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "暗夜旋风",
+                "abilityText": "将这只宝可梦身上附着的所有能量，以任意方式转附于备战宝可梦身上。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "暗黑宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0491",
+        "pokedexText": "拥有诱使人们进入深度睡眠并做梦的能力。在朔月的夜晚活动。",
+        "height": 1.5,
+        "weight": 50.5,
+        "illustratorName": [
+            "Bun Toujo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

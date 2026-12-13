@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10414,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1033877F2D814129A91A68663ADAEA35.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1033877F2D814129A91A68663ADAEA35.png",
+        "evolveText": "基础",
+        "cardName": "光辉无极汰那",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "111/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "16",
+        "rarityText": "K",
+        "hp": 170,
+        "attribute": "10",
+        "yorenCode": "Y1100",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "巅峰之门",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次，如果使用了的话，则自己的回合结束。选择自己牌库中最多2张「宝可梦【VMAX】」，放于备战区。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "力量光束",
+                "abilityText": "none",
+                "abilityCost": "2,7,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "超极巨宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "890",
+        "pokedexText": "会用胸部的核心吸收伽勒尔地区涌出的能量，借以保持自己的活力。",
+        "height": 20.0,
+        "weight": 950.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17839,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1AA8DA77D56749479DFCD8F977FF28D9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1AA8DA77D56749479DFCD8F977FF28D9.png",
+        "evolveText": "基础",
+        "cardName": "啃果虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "023/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "1",
+        "yorenCode": "P840",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动攻击",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "苹果居宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0840",
+        "pokedexText": "平时生活在苹果中。如果失去了苹果，身体的水分就会流失，从而逐渐虚弱。",
+        "height": 0.2,
+        "weight": 0.5,
+        "illustratorName": [
+            "OKUBO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

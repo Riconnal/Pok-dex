@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10529,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E5184AB0EA214EAA9C4C01351072A48D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E5184AB0EA214EAA9C4C01351072A48D.png",
+        "evolveText": "基础",
+        "cardName": "小小象",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "063/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P231",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "弹飞",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "长鼻宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "231",
+        "pokedexText": "身体虽小却充满了力量。能轻轻松松地将成年人驮在背上行走。",
+        "height": 0.5,
+        "weight": 33.5,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

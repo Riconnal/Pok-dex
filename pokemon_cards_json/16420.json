@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16420,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D73D1F66C14545DA8DC874B7F95764E5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D73D1F66C14545DA8DC874B7F95764E5.png",
+        "evolveText": "基础",
+        "cardName": "铁头壳ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "254/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "99",
+        "rarityText": "UR",
+        "hp": 220,
+        "attribute": "5",
+        "yorenCode": "Y1395",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "蔚蓝指令",
+                "featureDesc": "只要这只宝可梦在场上，自己的「未来」宝可梦（除「铁头壳【ex】」外）所使用的招式，给对手战斗宝可梦造成的伤害「+20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "双刃",
+                "abilityText": "给对手的2只宝可梦，各造成50伤害。这个招式的伤害，不计算弱点、抗性，以及受到伤害的宝可梦身上所附加的效果。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

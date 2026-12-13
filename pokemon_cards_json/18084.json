@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18084,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A8E15F038D624D0CA6DD499243FB5CF5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A8E15F038D624D0CA6DD499243FB5CF5.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛力露丽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "019/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P184",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "嬉闹",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "力量冲撞",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "水兔宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0184",
+        "pokedexText": "长长的耳朵是灵敏的感应器。通过聆听水中的声音，能分辨出是什么在动。",
+        "height": 0.8,
+        "weight": 28.5,
+        "illustratorName": [
+            "Makura Tami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

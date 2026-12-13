@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20371,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E83D43AE4E1C421ABC6FE26EBD7226D6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E83D43AE4E1C421ABC6FE26EBD7226D6.png",
+        "evolveText": "基础",
+        "cardName": "大吾的盔甲鸟",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "152/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P0227",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之羽",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "双重音波",
+                "abilityText": "给对手的2只宝可梦各造成50伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "钢甲鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0227",
+        "pokedexText": "铁的身体看上去既结实又沉重，但其实又薄又轻，所以能以时速３００公里的速度飞行。",
+        "height": 1.7,
+        "weight": 50.5,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

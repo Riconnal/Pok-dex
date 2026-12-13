@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10310,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F54676D525AB415A9AB7F12DB6A88A90.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F54676D525AB415A9AB7F12DB6A88A90.png",
+        "evolveText": "基础",
+        "cardName": "多刺菊石兽V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "007/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 190,
+        "attribute": "3",
+        "yorenCode": "Y1085",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "原始指引",
+                "abilityText": "从自己牌库中，选择最多2张从名字中带有「化石」的物品进化而来的宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "触手紧束",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的进化宝可梦，无法使用招式。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Saki Hayashiro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

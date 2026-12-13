@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10678,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D3796CC4747E4D1492E990D3C5D6E5F8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D3796CC4747E4D1492E990D3C5D6E5F8.png",
+        "evolveText": "1阶进化",
+        "cardName": "劈斩司令",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "093/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "8",
+        "yorenCode": "P625",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "决胜抽取",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "力量利刃",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "刀刃宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "625",
+        "pokedexText": "率领着一大群驹刀小兵。为了防止手下们背叛自己，总是睁大着眼睛监视它们。",
+        "height": 1.6,
+        "weight": 70.0,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

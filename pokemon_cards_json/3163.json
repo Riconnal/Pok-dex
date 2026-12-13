@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3163,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/82184DB651B041BC834FBB5A28437A9E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/82184DB651B041BC834FBB5A28437A9E.png",
+        "evolveText": "1阶进化",
+        "cardName": "哈约克",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "116/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P507",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "自我激励",
+                "abilityText": "在下一个自己的回合，这只宝可梦所使用的招式，给对手战斗宝可梦造成的伤害「+60」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "鲁莽头击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "忠犬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "507",
+        "pokedexText": "黑色的体毛会随着成长而变得坚硬结实，连爪子和牙齿也不能轻易穿透。",
+        "height": 0.9,
+        "weight": 14.7,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

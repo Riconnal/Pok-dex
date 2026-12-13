@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 494,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/76F6C73EB04E48D0B872CB908282009D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/76F6C73EB04E48D0B872CB908282009D.png",
+        "evolveText": "基础",
+        "cardName": "捷克罗姆GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "063/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 180,
+        "attribute": "4",
+        "yorenCode": "Y69",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲天子弹",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦GX・EX」的话，则追加造成60点伤害。这个招式的伤害不计算弱点。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "雷神击",
+                "abilityText": "抛掷2次硬币，追加造成正面次数×60点伤害。",
+                "abilityCost": "4,4,4,11",
+                "abilityDamage": "80+"
+            },
+            {
+                "abilityName": "狂暴伏特GX",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4,4,4,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

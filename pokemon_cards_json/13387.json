@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13387,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F602297FC5AB4C0AA86DDB2F248397FC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F602297FC5AB4C0AA86DDB2F248397FC.png",
+        "evolveText": "基础",
+        "cardName": "树才怪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "068/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P185",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "击打躲藏",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "肘击",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "模仿宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0185",
+        "pokedexText": "总是伪装成树的样子。身体构造比起植物来，好像更接近石头或岩石一类的东西。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

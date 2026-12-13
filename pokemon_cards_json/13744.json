@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13744,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/071B0296A8AF4D34954F29C2967BA769.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/071B0296A8AF4D34954F29C2967BA769.png",
+        "evolveText": "基础",
+        "cardName": "爱管侍",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "006/023",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/YLHABvmpn4iU35icij8oQukPKgwpoQFq.png",
+        "commodityCode": "CSVH2aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P876",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "擅长培育",
+                "abilityText": "选择自己牌库中，1张从自己场上的1只宝可梦进化而来的卡牌，放于那只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "催眠波动",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "感情宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0876",
+        "pokedexText": "为了寻求喜悦和感谢等快乐的心情，会勤快地到处照顾人和宝可梦。",
+        "height": 0.9,
+        "weight": 28.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 路卡利欧&甲贺忍蛙&藏玛然特&獒教父 改造包",
+                "commodityCode": "CSVH2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9969,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/14F582C4AF414191BF5716DEA1A40492.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/14F582C4AF414191BF5716DEA1A40492.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈焰猴",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "011/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "2",
+        "yorenCode": "P392",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "螺旋业火",
+                "abilityText": "将自己牌库上方5张卡牌翻到正面。造成其中能量张数×80点伤害。将正面朝上的能量放于弃牌区，剩余的卡牌放回牌库并重洗牌库。",
+                "abilityCost": "2",
+                "abilityDamage": "80×"
+            },
+            {
+                "abilityName": "燃烧踢",
+                "abilityText": "将附着于这只宝可梦身上的能量，全部放于弃牌区。",
+                "abilityCost": "2,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "392",
+        "pokedexText": "用速度玩弄对手。会使用手脚并用的独特战斗方式。",
+        "height": 1.2,
+        "weight": 55.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

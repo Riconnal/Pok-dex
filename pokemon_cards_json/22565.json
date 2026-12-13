@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22565,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A9182D3A926741299D7983CB3509E85C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A9182D3A926741299D7983CB3509E85C.png",
+        "evolveText": "1阶进化",
+        "cardName": "原盖海龟",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "110/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P564",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "远古碎藻",
+                "abilityText": "造成对手弃牌区中的物品张数×30伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "古代龟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0564",
+        "pokedexText": "由古代的化石复活而来。能潜水到１０００米的深度。",
+        "height": 0.7,
+        "weight": 16.5,
+        "illustratorName": [
+            "Akino Fukuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

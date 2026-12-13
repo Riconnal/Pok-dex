@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3415,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8285E9823AD24FA6B34998F6093DFA73.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8285E9823AD24FA6B34998F6093DFA73.png",
+        "evolveText": "基础",
+        "cardName": "砰头小丑",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "009/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P806",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火源",
+                "abilityText": "将自己的1张反面朝上的奖赏卡翻为正面。如果该卡牌是【火】能量的话，则追加造成50点伤害。（在对战结束前，一直保持正面朝上状态。）",
+                "abilityCost": "2",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "火球杂耍",
+                "abilityText": "将自己手牌中任意数量的【火】能量放于弃牌区，造成其张数×50点伤害。",
+                "abilityCost": "2,2,2",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "烟火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "806",
+        "pokedexText": "扭啊扭地移动着，靠近人后会突然让头爆炸。好像是究极异兽中的一种。",
+        "height": 1.8,
+        "weight": 13.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

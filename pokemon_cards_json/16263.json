@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16263,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B33E8AAD186A49DEB1306FBB61BF963B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B33E8AAD186A49DEB1306FBB61BF963B.png",
+        "evolveText": "1阶进化",
+        "cardName": "双卵细胞球",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "097/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P578",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重戏法",
+                "abilityText": "抛掷2次硬币，造成正面次数×30伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "分割宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0578",
+        "pokedexText": "据称说它的２个大脑意见一致时，发出的念力可以覆盖方圆１公里的范围。",
+        "height": 0.6,
+        "weight": 8.0,
+        "illustratorName": [
+            "mele"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

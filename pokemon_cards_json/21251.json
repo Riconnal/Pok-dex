@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21251,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/88F6E90B5B074C769F2DBC572EC776E7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/88F6E90B5B074C769F2DBC572EC776E7.png",
+        "evolveText": "1阶进化",
+        "cardName": "太阳伊布ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "297/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/14/15/SjJufJYBIkwMgQzx1SqLdJ08aZaCrb2R.png",
+        "commodityCode": "PROMOEEVEE",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 270,
+        "attribute": "5",
+        "yorenCode": "Y1560",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神驱逐",
+                "abilityText": "在不看对手手牌正面的前提下，选择其中1张放于弃牌区。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "160"
+            },
+            {
+                "abilityName": "阿赛斯特莱紫晶",
+                "abilityText": "从对手所有已经进化的宝可梦身上，各移除1张「进化卡」使其退化。将被移除的卡牌，放回对手牌库并重洗牌库。",
+                "abilityCost": "1,5,7",
+                "abilityDamage": "none"
+            }
+        ],
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "伊布“们”的专属礼盒",
+                "commodityCode": "PROMOEEVEE"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

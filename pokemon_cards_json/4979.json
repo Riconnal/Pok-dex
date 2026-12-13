@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4979,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0800C36A130F49339AD315B98449CF5C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0800C36A130F49339AD315B98449CF5C.png",
+        "evolveText": "基础",
+        "cardName": "爱管侍",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "074/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P876",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "休憩时光",
+                "abilityText": "将自己所有宝可梦的HP，各回复「30」点。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幻象光线",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "感情宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "876",
+        "pokedexText": "拥有高度智能的宝可梦。能通过伙伴间角与角的互碰来彼此交换信息。",
+        "height": 0.9,
+        "weight": 28.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

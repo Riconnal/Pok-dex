@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22637,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6122FC95EC0243F486AFF0BA2E124D43.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6122FC95EC0243F486AFF0BA2E124D43.png",
+        "evolveText": "基础",
+        "cardName": "盖盖虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "009/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P588",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "刺激进化",
+                "featureDesc": "如果自己场上有「小嘴蜗」的话，则这只宝可梦即使在自己最初的回合，以及刚出场的回合也可以进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "角撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "啃咬宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0588",
+        "pokedexText": "与小嘴蜗在一起时，如果受到电的刺激就会进化的神奇宝可梦。",
+        "height": 0.5,
+        "weight": 5.9,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

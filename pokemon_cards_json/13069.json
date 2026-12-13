@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13069,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/695A6B1B716147C5B3289803B9EC1120.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/695A6B1B716147C5B3289803B9EC1120.png",
+        "evolveText": "基础",
+        "cardName": "电海燕",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "016/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/24/14/TiHbB436RtFxQghuIQJMHEGNS1QFclQ9.png",
+        "commodityCode": "MISSION01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P0940",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "团结之翼",
+                "abilityText": "造成自己弃牌区中，拥有招式「团结之翼」的宝可梦的张数×20伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "海燕宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0940",
+        "pokedexText": "当翅膀的骨头受到风吹时，就能制造电力。会冲进海里让猎物触电后将其捕获。",
+        "height": 0.4,
+        "weight": 3.6,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第一弹",
+                "commodityCode": "MISSION01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

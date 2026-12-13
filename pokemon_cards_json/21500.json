@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21500,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/564D4212DAC8464782C006F5A4FF8BA7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/564D4212DAC8464782C006F5A4FF8BA7.png",
+        "evolveText": "2阶进化",
+        "cardName": "耿鬼ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "421/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/bPde7s9bOyp2QYd94rfWXKEpoGoPDMJl.png",
+        "commodityCode": "PROMO21",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 310,
+        "attribute": "7",
+        "yorenCode": "Y1434",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "侵蚀咒术",
+                "featureDesc": "只要这只宝可梦在场上，每当对手从手牌将能量附着于宝可梦身上时，给那只宝可梦身上放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "戏法舞步",
+                "abilityText": "若希望，可选择对手战斗宝可梦身上附着的1个能量，转附于对手的备战宝可梦身上。",
+                "abilityCost": "7,7",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0094",
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡 朱&紫",
+                "commodityCode": "PROMO21"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

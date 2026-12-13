@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10069,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/38022845209546BDB1106B94DCF84D1B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/38022845209546BDB1106B94DCF84D1B.png",
+        "evolveText": "基础",
+        "cardName": "驹刀小兵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "154/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P624",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "利器宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "624",
+        "pokedexText": "挥舞锐利的刀刃将敌人逼向绝境。会用河滩的石头来精心保养刀刃。",
+        "height": 0.5,
+        "weight": 10.2,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

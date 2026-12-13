@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17585,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C120BDC2969F4F12B09CAFBD53476444.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C120BDC2969F4F12B09CAFBD53476444.png",
+        "evolveText": "基础",
+        "cardName": "燃烧虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "208/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P636",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "吐火",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "火炬宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0636",
+        "pokedexText": "在遥远的过去曾被信奉成太阳的使者，但却因为常常引发森林大火而被人们疏远。",
+        "height": 1.1,
+        "weight": 28.8,
+        "illustratorName": [
+            "Whisker"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

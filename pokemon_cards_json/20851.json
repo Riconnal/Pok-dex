@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20851,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1DB1A9064A1345389BF6A5857C187A9B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1DB1A9064A1345389BF6A5857C187A9B.png",
+        "evolveText": "2阶进化",
+        "cardName": "快龙ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "023/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/SzX0m6oyd6s6tpfnITA1JQtfDOcXq94x.png",
+        "commodityCode": "CSVH5C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 330,
+        "attribute": "10",
+        "yorenCode": "Y1314",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "翅膀攻击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "流星破坏",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成140伤害。如果为反面，则在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "3,4",
+                "abilityDamage": "140+"
+            }
+        ],
+        "ruleText": "",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 快龙&超梦&喷火驼&来悲粗茶",
+                "commodityCode": "CSVH5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": [],
+        "specialCard": "6"
+    }
+}

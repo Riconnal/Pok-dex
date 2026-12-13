@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20296,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/49E27344849D4D47BC4FB3E019791569.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/49E27344849D4D47BC4FB3E019791569.png",
+        "evolveText": "1阶进化",
+        "cardName": "奇树的顽皮雷弹",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "065/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "4",
+        "yorenCode": "P0101",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怦怦炸弹",
+                "abilityText": "给这只宝可梦造成100伤害。抛掷1次硬币，如果为正面，则令对手的战斗宝可梦【昏厥】。",
+                "abilityCost": "4,4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "雷电球",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0101",
+        "pokedexText": "虽然存储的电能越多就越是能够高速移动，但同时也会更容易爆炸。",
+        "height": 1.2,
+        "weight": 66.6,
+        "illustratorName": [
+            "GOTO minori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

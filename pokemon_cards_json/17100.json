@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17100,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FC02C54F3A2546B4A59FC40E65E78519.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FC02C54F3A2546B4A59FC40E65E78519.png",
+        "evolveText": "基础",
+        "cardName": "帕底亚 乌波",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "05 02/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P0194",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "打滚",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "毒鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0194",
+        "pokedexText": "由于单独行动很危险，因此在沼地里行走时会３、４只排成一列来彼此协助。",
+        "height": 0.4,
+        "weight": 11.0,
+        "illustratorName": [
+            "Lee HyunJung"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

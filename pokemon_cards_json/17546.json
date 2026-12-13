@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17546,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D4A6268D38F64D4ABB6DC467A8AA76DF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D4A6268D38F64D4ABB6DC467A8AA76DF.png",
+        "evolveText": "基础",
+        "cardName": "爆炸头水牛",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "169/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P626",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "迎战角击",
+                "abilityText": "在下一个对手的回合，当这只宝可梦受到招式的伤害时，将6个伤害指示物放置于使用了招式的宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "粉碎头撞",
+                "abilityText": "选择这只宝可梦身上附着的2个能量，放于弃牌区。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "头锤牛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0626",
+        "pokedexText": "仅凭头锤就能把汽车撞个粉碎。头上那团毛的体积越大，在族群中的地位就会越高。",
+        "height": 1.6,
+        "weight": 94.6,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

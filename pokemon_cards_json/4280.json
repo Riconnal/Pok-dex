@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4280,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D0F9CD53F09D40328421E9D7E1589C52.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D0F9CD53F09D40328421E9D7E1589C52.png",
+        "evolveText": "基础",
+        "cardName": "阿柏蛇",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "114/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P023",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "尾鞭",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "蛇宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "023",
+        "pokedexText": "它喜食鸟宝可梦的蛋。因为不咀嚼就整个吞下，所以有时会被噎住而昏倒。",
+        "height": 2.0,
+        "weight": 6.9,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

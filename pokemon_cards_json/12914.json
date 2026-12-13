@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12914,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E7F8E11BD6BF45848B287607A3EBFB13.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E7F8E11BD6BF45848B287607A3EBFB13.png",
+        "evolveText": "2阶进化",
+        "cardName": "姆克鹰",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "104/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P398",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "旋冲离闪",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到【基础】宝可梦的招式的伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "力量爆破",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "猛禽宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0398",
+        "pokedexText": "变为姆克鹰后，就会脱离群体独自生活。拥有强韧的翅膀。",
+        "height": 1.2,
+        "weight": 24.9,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

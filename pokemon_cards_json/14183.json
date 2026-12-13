@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14183,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/78AD4F1398E541E2A90F95BAA121218D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/78AD4F1398E541E2A90F95BAA121218D.png",
+        "evolveText": "2阶进化",
+        "cardName": "流氓鳄",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "097/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "7",
+        "yorenCode": "P553",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "沙之恶霸",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，以及这只宝可梦在战斗场上受到对手的招式的伤害而【昏厥】时，各可使用1次。在不看对手手牌正面的前提下，选择其中1张放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "舍身冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "威吓宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "553",
+        "pokedexText": "被称为沙之恶霸。就连厚厚的铁板也能用强力的颚轻松咬断。",
+        "height": 1.5,
+        "weight": 96.3,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13058,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6DDD2036B76045BF82C5D959EB79BACF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6DDD2036B76045BF82C5D959EB79BACF.png",
+        "evolveText": "基础",
+        "cardName": "原野水母",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "005/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/24/14/TiHbB436RtFxQghuIQJMHEGNS1QFclQ9.png",
+        "commodityCode": "MISSION01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P0948",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱踢",
+                "abilityText": "抛掷3次硬币，造成正面次数×10伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "木耳宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0948",
+        "pokedexText": "看起来像玛瑙水母，其实是截然不同的种类。虽然脚很细，但是跑起来能达到时速５０公里。",
+        "height": 0.9,
+        "weight": 33.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第一弹",
+                "commodityCode": "MISSION01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

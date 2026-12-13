@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6764,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BBB3742433384990B93BB192B0D93C39.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BBB3742433384990B93BB192B0D93C39.png",
+        "evolveText": "基础",
+        "cardName": "沙包蛇",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "080/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P843",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摆尾拍击",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "泥巴射击",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "沙蛇宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "843",
+        "pokedexText": "会从鼻孔喷射出沙子，趁敌人看不清的时候躲进地底下藏身。",
+        "height": 2.2,
+        "weight": 7.6,
+        "illustratorName": [
+            "Atsuko Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

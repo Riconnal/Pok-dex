@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12165,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2799251B9CD4ECFA4CC335D7D79656C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2799251B9CD4ECFA4CC335D7D79656C.png",
+        "evolveText": "1阶进化",
+        "cardName": "超能艳鸵",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "064/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P0956",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "眼力",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附着的能量数量×50伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "鸵鸟宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0956",
+        "pokedexText": "大大的眼睛会放出精神力量使对手无法动弹。与外表不同，性格很凶暴。",
+        "height": 1.9,
+        "weight": 90.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

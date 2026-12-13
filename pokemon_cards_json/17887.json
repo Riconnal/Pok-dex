@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17887,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/84888FCC078243E8980812F4403798E5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/84888FCC078243E8980812F4403798E5.png",
+        "evolveText": "基础",
+        "cardName": "迷唇娃",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "080/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "5",
+        "yorenCode": "P0238",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乐乐之吻",
+                "abilityText": "选择自己牌库中最多2张「基本【超】能量」，附着于自己的1只备战宝可梦身上。并重洗牌库。",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "亲吻宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0238",
+        "pokedexText": "只要稍微弄脏了脸就会立刻去洗干净。身上脏了倒是不太在意。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

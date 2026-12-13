@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10066,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/41AFECA0D2DA48478C6930C0889C3721.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/41AFECA0D2DA48478C6930C0889C3721.png",
+        "evolveText": "基础",
+        "cardName": "月月熊V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "151/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "6",
+        "yorenCode": "Y1033",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "坚硬膜",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "泥炭肩撞",
+                "abilityText": "这个招式的伤害，会被减少相当于放置于这只宝可梦身上伤害指示物的数量×10点伤害的数值。",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "220-"
+            }
+        ],
+        "ruleText": "‌当宝可梦【V】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

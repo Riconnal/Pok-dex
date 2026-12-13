@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7764,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/706DBB7B4B784A1791361DE99B982643.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/706DBB7B4B784A1791361DE99B982643.png",
+        "evolveText": "V进化",
+        "cardName": "铝钢龙VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "175/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 330,
+        "attribute": "10",
+        "yorenCode": "Y823",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "摩天楼",
+                "featureDesc": "这只宝可梦，不会受到身上附有特殊能量的对手宝可梦的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨粉身碎骨",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。",
+                "abilityCost": "6,8,8",
+                "abilityDamage": "220"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Saki Hayashiro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

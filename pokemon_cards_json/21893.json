@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21893,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EA530B8D9ACB401497E95C925FBB50DB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EA530B8D9ACB401497E95C925FBB50DB.png",
+        "evolveText": "基础",
+        "cardName": "赫普的苍响ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "404/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/5jzmpowgK8i3zXKwqvteHNnHizsrchhT.png",
+        "commodityCode": "PROMOSVEVENT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "8",
+        "yorenCode": "Y1598",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "刹那斩",
+                "abilityText": "给对手的1只备战宝可梦也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "英勇之刃",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「英勇之刃」。",
+                "abilityCost": "8,8,8,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0888",
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第五弹",
+                "commodityCode": "PROMOSVEVENT05"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

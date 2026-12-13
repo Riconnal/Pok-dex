@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 443,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/024B00CB92EE455BB8DB0DE06E390B67.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/024B00CB92EE455BB8DB0DE06E390B67.png",
+        "evolveText": "2阶进化",
+        "cardName": "毽子棉",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "012/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P189",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "放逐行军",
+                "abilityText": "造成自己放逐区中宝可梦（除◇（棱镜之星）外）的张数×20点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "棉草宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "189",
+        "pokedexText": "不管被什么风吹拂，都能随心所欲操纵绒毛，前往世界上自己喜欢的地方。",
+        "height": 0.8,
+        "weight": 3.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14791,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/63D0FD4A2DC34B369B4F25ADAE50FF7F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/63D0FD4A2DC34B369B4F25ADAE50FF7F.png",
+        "evolveText": "基础",
+        "cardName": "戴鲁比",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "134/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 50,
+        "attribute": "7",
+        "yorenCode": "P228",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "群聚配合",
+                "abilityText": "给自己备战区中所有的「戴鲁比」，各附着1张牌库中的「基本【恶】能量」。并重洗牌库。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "真气牙",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "阴暗宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0228",
+        "pokedexText": "拥有十足的智慧，会在狩猎时使用多种不同的叫声来与伙伴沟通。",
+        "height": 0.6,
+        "weight": 10.8,
+        "illustratorName": [
+            "KYUPIYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

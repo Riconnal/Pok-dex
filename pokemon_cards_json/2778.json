@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2778,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D3ADD77E64294901871355EABBA6537E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D3ADD77E64294901871355EABBA6537E.png",
+        "evolveText": "1阶进化",
+        "cardName": "天然鸟",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "058/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P178",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥之风",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "生命衰竭",
+                "abilityText": "抛掷1次硬币如果为正面，则在对手战斗宝可梦身上放置伤害指示物，直到其剩余HP变为「10」点。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "神秘宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "178",
+        "pokedexText": "据说该宝可梦虽然有着能预知未来的力量，但却没有能改变未来的力量。",
+        "height": 1.5,
+        "weight": 15.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

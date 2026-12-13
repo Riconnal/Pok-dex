@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4254,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/09492E9FE8C340109EC9FEFAD0B1031E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/09492E9FE8C340109EC9FEFAD0B1031E.png",
+        "evolveText": "1阶进化",
+        "cardName": "布鲁皇",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "088/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P210",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "紧咬不放",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "5,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "鲁莽头击",
+                "abilityText": "none",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "妖精宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "210",
+        "pokedexText": "虽然深受年轻女性的欢迎，但它胆小怕事，内心柔弱，所以无法成为一条看门犬。",
+        "height": 1.4,
+        "weight": 48.7,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

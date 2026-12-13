@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3392,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9284C42B599945CAB3CAEBCFA32CB5FA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9284C42B599945CAB3CAEBCFA32CB5FA.png",
+        "evolveText": "基础",
+        "cardName": "闪耀时拉比",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "001/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/1VhamQKpG01wsr5I9pu35ZEkamXlFY8L.png",
+        "commodityCode": "CSMJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "Y404",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "时间回溯",
+                "featureDesc": "只要这只宝可梦在场上，自己所有已经进化的宝可梦，可以使用其所有进化前拥有的招式。[需要满足使用招式所需能量。]"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "绿叶舞步",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "时空穿越宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "251",
+        "pokedexText": "会穿越时光在各地游荡。据说在时拉比出现过的森林里，草木会生长得非常茂盛。",
+        "height": 0.6,
+        "weight": 5.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒：闪耀宝可梦",
+                "commodityCode": "CSMJC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

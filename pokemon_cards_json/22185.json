@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22185,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FCBF4A39F3D244D7A5EAA71C26B7EACB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FCBF4A39F3D244D7A5EAA71C26B7EACB.png",
+        "evolveText": "1阶进化",
+        "cardName": "浮潜鼬",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "015/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P419",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "潮旋",
+                "abilityText": "选择对手战斗宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "水流斩",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "海鼬宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0419",
+        "pokedexText": "浮囊膨胀起来后，就能让人乘坐在背上。会排出浮囊的气来潜水。",
+        "height": 1.1,
+        "weight": 33.5,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

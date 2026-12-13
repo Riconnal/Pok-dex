@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5243,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EBBB49A3976643078F2B4D20CE1A1CAE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EBBB49A3976643078F2B4D20CE1A1CAE.png",
+        "evolveText": "1阶进化",
+        "cardName": "苹裹龙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "060/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P841",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "苹果坠击",
+                "featureDesc": "在自己的回合可以使用1次。给对手的1只宝可梦身上，放置2个伤害指示物。然后，将这只宝可梦，以及放于其身上的所有卡牌，放回自己的牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "酸液炸弹",
+                "abilityText": "抛掷1次硬币如果为正面，则选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "苹果翅宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "841",
+        "pokedexText": "啃果虫吃了酸苹果后进化而成。颊囊里储存着足以造成灼伤的强酸性液体。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

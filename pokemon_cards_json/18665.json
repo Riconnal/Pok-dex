@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18665,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1508495516864EC4A0CC51B07256F576.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1508495516864EC4A0CC51B07256F576.png",
+        "evolveText": "基础",
+        "cardName": "振翼发",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "095/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P0987",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "迷惑转移",
+                "abilityText": "选择自己备战区中的1只「古代」宝可梦，将被选择的宝可梦身上放置的所有伤害指示物，转放于对手的战斗宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "月亮之力",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用的招式的伤害「-30」。",
+                "abilityCost": "5,5",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0987",
+        "pokedexText": "这只宝可梦与某本书中出现的一种叫振翼发的生物有着相似的特征。",
+        "height": 1.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "Ebila"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

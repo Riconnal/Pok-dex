@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10878,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3959A5194EC444BCAE85221368CBC7E0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3959A5194EC444BCAE85221368CBC7E0.png",
+        "evolveText": "基础",
+        "cardName": "烈咬陆鲨V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "016/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/19/16/dyXqOTlWIVqu4onatPhBvLY082Lw2z6y.png",
+        "commodityCode": "CS6.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "10",
+        "yorenCode": "Y1020",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "3,6,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "音速打击",
+                "abilityText": "将附着于这只宝可梦身上的3个能量放于弃牌区，给对手的1只宝可梦，造成220点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,6,6,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 0,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第三弹",
+                "commodityCode": "CS6.1C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

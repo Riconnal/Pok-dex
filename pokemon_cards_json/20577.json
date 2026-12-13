@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20577,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A018D01C2B2B47DF8D01A279B6DB762E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A018D01C2B2B47DF8D01A279B6DB762E.png",
+        "evolveText": "基础",
+        "cardName": "藏玛然特",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "162/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P889",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力猛击",
+                "abilityText": "在下一个对手的回合，当这只宝可梦受到招式的伤害时，将与所受到的伤害数值相同的伤害指示物放置于使用了招式的宝可梦身上。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "强者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0889",
+        "pokedexText": "能够反弹一切的攻击，因此被称为格斗王之盾，受到人们的畏惧与尊崇。",
+        "height": 2.9,
+        "weight": 785.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

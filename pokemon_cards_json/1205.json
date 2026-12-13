@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1205,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E6C2132138314BE5A4103D70D520F74C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E6C2132138314BE5A4103D70D520F74C.png",
+        "evolveText": "1阶进化",
+        "cardName": "超坏星GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "118/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "5",
+        "yorenCode": "Y183",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "尖刺加农炮",
+                "abilityText": "抛掷4次硬币，造成正面次数×30点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "致命毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为10个。",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "大堡垒GX",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到招式的伤害和效果影响。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

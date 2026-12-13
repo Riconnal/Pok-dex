@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3121,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F540627BBB7B4902BA7558AA1FF18D0B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F540627BBB7B4902BA7558AA1FF18D0B.png",
+        "evolveText": "基础",
+        "cardName": "皮皮",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "074/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 50,
+        "attribute": "9",
+        "yorenCode": "P035",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "玩偶变幻",
+                "abilityText": "将这只宝可梦，以及放于其身上的所有卡牌，放回手牌。然后，若希望，可直接将自己手牌中的「莉莉艾的皮皮玩偶」放于战斗场。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "妖精宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "035",
+        "pokedexText": "虽然深受人们的喜爱，但由于数量稀少故而十分珍贵。如果随便把它带出来炫耀，就会被小偷盯上哦。",
+        "height": 0.6,
+        "weight": 7.5,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

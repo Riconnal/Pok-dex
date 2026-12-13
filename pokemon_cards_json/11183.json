@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11183,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9B1B2E8A1D934285B33C4BB9E625FC38.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9B1B2E8A1D934285B33C4BB9E625FC38.png",
+        "evolveText": "基础",
+        "cardName": "古月鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "001/020",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/03/09/7f1J4DjGTx9uqABwWh0WYQULjODdXZxB.png",
+        "commodityCode": "CSXC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P845",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "放逐供应",
+                "featureDesc": "如果自己放逐区有4张以上（包含4张）卡牌的话，则这只宝可梦使用招式所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "稀里鹕吐",
+                "abilityText": "这个招式的伤害不计算弱点。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "一口吞宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "845",
+        "pokedexText": "虽然拥有一击定胜负的威力，由于记性实在太差，对战还没结束就会忘记对手是谁。",
+        "height": 0.8,
+        "weight": 18.0,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "骑拉帝纳VSTAR卡组构筑进阶礼盒",
+                "commodityCode": "CSXC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

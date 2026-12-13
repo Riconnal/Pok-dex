@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11261,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/22858C166F9545DD993B3D2EA958CE01.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/22858C166F9545DD993B3D2EA958CE01.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "07 08/09",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/03/13/Ga2jU9KS6RXn0kVC5tVNueiPXHVmfiEQ.png",
+        "commodityCode": "CBB1C",
+        "rarity": "21",
+        "rarityText": "★★★",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "叫声",
+                "abilityText": "在下一个对手的回合,受到这个招式影响的宝可梦所使用的招式的伤害「-20」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "皮卡伏特",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0025",
+        "pokedexText": "两颊上有储存电力的囊袋。\n一旦生气就会把储存的电力一口气释放出来。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.1",
+                "commodityCode": "CBB1C"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

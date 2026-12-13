@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10958,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A0AFF56FB7B746279EB82DAC6AE5D8A1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A0AFF56FB7B746279EB82DAC6AE5D8A1.png",
+        "evolveText": "V进化",
+        "cardName": "洛托姆VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "024/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 250,
+        "attribute": "4",
+        "yorenCode": "Y1162",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "废品脉冲",
+                "abilityText": "将自己弃牌区中任意数量的「宝可梦道具」放于放逐区，追加造成其张数×40点伤害。",
+                "abilityCost": "4,4",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "feature",
+                "name": "星耀变换",
+                "desc": "在自己的回合可以使用。将自己任意数量的手牌放于弃牌区，从牌库上方抽取与其相同张数的卡牌。[对战中，己方的【VSTAR】力量只能使用1次。]"
+            }
+        ]
+    }
+}

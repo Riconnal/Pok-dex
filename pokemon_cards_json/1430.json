@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1430,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9257E1938318449F9717A7654641013C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9257E1938318449F9717A7654641013C.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬃岩狼人GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "007/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "6",
+        "yorenCode": "Y130",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "咬碎",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "6,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "冲岩",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "狼人獠牙GX",
+                "abilityText": "将附着于这只宝可梦身上的2个能量，放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

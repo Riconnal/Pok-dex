@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17882,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/163F852211DE4CAA897970602A27FFED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/163F852211DE4CAA897970602A27FFED.png",
+        "evolveText": "2阶进化",
+        "cardName": "胡地",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "075/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P0065",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "奇异侵入",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。选择对手场上宝可梦身上放置的任意数量的伤害指示物，以任意方式转放于对手场上的宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附着的能量数量×50伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "念力宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0065",
+        "pokedexText": "拥有非常高的智力。据说它记得从生到死发生过的所有事情。",
+        "height": 1.5,
+        "weight": 48.0,
+        "illustratorName": [
+            "Masako Tomii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

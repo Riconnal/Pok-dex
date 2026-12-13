@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10221,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C92A81B69C2A4EB5BB39349E04F52E42.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C92A81B69C2A4EB5BB39349E04F52E42.png",
+        "evolveText": "基础",
+        "cardName": "伦琴猫V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "069/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "4",
+        "yorenCode": "Y1066",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "狙击獠牙",
+                "abilityText": "查看对手的手牌，选择其中1张训练家，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "发散脉冲",
+                "abilityText": "将附着于这只宝可梦身上的2个能量放于弃牌区，使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "MUGENUP"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

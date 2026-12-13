@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16798,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B42525BC9EC94FB882E630FEDD16FFA9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B42525BC9EC94FB882E630FEDD16FFA9.png",
+        "evolveText": "基础",
+        "cardName": "墓仔狗",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "027/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P0971",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "握拳拳",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "鬼犬宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0971",
+        "pokedexText": "据说它是由还未接触人类就去世的流浪犬宝可梦转生而来的。",
+        "height": 0.6,
+        "weight": 35.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

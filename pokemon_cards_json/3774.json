@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3774,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C799B77FDE924EDFAF2341D29F85950D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C799B77FDE924EDFAF2341D29F85950D.png",
+        "evolveText": "1阶进化",
+        "cardName": "路卡利欧GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "004/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/ch11iiC9f5PnQhu2PVngMiqQTes4hcn0.png",
+        "commodityCode": "CSMPfC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "6",
+        "yorenCode": "Y128",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "波导击",
+                "abilityText": "在这个回合，如果这只宝可梦从「利欧路」进化而来的话，则追加造成90点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "旋风腿",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "十字击溃GX",
+                "abilityText": "造成放置于这只宝可梦身上的伤害指示物数量×30点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "ruleText": "当宝可梦【GX】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 斗",
+                "commodityCode": "CSMPfC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10094,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3500E914012845A0BF0BBAC352BD11E3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3500E914012845A0BF0BBAC352BD11E3.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "013/012",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/18/15/NuPfC3IQWgPsaczO9EWxymM1733sErFo.png",
+        "commodityCode": "CSMC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "皮卡冲刺",
+                "featureDesc": "如果这只宝可梦身上附有能量的话，则这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "胡思乱撞",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "025",
+        "pokedexText": "双颊有囊，用以积蓄电力。栖息在森林，性情聪慧，会以电击烧灼坚硬的树果食用。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌展示套礼盒",
+                "commodityCode": "CSMC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

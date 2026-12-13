@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7858,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/59E582CCFF55421B97EB8C049F6CA530.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/59E582CCFF55421B97EB8C049F6CA530.png",
+        "evolveText": "基础",
+        "cardName": "基格尔德",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "104/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "10",
+        "yorenCode": "P718",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "制裁潮漩",
+                "abilityText": "给对手的1只宝可梦，造成对手已经获得的奖赏卡张数×40点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1,6,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "秩序宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "718",
+        "pokedexText": "据说，在与威胁到生态系统者战斗时，它会变化为更强大的样子。",
+        "height": 5.0,
+        "weight": 305.0,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

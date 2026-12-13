@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1742,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8EE3E50E12EA47568280CC68DFCE655A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8EE3E50E12EA47568280CC68DFCE655A.png",
+        "evolveText": "基础",
+        "cardName": "摔角鹰人",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "157/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P701",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞膝踢",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "自由落体",
+                "abilityText": "这个招式的伤害，会被减少相当于对手战斗宝可梦【撤退】所需能量数量×20点伤害的数值。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80-"
+            }
+        ],
+        "pokemonCategory": "摔角宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "701",
+        "pokedexText": "使用翅膀控制在空中的姿势。会从很难防御的头顶发起攻击。",
+        "height": 0.8,
+        "weight": 21.5,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

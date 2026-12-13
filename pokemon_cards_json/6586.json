@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6586,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F61ECBDF44E948358069AEC21A15E96D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F61ECBDF44E948358069AEC21A15E96D.png",
+        "evolveText": "基础",
+        "cardName": "大岩蛇",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "070/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P095",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "岩石撞击",
+                "abilityText": "给这只宝可梦也造成60点伤害。",
+                "abilityCost": "6,11,11,11,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "岩蛇宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "095",
+        "pokedexText": "弯曲扭动巨大结实的身体，以时速８０公里的猛烈劲头向前挖进。",
+        "height": 8.8,
+        "weight": 210.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

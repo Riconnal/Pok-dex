@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 757,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CA734C7497C9474FB36EEEB8082D2A05.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CA734C7497C9474FB36EEEB8082D2A05.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 穿山王",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "002/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P028",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "拨雪",
+                "featureDesc": "在自己的回合可以使用1次。从自己的牌库上方抽取1张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "粉碎折返",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "028",
+        "pokedexText": "在火山喷发逃出的过程中，在雪山栖息定居下来。会溅起雪花在雪原上奔驰。",
+        "height": 1.2,
+        "weight": 55.0,
+        "illustratorName": [
+            "TOKIYA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

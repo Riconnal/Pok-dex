@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10465,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A29748C71239478686DC0D3428CF947B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A29748C71239478686DC0D3428CF947B.png",
+        "evolveText": "V进化",
+        "cardName": "龙王蝎VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "162/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 270,
+        "attribute": "7",
+        "yorenCode": "Y1095",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大爆炸之臂",
+                "abilityText": "这个招式的伤害，会被减少相当于放置于这只宝可梦身上伤害指示物的数量×10点伤害的数值。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "250-"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "feature",
+                "name": "危机星耀",
+                "desc": "在自己的回合可以使用。使对手的战斗宝可梦陷入【中毒】和【麻痹】状态。因这个【中毒】而放置的伤害指示物数量变为3个。[对战中，己方的【VSTAR】力量只能使用1次。]"
+            }
+        ]
+    }
+}

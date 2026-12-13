@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17349,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EFAFE603F0744B709A1D7BC8FF533550.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EFAFE603F0744B709A1D7BC8FF533550.png",
+        "evolveText": "1阶进化",
+        "cardName": "佛烈托斯",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "193/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P205",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "尖刺加农炮",
+                "abilityText": "抛掷3次硬币，造成正面次数×30伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "钢铁冲撞",
+                "abilityText": "给这只宝可梦也造成40伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "蓑衣虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0205",
+        "pokedexText": "全身包裹着如钢铁般坚硬的壳。内部的真面目无人知晓。",
+        "height": 1.2,
+        "weight": 125.8,
+        "illustratorName": [
+            "osare"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

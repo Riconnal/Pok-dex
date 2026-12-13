@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17289,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/69147A7AA4B345728B55DB2E6859D02F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/69147A7AA4B345728B55DB2E6859D02F.png",
+        "evolveText": "基础",
+        "cardName": "铜镜怪",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "183/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P436",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "镜面攻击",
+                "abilityText": "如果对手的战斗宝可梦是【超】宝可梦的话，则追加造成30伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "青铜宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0436",
+        "pokedexText": "过去的人们相信，铜镜怪背上的花纹里蕴藏着神秘的力量。",
+        "height": 0.5,
+        "weight": 60.5,
+        "illustratorName": [
+            "Kedamahadaitai Yawarakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

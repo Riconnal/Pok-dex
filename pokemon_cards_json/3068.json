@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3068,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6147FD1F5BEC4F9B88196D6CF1DFA5B4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6147FD1F5BEC4F9B88196D6CF1DFA5B4.png",
+        "evolveText": "基础",
+        "cardName": "席多蓝恩GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "021/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 190,
+        "attribute": "2",
+        "yorenCode": "Y366",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "燃烧之路",
+                "featureDesc": "在自己的回合，当这只宝可梦从备战区被放入战斗场时，可使用1次。将任意数量的附着于自己场上宝可梦身上的【火】能量，转附于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "爆热重压",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "高温轰炸GX",
+                "abilityText": "造成这只宝可梦身上附有的【火】能量数量×50点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

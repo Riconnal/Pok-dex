@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7519,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/598DD155782E4C3281ECF1418B676F1F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/598DD155782E4C3281ECF1418B676F1F.png",
+        "evolveText": "2阶进化",
+        "cardName": "千面避役",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "025/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P818",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "快捷射手",
+                "featureDesc": "在自己的回合可以使用1次。给对手的1只宝可梦身上，放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "攀瀑",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "特工宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "818",
+        "pokedexText": "能从指尖射出速度高达３马赫的水枪。它的瞬膜能帮助它看穿敌人的弱点，准确地击中要害。",
+        "height": 1.9,
+        "weight": 45.2,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

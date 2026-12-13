@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19266,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/72AD517E09254BA6B427D4FB1D8D4A8B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/72AD517E09254BA6B427D4FB1D8D4A8B.png",
+        "evolveText": "1阶进化",
+        "cardName": "海刺龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "259/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P117",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "援军",
+                "abilityText": "选择自己牌库中最多3张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "锐利之鳍",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0117",
+        "pokedexText": "由雄性来抚育孩子。育儿时，背上刺的毒素浓度会增加，变得更烈。",
+        "height": 1.2,
+        "weight": 25.0,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

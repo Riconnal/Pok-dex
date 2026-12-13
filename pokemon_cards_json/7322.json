@@ -1,0 +1,47 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7322,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/76FE9D902AC8403F979CE47E4885A7AD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/76FE9D902AC8403F979CE47E4885A7AD.png",
+        "evolveText": "基础",
+        "cardName": "冲浪皮卡丘V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "021/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "4",
+        "yorenCode": "Y769",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,3,3",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

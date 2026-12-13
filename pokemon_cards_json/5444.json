@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5444,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3D3EA553C72E406F9FCEAA9C76C8BBD8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3D3EA553C72E406F9FCEAA9C76C8BBD8.png",
+        "evolveText": "基础",
+        "cardName": "谢米",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "014/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P492",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "寄生种子",
+                "abilityText": "回复这只宝可梦「20」点HP。",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "花朵搬运",
+                "abilityText": "抛掷1次硬币如果为正面，则将对手的战斗宝可梦，以及放于其身上的所有卡牌，反面朝上重洗，放回对手的牌库下方。",
+                "abilityCost": "1,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "感谢宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "492",
+        "pokedexText": "据说，为了传递感谢之情，会在葛拉西蒂亚花开的季节飞上天空。",
+        "height": 0.4,
+        "weight": 5.2,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

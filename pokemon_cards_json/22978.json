@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22978,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2A6A781AC6F9493B8543E73BB2C51F00.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2A6A781AC6F9493B8543E73BB2C51F00.png",
+        "evolveText": "基础",
+        "cardName": "熔蚁兽",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "016/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P631",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "舌舔捕捉",
+                "abilityText": "选择自己牌库中的【火】宝可梦和「基本【火】能量」合计最多3张，在给对手看过之后加入手牌。并重洗牌库。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火之爪",
+                "abilityText": "none",
+                "abilityCost": "2,2",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "食蚁兽宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0631",
+        "pokedexText": "会从尾部的孔洞吸入空气，在体内燃烧火焰。是铁蚁的天敌。",
+        "height": 1.4,
+        "weight": 58.0,
+        "illustratorName": [
+            "Minahamu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

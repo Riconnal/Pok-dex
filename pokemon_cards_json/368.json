@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 368,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF05232E378749999E28C93F96C43F4C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF05232E378749999E28C93F96C43F4C.png",
+        "evolveText": "2阶进化",
+        "cardName": "巨金怪",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "075/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "8",
+        "yorenCode": "P376",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "延展",
+                "featureDesc": "只要这只宝可梦在战斗场上，即使自己使用了「大吾的决断」，自己的回合也不会结束。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "彗星拳",
+                "abilityText": "在下一个自己的回合，这只宝可梦使用的「彗星拳」的伤害「+60」。",
+                "abilityCost": "8",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "铁足宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "376",
+        "pokedexText": "２只金属怪组合起来。通过４个大脑的并行处理，什么样的计算都只要一瞬间。",
+        "height": 1.6,
+        "weight": 550.0,
+        "illustratorName": [
+            "TOKIYA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8176,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2E75D40A463B464BA1061616B5082549.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2E75D40A463B464BA1061616B5082549.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 踏冰人偶V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "116/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "3",
+        "yorenCode": "Y874",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "惊吓之手",
+                "abilityText": "选择自己牌库中最多3张物品，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "特制冰杖",
+                "abilityText": "如果这只宝可梦身上放有「宝可梦道具」的话，则追加造成90点伤害。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

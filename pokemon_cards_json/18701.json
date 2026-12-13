@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18701,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/29984A9BACF1413DABF14BA7507134F3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/29984A9BACF1413DABF14BA7507134F3.png",
+        "evolveText": "基础",
+        "cardName": "铜镜怪",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "131/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P436",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "盾牌攻击",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20伤害。",
+                "abilityCost": "8,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "青铜宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0436",
+        "pokedexText": "能在古墓找到它。据说它背上的花纹蕴藏着神秘的力量。",
+        "height": 0.5,
+        "weight": 60.5,
+        "illustratorName": [
+            "Nabatame Kazutaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 935,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0043CFA431F64800AB270711CDBA98E5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0043CFA431F64800AB270711CDBA98E5.png",
+        "evolveText": "1阶进化",
+        "cardName": "七夕青鸟GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "180/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 200,
+        "attribute": "10",
+        "yorenCode": "Y137",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "嘹亮音色",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到「宝可梦GX・EX」的招式的伤害。",
+                "abilityCost": "9,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "音速利刃",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。",
+                "abilityCost": "3,9,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "狂喜GX",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。将自己所有宝可梦的HP，全部回复。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "9,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

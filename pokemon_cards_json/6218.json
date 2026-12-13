@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6218,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C4ABF09B100540B9838AA90A9E08C301.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C4ABF09B100540B9838AA90A9E08C301.png",
+        "evolveText": "基础",
+        "cardName": "爱心鱼",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "034/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P370",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "同步抽取",
+                "abilityText": "将自己的手牌全部放回牌库并重洗牌库。然后，从自己的牌库上方抽取与对手的手牌相同张数的卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "相随宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "370",
+        "pokedexText": "温暖海域的珊瑚礁是它的栖息地。特别喜欢在太阳珊瑚的枝条间睡觉。",
+        "height": 0.6,
+        "weight": 8.7,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

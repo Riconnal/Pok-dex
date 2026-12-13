@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10981,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A3F4995C48D04428A1C953CDB09D92FE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A3F4995C48D04428A1C953CDB09D92FE.png",
+        "evolveText": "基础",
+        "cardName": "玛机雅娜",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "047/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P801",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "齿轮利刃",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "机关光束",
+                "abilityText": "如果这只宝可梦身上放有「宝可梦道具」的话，则追加造成60点伤害，使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "人造宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "801",
+        "pokedexText": "大约５００年前由科学家制作而成。被称为魂心的部分是它的本体。",
+        "height": 1.0,
+        "weight": 80.5,
+        "illustratorName": [
+            "Rianti Hidayat"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

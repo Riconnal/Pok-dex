@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13177,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0EF86D3BB6EB414E88F37E035801BD99.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0EF86D3BB6EB414E88F37E035801BD99.png",
+        "evolveText": "1阶进化",
+        "cardName": "操陷蛛",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "014/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P0918",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "牵连陷阱",
+                "abilityText": "将双方的战斗宝可梦，以及放于其身上的所有卡牌，各放回牌库并重洗牌库。［由自己先将下一只宝可梦放于战斗场。］",
+                "abilityCost": "1,1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "1,1,1",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0918",
+        "pokedexText": "用丝线吸附在树枝或天花板上无声无息地行动。会在自己被发现之前将猎物打倒。",
+        "height": 1.0,
+        "weight": 16.5,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

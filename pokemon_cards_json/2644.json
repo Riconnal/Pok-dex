@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2644,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FC7217CC0EF64883A5E0E29A9ACB515A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FC7217CC0EF64883A5E0E29A9ACB515A.png",
+        "evolveText": "1阶进化",
+        "cardName": "电灯怪",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "067/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P171",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "闪烁灯光",
+                "featureDesc": "在自己的回合可以使用任意次。查看对手牌库上方1张卡牌，放回原处。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "搅拌流",
+                "abilityText": "若希望，可令对手重洗其牌库。",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "灯宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "171",
+        "pokedexText": "栖息在触手里的细菌在吸食电灯怪的体液时，会产生强烈的发光现象。",
+        "height": 1.2,
+        "weight": 22.5,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

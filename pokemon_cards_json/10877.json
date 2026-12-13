@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10877,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4BF050F7AC5B469788A58EEE9C73EB40.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4BF050F7AC5B469788A58EEE9C73EB40.png",
+        "evolveText": "基础",
+        "cardName": "眷恋云V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "015/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/19/16/dyXqOTlWIVqu4onatPhBvLY082Lw2z6y.png",
+        "commodityCode": "CS6.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "5",
+        "yorenCode": "Y1012",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "爱之守护神",
+                "featureDesc": "只要这只宝可梦在场上，身上附有【超】能量的自己所有的宝可梦（除「眷恋云【V】」外），不受到对手宝可梦的特性的效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "绽放之尾",
+                "abilityText": "选择自己弃牌区中最多2张基本能量，以任意方式附着于自己的备战宝可梦身上。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第三弹",
+                "commodityCode": "CS6.1C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

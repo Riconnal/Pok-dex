@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15804,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6D5A9531726D4AF694D5463C110E48C3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6D5A9531726D4AF694D5463C110E48C3.png",
+        "evolveText": "基础",
+        "cardName": "飘飘雏",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "060/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "5",
+        "yorenCode": "P0955",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附着的能量数量×10伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "褶边宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0955",
+        "pokedexText": "会在荒地跑来跑去来度过时间。如果最喜欢的树果被拿走，就会穷追不舍地展开报复。",
+        "height": 0.2,
+        "weight": 1.5,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

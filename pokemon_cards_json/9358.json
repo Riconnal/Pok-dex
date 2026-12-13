@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9358,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/89A317F10F604D76BEB282B915DDBAE5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/89A317F10F604D76BEB282B915DDBAE5.png",
+        "evolveText": "1阶进化",
+        "cardName": "毒骷蛙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "083/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P454",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "突袭勾拳",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「+50」。",
+                "abilityCost": "7,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "毒击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "454",
+        "pokedexText": "一跃而起接近敌人，用有毒的爪子狠抓对方！光是擦伤就能将对手ＫＯ。",
+        "height": 1.3,
+        "weight": 44.4,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

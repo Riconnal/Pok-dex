@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19564,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D3DAFDC4FD9B4E5C886746BD83878943.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D3DAFDC4FD9B4E5C886746BD83878943.png",
+        "evolveText": "1阶进化",
+        "cardName": "冰伊布ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "227/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 270,
+        "attribute": "3",
+        "yorenCode": "Y1558",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰霜子弹",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11",
+                "abilityDamage": "110"
+            },
+            {
+                "abilityName": "蓝柱石",
+                "abilityText": "选择对手的1只身上放置有6个伤害指示物的宝可梦，令那只宝可梦【昏厥】。",
+                "abilityCost": "1,3,7",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Kamome Shirahama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20507,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/42AAEEC85873455EAF3C35DCC534B656.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/42AAEEC85873455EAF3C35DCC534B656.png",
+        "evolveText": "基础",
+        "cardName": "奇树的电海燕",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "080/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "Y1581",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电光一闪",
+                "abilityText": "抛掷1次硬币，如果为正面，则追加造成20伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "海燕宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0940",
+        "pokedexText": "当翅膀的骨头受到风吹时，就能制造电力。会冲进海里让猎物触电后将其捕获。",
+        "height": 0.4,
+        "weight": 3.6,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

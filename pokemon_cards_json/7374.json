@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7374,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF7EAC3540114BC5ADC8069293854962.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF7EAC3540114BC5ADC8069293854962.png",
+        "evolveText": "基础",
+        "cardName": "烈空坐",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "005/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/7YlvQRG3plPM7e9q4h2B2RVNfTMTyYyb.png",
+        "commodityCode": "CSMPqC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P384",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "涡轮风暴",
+                "abilityText": "将自己弃牌区中的2张基本能量，附着于自己的1只备战宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "天空宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "384",
+        "pokedexText": "因为栖息在高高的云层之上的臭氧层，所以从地面无法看见它的样子。",
+        "height": 7.0,
+        "weight": 206.5,
+        "illustratorName": [
+            "Yoshinobu Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 钢",
+                "commodityCode": "CSMPqC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

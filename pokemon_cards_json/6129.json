@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6129,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5D2FB7DC71E54C21985613F18FA4554E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5D2FB7DC71E54C21985613F18FA4554E.png",
+        "evolveText": "2阶进化",
+        "cardName": "大剑鬼",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "013/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P503",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "硬壳盔甲",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水流清洗",
+                "abilityText": "若希望，可选择附着于对手战斗宝可梦身上的2个能量，放回对手的手牌。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "威严宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "503",
+        "pokedexText": "用收在铠甲里的剑攻击敌人，一挥就能将对手打倒。瞪一眼就能让敌人不敢出声。",
+        "height": 1.5,
+        "weight": 94.6,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

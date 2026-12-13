@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4054,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/19A76D465ABD4E2EA48664CE8C911F3D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/19A76D465ABD4E2EA48664CE8C911F3D.png",
+        "evolveText": "基础",
+        "cardName": "花舞鸟",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "046/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P741",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "羽毛舞",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「劈啪作响拳」的伤害变为「100」。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈啪作响拳",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "741",
+        "pokedexText": "吸食了金黄色花蜜的花舞鸟。以明快欢乐的舞蹈让敌人的身心都彻底释放。",
+        "height": 0.6,
+        "weight": 3.4,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

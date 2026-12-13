@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16731,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6D6D8DE22DA1409798F2DC491D53C05C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6D6D8DE22DA1409798F2DC491D53C05C.png",
+        "evolveText": "基础",
+        "cardName": "密勒顿",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "153/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "10",
+        "yorenCode": "P1008",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "巅峰加速",
+                "abilityText": "选择自己牌库中最多2张基本能量，以任意方式附着于自己的「未来」宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "电火花攻击",
+                "abilityText": "none",
+                "abilityCost": "4,4,5",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "1008",
+        "pokedexText": "它似乎就是古老的书籍中提及的铁大蛇。传说它曾用雷电将大地变为灰烬。",
+        "height": 3.5,
+        "weight": 240.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

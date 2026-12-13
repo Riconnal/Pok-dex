@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22068,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A065A9BF8499466ABC81D5461DA03919.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A065A9BF8499466ABC81D5461DA03919.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿响的熔岩蜗牛",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "008/054",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/sRMfzARySQ9SwEoCCrtzT2qzdHa0lazZ.png",
+        "commodityCode": "CSVH6C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P0219",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "熔化流动",
+                "featureDesc": "如果这只宝可梦身上没有附着能量的话，则将这只宝可梦【撤退】所需能量全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "熔岩爆破",
+                "abilityText": "将这只宝可梦身上附着的最多5张【火】能量放于弃牌区，造成其张数×70伤害。",
+                "abilityCost": "2,2,2",
+                "abilityDamage": "70×"
+            }
+        ],
+        "pokemonCategory": "熔岩宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0219",
+        "pokedexText": "生活在火山口附近。由熔岩冷却凝固而成的壳里积蓄着火之能量。",
+        "height": 0.8,
+        "weight": 55.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦",
+                "commodityCode": "CSVH6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

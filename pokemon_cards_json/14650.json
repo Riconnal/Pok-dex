@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14650,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/297A14903DD946ABAD6653FAFAF1B7CF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/297A14903DD946ABAD6653FAFAF1B7CF.png",
+        "evolveText": "基础",
+        "cardName": "杰尼龟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "071/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/08/27/10/D1vFNNyBHeTOz37dyh4ELbpV5DcVDJcB.png",
+        "commodityCode": "PROMOSV05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P007",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泡沫",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3,3",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "小龟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0007",
+        "pokedexText": "当它遇到危险的时候，会将四肢收回龟壳里保护自己，同时从嘴里喷出水来。",
+        "height": 0.5,
+        "weight": 9.0,
+        "illustratorName": [
+            "Gemi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 最初的伙伴展示套装",
+                "commodityCode": "PROMOSV05"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

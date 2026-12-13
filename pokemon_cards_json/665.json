@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 665,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8D7025037F3E4579B0A80893D43C6101.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8D7025037F3E4579B0A80893D43C6101.png",
+        "evolveText": "1阶进化",
+        "cardName": "甜舞妮",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "036/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P762",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "甜甜香气",
+                "abilityText": "回复自己1只宝可梦「30」点HP。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "踩踏",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "762",
+        "pokedexText": "为了保护身体，壳盖很发达。因为相当坚硬，即使被鸟宝可梦啄到，也完全安然无恙。",
+        "height": 0.7,
+        "weight": 8.2,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

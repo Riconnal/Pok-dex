@@ -1,0 +1,49 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19220,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9C5E0F2903884347A72B50680C602220.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9C5E0F2903884347A72B50680C602220.png",
+        "evolveText": "1阶进化",
+        "cardName": "裹蜜虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "030/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/ZTYtkmFEbLThafqWmJ9UJs8RhEyKTFOw.png",
+        "commodityCode": "CSVNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "10",
+        "yorenCode": "P1011",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蜜糖捕捉",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，给新出场的宝可梦造成70伤害。",
+                "abilityCost": "1,2",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "糖苹果宝可梦",
+        "weaknessType": "10",
+        "retreatCost": 2,
+        "pokedexCode": "1011",
+        "pokedexText": "露出脑袋的外头虫与露出尾巴的里头虫互相帮助，一起生活在苹果里面。",
+        "height": 0.4,
+        "weight": 4.4,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "北上乡专题包（5张装）",
+                "commodityCode": "CSVNC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

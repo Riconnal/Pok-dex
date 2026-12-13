@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2415,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3603A7E5442143C3BA74C4C4973D90C5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3603A7E5442143C3BA74C4C4973D90C5.png",
+        "evolveText": "1阶进化",
+        "cardName": "金鱼王",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "023/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P119",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "狂热角击",
+                "abilityText": "抛掷2次硬币，造成正面次数×30点伤害。如果这只宝可梦身上放有「宝可梦道具」的话，则因这个招式而抛掷硬币的次数变为6次。",
+                "abilityCost": "3",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "金鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "119",
+        "pokedexText": "头上的角会像钻头一样旋转，即便是坚硬的岩石也能一下子贯穿。雄性有着鲜艳的颜色。",
+        "height": 1.3,
+        "weight": 39.0,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

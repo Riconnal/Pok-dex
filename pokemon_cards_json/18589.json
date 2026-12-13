@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18589,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7DD3E0F406BF48A09EAB506A616122C0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7DD3E0F406BF48A09EAB506A616122C0.png",
+        "evolveText": "基础",
+        "cardName": "斯魔茶",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "019/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "1",
+        "yorenCode": "P1012",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "藏隐",
+                "featureDesc": "只要这只宝可梦，处于备战区，就不会受到对手宝可梦的招式的伤害和效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "钩住",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "抹茶宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1012",
+        "pokedexText": "看似是来悲茶的地区形态，但最近被发现其实两者之间毫无关系。",
+        "height": 0.1,
+        "weight": 1.1,
+        "illustratorName": [
+            "MINAMINAMI Take"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

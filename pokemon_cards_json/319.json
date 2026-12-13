@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 319,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D234615A614D495EB48F772C4DF3FEE7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D234615A614D495EB48F772C4DF3FEE7.png",
+        "evolveText": "2阶进化",
+        "cardName": "火暴兽",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "009/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "2",
+        "yorenCode": "P157",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "燃烧能量",
+                "featureDesc": "在自己的回合可以使用1次。在这个回合结束前，将自己场上宝可梦身上附着的所有能量，都视作【火】能量。（也包括新出场的卡牌。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "放逐火焰",
+                "abilityText": "将附着于对手战斗宝可梦身上的2个能量，放于放逐区。",
+                "abilityCost": "2,2,2,2",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "火山宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "157",
+        "pokedexText": "该宝可梦藏有大绝招。会摩擦熊熊燃烧着的体毛，掀起爆炸气浪进行攻击。",
+        "height": 1.7,
+        "weight": 79.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

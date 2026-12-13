@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22837,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/132CF73B45784119A594D309A3F7B7B5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/132CF73B45784119A594D309A3F7B7B5.png",
+        "evolveText": "2阶进化",
+        "cardName": "始祖大鸟",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "048/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P567",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "原始之翼",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。选择对手1只已经进化的宝可梦，移除其身上的1张「进化卡」使其退化。将被移除的卡牌放回对手的手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "远古鸟宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0567",
+        "pokedexText": "在地面上助跑一阵后就会飞起来。拥有与伙伴合作捕猎的智商。",
+        "height": 1.4,
+        "weight": 32.0,
+        "illustratorName": [
+            "Haru Akasaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

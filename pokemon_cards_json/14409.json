@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14409,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6907A9E6F8EE46C5B334F0B7D3BD27B3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6907A9E6F8EE46C5B334F0B7D3BD27B3.png",
+        "evolveText": "1阶进化",
+        "cardName": "操陷蛛",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "005/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P0918",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "丝线束缚",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "喷射头击",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0918",
+        "pokedexText": "用丝线吸附在树枝或天花板上无声无息地行动。会在自己被发现之前将猎物打倒。",
+        "height": 1.0,
+        "weight": 16.5,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

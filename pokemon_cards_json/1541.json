@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1541,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/890E3F7C2E7C4680A9104E1F5C13D651.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/890E3F7C2E7C4680A9104E1F5C13D651.png",
+        "evolveText": "基础",
+        "cardName": "谜拟丘",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "014/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P778",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "骗取",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "仿效",
+                "abilityText": "在上一个对手的回合，如果对手的宝可梦使用了招式（除GX招式外）的话，则将该招式作为这个招式使用。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "画皮宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "778",
+        "pokedexText": "正身不明。某位学者看过破布里面后，因为太过恐惧而被惊吓致死。",
+        "height": 0.2,
+        "weight": 0.7,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

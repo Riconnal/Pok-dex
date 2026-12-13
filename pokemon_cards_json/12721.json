@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12721,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F0469724EC4F48778FB7E1BE45A5B151.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F0469724EC4F48778FB7E1BE45A5B151.png",
+        "evolveText": "1阶进化",
+        "cardName": "哥德小童",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "063/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P575",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神幻觉",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "超念力",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "操纵宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0575",
+        "pokedexText": "一定要当心星光闪耀的夜晚。因为它会使用催眠术让小孩睡着并把对方带走。",
+        "height": 0.7,
+        "weight": 18.0,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

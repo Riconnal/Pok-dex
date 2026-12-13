@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8604,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/ADA0C92B951048D9B17AE38B67F01AA5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/ADA0C92B951048D9B17AE38B67F01AA5.png",
+        "evolveText": "1阶进化",
+        "cardName": "噗噗猪",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "179/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P326",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "幻惑之舞",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "力量宝石",
+                "abilityText": "none",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "操纵宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "326",
+        "pokedexText": "能用黑珍珠增强自己的精神力量。会用神奇的舞步操纵对手的心。",
+        "height": 0.9,
+        "weight": 71.5,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

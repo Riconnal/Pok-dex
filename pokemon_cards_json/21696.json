@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21696,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A8607BD344D747B0BD28EE28B56BF68E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A8607BD344D747B0BD28EE28B56BF68E.png",
+        "evolveText": "1阶进化",
+        "cardName": "科斯莫姆",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "065/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P790",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "硬邦邦",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-60」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "原始星宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0790",
+        "pokedexText": "将它包裹起来的外壳拥有超越人类认知范围的硬度。通过沐浴星光而成长。",
+        "height": 0.1,
+        "weight": 999.9,
+        "illustratorName": [
+            "Masako Tomii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

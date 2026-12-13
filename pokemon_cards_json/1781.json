@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1781,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/604E6004C4D04828B14AC2DE48EE0720.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/604E6004C4D04828B14AC2DE48EE0720.png",
+        "evolveText": "基础",
+        "cardName": "皮皮",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "196/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "9",
+        "yorenCode": "P035",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连环巴掌",
+                "abilityText": "抛掷2次硬币，造成正面次数×10点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "妖精宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "035",
+        "pokedexText": "虽然深受人们的喜爱，但由于数量稀少故而十分珍贵。如果随便把它带出来炫耀，就会被小偷盯上哦。",
+        "height": 0.6,
+        "weight": 7.5,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

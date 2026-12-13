@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8329,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E4DA2F74FF77470696A5543B77EB9636.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E4DA2F74FF77470696A5543B77EB9636.png",
+        "evolveText": "V进化",
+        "cardName": "灰尘山VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "080/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 330,
+        "attribute": "7",
+        "yorenCode": "Y893",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "收集破烂",
+                "featureDesc": "这只宝可梦身上可以最多放2张「宝可梦道具」。（当这个特性失效时，将其「宝可梦道具」放于弃牌区，直到还剩1张为止。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨臭气冲天",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "7,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17819,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EC3BE9E874704C38A61C14774CAE27F1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EC3BE9E874704C38A61C14774CAE27F1.png",
+        "evolveText": "1阶进化",
+        "cardName": "椰蛋树",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "002/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "Y402",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "投球时刻",
+                "abilityText": "抛掷与双方战斗宝可梦身上附着的能量数量相同次数的硬币，造成正面次数×60伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "椰子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0103",
+        "pokedexText": "据说在极少数的情况下，当有其中一个头掉落到地面，就会变成蛋蛋动起来。",
+        "height": 2.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

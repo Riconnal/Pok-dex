@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15640,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CBB2BA64E8344E8F9B98414E6AE0FA77.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CBB2BA64E8344E8F9B98414E6AE0FA77.png",
+        "evolveText": "基础",
+        "cardName": "魔尼尼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "053/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "5",
+        "yorenCode": "P0439",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "模拟你",
+                "abilityText": "对手选择对手自己场上的宝可梦所拥有的1个招式。将被选择的招式作为这个招式使用。",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "默剧宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0439",
+        "pokedexText": "能完美地模仿对手的动作，趁对手迷惑的时候迅速逃走。",
+        "height": 0.6,
+        "weight": 13.0,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

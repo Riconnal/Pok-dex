@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7893,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1B28840F77304F14AD6C28D0B8975A0C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1B28840F77304F14AD6C28D0B8975A0C.png",
+        "evolveText": "基础",
+        "cardName": "朽木妖V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "009/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "1",
+        "yorenCode": "Y837",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "生命吸取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "暗影爪",
+                "abilityText": "在不看对手手牌正面的前提下，选择其中1张放于弃牌区。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "MUGENUP"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

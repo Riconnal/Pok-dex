@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4013,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7152615769A440209859F0D02855137A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7152615769A440209859F0D02855137A.png",
+        "evolveText": "基础",
+        "cardName": "谢米",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "007/023",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/czrf3Mdj257BezhKnB3o4vBdppMqIdQW.png",
+        "commodityCode": "CSMPaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P492",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "上下拍打",
+                "abilityText": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取6张卡牌。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "卷土重来",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成90点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "感谢宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "492",
+        "pokedexText": "拥有分解大气中的毒素，让荒芜大地瞬间变成花圃的力量。",
+        "height": 0.4,
+        "weight": 5.2,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 草",
+                "commodityCode": "CSMPaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

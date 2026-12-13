@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14750,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2FCC5B39134B42EF841647EFE25CEDD8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2FCC5B39134B42EF841647EFE25CEDD8.png",
+        "evolveText": "1阶进化",
+        "cardName": "大朝北鼻",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "093/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 150,
+        "attribute": "8",
+        "yorenCode": "P476",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三重北鼻",
+                "abilityText": "抛掷3次硬币，造成正面次数×40伤害。",
+                "abilityCost": "8,11",
+                "abilityDamage": "40×"
+            },
+            {
+                "abilityName": "钢铁爆破",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "罗盘宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "0476",
+        "pokedexText": "使用３个小部件获取食物，或是和敌人战斗。本体基本上只负责下命令。",
+        "height": 1.4,
+        "weight": 340.0,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

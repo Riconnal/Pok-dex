@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6767,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/24DD3BAD9077423680739C2249E8B8B3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/24DD3BAD9077423680739C2249E8B8B3.png",
+        "evolveText": "1阶进化",
+        "cardName": "大钢蛇",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "087/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 190,
+        "attribute": "8",
+        "yorenCode": "P208",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "钢铁挥打",
+                "abilityText": "抛掷2次硬币，造成正面次数×80点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80×"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "8,8,8,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "pokemonCategory": "铁蛇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "208",
+        "pokedexText": "人们认为它的身体是因为堆积了很多和泥土一起吞下的铁元素，才会发生变化的。",
+        "height": 9.2,
+        "weight": 400.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

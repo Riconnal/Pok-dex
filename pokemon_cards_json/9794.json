@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9794,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CC19ABA75E754C56AB2486BECF96E7D0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CC19ABA75E754C56AB2486BECF96E7D0.png",
+        "evolveText": "1阶进化",
+        "cardName": "猛火猴",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "010/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P391",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "喷射火焰",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "顽皮宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "391",
+        "pokedexText": "利用天花板和墙壁使出空中攻击。尾部的火焰也是武器之一。",
+        "height": 0.9,
+        "weight": 22.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

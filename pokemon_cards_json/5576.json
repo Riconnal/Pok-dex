@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5576,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/85BAB1A41CCB4E0DA5621AC922AA91DF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/85BAB1A41CCB4E0DA5621AC922AA91DF.png",
+        "evolveText": "2阶进化",
+        "cardName": "大针蜂",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "003/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P015",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "神出鬼没",
+                "featureDesc": "在自己的回合，如果自己的手牌仅有这1张卡牌的话，则可使用1次。将这张卡牌放于备战区。然后，从自己牌库上方抽取3张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "锐利针刺",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "毒蜂宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "015",
+        "pokedexText": "有时会成群结队地出现。能以超快的速度飞来飞去，并用尾部的毒针不断刺击对手。",
+        "height": 1.0,
+        "weight": 29.5,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17317,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E2F0B8C4D65D41CBBB1EC9F13C207CAF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E2F0B8C4D65D41CBBB1EC9F13C207CAF.png",
+        "evolveText": "基础",
+        "cardName": "花蓓蓓",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "185/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 40,
+        "attribute": "5",
+        "yorenCode": "P669",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "疗伤",
+                "abilityText": "回复自己1只宝可梦「30」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "妖精之风",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "单朵宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0669",
+        "pokedexText": "乘着红花的花蓓蓓。从出生那一刻起就会为了寻找喜欢的花而四处飞行。",
+        "height": 0.1,
+        "weight": 0.1,
+        "illustratorName": [
+            "Yukiko Baba"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

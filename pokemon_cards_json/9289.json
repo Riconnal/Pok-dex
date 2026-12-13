@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9289,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/62D8CE3231EC41FEB9E3174F1777F89F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/62D8CE3231EC41FEB9E3174F1777F89F.png",
+        "evolveText": "基础",
+        "cardName": "木木枭",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "014/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P722",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞扑",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成10点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "草羽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "722",
+        "pokedexText": "靠一对柔韧的翅膀悄然无声地飞行。有着用翅膀将锋利程度不逊于小刀的羽毛巧妙地发射出去的本领。",
+        "height": 0.3,
+        "weight": 1.5,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

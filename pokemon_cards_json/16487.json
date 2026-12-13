@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16487,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/561E615ABF0743C1853D156D830ED321.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/561E615ABF0743C1853D156D830ED321.png",
+        "evolveText": "基础",
+        "cardName": "海地鼠",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "069/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P0960",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "意外收获",
+                "abilityText": "选择自己牌库中的1张物品，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水流炸弹",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "3,3",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "糯鳗宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0960",
+        "pokedexText": "就算身处２０米之外，它也能嗅出轻身鳕散发出的气味，然后躲进沙子里藏身。",
+        "height": 1.2,
+        "weight": 1.8,
+        "illustratorName": [
+            "OKUBO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

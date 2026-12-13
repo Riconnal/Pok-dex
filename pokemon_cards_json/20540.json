@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20540,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/50E6E399F1E24FD5A298498F92EA623B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/50E6E399F1E24FD5A298498F92EA623B.png",
+        "evolveText": "基础",
+        "cardName": "派帕的原野水母",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "118/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "Y1588",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小小莽撞",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "木耳宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0948",
+        "pokedexText": "栖息在潮湿的森林里。它身上脱落的薄片富有嚼劲，非常美味。",
+        "height": 0.9,
+        "weight": 33.0,
+        "illustratorName": [
+            "Fujimoto Gold"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6265,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6FB689EA2CBB454D8E74F0DF1F66DF65.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6FB689EA2CBB454D8E74F0DF1F66DF65.png",
+        "evolveText": "基础",
+        "cardName": "好胜蟹",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "081/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P739",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "殴打",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "双重金勾臂",
+                "abilityText": "抛掷2次硬币，造成正面次数×40点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "40×"
+            }
+        ],
+        "pokemonCategory": "拳斗宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "739",
+        "pokedexText": "有时会把椰蛋树错认为椰子树而爬上去。惹怒椰蛋树后被抖落下来，并遭到踩踏。",
+        "height": 0.6,
+        "weight": 7.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

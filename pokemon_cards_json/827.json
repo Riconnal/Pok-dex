@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 827,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/83730E5F8BC949D3BDA1C3328C2C2655.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/83730E5F8BC949D3BDA1C3328C2C2655.png",
+        "evolveText": "1阶进化",
+        "cardName": "布鲁皇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "072/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "9",
+        "yorenCode": "P210",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "空空如也",
+                "abilityText": "如果自己没有手牌的话，追加造成130点伤害。",
+                "abilityCost": "9",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "巨大之牙",
+                "abilityText": "none",
+                "abilityCost": "9,9,9",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "妖精宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "210",
+        "pokedexText": "比布鲁更加胆小。与外表之间的反差萌很受欢迎，在年轻女性中人气很高。",
+        "height": 1.4,
+        "weight": 48.7,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

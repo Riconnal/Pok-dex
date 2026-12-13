@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10464,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5F3503521884FEA9F1D6F720D89D0CE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5F3503521884FEA9F1D6F720D89D0CE.png",
+        "evolveText": "V进化",
+        "cardName": "化石翼龙VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "161/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 260,
+        "attribute": "6",
+        "yorenCode": "Y1093",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "放逐俯冲",
+                "abilityText": "将自己牌库上方3张卡牌放于放逐区。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "远古星耀",
+                "desc": "这只宝可梦，在离开场上之前都拥有效果为「对手场上的『宝可梦V』（除『化石翼龙VSTAR』外）的特性，全部消除。」的特性。[对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "11"
+            }
+        ]
+    }
+}

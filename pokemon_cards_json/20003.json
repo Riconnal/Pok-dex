@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20003,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E175C0D9258D436AB02CE741F89447C5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E175C0D9258D436AB02CE741F89447C5.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的急冻鸟",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "052/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P0144",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "抵抗之幕",
+                "featureDesc": "只要这只宝可梦在场上，自己场上所有【基础】宝可梦的「火箭队的宝可梦」不会受到对手宝可梦所使用的招式的效果影响。（已经受到的效果不会消失。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗之冰霜",
+                "abilityText": "如果这只宝可梦身上附着了「火箭队能量」的话，则追加造成60伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "冰冻宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0144",
+        "pokedexText": "拥有能够自由操纵冰的能力。据说它栖息在永久冻土的雪山。",
+        "height": 1.7,
+        "weight": 55.4,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

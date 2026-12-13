@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10270,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0EB046DF9B5649DFB9B66D1A474A0342.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0EB046DF9B5649DFB9B66D1A474A0342.png",
+        "evolveText": "2阶进化",
+        "cardName": "黑夜魔灵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "034/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "P477",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "特殊转移",
+                "featureDesc": "在自己的回合可以使用任意次。选择附着于自己场上宝可梦身上的1个特殊能量，转附于自己其他宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "灵魂吸收",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "抓握宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "477",
+        "pokedexText": "没人知道它是否拥有意识。会从来自灵界的电波中接受指示，将人和宝可梦带走。",
+        "height": 2.2,
+        "weight": 106.6,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

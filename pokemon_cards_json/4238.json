@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4238,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/62E231B694B6499C9C17B991521925A0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/62E231B694B6499C9C17B991521925A0.png",
+        "evolveText": "1阶进化",
+        "cardName": "电蜘蛛",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "072/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "4",
+        "yorenCode": "P596",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "冲击波",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "电蜘蛛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "596",
+        "pokedexText": "发射腹部带电的毛来攻击。要是被它的毛刺中，就会全身麻痹三天三夜。",
+        "height": 0.8,
+        "weight": 14.3,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8275,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/952C21033C624F7690C52ECBF204C34B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/952C21033C624F7690C52ECBF204C34B.png",
+        "evolveText": "基础",
+        "cardName": "玛夏多",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "026/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P802",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速狩猎",
+                "abilityText": "选择自己牌库中最多2张「连击」卡，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暗影闪烁",
+                "abilityText": "在下一个自己的回合，受到这个招式影响的宝可梦【昏厥】时，多拿取1张奖赏卡。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "栖影宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "802",
+        "pokedexText": "会潜入人或宝可梦的影子里。会理解所潜入者的心情，复制其能力。",
+        "height": 0.7,
+        "weight": 22.2,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

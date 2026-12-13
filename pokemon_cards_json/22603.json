@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22603,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AFB43F0EEE4048E88C8F596CAECC5CFF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AFB43F0EEE4048E88C8F596CAECC5CFF.png",
+        "evolveText": "1阶进化",
+        "cardName": "劈斩司令",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "148/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P625",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "切开",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "致命一击",
+                "abilityText": "如果对手的战斗宝可梦身上放置有伤害指示物的话，则追加造成60伤害。",
+                "abilityCost": "8,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "刀刃宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0625",
+        "pokedexText": "率领着成群的驹刀小兵。会为了夺取首领的宝座而互相争斗。一旦战败就会被逐出群体。",
+        "height": 1.6,
+        "weight": 70.0,
+        "illustratorName": [
+            "toriyufu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

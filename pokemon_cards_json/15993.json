@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15993,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/30A93AB668E24C9A9F05DD32E541F2AD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/30A93AB668E24C9A9F05DD32E541F2AD.png",
+        "evolveText": "1阶进化",
+        "cardName": "涂标客",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "112/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/yuuv4PAaHpw02HsFb8F1vt6NhW18C51g.png",
+        "commodityCode": "MISSION05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P0945",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "多彩涂鸦",
+                "abilityText": "将自己手牌中任意数量的基本能量放于弃牌区，造成放于弃牌区的基本能量的属性种类数量×40伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "40×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "毒猴宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0945",
+        "pokedexText": "它会把随着自己所吃食物而变色的毒唾液涂在指头上，然后在森林的树木上画图案。",
+        "height": 0.7,
+        "weight": 27.2,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第五弹",
+                "commodityCode": "MISSION05"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

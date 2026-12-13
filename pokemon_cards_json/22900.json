@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22900,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D945F5CC7AE04A509ACE8462C441C8B9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D945F5CC7AE04A509ACE8462C441C8B9.png",
+        "evolveText": "基础",
+        "cardName": "斑斑马",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "111/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P522",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "电气踢",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "带电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0522",
+        "pokedexText": "如果放电，鬃毛就会发光。会通过鬃毛的发光方式来和伙伴进行沟通。",
+        "height": 0.8,
+        "weight": 29.8,
+        "illustratorName": [
+            "Natsumi Miyanose"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

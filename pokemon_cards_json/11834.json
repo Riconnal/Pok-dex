@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11834,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/23B1AC9A339E4C169BDC0A3E3DC79499.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/23B1AC9A339E4C169BDC0A3E3DC79499.png",
+        "evolveText": "1阶进化",
+        "cardName": "投羽枭",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "007/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P723",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "刺穿",
+                "abilityText": "给对手的1只备战宝可梦，也造成20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "刃羽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0723",
+        "pokedexText": "对气息非常敏感。从气息就能察觉身后所站的对手，投掷出锋利的羽毛给予致命一击。",
+        "height": 0.7,
+        "weight": 16.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16310,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1D56B94C1D9A47368750F7981A5FAE5E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1D56B94C1D9A47368750F7981A5FAE5E.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨钳螳螂ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "144/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 270,
+        "attribute": "8",
+        "yorenCode": "Y1398",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "钢翼",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-50」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "交错毁坏",
+                "abilityText": "将这只宝可梦身上附着的最多2张【钢】能量放于弃牌区，造成其张数×120伤害。",
+                "abilityCost": "8,8",
+                "abilityDamage": "120×"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "toriyufu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

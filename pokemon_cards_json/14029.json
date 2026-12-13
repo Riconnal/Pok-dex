@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14029,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9AAF5B1B58CC42B59C35F64DE4190EC3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9AAF5B1B58CC42B59C35F64DE4190EC3.png",
+        "evolveText": "基础",
+        "cardName": "狗仔包",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "102/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P0926",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "软软糯糯",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "活蹦乱跳",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0926",
+        "pokedexText": "摸起来既湿润又光滑。吐息中包含的酵母可以让周围的东西发酵。",
+        "height": 0.3,
+        "weight": 10.9,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1778,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7E6BCD0D291E4102AC3A21697B0BCD68.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7E6BCD0D291E4102AC3A21697B0BCD68.png",
+        "evolveText": "基础",
+        "cardName": "美录坦",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "193/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "P808",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "熔钢",
+                "abilityText": "如果对手的战斗宝可梦是【钢】宝可梦的话，则追加造成40点伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "螺帽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "808",
+        "pokedexText": "身体是融化成液状的钢铁。它能够将土壤中的铁或其它金属溶解后吸收进体内。",
+        "height": 0.2,
+        "weight": 8.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

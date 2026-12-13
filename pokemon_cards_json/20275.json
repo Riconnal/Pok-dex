@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20275,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/37E47A28714A4F5F90B237EC4BE1D09F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/37E47A28714A4F5F90B237EC4BE1D09F.png",
+        "evolveText": "1阶进化",
+        "cardName": "N的达摩狒狒",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "041/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P0555",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "复燃",
+                "abilityText": "造成对手弃牌区中基本能量张数×30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "焚身加农炮",
+                "abilityText": "将这只宝可梦身上附着的能量全部放于弃牌区，给对手的1只备战宝可梦也造成90伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "爆燃宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0555",
+        "pokedexText": "体内的火焰燃得越旺，力量就越大。火焰的温度有时甚至能超过１４００度。",
+        "height": 1.3,
+        "weight": 92.9,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

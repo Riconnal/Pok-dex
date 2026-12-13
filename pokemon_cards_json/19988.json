@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19988,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8A073D421EC54BE6AB55C6AE32BB954F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8A073D421EC54BE6AB55C6AE32BB954F.png",
+        "evolveText": "1阶进化",
+        "cardName": "力壮鸡",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "037/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "2",
+        "yorenCode": "P256",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "二连踢",
+                "abilityText": "抛掷2次硬币，造成正面次数×40伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "40×"
+            }
+        ],
+        "pokemonCategory": "幼鸡宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0256",
+        "pokedexText": "会发出尖锐的叫声来提高注意力。腿技的破坏力超群。",
+        "height": 0.9,
+        "weight": 19.5,
+        "illustratorName": [
+            "yuu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

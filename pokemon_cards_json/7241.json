@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7241,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1F46D989ED35466491F51B8FD0878AD2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1F46D989ED35466491F51B8FD0878AD2.png",
+        "evolveText": "基础",
+        "cardName": "喵喵V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "001/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/16/18/JiVtVoeWRGMSyUhat2MnoQ6MDCOHZZtu.png",
+        "commodityCode": "CS2.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "11",
+        "yorenCode": "Y761",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "聚宝功",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "利爪挥砍",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 喵喵小妙招",
+                "commodityCode": "CS2.1C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

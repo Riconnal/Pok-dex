@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20539,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/48D75080F5A145B59D539A47794816DA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/48D75080F5A145B59D539A47794816DA.png",
+        "evolveText": "1阶进化",
+        "cardName": "赫普的沙螺蟒",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "117/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P0844",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大地轰鸣",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦无法撤退。",
+                "abilityCost": "6,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "大地破坏",
+                "abilityText": "给自己所有备战宝可梦也各造成20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "沙蛇宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0844",
+        "pokedexText": "会把身体伸展到极限，用足以冲走翻斗车的气势喷射出沙子。",
+        "height": 3.8,
+        "weight": 65.5,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8049,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D67CCFC444C7420BABA8446275F58442.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D67CCFC444C7420BABA8446275F58442.png",
+        "evolveText": "V进化",
+        "cardName": "烈空坐VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "165/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 320,
+        "attribute": "10",
+        "yorenCode": "Y854",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "苍空波动",
+                "featureDesc": "在自己的回合可以使用1次。将自己的手牌全部放于弃牌区，从牌库上方抽取3张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "极巨爆破",
+                "abilityText": "将附着于这只宝可梦身上的【火】或【雷】属性中的1种属性的任意数量的基本能量放于弃牌区，追加造成其张数×80点伤害。",
+                "abilityCost": "2,4",
+                "abilityDamage": "20+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

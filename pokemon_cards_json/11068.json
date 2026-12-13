@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11068,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3AF0721404F143A4A0740715B4CEDECF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3AF0721404F143A4A0740715B4CEDECF.png",
+        "evolveText": "1阶进化",
+        "cardName": "哈克龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "051/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "10",
+        "yorenCode": "P148",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "紧束",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,4,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "148",
+        "pokedexText": "栖息在美丽的大海或湖泊。可以通过操纵天气的力量驾风升上天空。",
+        "height": 4.0,
+        "weight": 16.5,
+        "illustratorName": [
+            "Shinya Komatsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

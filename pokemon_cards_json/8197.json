@@ -1,0 +1,92 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8197,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/77FFB9DF303548C7B9D18CF0DA0197FF.PNG",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/77FFB9DF303548C7B9D18CF0DA0197FF.PNG",
+        "evolveText": "2阶进化",
+        "cardName": "沙漠蜻蜓",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "006/021",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/NtNqVWPhYGtg4j0wakNN9G9N2OR5IeZa.png",
+        "commodityCode": "CSFC4",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "10",
+        "yorenCode": "P330",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "龙之守护",
+                "featureDesc": "只要这只宝可梦在场上，自己的所有【龙】宝可梦不会受到对手的宝可梦所使用招式的效果影响。（已经受到的效果，不会消除。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "流沙深渊",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "神秘宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "330",
+        "pokedexText": "因为位于自己卷起的沙暴中心，所以是很少现身于人前的宝可梦。",
+        "height": 2.0,
+        "weight": 82.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 黏美龙",
+                "commodityCode": "CSFC10"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 焰白酋雷姆",
+                "commodityCode": "CSFC9"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 拉帝亚斯&拉帝欧斯",
+                "commodityCode": "CSFC8"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 快龙",
+                "commodityCode": "CSFC7"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 铝钢龙",
+                "commodityCode": "CSFC6"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 阿罗拉椰蛋树",
+                "commodityCode": "CSFC5"
+            },
+            {
+                "commodityName": "龙之再临进阶礼盒 辉光",
+                "commodityCode": "CSFC4"
+            },
+            {
+                "commodityName": "龙之再临进阶礼盒 凛烈",
+                "commodityCode": "CSFC3"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 究极奈克洛兹玛",
+                "commodityCode": "CSFC2"
+            },
+            {
+                "commodityName": "龙之再临宝可梦艺术卡套礼盒 烈空坐",
+                "commodityCode": "CSFC1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4470,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/667DD956851845B4BCD96CB7D917F6DA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/667DD956851845B4BCD96CB7D917F6DA.png",
+        "evolveText": "V进化",
+        "cardName": "长毛巨魔VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "082/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 330,
+        "attribute": "7",
+        "yorenCode": "Y508",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨钻心刺骨",
+                "abilityText": "追加造成比起使用这个招式的所需能量，多附有的【恶】能量的数量×50点伤害。最多可追加的伤害为相当于2个【恶】能量的数值。",
+                "abilityCost": "7,7,7",
+                "abilityDamage": "170+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

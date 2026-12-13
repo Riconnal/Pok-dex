@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1607,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2379D64C0ABF401D865F7F92171EECCA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2379D64C0ABF401D865F7F92171EECCA.png",
+        "evolveText": "1阶进化",
+        "cardName": "萌芽鹿",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "022/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P586",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "季节之恩",
+                "featureDesc": "在自己的回合可以使用1次。从自己的牌库上方抽取1张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "弹跳",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "1,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "季节宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "586",
+        "pokedexText": "会根据季节改变住所。人们会通过萌芽鹿的角来感知季节的变迁。",
+        "height": 1.9,
+        "weight": 92.5,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8445,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2457BF4FD61D42F6A09FA7D9AB48DF9E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2457BF4FD61D42F6A09FA7D9AB48DF9E.png",
+        "evolveText": "V进化",
+        "cardName": "朽木妖VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "029/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "1",
+        "yorenCode": "Y838",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "迷失森林",
+                "abilityText": "造成对手弃牌区中的支援者张数×40点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "40×"
+            },
+            {
+                "abilityName": "极巨树木",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "MUGENUP"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

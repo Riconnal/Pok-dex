@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10611,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF14E51B50F74780BD64E20866A66096.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF14E51B50F74780BD64E20866A66096.png",
+        "evolveText": "1阶进化",
+        "cardName": "朽木妖",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "026/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P709",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "老树结界",
+                "featureDesc": "这只宝可梦，即使受到对手的「宝可梦【V】」的招式的伤害而【昏厥】，对手也无法拿取奖赏卡。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "终极冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "老树宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "709",
+        "pokedexText": "人们惧怕它，因为它据说会吃掉砍倒森林里树木的人。但它对住在森林里的宝可梦很亲切。",
+        "height": 1.5,
+        "weight": 71.0,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

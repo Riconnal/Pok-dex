@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16600,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AD24537E2F4E4051B5B8A2716A3DAC87.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AD24537E2F4E4051B5B8A2716A3DAC87.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨蔓藤",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "002/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P465",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "密林之躯",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "覆盖",
+                "abilityText": "这个招式的伤害，会被减少相当于这只宝可梦身上放置的伤害指示物数量×10的数值。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "150-"
+            }
+        ],
+        "pokemonCategory": "藤蔓状宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0465",
+        "pokedexText": "最近的研究表明，它那能够自由伸长的２个手臂其实是由藤蔓聚集而成的。",
+        "height": 2.0,
+        "weight": 128.6,
+        "illustratorName": [
+            "LINNE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1036,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/88E1EF84105D4E25BBD791E53F4142F9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/88E1EF84105D4E25BBD791E53F4142F9.png",
+        "evolveText": "1阶进化",
+        "cardName": "灯罩夜菇",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "090/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 100,
+        "attribute": "9",
+        "yorenCode": "P756",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "发光",
+                "featureDesc": "在自己的回合可以使用1次。将自己牌库中1张【妖】宝可梦，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "摇曳孢子",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "9,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "发光宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "756",
+        "pokedexText": "深夜前往灯罩夜菇栖息的森林是很危险的。会被怪异的光线诱惑，再也回不来了。",
+        "height": 1.0,
+        "weight": 11.5,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

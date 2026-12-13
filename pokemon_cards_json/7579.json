@@ -1,0 +1,67 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7579,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F48B0BDF23444F8B8EFC9DB5BE5EA156.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F48B0BDF23444F8B8EFC9DB5BE5EA156.png",
+        "evolveText": "V-UNION",
+        "cardName": "苍响V-UNION",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "014/020",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/01/09/14/C25adLAwWk9YEO9cuRfiVf1r6mT45JBt.png",
+        "commodityCode": "CSEC2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "8",
+        "yorenCode": "Y801",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "同盟增辉",
+                "abilityText": "选择自己弃牌区中最多2张【钢】能量，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "剑王之舞",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用的招式的伤害「-150」。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "150"
+            },
+            {
+                "abilityName": "钢铁之刃",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "200"
+            },
+            {
+                "abilityName": "精湛利刃",
+                "abilityText": "选择附着于这只宝可梦身上的3个能量，放于弃牌区。",
+                "abilityCost": "8,8,8,11",
+                "abilityDamage": "340"
+            }
+        ],
+        "ruleText": "对战中有1次机会，在自己的回合，可将自己弃牌区中的4种苍响V-UNION组合起来，放于备战区。|当宝可梦V-UNION【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "四方联结礼盒：苍响 V-UNION",
+                "commodityCode": "CSEC2"
+            }
+        ],
+        "pokemonType": "1|8",
+        "collectionFlag": 0
+    }
+}

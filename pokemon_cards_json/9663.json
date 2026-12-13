@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9663,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7B534E4C23B74977BAFAE6FAE108555A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7B534E4C23B74977BAFAE6FAE108555A.png",
+        "evolveText": "V进化",
+        "cardName": "谢米VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "159/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 250,
+        "attribute": "1",
+        "yorenCode": "Y968",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "复仇爆破",
+                "abilityText": "追加造成对手已经获得的奖赏卡张数×40点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "feature",
+                "name": "星耀绽放",
+                "desc": "在自己的回合可以使用。将自己所有备战区中的【草】宝可梦的HP，各回复「120」点。[对战中，己方的VSTAR力量只能使用1次。]"
+            }
+        ]
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5500,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9AE765549323490B87B8EE7B401F595E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9AE765549323490B87B8EE7B401F595E.png",
+        "evolveText": "基础",
+        "cardName": "巨钳螳螂V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "070/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "8",
+        "yorenCode": "Y610",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撕下",
+                "abilityText": "选择放于对手战斗宝可梦身上的「宝可梦道具」和「特殊能量」各1张，放于弃牌区。",
+                "abilityCost": "8",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "利爪挥砍",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

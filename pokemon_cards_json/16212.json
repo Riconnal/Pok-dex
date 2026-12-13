@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16212,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3F919C93B8F444F3AE498CA768B25524.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3F919C93B8F444F3AE498CA768B25524.png",
+        "evolveText": "1阶进化",
+        "cardName": "炎热喵",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "046/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "2",
+        "yorenCode": "P726",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "闪焰强袭",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「闪焰强袭」。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "火猫宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0726",
+        "pokedexText": "脖子根部的火囊在进入战斗状态后火力就会上升，并发出铃铛般的声音。",
+        "height": 0.7,
+        "weight": 25.0,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

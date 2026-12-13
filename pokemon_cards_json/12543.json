@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12543,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F08AF2D45155406C850B145D6C0A2137.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F08AF2D45155406C850B145D6C0A2137.png",
+        "evolveText": "基础",
+        "cardName": "月石",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "057/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P337",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "循环抽取",
+                "abilityText": "将自己的1张手牌放于弃牌区。然后，从自己牌库上方抽取3张卡牌。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "月亮强念",
+                "abilityText": "追加造成这只宝可梦身上附有的【超】能量数量×30点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "陨石宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "337",
+        "pokedexText": "月亮的盈缺似乎会影响它力量的增减。每到满月之夜就会变得活跃。",
+        "height": 1.0,
+        "weight": 168.0,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18926,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/702DA9D484EC43899573EE4F34002FAF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/702DA9D484EC43899573EE4F34002FAF.png",
+        "evolveText": "1阶进化",
+        "cardName": "海兔兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "103/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P423",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "黏着束缚",
+                "featureDesc": "只要这只宝可梦在备战区，双方备战区中所有【2阶进化】宝可梦的特性，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "泥巴射击",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "海兔宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0423",
+        "pokedexText": "能在岩岸发现它的踪影。会用黏液慢慢溶解并吸食捕捉到的猎物。",
+        "height": 0.9,
+        "weight": 29.9,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

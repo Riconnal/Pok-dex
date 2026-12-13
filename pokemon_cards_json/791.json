@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 791,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CE64F786CAD94A768423FC95B250C12F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CE64F786CAD94A768423FC95B250C12F.png",
+        "evolveText": "基础",
+        "cardName": "卡璞・鳍鳍GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "036/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 170,
+        "attribute": "3",
+        "yorenCode": "Y127",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水流环",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "水炮射击",
+                "abilityText": "将附着于这只宝可梦身上的2个【水】能量放于弃牌区，给对手的1只宝可梦，造成120点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "卡璞风暴GX",
+                "abilityText": "将对手的战斗宝可梦，以及放于其身上的所有卡牌，放回对手的牌库并重洗牌库。如果对手备战区没有宝可梦的话，则这个招式失败。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

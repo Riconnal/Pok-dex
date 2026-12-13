@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6943,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A7D778ED8C9C40D9B73506CA14058A3E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A7D778ED8C9C40D9B73506CA14058A3E.png",
+        "evolveText": "基础",
+        "cardName": "酷豹V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "144/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 190,
+        "attribute": "7",
+        "yorenCode": "Y736",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "隐秘之爪",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。选择放于双方场上宝可梦身上的1张「宝可梦道具」，放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗影撕裂",
+                "abilityText": "若希望，可将这只宝可梦，以及放于其身上的所有卡牌，放回手牌。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

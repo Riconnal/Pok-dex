@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10980,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D59446498C8A473B8BC5ED4678930378.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D59446498C8A473B8BC5ED4678930378.png",
+        "evolveText": "基础",
+        "cardName": "托戈德玛尔",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "046/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "8",
+        "yorenCode": "P777",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "托戈冲刺",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，即使这只宝可梦【昏厥】，对手也无法拿取奖赏卡。",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "蜷缩宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "777",
+        "pokedexText": "用背上的长毛来接收闪电和电气宝可梦释放的电击，然后将之储存在电囊中。",
+        "height": 0.3,
+        "weight": 3.3,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

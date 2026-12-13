@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 720,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4F25A5172E3D41659A08DBE4A152F75D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4F25A5172E3D41659A08DBE4A152F75D.png",
+        "evolveText": "1阶进化",
+        "cardName": "优雅猫",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "111/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P301",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "朋友搜索",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。将自己弃牌区中的2张支援者，在给对手看过之后，加入手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "喵踢",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "清高宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "301",
+        "pokedexText": "有着美丽的毛发，非常受女性训练家的欢迎。没有固定的住所。",
+        "height": 1.1,
+        "weight": 32.6,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14798,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0FC9688BF1ED443A8F99EC50AABDAA0E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0FC9688BF1ED443A8F99EC50AABDAA0E.png",
+        "evolveText": "1阶进化",
+        "cardName": "蜂女王ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "141/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 270,
+        "attribute": "5",
+        "yorenCode": "Y1336",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "回复费洛蒙",
+                "abilityText": "回复自己1只宝可梦「60」HP。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幻影女王",
+                "abilityText": "给身上放置有伤害指示物的对手所有的备战宝可梦身上，各放置3个伤害指示物。",
+                "abilityCost": "1,1,1",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

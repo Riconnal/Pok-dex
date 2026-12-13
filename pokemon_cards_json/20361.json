@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20361,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0B4A6BDF56B541F1B17C19F3ABF17484.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0B4A6BDF56B541F1B17C19F3ABF17484.png",
+        "evolveText": "基础",
+        "cardName": "N的扒手猫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "139/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P0509",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蒙骗",
+                "abilityText": "查看对手的手牌，选择其中1张卡牌放回对手的牌库下方。",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "坏心眼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0509",
+        "pokedexText": "会用可爱的动作让对手放下戒心，趁对方靠过来时冷不防地用爪子猛抓，然后得意地大笑。",
+        "height": 0.4,
+        "weight": 10.1,
+        "illustratorName": [
+            "Keisin"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

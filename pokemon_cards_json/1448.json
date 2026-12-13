@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1448,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/093327F5C22C4D76A35C71CBD8F8FB51.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/093327F5C22C4D76A35C71CBD8F8FB51.png",
+        "evolveText": "1阶进化",
+        "cardName": "海刺龙",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "005/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P117",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水之矢",
+                "abilityText": "给对手的1只宝可梦，造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "117",
+        "pokedexText": "如果糊里糊涂想去摸它的话，有时就会被它长在身体上的刺扎到而陷入昏厥。",
+        "height": 1.2,
+        "weight": 25.0,
+        "illustratorName": [
+            "Suwama Chiaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

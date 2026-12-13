@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8019,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/336D93505C7C4D54851CD5040B72BEB4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/336D93505C7C4D54851CD5040B72BEB4.png",
+        "evolveText": "基础",
+        "cardName": "暴鲤龙V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "135/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 220,
+        "attribute": "3",
+        "yorenCode": "Y841",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怒不可遏",
+                "abilityText": "造成放置于这只宝可梦身上的伤害指示物数量×20点伤害。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "重磅风暴",
+                "abilityText": "none",
+                "abilityCost": "3,3,3,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19163,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/59D66104F0664C38BF2AC27B4BE0D5A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/59D66104F0664C38BF2AC27B4BE0D5A8.png",
+        "evolveText": "基础",
+        "cardName": "智挥猩",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "170/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P765",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓住弱点",
+                "abilityText": "在下一个自己的回合结束前，受到这个招式影响的宝可梦弱点变为【无】属性。［弱点按「×2」进行伤害计算。］",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "掌击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "贤者宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0765",
+        "pokedexText": "在森林深处过着安静的生活。如同斗篷般的紫色体毛会随着年龄越来越长。",
+        "height": 1.5,
+        "weight": 76.0,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

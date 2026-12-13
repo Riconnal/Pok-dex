@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10274,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1A682ADED3A040E1BB5A0B87D35AEF32.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1A682ADED3A040E1BB5A0B87D35AEF32.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 索罗亚克",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "039/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "Y1069",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "破灭咒术",
+                "abilityText": "在下一个对手的回合结束时，受到这个招式影响的宝可梦会【昏厥】。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "唤回",
+                "abilityText": "选择自己弃牌区中任意1张卡牌，在给对手看过之后，加入手牌。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "咒狐宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "571",
+        "pokedexText": "疯狂舞动白发的姿态如同死神。在足以撕裂自身的深刻仇怨驱使下，抱定同归于尽之心袭杀仇敌。",
+        "height": 1.6,
+        "weight": 73.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "pokemonType": "10",
+        "collectionFlag": 0
+    }
+}

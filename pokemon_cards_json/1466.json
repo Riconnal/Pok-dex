@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1466,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C540328D2D0C4AC0AA39F8BE126D666B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C540328D2D0C4AC0AA39F8BE126D666B.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬃岩狼人GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "023/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 200,
+        "attribute": "6",
+        "yorenCode": "Y130",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暮光之眼",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冲岩",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "狼啸石牙GX",
+                "abilityText": "造成对手弃牌区中的能量张数×30点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "6",
+                "abilityDamage": "30×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

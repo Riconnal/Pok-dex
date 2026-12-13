@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7457,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DCCDF8384D9A4F29AA444C1AE91EF31D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DCCDF8384D9A4F29AA444C1AE91EF31D.png",
+        "evolveText": "2阶进化",
+        "cardName": "坚盾剑怪",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "048/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "8",
+        "yorenCode": "P681",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "战斗切换",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中的1张「坚盾剑怪」，与这张卡牌互换（继承放于其身上的所有卡牌、伤害指示物、特殊状态、效果等）。将这张卡牌，放回手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "巨人猛击",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到「宝可梦【VMAX】」的招式的伤害。",
+                "abilityCost": "8,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "王剑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "681",
+        "pokedexText": "坚盾剑怪曾经用强大的灵力控制人和宝可梦，建立了适合自己生活的国家。",
+        "height": 1.7,
+        "weight": 53.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

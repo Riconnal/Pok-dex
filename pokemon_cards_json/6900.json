@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6900,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C53770C15B744B2A833A081D675B3D58.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C53770C15B744B2A833A081D675B3D58.png",
+        "evolveText": "基础",
+        "cardName": "龙卷云V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "101/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "11",
+        "yorenCode": "Y687",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "穿堂风",
+                "abilityText": "如果场上有竞技场的话，则追加造成20点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "爆破重锤",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

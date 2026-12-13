@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22176,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0B42B89C9CA2457E892F32D516AF81F2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0B42B89C9CA2457E892F32D516AF81F2.png",
+        "evolveText": "1阶进化",
+        "cardName": "兰螳花",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "006/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P754",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞叶快刀",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "花切舞",
+                "abilityText": "将自己手牌中的2张「基本【草】能量」放于弃牌区。如果无法将2张放于弃牌区的话，则这个招式失败。",
+                "abilityCost": "1",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "花镰宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0754",
+        "pokedexText": "会用甜甜花香吸引虫宝可梦靠近，趁它们把自己当做同伴而大意时，利用镰刀夺取对方的性命。",
+        "height": 0.9,
+        "weight": 18.5,
+        "illustratorName": [
+            "Masako Tomii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

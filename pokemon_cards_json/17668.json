@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17668,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8F96FCC59522428CA8B695B11618247F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8F96FCC59522428CA8B695B11618247F.png",
+        "evolveText": "基础",
+        "cardName": "熔岩虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "029/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P218",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "炙烤",
+                "abilityText": "如果对手的战斗宝可梦处于【灼伤】状态的话，则追加造成40伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "熔岩宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0218",
+        "pokedexText": "大量出现在火山地带。为了寻找温暖的地方，会慢吞吞地爬来爬去。",
+        "height": 0.7,
+        "weight": 35.0,
+        "illustratorName": [
+            "Haru Akasaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20284,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F37A30945DF343AE82039A549897FC6A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F37A30945DF343AE82039A549897FC6A.png",
+        "evolveText": "基础",
+        "cardName": "急冻鸟",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "051/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P144",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰冷展翼",
+                "abilityText": "选择自己牌库中最多2张「基本【水】能量」，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冰之爆破",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "冰冻宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0144",
+        "pokedexText": "拥有能够自由操纵冰的能力。据说它栖息在永久冻土的雪山。",
+        "height": 1.7,
+        "weight": 55.4,
+        "illustratorName": [
+            "Takumi Wada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

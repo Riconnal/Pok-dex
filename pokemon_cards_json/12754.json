@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12754,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/70CBAB2CE06148C6A2316DC6F495040E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/70CBAB2CE06148C6A2316DC6F495040E.png",
+        "evolveText": "1阶进化",
+        "cardName": "獒教父ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "096/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 260,
+        "attribute": "7",
+        "yorenCode": "P0943",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恫吓",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用招式的伤害「-50」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "自尊獠牙",
+                "abilityText": "如果自己的备战宝可梦身上放置有伤害指示物的话，则追加造成120伤害。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0943",
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

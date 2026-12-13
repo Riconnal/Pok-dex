@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9876,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/06EFE26EF915495B951C96F2F41CBD0F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/06EFE26EF915495B951C96F2F41CBD0F.png",
+        "evolveText": "基础",
+        "cardName": "光辉伊布",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "092/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "16",
+        "rarityText": "K",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "Y1021",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闪闪收集",
+                "abilityText": "选择自己牌库中最多与自己场上宝可梦的属性种类数量相同数量的任意卡牌，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "突进冲刺",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "进化宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "133",
+        "pokedexText": "伊布拥有能够为了适应周围环境而改变身体构造的能力。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

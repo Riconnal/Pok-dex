@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9688,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/545E963EDFFE4193AEF4F6DF7AA59E6E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/545E963EDFFE4193AEF4F6DF7AA59E6E.png",
+        "evolveText": "2阶进化",
+        "cardName": "霸王花",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "007/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P045",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超级吸取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "过敏性风暴",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，对手无法从手牌使出支援者。如果为反面，则在下一个对手的回合，对手无法从手牌使出物品。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "花宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "045",
+        "pokedexText": "它有着世界上最大的花瓣。每走一步，花瓣都会跟着摇动，同时撒出大量的毒花粉。",
+        "height": 1.2,
+        "weight": 18.6,
+        "illustratorName": [
+            "Jiro Sasumo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

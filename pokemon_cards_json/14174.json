@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14174,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A3D719452C14899B510A3B148F84C43.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A3D719452C14899B510A3B148F84C43.png",
+        "evolveText": "2阶进化",
+        "cardName": "弃世猴ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "075/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "6",
+        "yorenCode": "Y1304",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愤恨积怨",
+                "abilityText": "给这只宝可梦身上放置最多12个伤害指示物，造成放置的伤害指示物数量×20伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "地球上投",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Hiiragi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

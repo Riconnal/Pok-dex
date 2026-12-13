@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2635,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/42163DC1D9BF45329CADAFF9640E2E3F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/42163DC1D9BF45329CADAFF9640E2E3F.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 小拳石",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "058/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P074",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "充电",
+                "abilityText": "将自己牌库中最多2张【雷】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "粉碎冲撞",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "岩石宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "074",
+        "pokedexText": "如果误以为是小石头而踩下去的话，它就会很生气并用头锤顶回来。被它撞到不单是痛，还会感觉麻麻的。",
+        "height": 0.4,
+        "weight": 20.3,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

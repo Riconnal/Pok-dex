@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20388,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E442C94BA3D64BE988DD830D93896E91.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E442C94BA3D64BE988DD830D93896E91.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的多边兽2型",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "173/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P0233",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火箭指令",
+                "abilityText": "造成自己弃牌区中名字中带有「火箭队」的支援者张数×20伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0233",
+        "pokedexText": "利用最新科技进化而成的人工宝可梦。有时会作出不存在于程序里的反应。",
+        "height": 0.6,
+        "weight": 32.5,
+        "illustratorName": [
+            "Takeshi Nakamura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

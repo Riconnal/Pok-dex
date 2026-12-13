@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 993,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F90BCE1D6A14DE88846C078722B5F06.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F90BCE1D6A14DE88846C078722B5F06.png",
+        "evolveText": "基础",
+        "cardName": "弱丁鱼",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "034/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P746",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "现场集合",
+                "featureDesc": "只要这只宝可梦在场上，自己的所有「弱丁鱼GX」的，最大HP增加「20」点，其使用的招式，给对手的战斗宝可梦造成的伤害「+20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "小鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "746",
+        "pokedexText": "因为非常弱小，又非常美味，所以谁都会袭击它，但如果欺负它，就会吃苦头哦。",
+        "height": 0.2,
+        "weight": 0.3,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

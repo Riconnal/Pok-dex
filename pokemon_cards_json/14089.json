@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14089,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F52DE30A2AC04F13AFC80AE6722C4403.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F52DE30A2AC04F13AFC80AE6722C4403.png",
+        "evolveText": "基础",
+        "cardName": "凉脊龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "055/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/jcyFLr5M4XaUO0YHSihUyxxYLLMaU6Vl.png",
+        "commodityCode": "MISSION03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P0996",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己牌库上方抽取1张卡牌。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "冰鳍宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0996",
+        "pokedexText": "会用背鳍来吸收热量，并将其转换成冰之能量。温度越高，积累的能量就越多。",
+        "height": 0.5,
+        "weight": 17.0,
+        "illustratorName": [
+            "rika"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第三弹",
+                "commodityCode": "MISSION03"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

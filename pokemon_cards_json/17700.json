@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17700,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6C0B190E8EDA4A209A1348A2538FB131.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6C0B190E8EDA4A209A1348A2538FB131.png",
+        "evolveText": "基础",
+        "cardName": "光蚪仔",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "068/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "4",
+        "yorenCode": "P0938",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "电球",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "电蝌蚪宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0938",
+        "pokedexText": "会靠储存在体内的电力来浮在空中。出现雷云时能比平时浮得更高。",
+        "height": 0.3,
+        "weight": 0.4,
+        "illustratorName": [
+            "nisimono"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2687,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E68096A3842D484399F6334B49E00FFE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E68096A3842D484399F6334B49E00FFE.png",
+        "evolveText": "2阶进化",
+        "cardName": "杖尾鳞甲龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "115/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "10",
+        "yorenCode": "P784",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "力量呐喊",
+                "abilityText": "将自己弃牌区中的1张基本能量，附着于备战宝可梦身上。",
+                "abilityCost": "6",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "鳞片上勾拳",
+                "abilityText": "若希望，可将放于这只宝可梦身上的「宝可梦道具」，放于弃牌区。在这种情况下，追加造成90点伤害。",
+                "abilityCost": "4,6",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "鳞片宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "784",
+        "pokedexText": "一招制住猎物，发出长嚎后，伙伴们祝福的金属音会从各个地方回荡起来。",
+        "height": 1.6,
+        "weight": 78.2,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

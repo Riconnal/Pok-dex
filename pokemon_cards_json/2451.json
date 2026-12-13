@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2451,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C3AD9619931D4708AC86A57C0C0A4B60.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C3AD9619931D4708AC86A57C0C0A4B60.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 隆隆石",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "059/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "4",
+        "yorenCode": "P075",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动",
+                "abilityText": "none",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "电气猛击",
+                "abilityText": "none",
+                "abilityCost": "4,11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "岩石宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "075",
+        "pokedexText": "隆隆石之间互相争斗的话，它们周围就会出现闪光和爆炸声。当地人把这种现象称为陆地烟花。",
+        "height": 1.0,
+        "weight": 110.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

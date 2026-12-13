@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5630,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/11B9D9A9AF864F74B8D94014747BF91D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/11B9D9A9AF864F74B8D94014747BF91D.png",
+        "evolveText": "1阶进化",
+        "cardName": "佛烈托斯",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "068/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P205",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猛撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "玉石俱焚",
+                "abilityText": "使双方的战斗宝可梦【昏厥】。",
+                "abilityCost": "8,8,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "蓑衣虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "205",
+        "pokedexText": "仅在吞下猎物的瞬间，壳里面的身体才会出现，但至今仍未有人或宝可梦见过其真面目。",
+        "height": 1.2,
+        "weight": 125.8,
+        "illustratorName": [
+            "Atsuko Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

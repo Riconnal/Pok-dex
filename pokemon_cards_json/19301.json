@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19301,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BAE77901C4744CA98BD9896280E4DBF2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BAE77901C4744CA98BD9896280E4DBF2.png",
+        "evolveText": "1阶进化",
+        "cardName": "头巾混混",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "273/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P560",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "偷窃",
+                "abilityText": "选择自己牌库中最多与自己备战宝可梦数量相同张数的任意卡牌，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "飞膝踢",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "恶党宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0560",
+        "pokedexText": "它看似无精打采的踢击其实拥有足以击碎修建老匠手中混凝土的破坏力。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "OKUBO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

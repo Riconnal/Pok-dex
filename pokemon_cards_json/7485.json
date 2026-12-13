@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7485,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A5ED17407F0A4989B479C0D75A68C3A3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A5ED17407F0A4989B479C0D75A68C3A3.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 火焰鸟V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "076/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 220,
+        "attribute": "7",
+        "yorenCode": "Y785",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "邪焰之翼",
+                "featureDesc": "在自己的回合可以使用1次。选择自己弃牌区中的1张【恶】能量，附着于这只宝可梦身上。在这个回合，如果已经使用了其他的「邪焰之翼」的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "气场燃烧",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "pokemonType": "1|9",
+        "collectionFlag": 0
+    }
+}

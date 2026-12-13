@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2834,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7CAF72972A9A4AC98D16ED9C9D4BF0FE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7CAF72972A9A4AC98D16ED9C9D4BF0FE.png",
+        "evolveText": "1阶进化",
+        "cardName": "斧牙龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "114/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "10",
+        "yorenCode": "P611",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "极落钳",
+                "abilityText": "none",
+                "abilityCost": "2,8,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "颚斧宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "611",
+        "pokedexText": "拥有能粉碎巨大岩石的牙齿。争夺领地的斧牙龙们会进行非常激烈的争斗。",
+        "height": 1.0,
+        "weight": 36.0,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

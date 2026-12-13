@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9613,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D7A7D77C12604714A9AEAB9629083AC9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D7A7D77C12604714A9AEAB9629083AC9.png",
+        "evolveText": "1阶进化",
+        "cardName": "双尾怪手",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "109/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P424",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "随性抓取",
+                "abilityText": "抛掷硬币直到出现反面，选择自己的牌库中最多与出现正面次数相同数量的任意卡牌，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "拍落",
+                "abilityText": "在不看对手手牌正面的前提下，选择其中1张放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "长尾宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "424",
+        "pokedexText": "无论做什么都会用到尾巴。如果被它的２条尾巴抱紧，那就证明是真的和你很亲近。",
+        "height": 1.2,
+        "weight": 20.3,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

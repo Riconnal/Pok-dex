@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11076,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2E0F17A78AEB4CFCBFA0924DB1937980.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2E0F17A78AEB4CFCBFA0924DB1937980.png",
+        "evolveText": "基础",
+        "cardName": "聒噪鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "061/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P441",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "循环抽取",
+                "abilityText": "将自己的1张手牌放于弃牌区。然后，从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "振翅",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "音符宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "441",
+        "pokedexText": "学习人类的语言来鸣叫。当伙伴们聚集在同一个地方时，大家就会学习到同样的词汇。",
+        "height": 0.5,
+        "weight": 1.9,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

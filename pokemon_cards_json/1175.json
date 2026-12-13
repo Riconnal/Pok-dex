@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1175,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/35FD3500A6AA43F58E078108CC6C58DD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/35FD3500A6AA43F58E078108CC6C58DD.png",
+        "evolveText": "基础",
+        "cardName": "小猫怪",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "088/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "4",
+        "yorenCode": "P403",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "抢先进化",
+                "featureDesc": "这只宝可梦，如果是后攻玩家的最初回合的话，哪怕刚刚出场也可进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "闪光宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "403",
+        "pokedexText": "一旦感知到危险，全身的体毛都会发光。趁对手眼睛被闪到时逃之夭夭。",
+        "height": 0.5,
+        "weight": 9.5,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

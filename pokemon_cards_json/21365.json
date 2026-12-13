@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21365,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0CD00BBB5DA44423961A0E1AF52BE142.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0CD00BBB5DA44423961A0E1AF52BE142.png",
+        "evolveText": "基础",
+        "cardName": "飘浮泡泡 太阳的样子",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "10 04/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "Y776",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "致焦",
+                "abilityText": "令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "阳光辅助",
+                "abilityText": "将这只宝可梦身上附着的所有能量，转附于1只备战宝可梦身上。",
+                "abilityCost": "2,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "天气宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0351",
+        "pokedexText": "天气晴朗时飘浮泡泡的样子。在将它放到取暖器前的实验里，没有变成这个形态。",
+        "height": 0.3,
+        "weight": 0.8,
+        "illustratorName": [
+            "osare"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

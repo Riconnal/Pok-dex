@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1144,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9AAD9A4E65BB4B81B090651BC32E17B0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9AAD9A4E65BB4B81B090651BC32E17B0.png",
+        "evolveText": "基础",
+        "cardName": "巨翅飞鱼",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "057/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P226",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "飞鱼冲浪",
+                "featureDesc": "如果这只宝可梦身上附着有能量的话，则这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "风筝宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "226",
+        "pokedexText": "虽然在大海里悠闲游动时，觊觎食物残渣的铁炮鱼会吸附在它的鳍上，但它并不会在意。",
+        "height": 2.1,
+        "weight": 220.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

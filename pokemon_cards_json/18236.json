@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18236,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A48D1F64F08949568C82FC0C881A469B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A48D1F64F08949568C82FC0C881A469B.png",
+        "evolveText": "基础",
+        "cardName": "大葱鸭",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "025/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/yqIIR4IwIhp5XCgiSLSbdwWehPkFCybD.png",
+        "commodityCode": "CSVH4C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P083",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大葱殴打",
+                "abilityText": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "黄嘴鸭宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "083",
+        "pokedexText": "会将翅膀拿着的茎状植物当成剑一般去劈砍对手。在非常时期会拿它当作食物。",
+        "height": 0.8,
+        "weight": 15.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿",
+                "commodityCode": "CSVH4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4193,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D61AFD342FE64F36A251D1E87363AC2F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D61AFD342FE64F36A251D1E87363AC2F.png",
+        "evolveText": "基础",
+        "cardName": "比克提尼V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "027/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "2",
+        "yorenCode": "Y495",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "蔓延之火",
+                "abilityText": "选择自己弃牌区中的最多3张【火】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "能量爆破",
+                "abilityText": "造成双方战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "30×"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

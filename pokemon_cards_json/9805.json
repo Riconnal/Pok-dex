@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9805,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0C795401DDD34AB4A05F985D94C98253.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0C795401DDD34AB4A05F985D94C98253.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷电兽",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "021/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P310",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "突袭镭射",
+                "abilityText": "如果对手的战斗宝可梦身上放有「宝可梦道具」的话，则追加造成80点伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "放电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "310",
+        "pokedexText": "用电刺激肌肉，所以能迅速行动。用电也能缓解肌肉疼痛，因此很快会治愈。",
+        "height": 1.5,
+        "weight": 40.2,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

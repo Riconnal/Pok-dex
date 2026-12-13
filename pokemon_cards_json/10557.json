@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10557,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CAC0FCA2B41A42D1BE6C3306BF3276C2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CAC0FCA2B41A42D1BE6C3306BF3276C2.png",
+        "evolveText": "1阶进化",
+        "cardName": "混混鳄",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "094/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P552",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬碎",
+                "abilityText": "抛掷1次硬币如果为正面，则选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "沙漠鳄鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "552",
+        "pokedexText": "多亏了那双能在黑暗中看清四周的特殊眼睛，即使在深夜里它也能精准地进行捕猎。",
+        "height": 1.0,
+        "weight": 33.4,
+        "illustratorName": [
+            "Pani Kobayashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

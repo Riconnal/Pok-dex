@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4219,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B91EF5AE502F4E459A8416B4DA845A52.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B91EF5AE502F4E459A8416B4DA845A52.png",
+        "evolveText": "2阶进化",
+        "cardName": "蟾蜍王",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "053/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "3",
+        "yorenCode": "P537",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "转转拳",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "共振",
+                "abilityText": "如果对手的战斗宝可梦处于【混乱】状态的话，则追加造成120点伤害。",
+                "abilityCost": "3,11,11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "震动宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "537",
+        "pokedexText": "通过震动全身的瘤，引发地震般的晃动。与不良蛙是相近的物种。",
+        "height": 1.5,
+        "weight": 62.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10308,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/64CD874505584E3C96E7FABCA8A7C271.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/64CD874505584E3C96E7FABCA8A7C271.png",
+        "evolveText": "2阶进化",
+        "cardName": "刺龙王",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "005/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P230",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "翻卷海流",
+                "featureDesc": "在自己的回合可以使用1次。选择自己或对手，被选择的玩家，将所有手牌反面朝上重洗，放回牌库下方。然后，被选择的玩家从牌库上方抽取4张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水炮飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "230",
+        "pokedexText": "会在暴风雨袭来时出现在海面上。如果遇到快龙，便会开始激烈的争斗。",
+        "height": 1.8,
+        "weight": 152.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 512,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3BBAFA52A1B54FEA8102EFC1FDAB1333.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3BBAFA52A1B54FEA8102EFC1FDAB1333.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 臭臭泥GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "081/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "7",
+        "yorenCode": "Y74",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "化学呼吸",
+                "abilityText": "追加造成对手战斗宝可梦所处于的特殊状态数量×70点伤害。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "咬碎",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "7,7,11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "三重危害GX",
+                "abilityText": "选择1只对手的备战宝可梦，将其与战斗宝可梦互换。然后，使新出场的宝可梦陷入【中毒】和【灼伤】和【麻痹】状态。[对战中，己方的GX招式只能使用1次。]",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4|6",
+        "collectionFlag": 0
+    }
+}

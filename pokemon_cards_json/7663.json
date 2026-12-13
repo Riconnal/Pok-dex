@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7663,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D5C2270DDF6346E3AA18904F8F467C81.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D5C2270DDF6346E3AA18904F8F467C81.png",
+        "evolveText": "1阶进化",
+        "cardName": "噬沙堡爷",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "074/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P770",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沙尘幽魂",
+                "abilityText": "none",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "沙尘压迫",
+                "abilityText": "如果对手的战斗宝可梦为【基础】宝可梦的话，则使其【昏厥】。",
+                "abilityCost": "5,5,5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "沙堡宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "770",
+        "pokedexText": "会卷起沙暴，封住对手的行动后再夺走其生命气息，是恐怖的宝可梦。",
+        "height": 1.3,
+        "weight": 250.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

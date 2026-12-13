@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17339,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/19916F673C374F5A9DAF07181CF65EB3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/19916F673C374F5A9DAF07181CF65EB3.png",
+        "evolveText": "2阶进化",
+        "cardName": "蚊香泳士",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "180/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "3",
+        "yorenCode": "P062",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "催眠术",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "跳跃冲天拳",
+                "abilityText": "若希望，可追加造成120伤害。在这种情况下，将这只宝可梦，以及放于其身上的所有卡牌，放回自己的牌库并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "蝌蚪宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0062",
+        "pokedexText": "如果只是一瞬间的话，它能够利用发达的四肢在水上奔跑。",
+        "height": 1.3,
+        "weight": 54.0,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14159,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C3A7818BC6D74690A7354293199CC140.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C3A7818BC6D74690A7354293199CC140.png",
+        "evolveText": "基础",
+        "cardName": "凯路迪欧",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "041/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P647",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "同心协力",
+                "abilityText": "如果自己的备战区中有「勾帕路翁」「代拉基翁」「毕力吉翁」的话，则追加造成170点伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "幼马宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "647",
+        "pokedexText": "通过令自己觉悟，让全身充满力量，变得敏捷，如果跳起来，只能看到残影。",
+        "height": 1.4,
+        "weight": 48.5,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

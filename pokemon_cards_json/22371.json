@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22371,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/83A29C42AF7F4CBFA66382936EC479BE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/83A29C42AF7F4CBFA66382936EC479BE.png",
+        "evolveText": "基础",
+        "cardName": "鸭嘴火兽",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "453/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/hvkuiau2uv2pAdhAwaINluT6MtVvexUx.png",
+        "commodityCode": "PROMOSVEVENT06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P126",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烧焦",
+                "abilityText": "抛掷1次硬币，如果为正面，则令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "吐火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0126",
+        "pokedexText": "它是在火山口附近被发现的。会从嘴里吐出火焰。体温高达１２００度。",
+        "height": 1.3,
+        "weight": 44.5,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第六弹",
+                "commodityCode": "PROMOSVEVENT06"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

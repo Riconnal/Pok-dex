@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23010,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/42B3BFBC293A410CB4F94BAC6965A8DF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/42B3BFBC293A410CB4F94BAC6965A8DF.png",
+        "evolveText": "基础",
+        "cardName": "代拉基翁",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "051/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P639",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "报仇",
+                "abilityText": "在上一个对手的回合，如果自己的宝可梦受到招式的伤害而【昏厥】的话，则追加造成80伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "50+"
+            },
+            {
+                "abilityName": "大地粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "岩窟宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0639",
+        "pokedexText": "为了保护因人类之间的战争而失去住所的宝可梦们，在过去曾经与人类交战。",
+        "height": 1.9,
+        "weight": 260.0,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

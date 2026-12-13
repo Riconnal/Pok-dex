@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5609,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0025BC752DAC4CA0B777D0906B61D3A2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0025BC752DAC4CA0B777D0906B61D3A2.png",
+        "evolveText": "1阶进化",
+        "cardName": "顿甲",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "043/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P232",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "地震",
+                "abilityText": "给自己的所有备战宝可梦，也各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "铠甲宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "232",
+        "pokedexText": "牙齿越长越大，在族群里的地位就越高。牙齿长长需要很多时间。",
+        "height": 1.1,
+        "weight": 120.0,
+        "illustratorName": [
+            "Hasegawa Saki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

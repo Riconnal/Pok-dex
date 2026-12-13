@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19154,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3B492AF678C34D5A81610864F38E358D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3B492AF678C34D5A81610864F38E358D.png",
+        "evolveText": "基础",
+        "cardName": "变隐龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "160/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P352",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "变隐高手",
+                "featureDesc": "当这只宝可梦受到招式的伤害时，自己抛掷1次硬币。如果为正面，则这只宝可梦不受到该伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "舌头鞭打",
+                "abilityText": "给对手的1只宝可梦，造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "变色宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0352",
+        "pokedexText": "能改变身体的颜色，融入周围景色中。如果长时间不管它，就会闹别扭不现身。",
+        "height": 1.0,
+        "weight": 22.0,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2598,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8584A2A31940469589CF7D621DBD4D4A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8584A2A31940469589CF7D621DBD4D4A.png",
+        "evolveText": "1阶进化",
+        "cardName": "毒刺水母",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "017/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P073",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "捣蛋触手",
+                "abilityText": "将附着于对手场上宝可梦身上的1个能量，转附于对手其他宝可梦身上。然后，在获得能量的宝可梦身上放置3个伤害指示物。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "紧束",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "水母宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "073",
+        "pokedexText": "从红色珠子中发出超音波使猎物变得虚弱后，就会用８０根触手缠住对手。",
+        "height": 1.6,
+        "weight": 55.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

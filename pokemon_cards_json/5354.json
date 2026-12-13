@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5354,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F3D49DC34BE8433BB6CBA0396B693CDE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F3D49DC34BE8433BB6CBA0396B693CDE.png",
+        "evolveText": "基础",
+        "cardName": "电束木",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "037/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P796",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闪光弹",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "外来电缆",
+                "abilityText": "如果自己的剩余奖赏卡张数为3张的话，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "灯饰宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "796",
+        "pokedexText": "从究极之洞出现。因为袭击了发电厂，所以被认为电力就是它的能量。",
+        "height": 3.8,
+        "weight": 100.0,
+        "illustratorName": [
+            "TOKIYA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

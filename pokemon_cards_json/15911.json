@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15911,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F277A78875634555A3762211FFAA8938.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F277A78875634555A3762211FFAA8938.png",
+        "evolveText": "1阶进化",
+        "cardName": "电肚蛙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "050/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P0939",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电磁波",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "双瘤伏特",
+                "abilityText": "若希望，可将这只宝可梦身上附着的最多2张【雷】能量放于弃牌区，追加造成其张数×80伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "电蛙宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0939",
+        "pokedexText": "只要伸缩胖嘟嘟的身体，就能让肚子上的发电脐产生大量的电气。",
+        "height": 1.2,
+        "weight": 113.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

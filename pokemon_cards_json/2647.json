@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2647,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CBA00518C86B4120A0D4BCC91D2EAFBB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CBA00518C86B4120A0D4BCC91D2EAFBB.png",
+        "evolveText": "基础",
+        "cardName": "麻麻小鱼",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "070/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P602",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电气制造",
+                "abilityText": "将自己牌库中的1张【雷】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "602",
+        "pokedexText": "１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。",
+        "height": 0.2,
+        "weight": 0.3,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21248,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FB973187643947068C6BFC379E96EC76.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FB973187643947068C6BFC379E96EC76.png",
+        "evolveText": "基础",
+        "cardName": "谜拟丘ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "004/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/Xdet9OtaXfVCvZ52tkVLRFqTPwdHZ1DC.png",
+        "commodityCode": "CSVH5pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "5",
+        "yorenCode": "Y1280",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶作剧之手",
+                "abilityText": "给对手的2只宝可梦身上，各放置3个伤害指示物。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幽灵幻觉",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 奖赏包",
+                "commodityCode": "CSVH5pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

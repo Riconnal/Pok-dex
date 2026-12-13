@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2938,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/92EDB9AD94844BF7887BCD22154BDDD7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/92EDB9AD94844BF7887BCD22154BDDD7.png",
+        "evolveText": "基础",
+        "cardName": "纸御剑",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "029/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P798",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大劈斩",
+                "abilityText": "如果自己的剩余奖赏卡张数为4张的话，则追加造成120点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "点到为止",
+                "abilityText": "抛掷1次硬币如果为正面，则在对手战斗宝可梦身上放置伤害指示物，直到其剩余HP变为「10」点。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "拔刀宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "798",
+        "pokedexText": "从纸一样薄的身体上能感觉到像磨过的刀刃一般的锋利度。是一种究极异兽。",
+        "height": 0.3,
+        "weight": 0.1,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

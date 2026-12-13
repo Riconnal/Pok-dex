@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21125,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E442136CC0D041218636F255DE971BE7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E442136CC0D041218636F255DE971BE7.png",
+        "evolveText": "基础",
+        "cardName": "铁哑铃",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "028/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P374",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "5,5",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "铁球宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0374",
+        "pokedexText": "让身上放出的磁力和地上的磁力相互排斥，从而飘浮在空中。",
+        "height": 0.6,
+        "weight": 95.2,
+        "illustratorName": [
+            "Izucch"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

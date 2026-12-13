@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16276,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF7D8A8925AE4EFDB9F18F740E38F57C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF7D8A8925AE4EFDB9F18F740E38F57C.png",
+        "evolveText": "基础",
+        "cardName": "铁武者",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "110/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P1006",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "运算",
+                "abilityText": "查看自己牌库上方4张卡牌，以任意顺序重新排列，放回牌库上方。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "庄严之剑",
+                "abilityText": "在这个回合，如果从手牌使出了「未来」支援者的话，则追加造成100伤害。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "1006",
+        "pokedexText": "它有可能就是某本探险记中记载的名为铁武者的物体。",
+        "height": 1.4,
+        "weight": 35.0,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

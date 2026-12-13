@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18146,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A0742B41AD044E30AFC3D7C61D60809A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A0742B41AD044E30AFC3D7C61D60809A.png",
+        "evolveText": "基础",
+        "cardName": "热带龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "032/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P357",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "果实成熟",
+                "abilityText": "将自己的1张手牌放于弃牌区。然后，从自己牌库上方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "起风",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0357",
+        "pokedexText": "平时总是吃同样的水果，以至于自己的喉咙上都结出了非常美味的水果。",
+        "height": 2.0,
+        "weight": 100.0,
+        "illustratorName": [
+            "Atsuya Uki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

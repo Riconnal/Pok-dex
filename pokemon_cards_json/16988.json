@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16988,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2D9153C068ED40E194A2CF4E9BDAB82C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2D9153C068ED40E194A2CF4E9BDAB82C.png",
+        "evolveText": "基础",
+        "cardName": "袋兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "150/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/hxaNb6SBtkyB6PeWxN2k5d8IZGS7dhpd.png",
+        "commodityCode": "PROMOSVEVENT01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P115",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "百万吨重拳",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "亲子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0115",
+        "pokedexText": "虽然腹部的袋子里装着宝宝，步法却极为轻盈。会用快速的刺拳威吓对手。",
+        "height": 2.2,
+        "weight": 80.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第一弹",
+                "commodityCode": "PROMOSVEVENT01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

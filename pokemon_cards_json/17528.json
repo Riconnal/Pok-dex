@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17528,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4031DA31FB70482DB2BDA405ED67046C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4031DA31FB70482DB2BDA405ED67046C.png",
+        "evolveText": "基础",
+        "cardName": "牙牙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "151/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "10",
+        "yorenCode": "P610",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "锐利之牙",
+                "abilityText": "none",
+                "abilityCost": "6,8",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "牙宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0610",
+        "pokedexText": "如果在岩石或树木上发现了独特的齿痕，牙牙一定就栖息在那附近。",
+        "height": 0.6,
+        "weight": 18.0,
+        "illustratorName": [
+            "Orca"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

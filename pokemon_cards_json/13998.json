@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13998,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C7AC3EA8AC2F4DB09A2945E9CEE1A626.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C7AC3EA8AC2F4DB09A2945E9CEE1A626.png",
+        "evolveText": "1阶进化",
+        "cardName": "火暴猴",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "071/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P057",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暴乱拳",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "猪猴宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0057",
+        "pokedexText": "根据某位研究者的论文，即使在精灵球里，火暴猴好像也在发怒。",
+        "height": 1.0,
+        "weight": 32.0,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

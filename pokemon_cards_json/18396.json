@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18396,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4662AC4FFF2449DFB0BC222685ACC0C5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4662AC4FFF2449DFB0BC222685ACC0C5.png",
+        "evolveText": "基础",
+        "cardName": "墨海马",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "05 02/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/17/15/pvwRPUhsrX1mH92Sqsv4E2bLSFIfQ2FN.png",
+        "commodityCode": "CBB5C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P116",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呆呆",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "鳍之利刃",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0116",
+        "pokedexText": "栖息在海浪平稳的海里。受到袭击时，会喷出漆黑墨汁并趁机逃跑。",
+        "height": 0.4,
+        "weight": 8.0,
+        "illustratorName": [
+            "Shimaris Yukichi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.5",
+                "commodityCode": "CBB5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

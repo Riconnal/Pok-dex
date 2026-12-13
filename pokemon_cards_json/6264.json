@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6264,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D89C3FAC8F874D9189340ABED0BC1968.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D89C3FAC8F874D9189340ABED0BC1968.png",
+        "evolveText": "基础",
+        "cardName": "基格尔德",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "080/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P718",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "核心复仇者",
+                "abilityText": "如果自己的剩余奖赏卡张数，比对手的剩余奖赏卡张数多的话，则追加造成80点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "秩序宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "718",
+        "pokedexText": "所有基格尔德・细胞聚集后诞生而成。会用武力镇压破坏生态系统者。",
+        "height": 4.5,
+        "weight": 610.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

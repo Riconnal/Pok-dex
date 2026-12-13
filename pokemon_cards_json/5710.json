@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5710,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2C6F8A14E2EB4C3991418AF53A708AD3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2C6F8A14E2EB4C3991418AF53A708AD3.png",
+        "evolveText": "基础",
+        "cardName": "捷克罗姆",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "039/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P644",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "疯狂冲击",
+                "abilityText": "给这只宝可梦也造成60点伤害。使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "黑阴宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "644",
+        "pokedexText": "当尾巴的内部像马达那样旋转起来，就能制造出好几道闪电，穿透周围的一切。",
+        "height": 2.9,
+        "weight": 345.0,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

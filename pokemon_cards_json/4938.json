@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4938,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2832CF973BAF44CA9E3C62F66A63A2F1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2832CF973BAF44CA9E3C62F66A63A2F1.png",
+        "evolveText": "基础",
+        "cardName": "古月鸟",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "022/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P845",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "潜水",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附有的【水】能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "一口吞宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "845",
+        "pokedexText": "虽然拥有一击定胜负的威力，由于记性实在太差，对战还没结束就会忘记对手是谁。",
+        "height": 0.8,
+        "weight": 18.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1437,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AAE6F98F72284EF18CB6465F5411025C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AAE6F98F72284EF18CB6465F5411025C.png",
+        "evolveText": "1阶进化",
+        "cardName": "科斯莫姆",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "002/005",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/11/03/11/PPhtHsCNmlgPeVxoEEtwcY7IMf0A8e5c.png",
+        "commodityCode": "CSMLC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P790",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瞬间移动",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "原始星宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "790",
+        "pokedexText": "就像死了一般几乎不动，但触碰后有些许温暖。在遥远的过去被称为星之茧。",
+        "height": 0.1,
+        "weight": 999.9,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "莉莉艾的声援专属礼盒",
+                "commodityCode": "CSMLC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

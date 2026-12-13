@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15836,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5506204E031F4C2B967587C231B4B055.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5506204E031F4C2B967587C231B4B055.png",
+        "evolveText": "基础",
+        "cardName": "猛恶菇",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "095/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P0986",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "烈毒粉尘",
+                "featureDesc": "如果这只宝可梦身上放有「驱劲能量 古代」的话，则在自己的回合可以使用1次。令双方的战斗宝可梦，各陷入【中毒】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暴走重锤",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0986",
+        "pokedexText": "某本书中记载的一种叫做猛恶菇的生物有可能就是这只宝可梦。",
+        "height": 1.2,
+        "weight": 21.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

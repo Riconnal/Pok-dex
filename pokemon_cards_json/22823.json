@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22823,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/285E95B40D2B44B19C340DD92E4D42AF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/285E95B40D2B44B19C340DD92E4D42AF.png",
+        "evolveText": "1阶进化",
+        "cardName": "心蝙蝠",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "034/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P528",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "幸福回转",
+                "abilityText": "选择自己的1只备战宝可梦，将那只宝可梦以及放于其身上的全部的卡牌放回手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "起风",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "求爱宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0528",
+        "pokedexText": "会从鼻孔发射出各种频率的音波。其中也有能够破坏岩石的音波。",
+        "height": 0.9,
+        "weight": 10.5,
+        "illustratorName": [
+            "Wintr Wandr"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

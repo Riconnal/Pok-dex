@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19074,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E00FC43621B64591832793A01578006E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E00FC43621B64591832793A01578006E.png",
+        "evolveText": "基础",
+        "cardName": "密勒顿",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "070/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P1008",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "保护编码",
+                "abilityText": "在下一个对手的回合，自己所有的「未来」宝可梦，不会受到「宝可梦【ex】」的招式的伤害。如果这只宝可梦离开战斗场的话，则这个效果消除。",
+                "abilityCost": "4,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "闪电之爪",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1008",
+        "pokedexText": "它似乎就是古老的书籍中提及的铁大蛇。传说它曾用雷电将大地变为灰烬。",
+        "height": 3.5,
+        "weight": 240.0,
+        "illustratorName": [
+            "Nurikabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

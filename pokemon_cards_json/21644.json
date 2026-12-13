@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21644,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B4DDFCED1A3D4027B0476358EC17B52D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B4DDFCED1A3D4027B0476358EC17B52D.png",
+        "evolveText": "基础",
+        "cardName": "盖欧卡",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "013/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P382",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附着的【水】能量数量×30伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "海底宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0382",
+        "pokedexText": "神话中的宝可梦，它用大雨和大海啸扩张海洋。曾与固拉多激烈交战。",
+        "height": 4.5,
+        "weight": 352.0,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22495,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/490A779600F0494DAEE60F3A3E07CD5E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/490A779600F0494DAEE60F3A3E07CD5E.png",
+        "evolveText": "基础",
+        "cardName": "单卵细胞球",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "040/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "5",
+        "yorenCode": "P577",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "细胞宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0577",
+        "pokedexText": "放出精神力量击退来袭的敌人。用心灵感应和伙伴对话。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "LINNE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

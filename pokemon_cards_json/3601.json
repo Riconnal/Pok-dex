@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3601,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/43A9B3E3A16048EBA0D627FD924A8E1B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/43A9B3E3A16048EBA0D627FD924A8E1B.png",
+        "evolveText": "1阶进化",
+        "cardName": "叶伊布GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "001/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/J7H7Zq2pvrcR0QfWheM5wzD2pSvIrAEg.png",
+        "commodityCode": "CSMPiC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "1",
+        "yorenCode": "Y61",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "绿叶之息",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。回复自己的身上附有能量的1只宝可梦「50」点HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "110"
+            },
+            {
+                "abilityName": "绚丽绽放GX",
+                "abilityText": "从自己的牌库中选择从自己备战区的所有【基础】宝可梦进化而来的卡牌各1张，分别放于各只宝可梦身上进行进化。并重洗牌库。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 奖赏包",
+                "commodityCode": "CSMPiC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

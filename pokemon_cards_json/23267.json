@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23267,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EE1E5B0FA25D45DDA9362BA8330D7C8D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EE1E5B0FA25D45DDA9362BA8330D7C8D.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬃岩狼人",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "21 04/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/13/h5zv6GN4IoK4FTLePtExYTbNW1I75Mei.png",
+        "commodityCode": "CBB7C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P745",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "尖钉缠身",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可以使用1次。选择自己弃牌区中最多2张「尖钉能量」，附着于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "紧刺獠牙",
+                "abilityText": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×40伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "pokemonCategory": "狼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0745",
+        "pokedexText": "会用尖爪和利牙袭击猎物。只要是信赖的训练家所下的指令，它都会忠诚地听从。",
+        "height": 0.8,
+        "weight": 25.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.7",
+                "commodityCode": "CBB7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

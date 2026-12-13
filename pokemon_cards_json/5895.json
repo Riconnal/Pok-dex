@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5895,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5B44D072CB344D888FDFCDEDFB664D8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5B44D072CB344D888FDFCDEDFB664D8.png",
+        "evolveText": "2阶进化",
+        "cardName": "爆音怪",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "098/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "11",
+        "yorenCode": "P295",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "轮唱",
+                "abilityText": "造成自己场上，拥有招式「轮唱」的宝可梦数量×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "巨声",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "噪音宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "295",
+        "pokedexText": "战斗时发出的吼声会像地震一样将地面震得摇晃不止。",
+        "height": 1.5,
+        "weight": 84.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

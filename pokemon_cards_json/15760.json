@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15760,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E9A110571B794B13A441C8E86192C34A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E9A110571B794B13A441C8E86192C34A.png",
+        "evolveText": "基础",
+        "cardName": "索侦虫",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "011/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P824",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "幼虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0824",
+        "pokedexText": "经常出现在田地里的宝可梦。会通过长在身体上的毛来感应周围发生的事。",
+        "height": 0.4,
+        "weight": 8.0,
+        "illustratorName": [
+            "OKUBO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

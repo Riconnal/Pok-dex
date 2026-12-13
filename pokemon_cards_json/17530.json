@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17530,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2509BE3090A04005AA3CF27F5D24D5FA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2509BE3090A04005AA3CF27F5D24D5FA.png",
+        "evolveText": "2阶进化",
+        "cardName": "双斧战龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "153/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "10",
+        "yorenCode": "P612",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "巨斧劈落",
+                "abilityText": "如果对手的战斗宝可梦身上附着了特殊能量的话，则令那只宝可梦【昏厥】。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "龙之波动",
+                "abilityText": "将自己牌库上方3张卡牌放于弃牌区。",
+                "abilityCost": "6,8",
+                "abilityDamage": "230"
+            }
+        ],
+        "pokemonCategory": "颚斧宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0612",
+        "pokedexText": "会以自傲的牙齿来压制敌人。獠牙的锋利程度无与伦比，就连铁塔都能一斩而断。",
+        "height": 1.8,
+        "weight": 105.5,
+        "illustratorName": [
+            "Tsuyoshi Nagano"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

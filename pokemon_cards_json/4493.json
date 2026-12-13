@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4493,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1CE4096E20E14DCA9C2EAEC5C97BDF45.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1CE4096E20E14DCA9C2EAEC5C97BDF45.png",
+        "evolveText": "基础",
+        "cardName": "藏玛然特V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "105/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 230,
+        "attribute": "8",
+        "yorenCode": "Y547",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "不屈之盾",
+                "featureDesc": "这只宝可梦，不会受到对手「宝可梦VMAX」的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "突袭撞击",
+                "abilityText": "选择附着于对手战斗宝可梦身上的1个特殊能量，放于弃牌区。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

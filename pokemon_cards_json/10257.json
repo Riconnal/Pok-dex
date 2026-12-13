@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10257,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D7DBA798057D4647B34B62F85B17ED3F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D7DBA798057D4647B34B62F85B17ED3F.png",
+        "evolveText": "1阶进化",
+        "cardName": "吼鲸王",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "020/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 200,
+        "attribute": "3",
+        "yorenCode": "P321",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "超大尺寸",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "特殊波",
+                "abilityText": "如果这只宝可梦身上附有特殊能量的话，则追加造成120点伤害。",
+                "abilityCost": "3,3,3,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "浮鲸宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "321",
+        "pokedexText": "有时会让大大的身体在波浪上跳跃，并以此来产生冲击让对手昏迷。",
+        "height": 14.5,
+        "weight": 398.0,
+        "illustratorName": [
+            "Shinya Komatsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

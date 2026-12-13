@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2967,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8D513F38FE81431784714BE6AE2A1816.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8D513F38FE81431784714BE6AE2A1816.png",
+        "evolveText": "1阶进化",
+        "cardName": "随风球",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "064/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P426",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "联手搬运",
+                "featureDesc": "在自己的回合可以使用1次。将自己战斗场上的「TAG TEAM」宝可梦与备战宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "回转攻击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "热气球宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "426",
+        "pokedexText": "谣传说，如果被乘着风在暮色里飞行的随风球捉住，就会被运送往那个世界。",
+        "height": 1.2,
+        "weight": 15.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

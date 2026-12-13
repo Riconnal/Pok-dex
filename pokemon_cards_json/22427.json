@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22427,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4728C940E8B9420B9196C755632576E7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4728C940E8B9420B9196C755632576E7.png",
+        "evolveText": "1阶进化",
+        "cardName": "鸭嘴炎兽",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "454/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/hvkuiau2uv2pAdhAwaINluT6MtVvexUx.png",
+        "commodityCode": "PROMOSVEVENT06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P467",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "熔岩波动",
+                "featureDesc": "只要这只宝可梦在场上，对手处于【灼伤】状态的宝可梦因【灼伤】而放置的伤害指示物数量增加3个。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "烧焦",
+                "abilityText": "抛掷1次硬币，如果为正面，则令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "爆炎宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0467",
+        "pokedexText": "从手臂前端发射出摄氏２０００度的火球时，身体会因为高温而稍稍变白。",
+        "height": 1.6,
+        "weight": 68.0,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第六弹",
+                "commodityCode": "PROMOSVEVENT06"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

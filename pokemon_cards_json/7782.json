@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7782,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/47600242D2734709887AC25E37FDFBFA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/47600242D2734709887AC25E37FDFBFA.png",
+        "evolveText": "1阶进化",
+        "cardName": "花椰猿",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "011/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P512",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "报恩",
+                "abilityText": "若希望，可从牌库上方抽取卡牌，直到自己的手牌数量变为6张为止。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "粉碎鞭打",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "刺猴宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "512",
+        "pokedexText": "性格粗暴，会挥动着带有尖刺的尾巴战斗。头上的叶子非常苦。",
+        "height": 1.1,
+        "weight": 30.5,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

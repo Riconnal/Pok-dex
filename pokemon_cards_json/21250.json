@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21250,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/776EA14F0D1D4445A2A07CFD1801D113.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/776EA14F0D1D4445A2A07CFD1801D113.png",
+        "evolveText": "基础",
+        "cardName": "故勒顿ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "006/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/Xdet9OtaXfVCvZ52tkVLRFqTPwdHZ1DC.png",
+        "commodityCode": "CSVH5pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "10",
+        "yorenCode": "Y1201",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "复仇惩处",
+                "abilityText": "追加造成这只宝可梦身上放置的伤害指示物数量×10伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "凯撒冲撞",
+                "abilityText": "给这只宝可梦也造成60伤害。",
+                "abilityCost": "2,6,6",
+                "abilityDamage": "280"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 奖赏包",
+                "commodityCode": "CSVH5pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

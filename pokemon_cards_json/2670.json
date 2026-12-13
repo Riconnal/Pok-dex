@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2670,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FCCDEEBD44E74002974C96099A1AF592.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FCCDEEBD44E74002974C96099A1AF592.png",
+        "evolveText": "1阶进化",
+        "cardName": "大钢蛇",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "095/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "8",
+        "yorenCode": "P208",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "轰隆坠落",
+                "abilityText": "将自己手牌中任意数量的【撤退】所需能量数为4个的宝可梦放于弃牌区，造成其张数×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "铁尾",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×100点伤害。",
+                "abilityCost": "8,11,11,11",
+                "abilityDamage": "100×"
+            }
+        ],
+        "pokemonCategory": "铁蛇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "208",
+        "pokedexText": "由地下高压和高热锻炼出来的身体比任何金属都要坚硬。",
+        "height": 9.2,
+        "weight": 400.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

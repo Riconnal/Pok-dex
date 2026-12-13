@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10283,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9F28749F465A418898D70E6975FBC38A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9F28749F465A418898D70E6975FBC38A.png",
+        "evolveText": "基础",
+        "cardName": "小碎钻",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "048/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P703",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "意外收获",
+                "abilityText": "选择自己牌库中最多2张物品，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "力量宝石",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "宝石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "703",
+        "pokedexText": "从体内埋藏的宝石中发射出高能量的光线，将所有来袭的敌人都一扫而尽。",
+        "height": 0.3,
+        "weight": 5.7,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15149,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/55D088D7228640128D711B8C10F2C429.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/55D088D7228640128D711B8C10F2C429.png",
+        "evolveText": "1阶进化",
+        "cardName": "浩大鲸",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "008/064",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/q5utefB9qM85RM0OD1z4H0gvcTJ1JlML.png",
+        "commodityCode": "CSVH3C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "3",
+        "yorenCode": "P0975",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "扫除冲撞",
+                "abilityText": "这个招式的伤害，会被减少相当于这只宝可梦身上放置的伤害指示物数量×20的数值。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "200-"
+            }
+        ],
+        "pokemonCategory": "陆鲸宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0975",
+        "pokedexText": "上颚的角集中了冰之能量，会使其变得超低温，以此来将自己的周围冻结。",
+        "height": 4.5,
+        "weight": 700.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠",
+                "commodityCode": "CSVH3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

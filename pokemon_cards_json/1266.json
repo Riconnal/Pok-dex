@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1266,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9EF26BA4EE38419C8D23B2C02052586B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9EF26BA4EE38419C8D23B2C02052586B.png",
+        "evolveText": "基础",
+        "cardName": "铁火辉夜GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "179/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "8",
+        "yorenCode": "Y186",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火箭坠落",
+                "abilityText": "追加造成对手战斗宝可梦的【撤退】所需能量数量×30点伤害。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "月之压制",
+                "abilityText": "none",
+                "abilityCost": "8,11,11,11",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "喷射器GX",
+                "abilityText": "将自己的奖赏卡全部正面朝上。（在对战结束前，一直保持正面朝上状态。）[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "8,11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0
+    }
+}

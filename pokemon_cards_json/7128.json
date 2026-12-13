@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7128,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7FAAFEF4BEA84D83AFB392D4FEF3F31A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7FAAFEF4BEA84D83AFB392D4FEF3F31A.png",
+        "evolveText": "基础",
+        "cardName": "小木灵",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "001/053",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/16/17/jq5CI4weRzGsQMFdkHM9pWbY3CDtLRZH.png",
+        "commodityCode": "CS2DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P708",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "种子炸弹",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "树桩宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "708",
+        "pokedexText": "用类似人类小孩的声音鸣叫，把大人引到森林的深处，让他们在其中迷失方向。",
+        "height": 0.4,
+        "weight": 7.0,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌 家庭组合",
+                "commodityCode": "CS2DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

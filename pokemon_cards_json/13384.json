@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13384,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B919A3F2638A4CED99912890F1CE5BCF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B919A3F2638A4CED99912890F1CE5BCF.png",
+        "evolveText": "1阶进化",
+        "cardName": "超能艳鸵",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "065/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P0956",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极光增辉",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "超念力",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "鸵鸟宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0956",
+        "pokedexText": "大大的眼睛会放出精神力量使对手无法动弹。与外表不同，性格很凶暴。",
+        "height": 1.9,
+        "weight": 90.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

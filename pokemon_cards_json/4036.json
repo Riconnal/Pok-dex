@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4036,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6CECEC948BFF45038D30C53230DDDFDD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6CECEC948BFF45038D30C53230DDDFDD.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 隆隆石",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "039/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P075",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "雷电拳",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20点伤害。如果为反面，则给这只宝可梦也造成20点伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "50+"
+            },
+            {
+                "abilityName": "电气子弹",
+                "abilityText": "给对手的1只备战宝可梦，也造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,4,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "岩石宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "075",
+        "pokedexText": "很喜欢吃镁电气石，吃下的成分会形成结晶，在身体的某些地方显现出来。",
+        "height": 1.0,
+        "weight": 110.0,
+        "illustratorName": [
+            "match"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

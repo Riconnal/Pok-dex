@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4809,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8F205FEE25904DDAA988B5A4A271EAC0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8F205FEE25904DDAA988B5A4A271EAC0.png",
+        "evolveText": "基础",
+        "cardName": "列阵兵V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "106/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 160,
+        "attribute": "6",
+        "yorenCode": "Y570",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "铁壁之阵",
+                "featureDesc": "只要这只宝可梦在场上，自己场上的，所有名字中带有「列阵兵」的宝可梦，受到对手宝可梦的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "终极冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

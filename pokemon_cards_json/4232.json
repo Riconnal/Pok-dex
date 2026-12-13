@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4232,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/831DA63D88694CFD8C6F3AD3BE0D82FD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/831DA63D88694CFD8C6F3AD3BE0D82FD.png",
+        "evolveText": "基础",
+        "cardName": "霹雳电球",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "066/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "4",
+        "yorenCode": "P100",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "连续滚动",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×20点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "100",
+        "pokedexText": "会出现在发电厂等地方。很多人都会把它错当成精灵球去触碰而被电麻。",
+        "height": 0.5,
+        "weight": 10.4,
+        "illustratorName": [
+            "Hasegawa Saki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

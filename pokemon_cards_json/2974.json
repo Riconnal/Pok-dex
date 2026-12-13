@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2974,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/04CA6966BE774E158C066758DABC67EE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/04CA6966BE774E158C066758DABC67EE.png",
+        "evolveText": "基础",
+        "cardName": "妙喵",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "071/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P677",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猫日和",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。然后，使这只宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "双耳强念",
+                "abilityText": "给对手的1只备战宝可梦，造成其身上放置的伤害指示物数量×20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "自制宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "677",
+        "pokedexText": "为了不让强大的精神力量漏出，用耳朵捂住释放力量的器官。",
+        "height": 0.3,
+        "weight": 3.5,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

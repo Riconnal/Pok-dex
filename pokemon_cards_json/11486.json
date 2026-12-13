@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11486,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C0493E3290714CA7905B55DFDCEE8D10.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C0493E3290714CA7905B55DFDCEE8D10.png",
+        "evolveText": "基础",
+        "cardName": "飞天螳螂",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "123/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P123",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "辅助斩",
+                "abilityText": "选择自己弃牌区中的1张「基本【草】能量」，附着于备战宝可梦身上。",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "薄片利刃",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "螳螂宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "0123",
+        "pokedexText": "会用锋利的镰刀割开草丛前进。因为动作实在太快，眼睛来不及看清。",
+        "height": 1.5,
+        "weight": 56.0,
+        "illustratorName": [
+            "Hideki Ishikawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

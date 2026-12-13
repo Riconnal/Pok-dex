@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13510,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E44142B2256746EF8DDBE4204DF75788.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E44142B2256746EF8DDBE4204DF75788.png",
+        "evolveText": "1阶进化",
+        "cardName": "好胜毛蟹",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "075/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "6",
+        "yorenCode": "P740",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "正面对决",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "拳斗冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "毛蟹宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0740",
+        "pokedexText": "掉落的钳子十分美味。还有训练家会特意带着爱吃豚到山里找它。",
+        "height": 1.7,
+        "weight": 180.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

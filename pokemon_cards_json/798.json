@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 798,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/737EBF2FF93D47DCA78DC2CE4EC19058.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/737EBF2FF93D47DCA78DC2CE4EC19058.png",
+        "evolveText": "2阶进化",
+        "cardName": "战槌龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "043/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P409",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "利落一击",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成60点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "疯狂轰炸",
+                "abilityText": "如果对手的战斗宝可梦为【基础】宝可梦的话，使其【昏厥】。",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "头锤宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "409",
+        "pokedexText": "曾经有过复原进化后的战槌龙逃之夭夭，用头锤破坏高层建筑的记录。",
+        "height": 1.6,
+        "weight": 102.5,
+        "illustratorName": [
+            "Yoshinobu Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

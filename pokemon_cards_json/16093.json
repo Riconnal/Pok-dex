@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16093,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/05523613B96E4595B4E3D0C0E656F1B4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/05523613B96E4595B4E3D0C0E656F1B4.png",
+        "evolveText": "1阶进化",
+        "cardName": "海豚侠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "100/052",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/05/10/xRZYQ7OO2OAPAog4T609qIqvD3zQxN15.png",
+        "commodityCode": "CSVL2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P0964",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喷射拳",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "正义踢",
+                "abilityText": "在这个回合，如果这只宝可梦没有从备战区被放于战斗场上的话，则这个招式失败。",
+                "abilityCost": "3,3",
+                "abilityDamage": "210"
+            }
+        ],
+        "pokemonCategory": "英雄宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0964",
+        "pokedexText": "太古基因觉醒之后的样子。力气之大，用单边的鳍就能轻松举起游轮。",
+        "height": 1.8,
+        "weight": 97.4,
+        "illustratorName": [
+            "akagi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "游历专题包",
+                "commodityCode": "CSVL2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

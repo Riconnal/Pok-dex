@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5566,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0A58A3DBCE5D4938B27B0FBC2BA1470C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0A58A3DBCE5D4938B27B0FBC2BA1470C.png",
+        "evolveText": "V进化",
+        "cardName": "巨炭山VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "136/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 330,
+        "attribute": "6",
+        "yorenCode": "Y608",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喷火弹",
+                "abilityText": "将自己牌库上方的1张卡牌放于弃牌区，如果该卡牌是能量的话，则追加造成90点伤害。然后，将放于弃牌区的能量附着于这只宝可梦身上。",
+                "abilityCost": "6",
+                "abilityDamage": "40+"
+            },
+            {
+                "abilityName": "超极巨石破天惊",
+                "abilityText": "none",
+                "abilityCost": "6,6,6,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

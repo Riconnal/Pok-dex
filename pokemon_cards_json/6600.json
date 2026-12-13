@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6600,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF65056E13854A6391773E4BADD4884F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF65056E13854A6391773E4BADD4884F.png",
+        "evolveText": "基础",
+        "cardName": "列阵兵",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "084/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P870",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "连击之阵",
+                "abilityText": "造成自己场上「连击」宝可梦数量×20点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "阵形宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "870",
+        "pokedexText": "６只为一体的宝可梦。惯于团队行动，会一边变换阵形一边战斗。",
+        "height": 3.0,
+        "weight": 62.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1180,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DDC7C86EEDA748318C5C378250B47AB6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DDC7C86EEDA748318C5C378250B47AB6.png",
+        "evolveText": "基础",
+        "cardName": "电电虫",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "093/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P595",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "汲取",
+                "abilityText": "回复这只宝可梦与给对手战斗宝可梦造成的伤害相同数值的HP。",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "吸附宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "595",
+        "pokedexText": "会附在体型大的宝可梦身上吸取静电，然后把电储存在蓄电袋里。",
+        "height": 0.1,
+        "weight": 0.6,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

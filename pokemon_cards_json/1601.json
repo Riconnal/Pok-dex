@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1601,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CEB096AF6F64410292D5936632ED88C1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CEB096AF6F64410292D5936632ED88C1.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨蔓藤",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "016/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P465",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "束缚",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "绿叶鞭打",
+                "abilityText": "如果这只宝可梦身上附有2个【草】能量的话，则回复这只宝可梦「60」点HP。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "藤蔓状宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "465",
+        "pokedexText": "伸出由植物的藤蔓长成的手臂缠住猎物。即便手臂被吃掉也毫不在意。",
+        "height": 2.0,
+        "weight": 128.6,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

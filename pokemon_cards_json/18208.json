@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18208,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/11C510342F7A48D3826BB735B08DE193.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/11C510342F7A48D3826BB735B08DE193.png",
+        "evolveText": "基础",
+        "cardName": "铁磐岩",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "011/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/yqIIR4IwIhp5XCgiSLSbdwWehPkFCybD.png",
+        "commodityCode": "CSVH4C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "5",
+        "yorenCode": "P1022",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "调节角击",
+                "abilityText": "如果自己的手牌与对手的手牌张数不同的话，则这个招式失败。",
+                "abilityCost": "5,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "1022",
+        "pokedexText": "身体似乎是金属质地。名字来自古书中所记载的神秘物体。",
+        "height": 1.5,
+        "weight": 162.5,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿",
+                "commodityCode": "CSVH4C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

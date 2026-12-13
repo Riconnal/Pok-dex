@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7031,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7BFDFEF2164641CCBE9C740A95DFA96E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7BFDFEF2164641CCBE9C740A95DFA96E.png",
+        "evolveText": "1阶进化",
+        "cardName": "火暴猴",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "057/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P057",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "场地粉碎",
+                "abilityText": "将场上对手的竞技场放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "暴怒冲撞",
+                "abilityText": "造成自己备战区中身上放置有伤害指示物的宝可梦数量×50点伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "猪猴宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "057",
+        "pokedexText": "比起其他宝可梦，它的脑血管更加坚固，就算持续发怒也能精力充沛。",
+        "height": 1.0,
+        "weight": 32.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

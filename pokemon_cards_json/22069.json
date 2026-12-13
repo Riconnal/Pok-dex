@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22069,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/99B07B5DA09C45B9ABD006E3F6908805.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/99B07B5DA09C45B9ABD006E3F6908805.png",
+        "evolveText": "基础",
+        "cardName": "小霞的可达鸭",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "009/054",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/sRMfzARySQ9SwEoCCrtzT2qzdHa0lazZ.png",
+        "commodityCode": "CSVH6C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P0054",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "踱步跳跃",
+                "featureDesc": "如果这只宝可梦在备战区的话，则在自己的回合可以使用1次。将自己牌库下方1张卡牌放于弃牌区。然后，将放于这只宝可梦身上的卡牌全部放于弃牌区，将这只宝可梦放回牌库上方。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "射水",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "鸭宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0054",
+        "pokedexText": "一直受到头痛的困扰。在头痛欲裂时，就会开始使用神奇的力量。",
+        "height": 0.8,
+        "weight": 19.6,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦",
+                "commodityCode": "CSVH6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

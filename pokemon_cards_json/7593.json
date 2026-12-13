@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7593,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/664A7BD552504DC0AD15079F63791BB6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/664A7BD552504DC0AD15079F63791BB6.png",
+        "evolveText": "基础",
+        "cardName": "凯罗斯",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "004/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P127",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "钳夹教练",
+                "featureDesc": "只要这只宝可梦在场上，自己的「一击」宝可梦使用的招式的伤害，不计算对手战斗宝可梦的抗性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "地球上投",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "锹形虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "127",
+        "pokedexText": "虽然身体壮实，但弱点是怕冷。到了晚上，就会将身体埋在树叶中睡觉。",
+        "height": 1.5,
+        "weight": 55.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

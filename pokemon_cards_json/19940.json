@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19940,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E87CFCBA96254A34AD972D4E1021F09E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E87CFCBA96254A34AD972D4E1021F09E.png",
+        "evolveText": "基础",
+        "cardName": "炎兔儿",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "023/30th-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/06/18/10/3oC9u5V7gYOdf3kNfiA8X2abAF6W97Fc.png",
+        "commodityCode": "30th-P-02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P813",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "二连踢",
+                "abilityText": "抛掷2次硬币，造成正面次数×20伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "兔子宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "813",
+        "pokedexText": "不断奔跑使体温升高后。火之能量会在它身体循环，促使它发挥出真正的力量。",
+        "height": 0.3,
+        "weight": 4.5,
+        "illustratorName": [
+            "Illus.Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30周年庆典 最初的伙伴特别插画闪卡套装 Vol.2",
+                "commodityCode": "30th-P-02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

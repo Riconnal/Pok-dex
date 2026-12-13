@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 295,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DFD5F69C794245AABBC34132A1C697DF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DFD5F69C794245AABBC34132A1C697DF.png",
+        "evolveText": "1阶进化",
+        "cardName": "太阳伊布GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "195/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "9",
+        "rarityText": "SSR",
+        "hp": 200,
+        "attribute": "5",
+        "yorenCode": "Y9",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "幻象光线",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "分配GX",
+                "abilityText": "将10个伤害指示物，以任意方式放置于对手的宝可梦身上。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

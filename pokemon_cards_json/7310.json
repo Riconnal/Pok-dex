@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7310,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6CF3850E4F3B4DD4BB1EC3D155EFC455.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6CF3850E4F3B4DD4BB1EC3D155EFC455.png",
+        "evolveText": "基础",
+        "cardName": "莱希拉姆",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "009/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P643",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "灼热之风",
+                "abilityText": "给对手的所有备战宝可梦，各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暗黑火焰",
+                "abilityText": "如果自己的备战区有「捷克罗姆」的话，则追加造成80点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "白阳宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "643",
+        "pokedexText": "莱希拉姆的尾部燃烧的话，就会产生热能令大气运动，让世界的天气发生变化。",
+        "height": 3.2,
+        "weight": 330.0,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

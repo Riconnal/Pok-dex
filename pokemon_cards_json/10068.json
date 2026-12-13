@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10068,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B319211D18094B0D9DDD0554629B5C9E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B319211D18094B0D9DDD0554629B5C9E.png",
+        "evolveText": "基础",
+        "cardName": "好啦鱿",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "153/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "7",
+        "yorenCode": "P686",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "回转宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "686",
+        "pokedexText": "旋转着闪烁自己的发光体。通过改变闪烁的方式来和其他伙伴交流。",
+        "height": 0.4,
+        "weight": 3.5,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10203,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FB317075583C43D3AF25A0CD448D5A43.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FB317075583C43D3AF25A0CD448D5A43.png",
+        "evolveText": "基础",
+        "cardName": "雷吉斯奇鲁",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "051/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P379",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "雷吉之门",
+                "abilityText": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重磅冲撞",
+                "abilityText": "这个招式的伤害，会被减少相当于对手战斗宝可梦【撤退】所需能量数量×50点伤害的数值。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "220-"
+            }
+        ],
+        "pokemonCategory": "黑金宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "379",
+        "pokedexText": "虽然也拥有能伸能缩的柔软性，但它其实是由比任何金属都要结实的神秘物质构成的。",
+        "height": 1.9,
+        "weight": 205.0,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

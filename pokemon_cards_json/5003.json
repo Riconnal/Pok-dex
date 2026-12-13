@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5003,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5443923E56494EE1A901602B11338FCF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5443923E56494EE1A901602B11338FCF.png",
+        "evolveText": "1阶进化",
+        "cardName": "大炭车",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "099/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P838",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "高温重压",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "838",
+        "pokedexText": "能在体内制造煤炭。在过去，伽勒尔人曾经用它身上掉下来的煤炭生活。",
+        "height": 1.1,
+        "weight": 78.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

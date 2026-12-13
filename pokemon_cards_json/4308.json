@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4308,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C60B98EB9EB5444CB73D2A80D4F9913D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C60B98EB9EB5444CB73D2A80D4F9913D.png",
+        "evolveText": "1阶进化",
+        "cardName": "美录梅塔",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "142/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "8",
+        "yorenCode": "P809",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "能量连接器",
+                "abilityText": "选择自己弃牌区中的1张能量，附着于这只宝可梦身上。",
+                "abilityCost": "8",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "8,11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "螺帽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "809",
+        "pokedexText": "寿命快到尽头的时候，身体就会生锈解体。到最后细小的碎片会复活为美录坦。",
+        "height": 2.5,
+        "weight": 800.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

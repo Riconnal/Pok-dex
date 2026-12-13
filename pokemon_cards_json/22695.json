@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22695,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/361F64F99EE04F1B9CACA4CFB715D08D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/361F64F99EE04F1B9CACA4CFB715D08D.png",
+        "evolveText": "2阶进化",
+        "cardName": "双斧战龙",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "072/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "10",
+        "yorenCode": "P612",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "挥落",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成80伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "80+"
+            },
+            {
+                "abilityName": "巨斧冲撞",
+                "abilityText": "如果对手的战斗宝可梦为【基础】宝可梦的话，则令其【昏厥】。",
+                "abilityCost": "6,8,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "颚斧宝可梦",
+        "retreatCost": 3,
+        "pokedexCode": "0612",
+        "pokedexText": "性格温和，但对于入侵领地者绝不会手软。会用削铁如泥的牙齿发起挑战。",
+        "height": 1.8,
+        "weight": 105.5,
+        "illustratorName": [
+            "Taiga Kasai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

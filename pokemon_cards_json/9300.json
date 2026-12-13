@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9300,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/951E981CAA5347B2B7DA6B65419007CA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/951E981CAA5347B2B7DA6B65419007CA.png",
+        "evolveText": "基础",
+        "cardName": "熔蚁兽",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "025/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P631",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "舌舔燃烧",
+                "abilityText": "抛掷2次硬币，选择与出现正面次数相同数量的附着于对手战斗宝可梦身上的能量，放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "食蚁兽宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "631",
+        "pokedexText": "将火焰当成舌头来使用。会一点一点地熔化铁蚁坚硬的外骨骼，然后把它吃掉。",
+        "height": 1.4,
+        "weight": 58.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

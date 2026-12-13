@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18627,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/16E6AE2F79E94EE880518CC52DFA90D4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/16E6AE2F79E94EE880518CC52DFA90D4.png",
+        "evolveText": "2阶进化",
+        "cardName": "自爆磁怪",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "057/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "4",
+        "yorenCode": "P462",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力磁场",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "电磁炮",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「电磁炮」。",
+                "abilityCost": "4,11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "磁场宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0462",
+        "pokedexText": "在特殊磁场的影响下，三合一磁怪的分子构造被重组，从而进化成了自爆磁怪。",
+        "height": 1.2,
+        "weight": 180.0,
+        "illustratorName": [
+            "Po-Suzuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

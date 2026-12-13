@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1139,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/488C32168B9D4104B2CFB4D79D4980CB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/488C32168B9D4104B2CFB4D79D4980CB.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 穿山王",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "052/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P028",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "尖刺铠甲",
+                "abilityText": "在下一个对手的回合，当这只宝可梦受到招式的伤害时，将6个伤害指示物放置于使用了招式的宝可梦身上。",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "冰息",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "028",
+        "pokedexText": "钢针是用冰覆盖住的。被它刺中会造成很深的伤口，还会被冻伤。",
+        "height": 1.2,
+        "weight": 55.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

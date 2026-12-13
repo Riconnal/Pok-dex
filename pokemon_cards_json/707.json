@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 707,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/34249BCE134048BBA5623368A075A654.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/34249BCE134048BBA5623368A075A654.png",
+        "evolveText": "1阶进化",
+        "cardName": "秃鹰娜",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "093/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P630",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "垃圾坠落",
+                "abilityText": "将自己手牌中的1张物品放于弃牌区，给对手1只宝可梦在不计算弱点、抗性的前提下，造成60点伤害。如果无法将卡牌放于弃牌区的话，则这个招式失败。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "勇鸟猛攻",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "骨鹰宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "630",
+        "pokedexText": "一边在天空盘旋，一边瞄准弱小的宝可梦。最喜欢吃的是卡拉卡拉。",
+        "height": 1.2,
+        "weight": 39.5,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

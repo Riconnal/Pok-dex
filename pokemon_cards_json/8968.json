@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8968,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C04FF73911E44CAB92C38DA21FD7A932.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C04FF73911E44CAB92C38DA21FD7A932.png",
+        "evolveText": "1阶进化",
+        "cardName": "火暴猴",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "209/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P057",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毅力重拳",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦V」的话，则追加造成60点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "猪猴宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "057",
+        "pokedexText": "比起其他宝可梦，它的脑血管更加坚固，就算持续发怒也能精力充沛。",
+        "height": 1.0,
+        "weight": 32.0,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

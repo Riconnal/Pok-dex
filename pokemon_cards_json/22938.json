@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22938,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/026E852F4E844527BACAA89456EDC4D0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/026E852F4E844527BACAA89456EDC4D0.png",
+        "evolveText": "基础",
+        "cardName": "铁蚁",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "149/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 110,
+        "attribute": "8",
+        "yorenCode": "P632",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "一同啃咬",
+                "abilityText": "如果自己的备战区中有「铁蚁」的话，则追加造成20伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "夹住",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "铁蚁宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0632",
+        "pokedexText": "身上裹着钢铁的铠甲。以群体之力防御并反击天敌熔蚁兽的攻击。",
+        "height": 0.3,
+        "weight": 33.0,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

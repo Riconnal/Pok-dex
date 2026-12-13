@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7503,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B55106D3EFFF41FB817EEB78257C61FD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B55106D3EFFF41FB817EEB78257C61FD.png",
+        "evolveText": "基础",
+        "cardName": "时拉比",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "004/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P251",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "森林信步",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。查看自己牌库上方6张卡牌。选择其中1张能量，在给对手看过之后，加入手牌。将剩余的卡牌放回牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "绿叶舞步",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "时空穿越宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "251",
+        "pokedexText": "能够使用穿越时光的力量。据说只会在和平时代出现。",
+        "height": 0.6,
+        "weight": 5.0,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

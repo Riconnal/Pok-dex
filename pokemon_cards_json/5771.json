@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5771,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/59AFA1D2404F4C4AAFA11EE1AEB702F1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/59AFA1D2404F4C4AAFA11EE1AEB702F1.png",
+        "evolveText": "基础",
+        "cardName": "龙卷云",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "100/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P641",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喷射气流",
+                "abilityText": "选择附着于对手战斗宝可梦身上的1个特殊能量，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "空气之刃",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "旋风宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "641",
+        "pokedexText": "从龙卷云的尾部喷出的能量会引起猛烈的暴风雨。有着吹飞民宅的力量。",
+        "height": 1.5,
+        "weight": 63.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 618,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F6214F145EC44A9CB03B3C849BF4FC25.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F6214F145EC44A9CB03B3C849BF4FC25.png",
+        "evolveText": "基础",
+        "cardName": "电束木GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "187/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "9",
+        "rarityText": "SSR",
+        "hp": 180,
+        "attribute": "4",
+        "yorenCode": "Y72",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "闪亮光头",
+                "featureDesc": "这只宝可梦，不会受到身上附有特殊能量的对手宝可梦的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "轰鸣电缆",
+                "abilityText": "将对手牌库上方的1张卡牌放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "100"
+            },
+            {
+                "abilityName": "雷电GX",
+                "abilityText": "查看对手的手牌，将其中1张卡牌，反面朝上作为对手的奖赏卡放置。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0
+    }
+}

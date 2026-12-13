@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4926,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/345BAAB4224645D784A341B921AE5957.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/345BAAB4224645D784A341B921AE5957.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 魔墙人偶",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "006/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "Y552",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰冻之风",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "三重旋转",
+                "abilityText": "抛掷3次硬币，造成正面次数×20点伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "122",
+        "pokedexText": "擅长踢踏舞。会用冷气制造出冰之地板并将其踢起，以此作为保护自己的障壁。",
+        "height": 1.4,
+        "weight": 56.8,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

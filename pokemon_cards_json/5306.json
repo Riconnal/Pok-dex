@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5306,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/36311E4F073546A983296E17EAAAAD96.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/36311E4F073546A983296E17EAAAAD96.png",
+        "evolveText": "1阶进化",
+        "cardName": "掘地兔",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "035/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P660",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "移山突进",
+                "abilityText": "将自己牌库上方最多6张卡牌放于弃牌区。然后，造成因这个效果而放于弃牌区的张数×30点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "鲁莽头击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "挖洞宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "660",
+        "pokedexText": "力量不亚于挖掘机，连坚硬的岩盘也能挖掘。在隧道建设工程中十分活跃。",
+        "height": 1.0,
+        "weight": 42.4,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

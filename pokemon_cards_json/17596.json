@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17596,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E3875CCC03D24138B6BA85EBD4FA8AA9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E3875CCC03D24138B6BA85EBD4FA8AA9.png",
+        "evolveText": "1阶进化",
+        "cardName": "海豚侠ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "219/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 340,
+        "attribute": "3",
+        "yorenCode": "Y1448",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "全能之魂",
+                "featureDesc": "这张卡牌，只有通过「海豚侠」的特性「全能变身」的效果才能被放于场上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "终极冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "3",
+                "abilityDamage": "250"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21662,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/834621A44D344CA4A49A3E0F0031B5CC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/834621A44D344CA4A49A3E0F0031B5CC.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "031/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量之尾",
+                "abilityText": "选择自己牌库中的1张能量，在给对手看过之后加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "皮卡拳",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0025",
+        "pokedexText": "脸颊两边有着小小的电力袋。遇到危险时就会放电。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "anniversaryCode": "15/30"
+    }
+}

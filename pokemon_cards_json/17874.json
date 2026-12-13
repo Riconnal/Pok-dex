@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17874,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A65BE38AC39454DB0B532EF29E528E8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A65BE38AC39454DB0B532EF29E528E8.png",
+        "evolveText": "基础",
+        "cardName": "走鲸",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "065/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P0974",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸取鳍",
+                "abilityText": "回复这只宝可梦「20」HP。",
+                "abilityCost": "3,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "陆鲸宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0974",
+        "pokedexText": "在寒冷地带会组成约５只的群体来生活。喜欢雪或冰所包含的矿物质。",
+        "height": 1.2,
+        "weight": 45.0,
+        "illustratorName": [
+            "Ayako Ozaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

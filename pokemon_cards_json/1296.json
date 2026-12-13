@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1296,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E30375DFD07A488AA22B065E7056A4E6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E30375DFD07A488AA22B065E7056A4E6.png",
+        "evolveText": "基础",
+        "cardName": "大奶罐",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "209/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P241",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "哞哞声援",
+                "featureDesc": "只要这只宝可梦在战斗场上，每当从手牌给自己的宝可梦附着能量时，就回复该宝可梦「90」点HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "臀部坐击",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "奶牛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "241",
+        "pokedexText": "这款牛奶营养丰富且热量很高。所以饮用过量的话就会变成大奶罐那样的体型。",
+        "height": 1.2,
+        "weight": 75.5,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

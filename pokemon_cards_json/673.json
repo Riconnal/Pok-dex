@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 673,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/74F65E3A07C04BBAB5100E1CE12D9164.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/74F65E3A07C04BBAB5100E1CE12D9164.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 隆隆石",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "047/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "4",
+        "yorenCode": "P075",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "推打",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "玉石俱碎",
+                "abilityText": "给这只宝可梦也造成100点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "岩石宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "075",
+        "pokedexText": "很喜欢吃镁电气石，吃下的成分会形成结晶，在身体的某些地方显现出来。",
+        "height": 1.0,
+        "weight": 110.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

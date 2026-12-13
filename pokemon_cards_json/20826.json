@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20826,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/371B8541BD974E5EAEFEE440AB3C8A5E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/371B8541BD974E5EAEFEE440AB3C8A5E.png",
+        "evolveText": "基础",
+        "cardName": "虫滚泥",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "344/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/13/AvnBtAq4aLjSxp5npX4kIF7PHuRHNBnj.png",
+        "commodityCode": "PROMOGIFT04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P0953",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小小莽撞",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "滚动宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0953",
+        "pokedexText": "会一边滚着泥巴球，一边让进化所需的能量成熟。最终迎接进化的时刻。",
+        "height": 0.2,
+        "weight": 1.0,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动奖赏包 第四弹",
+                "commodityCode": "PROMOGIFT04"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

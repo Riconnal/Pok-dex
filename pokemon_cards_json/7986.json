@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7986,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D5CD87A1C6BE4379ABB6E1D7C64D9B74.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D5CD87A1C6BE4379ABB6E1D7C64D9B74.png",
+        "evolveText": "2阶进化",
+        "cardName": "黏美龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "102/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "10",
+        "yorenCode": "P706",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "粘滑屋",
+                "featureDesc": "只要这只宝可梦在战斗场上，当对手从手牌将能量附着于宝可梦身上时，在附着能量之前对手抛掷1次硬币。如果为反面，则无法将该能量附着于宝可梦身上，并将该能量放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "爆破之尾",
+                "abilityText": "none",
+                "abilityCost": "3,5",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "retreatCost": 3,
+        "pokedexCode": "706",
+        "pokedexText": "用伸长角产生的力道来攻击对手，产生的威力比重量级拳击手的拳击还强１００倍。",
+        "height": 2.0,
+        "weight": 150.5,
+        "illustratorName": [
+            "Nagomi Nijo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

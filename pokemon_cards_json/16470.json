@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16470,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/89D47447820F40098FB84FA6F2D19EB7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/89D47447820F40098FB84FA6F2D19EB7.png",
+        "evolveText": "基础",
+        "cardName": "古玉鱼",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "050/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "2",
+        "yorenCode": "P1004",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸引",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "大地熔化",
+                "abilityText": "如果场上有竞技场的话，则追加造成60伤害。然后，将那张竞技场放于弃牌区。",
+                "abilityCost": "2,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "灾厄宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1004",
+        "pokedexText": "曾引起无数斗争的勾玉聚集了嫉妒之情。这些嫉妒缠绕了火焰，变成了宝可梦。",
+        "height": 0.4,
+        "weight": 4.9,
+        "illustratorName": [
+            "Oku"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

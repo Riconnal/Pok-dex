@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8527,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/09E9BA60314645618FD6BC4DA62A0254.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/09E9BA60314645618FD6BC4DA62A0254.png",
+        "evolveText": "基础",
+        "cardName": "野蛮鲈鱼",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "105/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P550",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "伤口群聚",
+                "abilityText": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×10点伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "粗暴宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "550",
+        "pokedexText": "凶暴出了名的宝可梦。它们最常和红条纹的野蛮鲈鱼打群架。",
+        "height": 1.0,
+        "weight": 18.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

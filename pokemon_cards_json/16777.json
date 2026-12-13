@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16777,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BEB04F90767045C2B067F71FC8373CAF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BEB04F90767045C2B067F71FC8373CAF.png",
+        "evolveText": "1阶进化",
+        "cardName": "陆地水母",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "006/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "P0949",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超级吸取",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "粉碎鞭打",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "木耳宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0949",
+        "pokedexText": "会在森林深处建造集体生活用的聚落。非常厌恶有外来者靠近。",
+        "height": 1.9,
+        "weight": 58.0,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

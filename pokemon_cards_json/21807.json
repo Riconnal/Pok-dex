@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21807,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4906CB29E4354C7D80F278A1557EEC4E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4906CB29E4354C7D80F278A1557EEC4E.png",
+        "evolveText": "基础",
+        "cardName": "热带龙",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "001/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/08/aI50fjjI2zH4y7b1LaBYuK0wow001OVK.png",
+        "commodityCode": "30thDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P357",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "卷土重来",
+                "abilityText": "在上一个对手的回合，如果自己的宝可梦受到招式的伤害而【昏厥】的话，则追加造成90伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "利刃之风",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0357",
+        "pokedexText": "平时总是吃同样的水果，以至于自己的喉咙上都结出了非常美味的水果。",
+        "height": 2.0,
+        "weight": 100.0,
+        "illustratorName": [
+            "Minahamu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30 周年庆典 豪华卡组套装",
+                "commodityCode": "30thDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

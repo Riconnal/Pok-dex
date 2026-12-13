@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1533,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF3AFE6B085A44BCA40C46E805375BDF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF3AFE6B085A44BCA40C46E805375BDF.png",
+        "evolveText": "1阶进化",
+        "cardName": "炎热喵",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "002/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P726",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "虚张声势",
+                "abilityText": "抛掷1次硬币如果为正面，则将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火焰爪",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "火猫宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "726",
+        "pokedexText": "脖子上挂有火焰铃铛。喷出火焰的时候，会叮铃铃地发出很响的声音。",
+        "height": 0.7,
+        "weight": 25.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

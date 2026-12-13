@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2553,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BA269D9AE66E42AF86FEC077317B6FF7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BA269D9AE66E42AF86FEC077317B6FF7.png",
+        "evolveText": "基础",
+        "cardName": "鲤鱼王&吼鲸王GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "161/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 300,
+        "attribute": "3",
+        "yorenCode": "Y319",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超级飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,3,3,3,3",
+                "abilityDamage": "180"
+            },
+            {
+                "abilityName": "双王滔天GX",
+                "abilityText": "如果追加附有7个【水】能量的话，则给对手所有的备战宝可梦，也各造成100点伤害。[备战宝可梦不计算弱点、抗性。][对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "3,12",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "OOYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

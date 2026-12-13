@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20387,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/96811BBBED1A4712A6E43B1DBFBA82FE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/96811BBBED1A4712A6E43B1DBFBA82FE.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的多边兽",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "172/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P0137",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "侵入",
+                "abilityText": "选择自己的1张手牌，放于弃牌区。然后，对手选择对手自己的1张手牌，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0137",
+        "pokedexText": "因为不需要呼吸而被期待在任何地方都能大显身手的人工宝可梦。",
+        "height": 0.8,
+        "weight": 36.5,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

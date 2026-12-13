@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3511,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4B2D3AEDC5C34319AFD63E61FB787BAC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4B2D3AEDC5C34319AFD63E61FB787BAC.png",
+        "evolveText": "基础",
+        "cardName": "波尔凯尼恩",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "008/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "Y415",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闪焰启动",
+                "abilityText": "将自己牌库中的1张【火】能量，附着于自己的宝可梦身上。并重洗牌库。如果后攻玩家在其最初的回合使用的话，则可附着的能量张数变为最多3张，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "高热爆破",
+                "abilityText": "如果自己场上有4个以上（包含4个）【火】能量的话，则追加造成60点伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "蒸汽宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "721",
+        "pokedexText": "喷出水蒸气，用浓雾隐藏自己。据说住在人类不会进入的山里。",
+        "height": 1.7,
+        "weight": 195.0,
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

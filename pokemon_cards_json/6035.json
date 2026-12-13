@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6035,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FFEA4050385E47DABBE6C164286A20B0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FFEA4050385E47DABBE6C164286A20B0.png",
+        "evolveText": "1阶进化",
+        "cardName": "光电伞蜥",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "072/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "4",
+        "yorenCode": "P695",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电磁电光",
+                "abilityText": "给对手的1只宝可梦，造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "伏特替换",
+                "abilityText": "将这只宝可梦与备战区的【雷】宝可梦互换。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "发电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "695",
+        "pokedexText": "如果用电刺激肌肉，脚力就会提升至５秒内跑１００米。",
+        "height": 1.0,
+        "weight": 21.0,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

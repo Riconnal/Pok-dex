@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10088,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/19804452D8A54DB69B8ADCEEF9AD3F2C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/19804452D8A54DB69B8ADCEEF9AD3F2C.png",
+        "evolveText": "1阶进化",
+        "cardName": "劈斧螳螂",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "007/012",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/18/15/NuPfC3IQWgPsaczO9EWxymM1733sErFo.png",
+        "commodityCode": "CSMC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P900",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大树切割",
+                "abilityText": "抛掷2次硬币，如果全部都是正面，则使对手的战斗宝可梦【昏厥】。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暴走冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "斧钺宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "900",
+        "pokedexText": "用坚硬的岩石守护自身，以粗犷的斧头砍倒大树。性情暴躁易怒。要是在荒野遇见它，逃跑将是唯一选择。",
+        "height": 1.8,
+        "weight": 89.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌展示套礼盒",
+                "commodityCode": "CSMC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3146,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/08D24B8E02184B4E9065A2AB273B6970.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/08D24B8E02184B4E9065A2AB273B6970.png",
+        "evolveText": "基础",
+        "cardName": "赤面龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "099/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P621",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强行拖出",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，给新出场的宝可梦造成30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "龙尾",
+                "abilityText": "抛掷2次硬币，造成正面次数×100点伤害。",
+                "abilityCost": "2,3,11",
+                "abilityDamage": "100×"
+            }
+        ],
+        "pokemonCategory": "洞穴宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "621",
+        "pokedexText": "红色脸孔上的皮肤比岩石还要硬。在狭窄的洞窟中，会用脸朝向敌人发动突击。",
+        "height": 1.6,
+        "weight": 139.0,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

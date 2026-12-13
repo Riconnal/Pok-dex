@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15825,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/33EF0504A6D646338032B6AAAC2D2C63.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/33EF0504A6D646338032B6AAAC2D2C63.png",
+        "evolveText": "基础",
+        "cardName": "古鼎鹿",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "084/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P1003",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沙尘生成",
+                "abilityText": "选择自己弃牌区中最多2张「基本【斗】能量」，附着于自己的1只宝可梦身上。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "傲慢冲击",
+                "abilityText": "如果这只宝可梦身上放置有4个及以上伤害指示物的话，则这个招式失败。",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "220"
+            }
+        ],
+        "pokemonCategory": "灾厄宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "1003",
+        "pokedexText": "注入在古老仪式中使用的器皿里的恐惧之心周围凝聚起土石，变成了宝可梦。",
+        "height": 2.7,
+        "weight": 699.7,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

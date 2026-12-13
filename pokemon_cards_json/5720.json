@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5720,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/207FE8D05CCD46FEB5D71D9D66F5128D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/207FE8D05CCD46FEB5D71D9D66F5128D.png",
+        "evolveText": "1阶进化",
+        "cardName": "胖可丁",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "049/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P040",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "睡眠波动",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "双重粉碎",
+                "abilityText": "抛掷2次硬币，造成正面次数×90点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90×"
+            }
+        ],
+        "pokemonCategory": "气球宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "040",
+        "pokedexText": "生起气来就会死命地吸气让自己不断膨胀。有时甚至能胀大到原来的２０倍。",
+        "height": 1.0,
+        "weight": 12.0,
+        "illustratorName": [
+            "Lee HyunJung"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

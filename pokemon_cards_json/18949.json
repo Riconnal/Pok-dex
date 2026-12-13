@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18949,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/14A90DA9958742BF9124CEC47AE21230.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/14A90DA9958742BF9124CEC47AE21230.png",
+        "evolveText": "基础",
+        "cardName": "桃歹郎",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "127/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P1025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "剧毒支配",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手处于【中毒】状态的宝可梦，因【中毒】而放置的伤害指示物数量增加5个。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毒液锁链",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "7,11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "支配宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1025",
+        "pokedexText": "桃形的壳是剧毒的储存库。会制作毒粘糕来款待人和宝可梦。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

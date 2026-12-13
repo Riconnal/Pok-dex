@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5818,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FD7A64E17C85499B903EE29F47695298.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FD7A64E17C85499B903EE29F47695298.png",
+        "evolveText": "1阶进化",
+        "cardName": "吼鲸王",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "004/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 200,
+        "attribute": "3",
+        "yorenCode": "P321",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "水幕",
+                "featureDesc": "每当从自己的手牌给这只宝可梦附着能量时，就恢复这只宝可梦的所有特殊状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附有的【水】能量数量×40点伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "浮鲸宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "321",
+        "pokedexText": "有时会让大大的身体在波浪上跳跃，并以此来产生冲击让对手昏迷。",
+        "height": 14.5,
+        "weight": 398.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

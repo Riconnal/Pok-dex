@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1256,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/199CA641B463436882D10B0BE9181303.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/199CA641B463436882D10B0BE9181303.png",
+        "evolveText": "1阶进化",
+        "cardName": "可多拉",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "169/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "8",
+        "yorenCode": "P305",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "金属爪",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "8,8,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "铁铠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "305",
+        "pokedexText": "非常喜欢吃铁矿石。会用钢铁之躯互相撞击来争夺领地。",
+        "height": 0.9,
+        "weight": 120.0,
+        "illustratorName": [
+            "Atsuko Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1546,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF9DBFC6BEF0429A9407F60089F3FD39.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF9DBFC6BEF0429A9407F60089F3FD39.png",
+        "evolveText": "基础",
+        "cardName": "奈克洛兹玛 拂晓之翼",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "020/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P800",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "深渊光流",
+                "abilityText": "如果自己的剩余奖赏卡为6张的话，则追加造成放置于这只宝可梦身上的伤害指示物数量×20点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "拂晓之刃",
+                "abilityText": "将附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "棱镜宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "800",
+        "pokedexText": "露奈雅拉已经没有自我意识。它被奈克洛兹玛支配，不断释放出全部能量。",
+        "height": 4.2,
+        "weight": 350.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 316,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CDFA1B31ED09450391E5C2F07F58F68F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CDFA1B31ED09450391E5C2F07F58F68F.png",
+        "evolveText": "基础",
+        "cardName": "火焰鸟",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "006/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P146",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "辅助加热",
+                "abilityText": "若希望，可将自己手牌中的1张【火】能量，附着于备战宝可梦身上。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "火焰之翼",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "146",
+        "pokedexText": "传说的鸟宝可梦中的１只。据说只要火焰鸟现身，春天就会到来。",
+        "height": 2.0,
+        "weight": 60.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

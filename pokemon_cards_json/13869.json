@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13869,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/56C537EA22C14EE99BCAE2140982DD45.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/56C537EA22C14EE99BCAE2140982DD45.png",
+        "evolveText": "1阶进化",
+        "cardName": "冰伊布",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "08 01/14",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/09/mf87r3dhJuXKiyGGiM6kuKveiNBYoNnZ.png",
+        "commodityCode": "CBB2C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P471",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰雹",
+                "abilityText": "给对手的所有宝可梦，各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冰霜台风",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「冰霜台风」。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "新雪宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "471",
+        "pokedexText": "冰伊布释放出的冷气能制造出粉状的雪。这使它受到各个滑雪场的热烈欢迎。",
+        "height": 0.8,
+        "weight": 25.9,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.2",
+                "commodityCode": "CBB2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

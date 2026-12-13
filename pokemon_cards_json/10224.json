@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10224,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BDFA0799BE7D4A308E99A35293890B55.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BDFA0799BE7D4A308E99A35293890B55.png",
+        "evolveText": "基础",
+        "cardName": "洗翠 黏美龙V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "072/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 220,
+        "attribute": "10",
+        "yorenCode": "Y1072",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滑溜打滚",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "3,8",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "贝壳滚动",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "3,8,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "pokemonType": "1|10",
+        "collectionFlag": 0
+    }
+}

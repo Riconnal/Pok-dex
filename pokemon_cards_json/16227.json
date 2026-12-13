@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16227,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C1B34EA226A04D04A99C8FFFEBACDEA4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C1B34EA226A04D04A99C8FFFEBACDEA4.png",
+        "evolveText": "1阶进化",
+        "cardName": "冰伊布",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "061/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P471",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "渗透冷气",
+                "abilityText": "在下一个对手的回合结束时，将9个伤害指示物放置于受到这个招式影响的宝可梦身上。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "冰柱导弹",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "新雪宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0471",
+        "pokedexText": "通过降低体温让全身的体毛冻得像锐利的尖针一样，然后射出。",
+        "height": 0.8,
+        "weight": 25.9,
+        "illustratorName": [
+            "rika"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "绘梦点睛 伊布‘们’的手办套装",
+                "commodityCode": "151PROMOf3"
+            },
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

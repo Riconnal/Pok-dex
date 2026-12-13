@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11902,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CA3636F0A4904DA0AA8164335E068297.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CA3636F0A4904DA0AA8164335E068297.png",
+        "evolveText": "1阶进化",
+        "cardName": "路卡利欧ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "075/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 260,
+        "attribute": "6",
+        "yorenCode": "Y1199",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "下盘踢",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "波导弹",
+                "abilityText": "给对手的1只备战宝可梦，也造成50伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

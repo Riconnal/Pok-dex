@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2570,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/11BA727CCBAB4331BA3ECDD66D7E9EF7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/11BA727CCBAB4331BA3ECDD66D7E9EF7.png",
+        "evolveText": "基础",
+        "cardName": "铁火辉夜GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "178/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 200,
+        "attribute": "11",
+        "yorenCode": "Y186",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "神力消除器",
+                "featureDesc": "只要这只宝可梦在战斗场上，自己的所有宝可梦，不受对手宝可梦所使用的GX招式的伤害和效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "力量旋风",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，转附于备战宝可梦身上。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "110"
+            },
+            {
+                "abilityName": "探索GX",
+                "abilityText": "数过自己的奖赏卡后，将其全部加入手牌。然后，从牌库上方，抽取与加入手牌数量相同张数的卡牌，作为奖赏卡放置。如果无法放置与数过的卡牌数量相同张数的奖赏卡的话，则这个招式失败。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0
+    }
+}

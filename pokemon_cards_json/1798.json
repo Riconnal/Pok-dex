@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1798,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2DA02844639046D3893A9E14CA284D3D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2DA02844639046D3893A9E14CA284D3D.png",
+        "evolveText": "基础",
+        "cardName": "卡比兽",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "213/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P143",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "进食不专",
+                "featureDesc": "每当宝可梦检查时，回复这只宝可梦「10」点HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "大反击",
+                "abilityText": "如果对手的战斗宝可梦为「TAG TEAM」的话，则追加造成120点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "瞌睡宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "143",
+        "pokedexText": "平时不是吃就是睡，但如果因某些事而认真起来的话，好像就会发挥出惊人的力量。",
+        "height": 2.1,
+        "weight": 460.0,
+        "illustratorName": [
+            "kanahei"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

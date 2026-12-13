@@ -1,0 +1,47 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6112,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2489F17C3F6A492B8176374AFB0FE9BD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2489F17C3F6A492B8176374AFB0FE9BD.png",
+        "evolveText": "V进化",
+        "cardName": "百变怪VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "073/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "9",
+        "rarityText": "SSR",
+        "hp": 320,
+        "attribute": "11",
+        "yorenCode": "Y661",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极巨变身",
+                "abilityText": "选择对手战斗宝可梦所拥有的1个招式，作为这个招式使用。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

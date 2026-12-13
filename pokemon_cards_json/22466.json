@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22466,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1ED12F28E34B4358BDEF13FCD2261796.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1ED12F28E34B4358BDEF13FCD2261796.png",
+        "evolveText": "1阶进化",
+        "cardName": "败露球菇",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "011/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P591",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "危险反应",
+                "abilityText": "如果对手的战斗宝可梦处于特殊状态的话，则追加造成120伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "种子炸弹",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0591",
+        "pokedexText": "摇晃着双臂酷似精灵球的菌伞，跳起引诱猎物的舞蹈。",
+        "height": 0.6,
+        "weight": 10.5,
+        "illustratorName": [
+            "Kurata So"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

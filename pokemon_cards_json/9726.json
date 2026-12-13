@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9726,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0864C211D3954D548E66338BED76D5D7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0864C211D3954D548E66338BED76D5D7.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 幽尾玄鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "054/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P902",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "魂灵回游",
+                "abilityText": "将自己弃牌区中的所有基本能量给对手查看，造成其张数×20点伤害。然后，将给对手查看过的能量放回牌库并重洗牌库。",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "水流射击",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "3",
+                "abilityDamage": "70"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "大鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "902",
+        "pokedexText": "在溯河而上的旅程中半途丧命的伙伴的灵魂缠绕其身。在流经洗翠地区的河川里可谓所向无敌。",
+        "height": 3.0,
+        "weight": 110.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "10",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

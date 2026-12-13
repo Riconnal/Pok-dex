@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21356,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7770FC18F9ED47B29991A1C84D3FE22A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7770FC18F9ED47B29991A1C84D3FE22A.png",
+        "evolveText": "1阶进化",
+        "cardName": "触手百合",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "09 02/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P345",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "束缚",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "1",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "海百合宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0345",
+        "pokedexText": "从化石复原而来的宝可梦。曾经生活在大约１亿年以前温暖的大海里。",
+        "height": 1.0,
+        "weight": 23.8,
+        "illustratorName": [
+            "Ounishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

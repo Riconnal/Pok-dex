@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15525,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C270D6879D4D4625A1FDFBD04F5224F8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C270D6879D4D4625A1FDFBD04F5224F8.png",
+        "evolveText": "1阶进化",
+        "cardName": "双弹瓦斯",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "087/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P110",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "同命炸弹",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害而【昏厥】时，自己抛掷1次硬币。如果为正面，则令使用了招式的宝可梦【昏厥】。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "旋转瓦斯",
+                "abilityText": "给对手所有的备战宝可梦，也各造成10伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "毒气宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0110",
+        "pokedexText": "有时会因为非常罕见的突变，出现２个连接在一起的双胞胎小瓦斯弹。",
+        "height": 1.2,
+        "weight": 9.5,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

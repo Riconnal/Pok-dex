@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8109,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1B179678E83E4B15B093AD3111066F2D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1B179678E83E4B15B093AD3111066F2D.png",
+        "evolveText": "基础",
+        "cardName": "大岩蛇",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "059/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P095",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "岩蛇宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "095",
+        "pokedexText": "弯曲扭动巨大结实的身体，以时速８０公里的猛烈劲头向前挖进。",
+        "height": 8.8,
+        "weight": 210.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

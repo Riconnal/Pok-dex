@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10822,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F9DFDC3ECB61437A89055DDE81D74F04.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F9DFDC3ECB61437A89055DDE81D74F04.png",
+        "evolveText": "2阶进化",
+        "cardName": "波士可多拉",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "082/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "8",
+        "yorenCode": "P306",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "反击压制",
+                "abilityText": "在下一个对手的回合，当这只宝可梦受到招式的伤害时，将与受到的伤害数值相同的伤害指示物，放置于使用了招式的宝可梦身上。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "8,8,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "铁铠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "306",
+        "pokedexText": "会用能够刺穿铁板的锐利尖角在撞击敌人的同时攻击对方。",
+        "height": 2.1,
+        "weight": 360.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

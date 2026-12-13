@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1814,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5E2784466D56445C92EE5C39E7A0F549.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5E2784466D56445C92EE5C39E7A0F549.png",
+        "evolveText": "基础",
+        "cardName": "老翁龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "229/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P780",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆鳞",
+                "abilityText": "追加造成放置于这只宝可梦身上的伤害指示物数量×10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "龙之波动",
+                "abilityText": "将自己牌库上方2张卡牌放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "悠游宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "780",
+        "pokedexText": "容易和人亲近，最喜欢小孩子。为了和关系好的小孩子玩耍，会从深山里降落到城镇。",
+        "height": 3.0,
+        "weight": 185.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

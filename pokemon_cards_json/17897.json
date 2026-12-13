@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17897,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF02F281DC664781A482EEF1C3CD1C75.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF02F281DC664781A482EEF1C3CD1C75.png",
+        "evolveText": "1阶进化",
+        "cardName": "霜奶仙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "091/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P869",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "彩色甜点",
+                "abilityText": "选择自己牌库中，与这只宝可梦身上附着的基本能量相同属性的宝可梦合计最多5张，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "鲜奶油宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0869",
+        "pokedexText": "备受照料的霜奶仙产出的鲜奶油可谓极品，因此训练家都会温柔地培育它。",
+        "height": 0.3,
+        "weight": 0.5,
+        "illustratorName": [
+            "Natsumi Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

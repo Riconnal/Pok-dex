@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1029,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/10EBBC5BCE3F47BAB12E1A10802B5431.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/10EBBC5BCE3F47BAB12E1A10802B5431.png",
+        "evolveText": "1阶进化",
+        "cardName": "花叶蒂",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "080/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "9",
+        "yorenCode": "P670",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "花瓣团团转",
+                "abilityText": "选择1只对手的备战宝可梦，将其与战斗宝可梦互换。然后，将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "9",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "单朵宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "670",
+        "pokedexText": "被精心照料过的花坛里的花一旦开放，就会现身，以华丽的舞蹈给予祝福。",
+        "height": 0.2,
+        "weight": 0.9,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

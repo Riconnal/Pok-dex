@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="浏览简体中文版宝可梦卡牌，按属性、卡包、稀有度和赛制标记筛选。">
+  <title>CARDEX - 简中卡牌图鉴</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/zh-cn.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Noto+Serif+SC:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="site-brand">
+          <h1 class="site-title">CARDEX</h1>
+          <span class="site-subtitle">简中卡牌图鉴</span>
+        </div>
+        <div class="header-stats">
+          <span id="card-count">0</span>
+          <span class="stats-label">张卡牌</span>
+          <a class="opening-link" href="index.html">主站图鉴</a>
+          <a class="opening-link" href="match.html">卡图匹配</a>
+        </div>
+      </div>
+    </div>
+    <div class="header-border"></div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <section class="view active" id="view-grid">
+        <div class="filter-dock" id="filter-dock">
+          <div class="filters-bar" id="filters-bar">
+            <div class="search-box" role="search">
+              <input id="search-input" type="search" aria-label="搜索简中卡牌" placeholder="搜索卡名、编号、效果、卡包..." autocomplete="off">
+            </div>
+            <button class="filter-toggle" id="filter-toggle" type="button" aria-controls="filter-panel" aria-expanded="false" hidden>
+              <span id="filter-summary">筛选</span>
+            </button>
+          </div>
+          <section class="filter-panel" id="filter-panel" aria-label="简中卡牌筛选与排序">
+            <div class="filter-panel-inner" id="filter-panel-inner">
+              <div class="filters-group" id="filters-group"></div>
+              <div class="filter-settings">
+                <div class="view-sort" role="group" aria-label="排序">
+                  <span class="sort-label">排序</span>
+                  <div class="sort-rules" id="sort-rules"></div>
+                  <button class="add-sort-btn" id="add-sort-btn" type="button">添加排序</button>
+                </div>
+                <label class="collapse-toggle">
+                  <input type="checkbox" id="collapse-name-toggle">
+                  <span>折叠同名同技能卡</span>
+                </label>
+                <label class="collapse-toggle">
+                  <input type="checkbox" id="collapse-artwork-toggle">
+                  <span>折叠同卡图</span>
+                </label>
+                <button class="reset-btn" id="reset-btn" type="button">重置筛选</button>
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="filter-space" id="filter-space" aria-hidden="true"></div>
+
+        <div class="grid-toolbar">
+          <div class="result-count">
+            显示 <span id="result-count">0</span> / <span id="total-count">0</span> 张
+            <span class="filter-tags" id="filter-tags"></span>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="cards-grid"></div>
+        <div class="load-more-wrap">
+          <button class="load-more-btn" id="load-more" type="button" hidden>加载更多</button>
+        </div>
+        <div class="empty-state" id="empty-state" style="display:none;">
+          <p>没有找到匹配的卡牌</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <dialog class="zh-cn-detail" id="card-detail" aria-labelledby="detail-title">
+    <form method="dialog"><button class="detail-close" aria-label="关闭卡牌详情">×</button></form>
+    <div class="zh-cn-detail-content" id="detail-content"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span>CARDEX</span>
+        <span>简中卡牌数据来自 pokemon_cards_json / pokemon_cards_image</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/zh-cn.js"></script>
+</body>
+</html>

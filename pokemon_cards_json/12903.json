@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12903,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8D92CE65BCE74FB7A142507219C41246.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8D92CE65BCE74FB7A142507219C41246.png",
+        "evolveText": "1阶进化",
+        "cardName": "双首暴龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "091/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P634",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "找朋友",
+                "abilityText": "选择自己牌库中最多2张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "鲁莽头击",
+                "abilityText": "none",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "粗暴宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0634",
+        "pokedexText": "２颗头之间的关系很糟糕。如果没有得到公平对等的疼爱，就会因争风吃醋而开始大吵。",
+        "height": 1.4,
+        "weight": 50.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

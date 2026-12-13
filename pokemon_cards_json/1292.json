@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1292,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/91D497463D34409DB0D522B5E22DB66E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/91D497463D34409DB0D522B5E22DB66E.png",
+        "evolveText": "基础",
+        "cardName": "大舌头",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "205/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P108",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "舔舔夺物",
+                "abilityText": "从自己的牌库上方抽取3张卡牌。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "摔打",
+                "abilityText": "抛掷2次硬币，造成正面次数×50点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "舔舔宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "108",
+        "pokedexText": "舌头有身体的２倍长，并能像手一样活动自如，能用它来代替手拿取食物或攻击。",
+        "height": 1.2,
+        "weight": 65.5,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

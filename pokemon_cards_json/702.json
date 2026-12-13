@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 702,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8378D02EBFE642F0976314DC87D2BC55.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8378D02EBFE642F0976314DC87D2BC55.png",
+        "evolveText": "基础",
+        "cardName": "花岩怪",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "085/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P442",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "咒缚漩涡",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手的战斗宝可梦，无法撤退。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "咒术水滴",
+                "abilityText": "将3个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "7,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "封印宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "442",
+        "pokedexText": "１０８个魂魄聚集在一起生成的宝可梦。被绑缚在楔石的裂缝里。",
+        "height": 1.0,
+        "weight": 108.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

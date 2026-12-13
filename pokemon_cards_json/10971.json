@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10971,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5D0BCECDFA345F29B11ECF675CA9478.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5D0BCECDFA345F29B11ECF675CA9478.png",
+        "evolveText": "基础",
+        "cardName": "布莉姆温V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "037/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 200,
+        "attribute": "5",
+        "yorenCode": "Y767",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "占星",
+                "abilityText": "查看自己牌库上方3张卡牌，选择其中任意数量的能量，附着于这只宝可梦身上。将剩余的卡牌以任意顺序重新排列，放回牌库上方。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "瞬移破坏",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12015,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B49E86E162DA460EAC57ACD1E976620E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B49E86E162DA460EAC57ACD1E976620E.png",
+        "evolveText": "基础",
+        "cardName": "呆火鳄",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "024/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P0909",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啃咬",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "火鳄宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0909",
+        "pokedexText": "火囊很小，因此能量会从头部的凹陷处溢出来，并摇曳晃动着。",
+        "height": 0.4,
+        "weight": 9.8,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

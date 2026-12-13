@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8649,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/906B486A8D994F46A1A1500C0138526F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/906B486A8D994F46A1A1500C0138526F.png",
+        "evolveText": "2阶进化",
+        "cardName": "沙漠蜻蜓",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "224/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P330",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沙漠支柱",
+                "abilityText": "造成对手战斗宝可梦的【撤退】所需能量数量×50点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "爆破疾风",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "神秘宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "330",
+        "pokedexText": "因为位于自己卷起的沙暴中心，所以是很少现身于人前的宝可梦。",
+        "height": 2.0,
+        "weight": 82.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16741,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5B9E6D3529354EF4BC48CBF9EC9B2ADB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5B9E6D3529354EF4BC48CBF9EC9B2ADB.png",
+        "evolveText": "1阶进化",
+        "cardName": "优雅猫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "165/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P301",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摆尾迷惑",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "能量搅拌",
+                "abilityText": "选择自己场上宝可梦身上附着的任意数量的能量，以任意方式转附于自己的宝可梦身上。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "清高宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0301",
+        "pokedexText": "非常讨厌肮脏的地方。会在舒适的地方一直打理自己的毛发。",
+        "height": 1.1,
+        "weight": 32.6,
+        "illustratorName": [
+            "Keisin"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

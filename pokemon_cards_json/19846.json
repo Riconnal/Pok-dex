@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19846,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9DB8145F9F7B447289DB7B9FA6B1DB6E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9DB8145F9F7B447289DB7B9FA6B1DB6E.png",
+        "evolveText": "基础",
+        "cardName": "雄伟牙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "097/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P0984",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "地基崩溃",
+                "abilityText": "将对手牌库上方1张卡牌放于弃牌区。在这个回合，如果从手牌使出了「古代」支援者的话，则额外将牌库上方3张卡牌放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "巨大之牙",
+                "abilityText": "none",
+                "abilityCost": "6,6,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0984",
+        "pokedexText": "近年有人目击到它。雄伟牙这个名字来自于某本书里记载的生物。",
+        "height": 2.2,
+        "weight": 320.0,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

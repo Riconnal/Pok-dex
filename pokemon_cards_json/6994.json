@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6994,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FC2DC5DC8DCA4FE0973F779F3B082EF3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FC2DC5DC8DCA4FE0973F779F3B082EF3.png",
+        "evolveText": "1阶进化",
+        "cardName": "粉蝶蛹",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "015/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P665",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "草丛藏匿",
+                "abilityText": "回复这只宝可梦「40」点HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "虫咬",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "喷粉宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "665",
+        "pokedexText": "身体很坚硬，即便是鸟宝可梦的鸟嘴也伤不了它分毫。挥撒粉末进行防守。",
+        "height": 0.3,
+        "weight": 8.4,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

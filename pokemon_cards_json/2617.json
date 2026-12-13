@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2617,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A8A37F739C5B443EBB1DB52E3B8C9A8A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A8A37F739C5B443EBB1DB52E3B8C9A8A.png",
+        "evolveText": "基础",
+        "cardName": "盖欧卡",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "036/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P382",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "满潮",
+                "abilityText": "将自己弃牌区中的2张【水】能量，附着于自己的1只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "漩涡波浪",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "海底宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "382",
+        "pokedexText": "神话中的宝可梦，它用大雨和大海啸扩张海洋。曾与固拉多激烈交战。",
+        "height": 4.5,
+        "weight": 352.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

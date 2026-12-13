@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5589,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9F701431D64D4D99AA9CB4105DA8B75E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9F701431D64D4D99AA9CB4105DA8B75E.png",
+        "evolveText": "1阶进化",
+        "cardName": "花椰猿",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "016/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P512",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "种子炸弹",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "终极冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "刺猴宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "512",
+        "pokedexText": "性格粗暴，会挥动着带有尖刺的尾巴战斗。头上的叶子非常苦。",
+        "height": 1.1,
+        "weight": 30.5,
+        "illustratorName": [
+            "Hasegawa Saki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5819,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E993716FF108482D8E4DF63ADDA60D27.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E993716FF108482D8E4DF63ADDA60D27.png",
+        "evolveText": "基础",
+        "cardName": "古空棘鱼",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "005/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P369",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "化石搜寻",
+                "abilityText": "选择自己牌库中最多2张「稀有化石」，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "长寿宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "369",
+        "pokedexText": "好像作为生命已是完成状态，所以在１亿年间，样子完全没有变化。",
+        "height": 1.0,
+        "weight": 23.4,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

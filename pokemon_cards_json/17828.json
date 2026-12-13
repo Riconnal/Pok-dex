@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17828,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B69984BEFBFF4F569F3CD5B5D285892A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B69984BEFBFF4F569F3CD5B5D285892A.png",
+        "evolveText": "1阶进化",
+        "cardName": "粉蝶蛹",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "012/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P665",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "走来走去",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "喷粉宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0665",
+        "pokedexText": "没有固定的住处。会随心所欲地在山野漫步，储存进化时所需的能量。",
+        "height": 0.3,
+        "weight": 8.4,
+        "illustratorName": [
+            "tono"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2979,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F7D59FE73C65496EA5E4F36BB7709A14.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F7D59FE73C65496EA5E4F36BB7709A14.png",
+        "evolveText": "基础",
+        "cardName": "谜拟丘",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "076/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P778",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "假扮",
+                "abilityText": "将自己手牌中的1张支援者放于弃牌区。然后，将该支援者的效果，作为这个招式的效果使用。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "恶作剧之手",
+                "abilityText": "给对手的2只宝可梦身上，各放置2个伤害指示物。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "画皮宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "778",
+        "pokedexText": "稳重又怕寂寞，但如果想要看它的破布里面，就会非常厌恶，激烈反抗。",
+        "height": 0.2,
+        "weight": 0.7,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

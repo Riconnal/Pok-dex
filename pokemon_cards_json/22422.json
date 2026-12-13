@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22422,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9E94F63DFC2D428C88723B75DE981098.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9E94F63DFC2D428C88723B75DE981098.png",
+        "evolveText": "基础",
+        "cardName": "小嘴蜗",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "449/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/hvkuiau2uv2pAdhAwaINluT6MtVvexUx.png",
+        "commodityCode": "PROMOSVEVENT06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P616",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "甲壳一击",
+                "abilityText": "抛掷1次硬币，如果为正面，则在下一个对手的回合，这只宝可梦不会受到招式的伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "蜗牛宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0616",
+        "pokedexText": "有着会对电能产生反应的奇异体质。不知为何，和盖盖虫待在一起就会进化。",
+        "height": 0.4,
+        "weight": 7.7,
+        "illustratorName": [
+            "Toshinao Aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第六弹",
+                "commodityCode": "PROMOSVEVENT06"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

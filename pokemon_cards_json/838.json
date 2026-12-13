@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 838,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8F45E88D8CF7461FBB4912EBB6B95D64.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8F45E88D8CF7461FBB4912EBB6B95D64.png",
+        "evolveText": "1阶进化",
+        "cardName": "仙子伊布GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "083/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 200,
+        "attribute": "9",
+        "yorenCode": "Y134",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "魔法缎带",
+                "abilityText": "将自己牌库中任意卡牌最多3张，加入手牌。并重洗牌库。",
+                "abilityCost": "9",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "妖精之风",
+                "abilityText": "none",
+                "abilityCost": "9,11,11",
+                "abilityDamage": "110"
+            },
+            {
+                "abilityName": "祈福禳灾GX",
+                "abilityText": "将对手2只备战宝可梦，以及放于其身上的所有卡牌，放回对手的手牌。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "9,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

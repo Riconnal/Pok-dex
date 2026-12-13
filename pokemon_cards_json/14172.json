@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14172,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B5C30C4CD77E471B882DA41C707828C5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B5C30C4CD77E471B882DA41C707828C5.png",
+        "evolveText": "1阶进化",
+        "cardName": "火暴猴",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "073/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P057",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暴乱拳",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "猪猴宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0057",
+        "pokedexText": "根据某位研究者的论文，即使在精灵球里，火暴猴好像也在发怒。",
+        "height": 1.0,
+        "weight": 32.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

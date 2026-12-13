@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7391,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F5EDC5A408FF4DCFBF6A494348C4E72A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F5EDC5A408FF4DCFBF6A494348C4E72A.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷丘",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "002/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/XWgyr7I8n2Q9QzsfUEATar1vbuLhfjs4.png",
+        "commodityCode": "CSMPmC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P026",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "永不言弃",
+                "abilityText": "这个招式，只有在自己的剩余奖赏卡张数，比对手多3张以上（包括3张）时才可使用。将自己弃牌区中的所有【雷】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "伏特头击",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "026",
+        "pokedexText": "随着电力在体内的积聚，它会越发地具有攻击性。也有说法讲到其实电力就是它的压力。",
+        "height": 0.8,
+        "weight": 30.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 雷",
+                "commodityCode": "CSMPmC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

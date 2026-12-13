@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19091,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/243F80657FE948E88076930BC04B0199.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/243F80657FE948E88076930BC04B0199.png",
+        "evolveText": "基础",
+        "cardName": "妙喵",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "088/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P677",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "看透",
+                "abilityText": "查看对手的手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神射击",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "自制宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0677",
+        "pokedexText": "虽然面无表情，但其实内心正在努力抑制精神力量漏出。",
+        "height": 0.3,
+        "weight": 3.5,
+        "illustratorName": [
+            "Natsumi Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

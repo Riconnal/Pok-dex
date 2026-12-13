@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9670,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7DFCE745E04D45E6A803FA0F4BE0A925.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7DFCE745E04D45E6A803FA0F4BE0A925.png",
+        "evolveText": "V进化",
+        "cardName": "美录梅塔VMAX",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "166/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 330,
+        "attribute": "8",
+        "yorenCode": "Y985",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨钢拳重击",
+                "abilityText": "追加造成比起使用这个招式的所需能量，多附有的【钢】能量的数量×60点伤害。最多可追加的伤害为相当于2个【钢】能量的数值。",
+                "abilityCost": "8,8,8",
+                "abilityDamage": "160+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexText": "",
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

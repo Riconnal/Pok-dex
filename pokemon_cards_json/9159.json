@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9159,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/039B5A19CEB24BBD8A4BC1423605C7CC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/039B5A19CEB24BBD8A4BC1423605C7CC.png",
+        "evolveText": "基础",
+        "cardName": "喷火龙V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "002/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/CbD7LoyFEtR0xgq0relVykvqWxJeTVbG.png",
+        "commodityCode": "CSNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "2",
+        "yorenCode": "Y603",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烧净",
+                "abilityText": "在造成伤害前，将放于对手战斗宝可梦身上的「宝可梦道具」放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 卡组构筑礼盒",
+                "commodityCode": "CSNC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

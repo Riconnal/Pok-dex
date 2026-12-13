@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13837,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E11E99EA9BC8454CB701E336F4CA33AA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E11E99EA9BC8454CB701E336F4CA33AA.png",
+        "evolveText": "基础",
+        "cardName": "太阳伊布V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "05 13/14",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/09/mf87r3dhJuXKiyGGiM6kuKveiNBYoNnZ.png",
+        "commodityCode": "CBB2C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 200,
+        "attribute": "5",
+        "yorenCode": "Y815",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "意念枪弹",
+                "abilityText": "给对手的1只「宝可梦【V】」，造成60点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "超念力",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦【V】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.2",
+                "commodityCode": "CBB2C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

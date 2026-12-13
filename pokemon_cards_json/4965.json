@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4965,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BA97DE7E41DA4DCAB6026A19AE2A4774.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BA97DE7E41DA4DCAB6026A19AE2A4774.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 魔灵珊瑚",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "058/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P864",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "灭亡之躯",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害而【昏厥】时，自己抛掷1次硬币。如果为正面，则使使用了招式的宝可梦【昏厥】。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "穷追不舍",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "5,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "珊瑚宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "864",
+        "pokedexText": "灵力增强之后从壳里被解放出来。用灵体保护着内核中的灵魂。",
+        "height": 1.0,
+        "weight": 0.4,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

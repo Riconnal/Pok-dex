@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22766,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9128DB15050D447682F93652717DD199.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9128DB15050D447682F93652717DD199.png",
+        "evolveText": "2阶进化",
+        "cardName": "流氓鳄",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "062/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "7",
+        "yorenCode": "P553",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "教训",
+                "abilityText": "对手选择对手自己的2张手牌，放于弃牌区。",
+                "abilityCost": "7,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "怨恨猛击",
+                "abilityText": "如果对手的手牌在3张及以下的话，则追加造成120伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "威吓宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0553",
+        "pokedexText": "遇见它的猎物无处可逃。拥有可以咬烂汽车车身的强力颚部。",
+        "height": 1.5,
+        "weight": 96.3,
+        "illustratorName": [
+            "Gapao"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

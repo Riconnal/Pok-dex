@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10082,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/79D31F846B714C56A9D5FA2ADE4DDCA1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/79D31F846B714C56A9D5FA2ADE4DDCA1.png",
+        "evolveText": "2阶进化",
+        "cardName": "喷火龙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "001/012",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/18/15/NuPfC3IQWgPsaczO9EWxymM1733sErFo.png",
+        "commodityCode": "CSMC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "2",
+        "yorenCode": "P006",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "战斗意识",
+                "featureDesc": "在自己的回合可以使用1次。查看自己牌库上方3张卡牌，选择其中1张卡牌，加入手牌。将剩余的卡牌放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "王者烈焰",
+                "abilityText": "追加造成自己弃牌区中的「丹帝」的张数×50点伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "006",
+        "pokedexText": "能够喷出猛烈的火焰，仿佛连岩石都能烤焦。有时会引发森林火灾。",
+        "height": 1.7,
+        "weight": 90.5,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌展示套礼盒",
+                "commodityCode": "CSMC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

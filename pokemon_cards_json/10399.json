@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10399,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/ED526F42805C4A839FBD0C17F655F5F9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/ED526F42805C4A839FBD0C17F655F5F9.png",
+        "evolveText": "1阶进化",
+        "cardName": "霸道熊猫",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "096/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "7",
+        "yorenCode": "P675",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "推打",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "恶颜宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "675",
+        "pokedexText": "性格暴躁，靠力气解决问题。为与堵拦熊一对一比拼而燃烧自己的斗志。",
+        "height": 2.1,
+        "weight": 136.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10911,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9DC4EF9B152A465CB76E3DC20C5ED962.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9DC4EF9B152A465CB76E3DC20C5ED962.png",
+        "evolveText": "基础",
+        "cardName": "化石翼龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "186/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P142",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "直击弹",
+                "abilityText": "给对手的1只宝可梦，造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "喷射俯冲",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "化石宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "142",
+        "pokedexText": "它是一种古代的凶猛宝可梦。据说，就算运用当今最先进的科技，也无法将其完美复原。",
+        "height": 1.8,
+        "weight": 59.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1117,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CE334DC0E475439EA88ED0C31F3B78CF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CE334DC0E475439EA88ED0C31F3B78CF.png",
+        "evolveText": "2阶进化",
+        "cardName": "喷火龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "030/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "2",
+        "yorenCode": "P006",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "觉悟之火",
+                "featureDesc": "对手场上每有1只「宝可梦GX・EX」，就会使这只宝可梦使用的招式，给对手战斗宝可梦造成的伤害「+30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火焰爆破",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "006",
+        "pokedexText": "能用翅膀飞到距地面１４００米的高度。会吐出高温火焰。",
+        "height": 1.7,
+        "weight": 90.5,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

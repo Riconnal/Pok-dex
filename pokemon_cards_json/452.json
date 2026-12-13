@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 452,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B5DEB667DD4A4DE4ADBDC737C1AA22AE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B5DEB667DD4A4DE4ADBDC737C1AA22AE.png",
+        "evolveText": "基础",
+        "cardName": "三蜜蜂",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "021/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "1",
+        "yorenCode": "P415",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蜜蜂行军",
+                "abilityText": "将自己牌库中最多3张「三蜜蜂」，放于备战区。并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "幼蜂宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "415",
+        "pokedexText": "会把采集到的花蜜搬运到住处。在夜里，许多三蜜蜂会重重叠叠形成蜂巢后睡觉。",
+        "height": 0.3,
+        "weight": 5.5,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

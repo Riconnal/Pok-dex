@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9813,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/94D7E4C4FD5B40BAA91FBB304D0C4F36.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/94D7E4C4FD5B40BAA91FBB304D0C4F36.png",
+        "evolveText": "基础",
+        "cardName": "皮皮",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "029/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P035",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "赏月派对",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。给自己备战区中所有的「皮皮」，各附着1张牌库中的【超】能量。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "奇迹风暴",
+                "abilityText": "造成自己场上宝可梦身上所附有的【超】能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "妖精宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "035",
+        "pokedexText": "能够在满月夜里的静谧山间遇见它。小小翅膀绽放着微光，那舞动的身姿如同妖精般惹人怜爱。",
+        "height": 0.6,
+        "weight": 7.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

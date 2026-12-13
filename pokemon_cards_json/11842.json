@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11842,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0E5CF7453E2949E9BEFBC47960CFA33B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0E5CF7453E2949E9BEFBC47960CFA33B.png",
+        "evolveText": "1阶进化",
+        "cardName": "奥利纽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "015/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P0929",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "巴掌",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "泼油",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦在使用招式时，对手将抛掷1次硬币。如果为反面则那个招式失败。",
+                "abilityCost": "1,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "橄榄宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0929",
+        "pokedexText": "乐于分享自己香气新鲜又美味可口的油。自古以来直至今日都与人类共存。",
+        "height": 0.6,
+        "weight": 11.9,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

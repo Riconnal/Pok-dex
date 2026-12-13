@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4532,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F3FBF339B197423CA60AE60A4277DA18.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F3FBF339B197423CA60AE60A4277DA18.png",
+        "evolveText": "1阶进化",
+        "cardName": "焚焰蚣",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "144/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P851",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连结火焰",
+                "abilityText": "将对手牌库上方与这只宝可梦身上附有的【火】能量数量相同数量的卡牌放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "烧焦",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "发热宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "851",
+        "pokedexText": "发热时的体温大约有８００度。会像鞭子那样弯曲身体朝着敌人弹跳过去。",
+        "height": 3.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

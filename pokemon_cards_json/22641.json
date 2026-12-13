@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22641,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/85036F6AACBF4FD0AAF492065A0971D6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/85036F6AACBF4FD0AAF492065A0971D6.png",
+        "evolveText": "基础",
+        "cardName": "火红不倒翁",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "013/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P554",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "磷火",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "不倒翁宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0554",
+        "pokedexText": "体内有火焰在燃烧时，会因为无法冷静下来而跑来跑去。如果火焰变小就会睡着。",
+        "height": 0.6,
+        "weight": 37.5,
+        "illustratorName": [
+            "svlt"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

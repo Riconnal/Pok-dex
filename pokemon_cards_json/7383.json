@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7383,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5A693D246AC1484C9FAB4D1897E68058.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5A693D246AC1484C9FAB4D1897E68058.png",
+        "evolveText": "基础",
+        "cardName": "比克提尼",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "004/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/a6Sb3mRsM2WpvUhn4O2OqASvugUS21yQ.png",
+        "commodityCode": "CSMPkC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P494",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "胜利打击",
+                "abilityText": "造成自己场上【基础】宝可梦数量×20点伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "胜利宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "494",
+        "pokedexText": "如果获得了比克提尼所分享的无限生成的能量，就会全身充满力量。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 火",
+                "commodityCode": "CSMPkC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

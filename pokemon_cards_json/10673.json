@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10673,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4754D6C4DEBF4D3F811EC57180FB4EBC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4754D6C4DEBF4D3F811EC57180FB4EBC.png",
+        "evolveText": "1阶进化",
+        "cardName": "青铜钟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "088/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P437",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "耐热",
+                "featureDesc": "这只宝可梦，不会受到对手【火】宝可梦的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "铜钟宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "437",
+        "pokedexText": "被称为能召唤雨云的神明。生气时会用像钟声一般令人毛骨悚然的声音来威吓对手。",
+        "height": 1.3,
+        "weight": 187.0,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

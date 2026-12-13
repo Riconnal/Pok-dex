@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8279,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C41990F1C352476A98D73E6F2B41E222.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C41990F1C352476A98D73E6F2B41E222.png",
+        "evolveText": "1阶进化",
+        "cardName": "穿山王",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "030/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "Y891",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "挖掘攻击",
+                "abilityText": "选择自己弃牌区中的任意1张卡牌，在给对手看过之后，加入手牌。",
+                "abilityCost": "6,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "028",
+        "pokedexText": "得益于粗粗的爪子，所以它很擅长爬树。也有很多穿山王会直接把树上当成睡觉的地方。",
+        "height": 1.0,
+        "weight": 29.5,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

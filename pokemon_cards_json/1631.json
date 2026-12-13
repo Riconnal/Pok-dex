@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1631,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CCC0F4541C54416C9079A32C8B6590BE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CCC0F4541C54416C9079A32C8B6590BE.png",
+        "evolveText": "基础",
+        "cardName": "燃烧虫",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "046/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P636",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "火炬宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "636",
+        "pokedexText": "从５只角中喷出火焰与对手战斗。那温度最高可达３０００度。",
+        "height": 1.1,
+        "weight": 28.8,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

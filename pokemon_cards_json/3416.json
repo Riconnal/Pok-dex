@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3416,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8A500B9ED0A24EE0B8462ED9664767E9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8A500B9ED0A24EE0B8462ED9664767E9.png",
+        "evolveText": "1阶进化",
+        "cardName": "水伊布",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "010/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P134",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "生机声援",
+                "featureDesc": "只要这只宝可梦在场上，自己场上所有的从「伊布」进化而来的「宝可梦GX」的最大HP，各提高「60」点。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "治愈之雨",
+                "abilityText": "将自己所有宝可梦的HP，各回复「30」点。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "吐泡宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "134",
+        "pokedexText": "美丽的水边是其主要的栖息地。如果感觉有外敌来袭，它就会跳入水中躲起来。",
+        "height": 1.0,
+        "weight": 29.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22340,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/39FB9216424A42F3978C9E1A45B9E50A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/39FB9216424A42F3978C9E1A45B9E50A.png",
+        "evolveText": "1阶进化",
+        "cardName": "帕底亚 土王ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "005/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/PPQ40prR8aj01A5J35teb3ByOAH5tg4s.png",
+        "commodityCode": "CSVH6pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 280,
+        "attribute": "7",
+        "yorenCode": "Y1251",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液圆阵",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "7,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "终极冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "220"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 奖赏包",
+                "commodityCode": "CSVH6pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

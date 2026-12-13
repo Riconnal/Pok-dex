@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5298,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/55314B6B41794DA0ADB83A7498155799.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/55314B6B41794DA0ADB83A7498155799.png",
+        "evolveText": "1阶进化",
+        "cardName": "怖思壶",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "024/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P855",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "茶点时间",
+                "featureDesc": "在自己的回合，如果从自己的手牌将拥有招式「疯狂派对」的1张宝可梦放于弃牌区的话，则可使用1次。从自己的牌库上方抽取2张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "疯狂派对",
+                "abilityText": "造成自己弃牌区中，拥有招式「疯狂派对」的宝可梦的数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "红茶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "855",
+        "pokedexText": "住在古董茶壶里。虽然大多数都是赝品，但偶尔也能发现真货。",
+        "height": 0.2,
+        "weight": 0.4,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

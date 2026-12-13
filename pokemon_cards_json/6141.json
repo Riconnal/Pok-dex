@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6141,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EA990464CB34485B8CD04BF369A0F265.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EA990464CB34485B8CD04BF369A0F265.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 直冲熊",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "027/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P264",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "舍身冲撞",
+                "abilityText": "给这只宝可梦也造成20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "猛冲宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "264",
+        "pokedexText": "会用长舌头挑衅猎物。一旦猎物被自己激怒，便会猛烈地冲撞上去。",
+        "height": 0.5,
+        "weight": 32.5,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4755,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/612FE898366D42139BDBC7BA49405BE7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/612FE898366D42139BDBC7BA49405BE7.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬼斯通",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "052/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P093",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶梦",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "幽魂射击",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "气体状宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "093",
+        "pokedexText": "据说如果被它气体状的舌头舔到，身体就会无法停止颤抖，最终将会导致死亡。",
+        "height": 1.6,
+        "weight": 0.1,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10903,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/666A32C3AF244D9FAE8BBB4F0C51B32E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/666A32C3AF244D9FAE8BBB4F0C51B32E.png",
+        "evolveText": "基础",
+        "cardName": "盖欧卡V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "178/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "3",
+        "yorenCode": "Y1151",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重飞溅",
+                "abilityText": "给对手的2只宝可梦，各造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "3流台风",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「3流台风」。",
+                "abilityCost": "3,11,11,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "ruleText": "‌当宝可梦【V】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

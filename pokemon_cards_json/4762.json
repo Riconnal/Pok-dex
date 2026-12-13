@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4762,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/282A60A5C71B46E4915CE4B7077F715B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/282A60A5C71B46E4915CE4B7077F715B.png",
+        "evolveText": "基础",
+        "cardName": "沙奈朵V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "059/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "5",
+        "yorenCode": "Y504",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "魔法射击",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "弥漫波动",
+                "abilityText": "在这个回合，如果回复了这只宝可梦的HP的话，则追加造成80点伤害。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

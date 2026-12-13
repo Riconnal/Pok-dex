@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22083,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CFC032E81EB44AAB887B934F2F3AFBEB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CFC032E81EB44AAB887B934F2F3AFBEB.png",
+        "evolveText": "基础",
+        "cardName": "列阵兵",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "023/054",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/sRMfzARySQ9SwEoCCrtzT2qzdHa0lazZ.png",
+        "commodityCode": "CSVH6C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P870",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "布阵",
+                "abilityText": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "一齐攻击",
+                "abilityText": "在上一个自己的回合，如果这只宝可梦使用了「布阵」的话，则追加造成90伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "阵形宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0870",
+        "pokedexText": "被称为头头的队长会用可伸缩的角做出变换阵型的指令。",
+        "height": 3.0,
+        "weight": 62.0,
+        "illustratorName": [
+            "Gapao"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦",
+                "commodityCode": "CSVH6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

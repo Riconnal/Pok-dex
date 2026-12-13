@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7508,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F7DB7246E22549118D0357C71366335C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F7DB7246E22549118D0357C71366335C.png",
+        "evolveText": "2阶进化",
+        "cardName": "炎武王",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "012/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "2",
+        "yorenCode": "P500",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "斗魂之姿",
+                "featureDesc": "只要这只宝可梦在场上，自己的「一击」宝可梦使用的招式，给对手的战斗宝可梦造成的伤害「+30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高温重压",
+                "abilityText": "none",
+                "abilityCost": "2,2,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "大火猪宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "500",
+        "pokedexText": "一直蓄着火焰的胡须。身怀兼具力量与速度的格斗招式。",
+        "height": 1.6,
+        "weight": 150.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

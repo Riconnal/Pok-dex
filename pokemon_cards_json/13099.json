@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13099,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/688916DF5D644DD6A2AF03BDBC38EDDB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/688916DF5D644DD6A2AF03BDBC38EDDB.png",
+        "evolveText": "2阶进化",
+        "cardName": "多龙巴鲁托",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "067/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/04/14/18/vHG4ADpI1k4Ok2d68E5W0e9x23FtwPPy.png",
+        "commodityCode": "CSVE1C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "5",
+        "yorenCode": "P887",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "汇流突袭",
+                "abilityText": "造成自己场上「汇流」宝可梦数量×30点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "高速攻击",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "隐形宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "887",
+        "pokedexText": "它角里的多龙梅西亚似乎满心期待着能被以音速发射出去。",
+        "height": 3.0,
+        "weight": 50.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

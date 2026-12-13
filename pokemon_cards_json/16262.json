@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16262,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C3FBAA594A844FF7B73BB30D879110B1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C3FBAA594A844FF7B73BB30D879110B1.png",
+        "evolveText": "基础",
+        "cardName": "单卵细胞球",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "096/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "5",
+        "yorenCode": "P577",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "细胞宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0577",
+        "pokedexText": "通过心灵感应来与伙伴交流。如果受到了强烈的冲击，包裹着身体的液体就会漏出来。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "Cona Nitanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

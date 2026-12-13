@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6262,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/89E2B618CE2540F29C264B1A8E9D4BE9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/89E2B618CE2540F29C264B1A8E9D4BE9.png",
+        "evolveText": "基础",
+        "cardName": "功夫鼬",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "078/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P619",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "二连突刺",
+                "abilityText": "抛掷2次硬币，造成正面次数×30点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "武术宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "619",
+        "pokedexText": "在山中闭关，与群体的伙伴们潜心修行。根据群体的不同，踢和劈的技法也不一样。",
+        "height": 0.9,
+        "weight": 20.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

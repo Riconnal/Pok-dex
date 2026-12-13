@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6559,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8CEEA43FD525443693C37BCA72E0AE3B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8CEEA43FD525443693C37BCA72E0AE3B.png",
+        "evolveText": "基础",
+        "cardName": "卡璞・鳍鳍",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "043/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P788",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "粉碎折返",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "海洋环",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放回手牌。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "土地神宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "788",
+        "pokedexText": "被称为守护神，但有时会给随便靠近的对方带去恐怖的灾难。",
+        "height": 1.3,
+        "weight": 21.2,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

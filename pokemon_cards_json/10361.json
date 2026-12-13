@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10361,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/255C6C37574D4329AEF59693B3D18684.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/255C6C37574D4329AEF59693B3D18684.png",
+        "evolveText": "2阶进化",
+        "cardName": "多龙巴鲁托",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "058/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "5",
+        "yorenCode": "P887",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙之发射器",
+                "abilityText": "将自己备战区中，最多与对手场上宝可梦数量相同数量的「多龙梅西亚」放于弃牌区，选择与放于弃牌区数量相同数量的对手宝可梦。然后，给所有被选择的宝可梦，在不计算弱点、抗性的前提下，各造成100点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幽魂射击",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "隐形宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "887",
+        "pokedexText": "让多龙梅西亚住在自己角上的洞里。战斗开始后会用音速将多龙梅西亚发射出去。",
+        "height": 3.0,
+        "weight": 50.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

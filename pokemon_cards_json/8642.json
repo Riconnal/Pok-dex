@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8642,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/117FFCBF2A7A46CC84F5D38775E62FDA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/117FFCBF2A7A46CC84F5D38775E62FDA.png",
+        "evolveText": "基础",
+        "cardName": "战舞郎",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "218/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P237",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "回转抽取",
+                "abilityText": "从自己的牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "旋风腿",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "倒立宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "237",
+        "pokedexText": "会旋转身体使出踢击。当它高速旋转身体时，会直接钻进地底下。",
+        "height": 1.4,
+        "weight": 48.0,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

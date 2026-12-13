@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1606,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F7DA8C6AD3EA4E8E8A43E4C121FE4F9A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F7DA8C6AD3EA4E8E8A43E4C121FE4F9A.png",
+        "evolveText": "基础",
+        "cardName": "四季鹿",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "021/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P585",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "季节宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "585",
+        "pokedexText": "不只是换季时，即使是气温和湿度的变化，身体颜色也会有稍稍改变。",
+        "height": 0.6,
+        "weight": 19.5,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

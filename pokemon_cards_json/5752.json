@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5752,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AB0E5C125549454DBFB2DB471B7683D6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AB0E5C125549454DBFB2DB471B7683D6.png",
+        "evolveText": "1阶进化",
+        "cardName": "混混鳄",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "081/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P552",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "乱挖",
+                "abilityText": "将对手牌库上方的3张卡牌放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "沙漠鳄鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "552",
+        "pokedexText": "把猎物的一部分埋在沙子里，作为狩猎失败时的储备粮。",
+        "height": 1.0,
+        "weight": 33.4,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

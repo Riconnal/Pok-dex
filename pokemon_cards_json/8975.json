@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8975,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C1A048DEBCA848989F9D2A2C1EA75CCC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C1A048DEBCA848989F9D2A2C1EA75CCC.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 呆壳兽",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "252/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "Y918",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "四散毒液",
+                "abilityText": "使双方的战斗宝可梦，各陷入【中毒】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "歇斯底里重锤",
+                "abilityText": "如果这只宝可梦处于特殊状态的话，则追加造成120点伤害。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "寄居蟹宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "080",
+        "pokedexText": "如果去捏咬着它的大舌贝的舌头，它就会从螺的尖端喷出含有剧毒的液体。",
+        "height": 1.6,
+        "weight": 70.5,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

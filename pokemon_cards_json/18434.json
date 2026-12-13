@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18434,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF88E3A7A3BA464E8CE663E542C5038F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF88E3A7A3BA464E8CE663E542C5038F.png",
+        "evolveText": "1阶进化",
+        "cardName": "超音波幼虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "10 05/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/17/15/pvwRPUhsrX1mH92Sqsv4E2bLSFIfQ2FN.png",
+        "commodityCode": "CBB5C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P329",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "刺耳声",
+                "abilityText": "在下一个自己的回合，受到这个招式影响的宝可梦所受到的招式的伤害「+50」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "利刃之风",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "震动宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0329",
+        "pokedexText": "会剧烈地振动翅膀来产生超音波。能用消化液来溶化昏迷的猎物。",
+        "height": 1.1,
+        "weight": 15.3,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.5",
+                "commodityCode": "CBB5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

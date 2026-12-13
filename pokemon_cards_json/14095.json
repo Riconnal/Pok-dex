@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14095,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/67AE45C90CF440A2966F01669551CFA1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/67AE45C90CF440A2966F01669551CFA1.png",
+        "evolveText": "基础",
+        "cardName": "伊布",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "061/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/jcyFLr5M4XaUO0YHSihUyxxYLLMaU6Vl.png",
+        "commodityCode": "MISSION03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P133",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "进化宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0133",
+        "pokedexText": "为了能立刻适应环境的变化，这种宝可梦蕴含着多种进化的可能性。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第三弹",
+                "commodityCode": "MISSION03"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

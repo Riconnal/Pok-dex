@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23067,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/05BF7D683B6645BDB8E10E6CD1832DB7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/05BF7D683B6645BDB8E10E6CD1832DB7.png",
+        "evolveText": "2阶进化",
+        "cardName": "双倍多多冰",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "026/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P584",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "双倍冷冻",
+                "abilityText": "抛掷2次硬币，造成正面次数×90伤害。只要出现1次正面，就令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "90×"
+            }
+        ],
+        "pokemonCategory": "暴风雪宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0584",
+        "pokedexText": "通过饮下大量的水来在体内制造雪云。会用猛烈的暴风雪来折磨敌人。",
+        "height": 1.3,
+        "weight": 57.5,
+        "illustratorName": [
+            "cochi8i"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

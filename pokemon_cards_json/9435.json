@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9435,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DD1761E85DBB496BB3A8F57CAE144FD0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DD1761E85DBB496BB3A8F57CAE144FD0.png",
+        "evolveText": "V进化",
+        "cardName": "捷拉奥拉VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "160/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 270,
+        "attribute": "4",
+        "yorenCode": "Y939",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "粉碎律动",
+                "abilityText": "若希望，可将场上的竞技场放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexText": "",
+        "illustratorName": [
+            "Ligton"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "星耀雷鸣",
+                "desc": "选择4次对手的宝可梦，给被选择的所有宝可梦，在不计算弱点、抗性的前提下，造成被选择次数×60点伤害。（同1只宝可梦可以选择多次。）[对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "4,4,4,11"
+            }
+        ]
+    }
+}

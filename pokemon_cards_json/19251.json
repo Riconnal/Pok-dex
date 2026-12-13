@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19251,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AE305615247845E59CF7E3B72BC26560.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AE305615247845E59CF7E3B72BC26560.png",
+        "evolveText": "基础",
+        "cardName": "好啦鱿",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "274/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P686",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶作剧触手",
+                "abilityText": "查看对手牌库上方1张卡牌，再放回原处。若希望，可重洗对手的牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "回转宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0686",
+        "pokedexText": "旋转着闪烁自己的发光体。通过改变闪烁的方式来和其他伙伴交流。",
+        "height": 0.4,
+        "weight": 3.5,
+        "illustratorName": [
+            "Mori Yuu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

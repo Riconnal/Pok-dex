@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14826,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FE5F4DEE9C3648FA90EBC645DB8C2E73.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FE5F4DEE9C3648FA90EBC645DB8C2E73.png",
+        "evolveText": "基础",
+        "cardName": "三蜜蜂",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "005/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P415",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "分赠",
+                "abilityText": "回复自己1只备战宝可梦「20」HP。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "1,1",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "幼蜂宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0415",
+        "pokedexText": "到了夜晚就会有大约１００只的三蜜蜂聚成一团，互相依偎着入睡。",
+        "height": 0.3,
+        "weight": 5.5,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

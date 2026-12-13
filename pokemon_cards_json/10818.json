@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10818,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D85C2D175D4F497EA2FA0C6FC2AF41EB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D85C2D175D4F497EA2FA0C6FC2AF41EB.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 喵头目",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "077/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P863",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之爪",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成60点伤害。",
+                "abilityCost": "8,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "维京宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "863",
+        "pokedexText": "有着十分好战的性格。头上像铁头盔一样的东西其实是它硬化后的体毛。",
+        "height": 0.8,
+        "weight": 28.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

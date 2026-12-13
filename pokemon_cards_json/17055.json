@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17055,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/34234F0700474C9EB75E4958E15E1C2E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/34234F0700474C9EB75E4958E15E1C2E.png",
+        "evolveText": "1阶进化",
+        "cardName": "茸茸羊",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "158/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/13/18/4monqWqaG0Y6zzzQCNpegbBLFHPTPEgz.png",
+        "commodityCode": "MISSION06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P180",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "激电流",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "绵毛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0180",
+        "pokedexText": "由于储存了过多电力，造成它身体表面有些部分连绒毛都长不出来了。",
+        "height": 0.8,
+        "weight": 13.3,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第六弹",
+                "commodityCode": "MISSION06"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

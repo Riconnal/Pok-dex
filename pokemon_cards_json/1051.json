@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1051,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C99B5AC08BCE4862B657080B5074CB74.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C99B5AC08BCE4862B657080B5074CB74.png",
+        "evolveText": "2阶进化",
+        "cardName": "铳嘴大鸟",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "111/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "11",
+        "yorenCode": "P733",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高温鸟嘴",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "超大炮击",
+                "abilityText": "如果在这个回合，这只宝可梦刚完成进化的话，则这个招式失败。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "铳炮宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "733",
+        "pokedexText": "让体内的气体在嘴里爆发，发射出树果的种子。是连巨大岩石也能粉碎的力量。",
+        "height": 1.1,
+        "weight": 26.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

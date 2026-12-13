@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22964,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/362D8CA34D864AD9AEDC860D93578904.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/362D8CA34D864AD9AEDC860D93578904.png",
+        "evolveText": "基础",
+        "cardName": "虫宝包",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "001/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P540",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "虫咬",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "裁缝宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0540",
+        "pokedexText": "从蛋中孵化后，保姆虫就会为它制作衣服并给它穿上。睡觉时会用兜帽遮住脑袋。",
+        "height": 0.3,
+        "weight": 2.5,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20487,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6EF73C632AB4446D8EFC7351CDB81E70.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6EF73C632AB4446D8EFC7351CDB81E70.png",
+        "evolveText": "1阶进化",
+        "cardName": "竹兰的美纳斯",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "056/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P0350",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水流分裂",
+                "abilityText": "给对手的2只备战宝可梦也各造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "慈爱宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0350",
+        "pokedexText": "号称彩虹色的美丽鳞片只要从不同的方向观看，就会变化为各种颜色。",
+        "height": 6.2,
+        "weight": 162.0,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

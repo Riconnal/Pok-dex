@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19017,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DD25C4BBCFDE44BBB83D427DA5C0DA8F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DD25C4BBCFDE44BBB83D427DA5C0DA8F.png",
+        "evolveText": "基础",
+        "cardName": "尖牙笼",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "004/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P455",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "偷食",
+                "abilityText": "回复这只宝可梦「40」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "覆盖",
+                "abilityText": "这个招式的伤害，会被减少相当于这只宝可梦身上放置的伤害指示物数量×10的数值。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "130-"
+            }
+        ],
+        "pokemonCategory": "捕虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0455",
+        "pokedexText": "先用甜香的唾液引诱猎物，然后用大颚大口地嚼。要花１整天吃掉猎物。",
+        "height": 1.4,
+        "weight": 27.0,
+        "illustratorName": [
+            "Mousho"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

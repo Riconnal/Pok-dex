@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18860,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8AB9C187BC604B0E87DAF7E58CBCDC16.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8AB9C187BC604B0E87DAF7E58CBCDC16.png",
+        "evolveText": "基础",
+        "cardName": "炎兔儿",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "027/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P813",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电光一闪",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "兔子宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0813",
+        "pokedexText": "能集中火之能量的脚底肉球会升至高温，给予对手巨大的伤害。",
+        "height": 0.3,
+        "weight": 4.5,
+        "illustratorName": [
+            "Cona Nitanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

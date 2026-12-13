@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19870,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DA2E1C9A9FF64313B57C27E08235BC3A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DA2E1C9A9FF64313B57C27E08235BC3A.png",
+        "evolveText": "基础",
+        "cardName": "铝钢龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "126/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P884",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "8",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "愤怒重锤",
+                "abilityText": "追加造成这只宝可梦身上放置的伤害指示物数量×10伤害。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "合金宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0884",
+        "pokedexText": "金属的身体虽然坚固，但由于会封闭热量，因此会从尾巴缝隙排热。",
+        "height": 1.8,
+        "weight": 40.0,
+        "illustratorName": [
+            "Takeshi Nakamura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

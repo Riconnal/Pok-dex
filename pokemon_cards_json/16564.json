@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16564,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/99CEF4E421E745089186E725861A67EB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/99CEF4E421E745089186E725861A67EB.png",
+        "evolveText": "1阶进化",
+        "cardName": "猫头夜鹰",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "160/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P164",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "钩爪狩猎",
+                "abilityText": "若希望，可选择自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "猫头鹰宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0164",
+        "pokedexText": "双眼有着特殊的构造，只要有些微的光线，即使在黑暗中也能看得像白天一样清楚。",
+        "height": 1.6,
+        "weight": 40.8,
+        "illustratorName": [
+            "toi8"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

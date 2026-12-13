@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3295,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1A1AC5CEB97A41B0840D080D273A568D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1A1AC5CEB97A41B0840D080D273A568D.png",
+        "evolveText": "基础",
+        "cardName": "驹刀小兵",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "064/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P624",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "破袋斩",
+                "abilityText": "查看对手的手牌，将其中1张物品，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "刺刺痛痛",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "利器宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "624",
+        "pokedexText": "在劈开猎物后，会用河滩的石头将刀刃磨快。不同的驹刀小兵都有各自喜欢的石头。",
+        "height": 0.5,
+        "weight": 10.2,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

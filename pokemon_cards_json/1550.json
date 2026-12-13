@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1550,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/03B3904064044B50BD79A92DFE0FE47A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/03B3904064044B50BD79A92DFE0FE47A.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛狃拉",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "026/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P461",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰冻之风",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "恶之惩戒",
+                "abilityText": "造成对手场上拥有特性的宝可梦数量×50点伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "钩爪宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "461",
+        "pokedexText": "生活在寒冷的地方，在阿罗拉以六尾和穿山鼠为主要食物。伙伴之间会认真地分配猎物。",
+        "height": 1.1,
+        "weight": 34.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

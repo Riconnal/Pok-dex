@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1611,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/16B11812F14A49D7B2BBC445AA5F44DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/16B11812F14A49D7B2BBC445AA5F44DE.png",
+        "evolveText": "基础",
+        "cardName": "破破舵轮",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "026/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P781",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "终极吸取",
+                "abilityText": "回复这只宝可梦与给对手战斗宝可梦造成的伤害相同数值的HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "大回转",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "碎藻宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "781",
+        "pokedexText": "在海上飘荡的海藻的魂魄转生而成。用海藻网罗海里的垃圾，维持身体。",
+        "height": 3.9,
+        "weight": 210.0,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1111,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/06306156D9E444558C6B35F9C0A2F5F2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/06306156D9E444558C6B35F9C0A2F5F2.png",
+        "evolveText": "2阶进化",
+        "cardName": "狙射树枭",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "024/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "P724",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "叶刃",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "勇鸟猛攻",
+                "abilityText": "给这只宝可梦也造成20点伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "箭羽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "724",
+        "pokedexText": "搭弦射出收藏在翅膀里的箭羽。有着连前方１００米的小石头也能穿透的精度。",
+        "height": 1.6,
+        "weight": 36.6,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

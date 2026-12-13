@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10103,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CB4D766F706A4B40A9FCFE271F31BB48.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CB4D766F706A4B40A9FCFE271F31BB48.png",
+        "evolveText": "基础",
+        "cardName": "盖诺赛克特V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "003/019",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/08/14/SVtnAMca8HDGy6SDPnIlBy3Ols2dfr69.png",
+        "commodityCode": "CSOC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "8",
+        "yorenCode": "Y852",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "汇流系统",
+                "featureDesc": "在自己的回合可以使用1次。从自己的牌库上方抽取卡牌，直到自己的手牌张数与自己场上的「汇流」宝可梦的数量相同为止。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高科技光炮",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "汇流卡组构筑进阶礼盒",
+                "commodityCode": "CSOC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

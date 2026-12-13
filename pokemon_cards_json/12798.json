@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12798,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AA102009B89D43319700198A7AC9364F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AA102009B89D43319700198A7AC9364F.png",
+        "evolveText": "2阶进化",
+        "cardName": "沙奈朵ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "140/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 310,
+        "attribute": "5",
+        "yorenCode": "Y1249",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "精神拥抱",
+                "featureDesc": "在自己的回合可以使用任意次。选择自己弃牌区中的1张「基本【超】能量」，附着于自己的【超】宝可梦身上。然后，在被附着的宝可梦身上放置2个伤害指示物。（对会被【昏厥】的宝可梦，无法使用这个特性。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "奇迹之力",
+                "abilityText": "将这只宝可梦的特殊状态，全部恢复。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

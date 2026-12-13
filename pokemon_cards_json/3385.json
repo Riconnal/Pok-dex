@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3385,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/725D2BA3D5864624928A16A76E02E427.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/725D2BA3D5864624928A16A76E02E427.png",
+        "evolveText": "基础",
+        "cardName": "雷吉奇卡斯",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "030/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P486",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "雷吉冲撞",
+                "abilityText": "将对手牌库上方的1张卡牌放于弃牌区。",
+                "abilityCost": "3,6,8,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "巨大宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "486",
+        "pokedexText": "据说用特殊的冰山、岩石和熔岩制作出了形似自己的宝可梦。",
+        "height": 3.7,
+        "weight": 420.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

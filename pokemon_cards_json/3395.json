@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3395,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/406C233426E24116B56B2454BD06F3D5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/406C233426E24116B56B2454BD06F3D5.png",
+        "evolveText": "基础",
+        "cardName": "闪耀波尔凯尼恩",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "004/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/1VhamQKpG01wsr5I9pu35ZEkamXlFY8L.png",
+        "commodityCode": "CSMJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "Y407",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重水炮",
+                "abilityText": "给对手的2只宝可梦，各造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3,3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "超强粉碎",
+                "abilityText": "抛掷4次硬币，造成正面次数×50点伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "蒸汽宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "721",
+        "pokedexText": "喷出水蒸气，用浓雾隐藏自己。据说住在人类不会进入的山里。",
+        "height": 1.7,
+        "weight": 195.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒：闪耀宝可梦",
+                "commodityCode": "CSMJC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

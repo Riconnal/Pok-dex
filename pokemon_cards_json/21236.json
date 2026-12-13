@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21236,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/179D72B70D194417A6327C7D6A97693F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/179D72B70D194417A6327C7D6A97693F.png",
+        "evolveText": "基础",
+        "cardName": "肯泰罗",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "041/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P128",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "角撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "利落一击",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成50伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "暴牛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0128",
+        "pokedexText": "锁定猎物之后，就会一边用尾巴抽打身体一边笔直地冲向对手。",
+        "height": 1.4,
+        "weight": 88.4,
+        "illustratorName": [
+            "yuu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

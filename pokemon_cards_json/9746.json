@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9746,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D36591F3281C4BE38995D848B731FC68.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D36591F3281C4BE38995D848B731FC68.png",
+        "evolveText": "基础",
+        "cardName": "列阵兵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "081/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P870",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "斗志头锤",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦V」的话，则追加造成50点伤害。这个招式的伤害不计算弱点。",
+                "abilityCost": "6",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "喷射头击",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "阵形宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "870",
+        "pokedexText": "列阵兵由１个头头和５个跟班组成。头头的命令不可违抗。",
+        "height": 3.0,
+        "weight": 62.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

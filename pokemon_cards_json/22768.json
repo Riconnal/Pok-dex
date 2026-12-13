@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22768,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8EC86678167744CCBA70214B61F52936.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8EC86678167744CCBA70214B61F52936.png",
+        "evolveText": "1阶进化",
+        "cardName": "秃鹰娜",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "064/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P630",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "瞄准猎物",
+                "featureDesc": "在自己的回合可以使用1次。查看对手的手牌，选择其中1张HP在「70」及以下的【基础】宝可梦放于对手的备战区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "利刃之风",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "骨鹰宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0630",
+        "pokedexText": "会捡拾并收集骨头来筑巢。能够用脚抓住虚弱的猎物，再轻松地运回骨头筑的巢。",
+        "height": 1.2,
+        "weight": 39.5,
+        "illustratorName": [
+            "Pani Kobayashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

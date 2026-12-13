@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10065,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0A64A9A907294603A55FC50DCCBE7E08.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0A64A9A907294603A55FC50DCCBE7E08.png",
+        "evolveText": "1阶进化",
+        "cardName": "路卡利欧",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "150/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P448",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "旺盛斗气",
+                "featureDesc": "在自己的回合可以使用1次。给这只宝可梦身上放置2个伤害指示物。然后，选择自己牌库中的1张【斗】能量，附着于这只宝可梦身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "连续波导弹",
+                "abilityText": "将附着于这只宝可梦身上的【斗】能量全部放于弃牌区，追加造成其张数×60点伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "波导宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "448",
+        "pokedexText": "操纵一种被称为波导的力量来进行狩猎。这种力量就连巨大的岩石也能击得粉碎。",
+        "height": 1.2,
+        "weight": 54.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

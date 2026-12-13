@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5894,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/98ADEDCCB4AA4ED1B0C9B98091948796.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/98ADEDCCB4AA4ED1B0C9B98091948796.png",
+        "evolveText": "1阶进化",
+        "cardName": "吼爆弹",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "097/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P294",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "轮唱",
+                "abilityText": "造成自己场上，拥有招式「轮唱」的宝可梦数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "巨声",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "大声宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "294",
+        "pokedexText": "大叫所产生的冲击波会掀翻卡车。会通过跺脚来提高威力。",
+        "height": 1.0,
+        "weight": 40.5,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

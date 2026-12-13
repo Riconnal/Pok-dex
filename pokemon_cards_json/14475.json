@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14475,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/151FAC84371941E388EE530EF90494ED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/151FAC84371941E388EE530EF90494ED.png",
+        "evolveText": "1阶进化",
+        "cardName": "獒教父",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "079/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "7",
+        "yorenCode": "Y1284",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "复仇",
+                "abilityText": "在下一个对手的回合，当这只宝可梦受到招式的伤害时，将与受到的伤害数值相同的伤害指示物，放置于使用了招式的宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "暗之牙",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "大佬宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0943",
+        "pokedexText": "大大的喉囊里可以储存能量。会一口气释放能量将敌人轰飞。",
+        "height": 1.1,
+        "weight": 61.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

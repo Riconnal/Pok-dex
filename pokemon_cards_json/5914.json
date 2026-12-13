@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5914,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/820BB7C161B44BCA8D3CBFE7ACE680B9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/820BB7C161B44BCA8D3CBFE7ACE680B9.png",
+        "evolveText": "V进化",
+        "cardName": "喷火龙VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "080/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/T3Pn7L8EmLBYm1Hd3HDKtcjEkmag28HO.png",
+        "commodityCode": "PROMO7",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 330,
+        "attribute": "2",
+        "yorenCode": "Y604",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            },
+            {
+                "abilityName": "超极巨地狱灭焰",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "2,2,2,11,11",
+                "abilityDamage": "300"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "喷火龙VMAX收藏套装礼盒",
+                "commodityCode": "PROMO7"
+            }
+        ],
+        "pokemonType": "2",
+        "collectionFlag": 0
+    }
+}

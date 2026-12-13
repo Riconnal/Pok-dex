@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17733,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8677880C7C6E4B7083BBA345ED1DDDF6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8677880C7C6E4B7083BBA345ED1DDDF6.png",
+        "evolveText": "2阶进化",
+        "cardName": "超甲狂犀",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "103/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 200,
+        "attribute": "6",
+        "yorenCode": "P464",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "广域壁垒",
+                "featureDesc": "只要这只宝可梦在战斗场上，自己所有的宝可梦，当对手从手牌使出支援者时，不受其效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "直冲钻",
+                "abilityText": "选择对手战斗宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "钻锥宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0464",
+        "pokedexText": "虽然脑比钻角犀兽还小，但能把相对应的那部分能量全都用在战斗上，因此很强。",
+        "height": 2.4,
+        "weight": 282.8,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8023,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A7C49676EF66437AACE237801B16EAFB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A7C49676EF66437AACE237801B16EAFB.png",
+        "evolveText": "基础",
+        "cardName": "泥偶巨人V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "139/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 220,
+        "attribute": "5",
+        "yorenCode": "Y845",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "百万吨重拳",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "倒带光束",
+                "abilityText": "从对手的已经进化的战斗宝可梦身上，移除1张「进化卡」使其退化。将被移除的卡牌，放回对手的手牌。",
+                "abilityCost": "5,5,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

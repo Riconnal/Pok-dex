@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7036,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/62DE6DA15AF3409E9FCA822B5C2EA68E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/62DE6DA15AF3409E9FCA822B5C2EA68E.png",
+        "evolveText": "基础",
+        "cardName": "岩狗狗",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "063/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P744",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬碎",
+                "abilityText": "抛掷1次硬币如果为正面，则选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "6,6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "744",
+        "pokedexText": "把脖子上的岩石蹭过来是感情深厚的证明。但是岩石很锋利，相当疼。",
+        "height": 0.5,
+        "weight": 9.2,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

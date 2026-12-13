@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5847,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C1C9CFD7A3964D0EB20654F3FD74F77C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C1C9CFD7A3964D0EB20654F3FD74F77C.png",
+        "evolveText": "基础",
+        "cardName": "卡璞・鸣鸣",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "040/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P785",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸引",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "雷电球",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "土地神宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "785",
+        "pokedexText": "操纵雷的美乐美乐的守护神。好奇心旺盛，会时不时在人们面前现身。",
+        "height": 1.8,
+        "weight": 20.5,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

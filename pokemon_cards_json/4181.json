@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4181,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4C99D7B6B74B43BEA95E49245B69978E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4C99D7B6B74B43BEA95E49245B69978E.png",
+        "evolveText": "基础",
+        "cardName": "铁蚁",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "015/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P632",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "一同啃咬",
+                "abilityText": "如果自己的备战区有「铁蚁」的话，则追加造成60点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "铁蚁宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "632",
+        "pokedexText": "在巢穴的深处产卵。受到熔蚁兽的袭击时会用大大的颚部咬住对方进行反击。",
+        "height": 0.3,
+        "weight": 33.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

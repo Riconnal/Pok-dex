@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20365,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0BB0B27E7AF34BD88C38CB2C2FF44304.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0BB0B27E7AF34BD88C38CB2C2FF44304.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛俐的头巾混混",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "143/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P0560",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "后踢",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "恶党宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0560",
+        "pokedexText": "会成群结队地击垮进入自己地盘的对手。能从口中喷出酸性的体液。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Kazumasa Yasukuni"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

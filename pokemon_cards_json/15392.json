@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15392,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B243CDC1E04E43E3A18B77387919B0FE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B243CDC1E04E43E3A18B77387919B0FE.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬃岩狼人ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "12 07/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/12/14/H7gH44foH9kEBIaBRU3eiaORGsCpcavj.png",
+        "commodityCode": "CBB3C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 260,
+        "attribute": "6",
+        "yorenCode": "Y1250",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "恐怖獠牙",
+                "abilityText": "在下一个对手的回合，当这只宝可梦受到招式的伤害时，将10个伤害指示物放置于使用了招式的宝可梦身上。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.3",
+                "commodityCode": "CBB3C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

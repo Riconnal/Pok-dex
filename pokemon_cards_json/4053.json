@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4053,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D174C91B059A433D92F05F6E64A8CFE4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D174C91B059A433D92F05F6E64A8CFE4.png",
+        "evolveText": "基础",
+        "cardName": "捷克罗姆",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "045/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "4",
+        "yorenCode": "P644",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆鳞",
+                "abilityText": "追加造成放置于这只宝可梦身上的伤害指示物数量×10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "雷霆利刃",
+                "abilityText": "将附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "黑阴宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "644",
+        "pokedexText": "用闪电让世界燃烧殆尽的传说的宝可梦。会辅佐创造理想世界的人。",
+        "height": 2.9,
+        "weight": 345.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

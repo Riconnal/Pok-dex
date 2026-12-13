@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1715,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E333EEE5B21C4D01ACAE2F9758DE6A93.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E333EEE5B21C4D01ACAE2F9758DE6A93.png",
+        "evolveText": "基础",
+        "cardName": "砰头小丑",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "130/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P806",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烟火炸弹",
+                "abilityText": "将4个伤害指示物，以任意方式放置于对手的宝可梦身上。如果对手的剩余奖赏卡张数为3张的话，则放置的伤害指示物数量变为12个。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "烟火宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "806",
+        "pokedexText": "扭啊扭地移动着，靠近人后会突然让头爆炸。好像是究极异兽中的一种。",
+        "height": 1.8,
+        "weight": 13.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

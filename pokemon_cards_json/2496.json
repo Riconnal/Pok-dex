@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2496,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6714A8EDF37E4DD09DFB047DCA3E8C5C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6714A8EDF37E4DD09DFB047DCA3E8C5C.png",
+        "evolveText": "2阶进化",
+        "cardName": "索尔迦雷欧",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "104/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "8",
+        "yorenCode": "P791",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "日轮装甲",
+                "featureDesc": "如果自己的场上有「露奈雅拉」的话，则自己场上的「索尔迦雷欧」和「露奈雅拉」，受到对手宝可梦的招式的伤害「-50」。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "太阳之牙",
+                "abilityText": "将附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "8,8,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "日轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "791",
+        "pokedexText": "打开了究极之洞的结果是，把异世界的能量和生命召唤到这个世界的事也时有发生。",
+        "height": 3.4,
+        "weight": 230.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

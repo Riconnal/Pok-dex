@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14659,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F8AF21467B794176BB72081311A9933B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F8AF21467B794176BB72081311A9933B.png",
+        "evolveText": "1阶进化",
+        "cardName": "臭臭花",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "002/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P044",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "引诱香气",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "绿叶舞步",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "杂草宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0044",
+        "pokedexText": "看似口水的东西其实是甜甜的蜜。非常黏稠，只要碰到就会一直黏住。",
+        "height": 0.8,
+        "weight": 8.6,
+        "illustratorName": [
+            "Haru Akasaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

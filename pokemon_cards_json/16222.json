@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16222,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B9C800AA21DD4D7CAA8B1744EEE2BC9A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B9C800AA21DD4D7CAA8B1744EEE2BC9A.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨牙鲨",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "056/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P319",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啃咬丢弃",
+                "abilityText": "抛掷3次硬币，在不看正面的前提下，选择与出现正面次数相同数量的对手的手牌，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "喷射头击",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "凶暴宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0319",
+        "pokedexText": "嗅到猎物的味道后，会从臀部喷射海水，以１２０公里的时速发动袭击。",
+        "height": 1.8,
+        "weight": 88.8,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

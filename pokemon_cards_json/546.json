@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 546,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F7220FB530F04993A710ADA6E2FD9F67.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F7220FB530F04993A710ADA6E2FD9F67.png",
+        "evolveText": "基础",
+        "cardName": "智挥猩",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "115/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P765",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "资源管理",
+                "abilityText": "将自己弃牌区中任意3张卡牌，在给对手看过之后，以任意顺序重新排列，放回牌库下方。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "博学",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "贤者宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "765",
+        "pokedexText": "栖息在丛林深处的树上。偶尔出现在海边，与呆呆王较量谁更聪明。",
+        "height": 1.5,
+        "weight": 76.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

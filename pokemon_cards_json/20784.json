@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20784,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A24DAC293354E8491D82A7E23C14368.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A24DAC293354E8491D82A7E23C14368.png",
+        "evolveText": "1阶进化",
+        "cardName": "沼王",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "324/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/13/hiqDAeUcxCXm24GhjeKlEMSqkcMGGMex.png",
+        "commodityCode": "PROMOSVEVENT04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P195",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "湿透头击",
+                "abilityText": "将自己牌库上方3张卡牌放于弃牌区，造成其中能量张数×80伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80×"
+            }
+        ],
+        "pokemonCategory": "水鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0195",
+        "pokedexText": "就算脑袋撞上船底或河里的岩石，也完全不会去在意，悠然自在地游泳的悠闲宝可梦。",
+        "height": 1.4,
+        "weight": 75.0,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第四弹",
+                "commodityCode": "PROMOSVEVENT04"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5992,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/719129B4DBFC4E98802598F0DE6BC494.PNG",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/719129B4DBFC4E98802598F0DE6BC494.PNG",
+        "evolveText": "基础",
+        "cardName": "耿鬼&谜拟丘GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "051/045",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/04/21/9yKro5QAwJJtH1n1Y6Ry5Fe5w6iIEzQY.png",
+        "commodityCode": "CSM2.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 240,
+        "attribute": "5",
+        "yorenCode": "Y344",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "灵骚",
+                "abilityText": "查看对手的手牌，造成其中训练家张数×50点伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "鬼屋GX",
+                "abilityText": "在下一个对手的回合，对手无法从手牌使出卡牌。如果追加附有1个【超】能量的话，则双方玩家各从牌库上方抽取卡牌，直到手牌变为7张为止。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,12",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "辉金能量礼盒&辉金能量进阶礼盒",
+                "commodityCode": "CSM2.1C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

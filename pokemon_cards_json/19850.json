@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19850,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C332CBEFE7DE4DF5BEC412AEF2DE423F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C332CBEFE7DE4DF5BEC412AEF2DE423F.png",
+        "evolveText": "1阶进化",
+        "cardName": "月亮伊布",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "103/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P197",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "出奇一击",
+                "abilityText": "给对手的1只宝可梦，造成50伤害。这个招式的伤害，不计算弱点、抗性，以及受到伤害的宝可梦身上所附加的效果。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "漆黑之刃",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "月光宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0197",
+        "pokedexText": "当身体沐浴了月亮波动后，圈圈一样的花纹就会微微发光，继而使神奇的力量觉醒。",
+        "height": 1.0,
+        "weight": 27.0,
+        "illustratorName": [
+            "matazo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

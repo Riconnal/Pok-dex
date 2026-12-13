@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5874,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5D354D8EEB5F467F9506C4FC8985A315.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5D354D8EEB5F467F9506C4FC8985A315.png",
+        "evolveText": "基础",
+        "cardName": "圆丝蛛",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "072/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P167",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "垂吊",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "刺刺痛痛",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "吐丝宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "167",
+        "pokedexText": "牙齿上的毒并不强烈，但用来削弱那些挂在网上无法动弹的猎物是绰绰有余了。",
+        "height": 0.5,
+        "weight": 8.5,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

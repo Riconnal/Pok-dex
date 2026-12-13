@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19247,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B09FC48945E64632816DDC5363E69778.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B09FC48945E64632816DDC5363E69778.png",
+        "evolveText": "2阶进化",
+        "cardName": "沙漠蜻蜓ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "270/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 310,
+        "attribute": "6",
+        "yorenCode": "Y1509",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "风暴折返",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "6",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "橄榄石音波",
+                "abilityText": "给对手所有的「宝可梦【ex】・V」，各造成100伤害。这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "3,6,8",
+                "abilityDamage": "none"
+            }
+        ],
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

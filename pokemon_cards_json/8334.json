@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8334,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2A104872CD8D46BEB412277E9C027B93.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2A104872CD8D46BEB412277E9C027B93.png",
+        "evolveText": "基础",
+        "cardName": "比克提尼",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "002/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P494",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "胜利俯冲",
+                "abilityText": "若希望，可选择自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "胜利宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "494",
+        "pokedexText": "如果获得了比克提尼所分享的无限生成的能量，就会全身充满力量。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

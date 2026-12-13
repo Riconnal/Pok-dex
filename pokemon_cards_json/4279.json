@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4279,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/75E652CBB11F46E3B559EBC6F30FB1AF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/75E652CBB11F46E3B559EBC6F30FB1AF.png",
+        "evolveText": "基础",
+        "cardName": "巨石丁",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "113/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P874",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "70"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "巨石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "874",
+        "pokedexText": "伫立在大草原里，每天眺望着日升日落。擅长强而有力的踢技。",
+        "height": 2.5,
+        "weight": 520.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

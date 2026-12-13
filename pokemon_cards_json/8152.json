@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8152,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E0DDDA3A9E7F4E5F9D2CCD9E44D1D9F1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E0DDDA3A9E7F4E5F9D2CCD9E44D1D9F1.png",
+        "evolveText": "基础",
+        "cardName": "掘掘兔",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "110/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P659",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "找朋友",
+                "abilityText": "选择自己牌库中的1张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "猛撞",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "挖洞宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "659",
+        "pokedexText": "对危险很敏感。只要听到钢铠鸦拍打翅膀的声音，就会马上挖洞钻进地下藏身。",
+        "height": 0.4,
+        "weight": 5.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

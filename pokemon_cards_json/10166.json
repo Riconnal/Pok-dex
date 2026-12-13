@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10166,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/77304E6DAC604AF892DF65B0A281457C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/77304E6DAC604AF892DF65B0A281457C.png",
+        "evolveText": "2阶进化",
+        "cardName": "水箭龟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "014/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "3",
+        "yorenCode": "P009",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "活力泉",
+                "featureDesc": "在自己的回合可以使用1次，如果使用了，则自己的回合结束。选择自己牌库中最多6张能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附有的【水】能量数量×30点伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "甲壳宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "009",
+        "pokedexText": "身体很重，压住对手后就能让对手昏厥。遇到危险时会躲进壳里。",
+        "height": 1.6,
+        "weight": 85.5,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

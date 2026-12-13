@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22244,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/992648974B8045C6A297D72F61F5FB38.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/992648974B8045C6A297D72F61F5FB38.png",
+        "evolveText": "1阶进化",
+        "cardName": "大宇怪",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "025/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P606",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "宇宙打击",
+                "abilityText": "造成自己场上的宝可梦数量×20伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "脑宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0606",
+        "pokedexText": "如果大宇怪出现在牧场里，那么就会有１只毛毛角羊在不知不觉间消失。",
+        "height": 1.0,
+        "weight": 34.5,
+        "illustratorName": [
+            "Shinya Komatsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

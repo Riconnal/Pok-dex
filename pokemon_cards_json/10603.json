@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10603,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F9B7C4B5ED91456AA30BD443D6AF29B2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F9B7C4B5ED91456AA30BD443D6AF29B2.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 裙儿小姐",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "018/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "Y970",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙卷勾手跳",
+                "abilityText": "给对手的所有宝可梦，各造成20点伤害。将这只宝可梦与备战宝可梦互换。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "绿叶舞步",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "旋转宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "549",
+        "pokedexText": "据考察，雪山深处的栖息环境为其带来了发达的脚力。会从头冠般的花中发出鼓舞周围伙伴的香气。",
+        "height": 1.2,
+        "weight": 19.2,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 810,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7ECD5DFF72AA4AFAAC0C20F450DA44D3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7ECD5DFF72AA4AFAAC0C20F450DA44D3.png",
+        "evolveText": "基础",
+        "cardName": "蒂安希◇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "055/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "4",
+        "rarityText": "PR",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P719",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "公主声援",
+                "featureDesc": "只要这只宝可梦在备战区，自己的【斗】宝可梦使用的招式，给对手的战斗宝可梦造成的伤害「+20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "钻石雨",
+                "abilityText": "将自己所有备战宝可梦的HP，各回复「30」点。",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "在1副卡组中只能放入1张同名的◇（棱镜之星）卡。这张卡牌不会被放入弃牌区，而会被放入放逐区。",
+        "pokemonCategory": "宝石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "719",
+        "pokedexText": "将空气中的碳元素压缩在两手之间，一瞬间制造出许多的钻石。",
+        "height": 0.7,
+        "weight": 8.8,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "4"
+    }
+}

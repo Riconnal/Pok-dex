@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6367,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4FA105DB5D5E4C8DAB9C871E9E9840E6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4FA105DB5D5E4C8DAB9C871E9E9840E6.png",
+        "evolveText": "V进化",
+        "cardName": "钢铠鸦VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "183/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "8",
+        "yorenCode": "Y686",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "光泽之躯",
+                "featureDesc": "这只宝可梦，不会受到对手宝可梦特性的效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨飓风呼啸",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「超极巨飓风呼啸」。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "pokemonType": "2",
+        "collectionFlag": 0
+    }
+}

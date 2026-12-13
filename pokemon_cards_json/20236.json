@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20236,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8CB819D406C542C0A5C6EBC0F894F621.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8CB819D406C542C0A5C6EBC0F894F621.png",
+        "evolveText": "1阶进化",
+        "cardName": "N的索罗亚克ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "285/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "99",
+        "rarityText": "UR",
+        "hp": 280,
+        "attribute": "7",
+        "yorenCode": "Y1593",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "交易",
+                "featureDesc": "在自己的回合，如果将自己的1张手牌放于弃牌区的话，则可以使用1次。从自己牌库上方抽取2张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗夜王牌",
+                "abilityText": "选择自己备战区中的「N的宝可梦」所拥有的1个招式，作为这个招式使用。",
+                "abilityCost": "7,7",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

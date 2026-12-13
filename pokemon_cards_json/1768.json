@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1768,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CAD438F2567245769CC1A93FF2FEEA65.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CAD438F2567245769CC1A93FF2FEEA65.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 三地鼠",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "183/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P051",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "黄金突进",
+                "abilityText": "将自己手牌中任意数量的【钢】能量放于弃牌区，造成其张数×30点伤害。",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "鼹鼠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "051",
+        "pokedexText": "被认为是大地女神们的化身，在阿罗拉地区非常受重视。",
+        "height": 0.7,
+        "weight": 66.6,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

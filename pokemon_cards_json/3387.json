@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3387,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6FC0C5BF8CED44DAAACB2BE62AD38DF1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6FC0C5BF8CED44DAAACB2BE62AD38DF1.png",
+        "evolveText": "1阶进化",
+        "cardName": "双弹瓦斯",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "035/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P110",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "残存瓦斯",
+                "featureDesc": "只要这只宝可梦在战斗场上，每当宝可梦检查时，给对手的所有【基础】宝可梦身上，各放置1个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "飞散污泥",
+                "abilityText": "给身上放置有伤害指示物的对手的所有备战宝可梦，也各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "毒气宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "110",
+        "pokedexText": "这是一方膨胀另一方就会收缩的双胞胎瓦斯弹。它一直在体内混合着毒瓦斯。",
+        "height": 1.2,
+        "weight": 9.5,
+        "illustratorName": [
+            "OOYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

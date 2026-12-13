@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19395,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B3B8AB7B4CA444228E2EF152968E71DB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B3B8AB7B4CA444228E2EF152968E71DB.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷伊布ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "058/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 260,
+        "attribute": "4",
+        "yorenCode": "Y1559",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闪光长矛",
+                "abilityText": "若希望，可将自己备战宝可梦身上附着的最多2张基本能量放于弃牌区，追加造成其张数×90伤害。",
+                "abilityCost": "4,11",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "镁电气石",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "2,3,4",
+                "abilityDamage": "280"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

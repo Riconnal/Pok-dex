@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12021,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/88537CB36CEB4353A60846D6510C20E2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/88537CB36CEB4353A60846D6510C20E2.png",
+        "evolveText": "1阶进化",
+        "cardName": "呆壳兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "030/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P080",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "古怪行为",
+                "featureDesc": "在自己的回合可以使用任意次。选择自己场上宝可梦身上放置的1个伤害指示物，转放于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "泡沫吸取",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "3,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "寄居蟹宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0080",
+        "pokedexText": "如果咬着自己尾巴的大舌贝在激烈的战斗中脱落，它就会变回呆呆兽。",
+        "height": 1.6,
+        "weight": 78.5,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

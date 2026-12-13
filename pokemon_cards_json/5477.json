@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5477,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/525E193F49D0448BBF33E09ED777CB22.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/525E193F49D0448BBF33E09ED777CB22.png",
+        "evolveText": "2阶进化",
+        "cardName": "沙漠蜻蜓",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "047/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P330",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "沙之迷宫",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手的战斗宝可梦，无法撤退。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "沙漠喷涌",
+                "abilityText": "将场上对手的竞技场放于弃牌区。如果成功放于弃牌区的话，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "神秘宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "330",
+        "pokedexText": "因为位于自己卷起的沙暴中心，所以是很少现身于人前的宝可梦。",
+        "height": 2.0,
+        "weight": 82.0,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

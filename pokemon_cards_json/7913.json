@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7913,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F0F40575130F4547A198B4D465F32E71.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F0F40575130F4547A198B4D465F32E71.png",
+        "evolveText": "2阶进化",
+        "cardName": "大力鳄",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "029/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "3",
+        "yorenCode": "P160",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暴徒",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，必须使用1次。抛掷1次硬币如果为正面，则将对手牌库上方5张卡牌放于弃牌区。如果为反面，则将自己牌库上方5张卡牌放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "咬碎",
+                "abilityText": "选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "大颚宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "160",
+        "pokedexText": "会用大而有力的颚咬住对手，然后就那样甩动脖子将对手撕得粉碎。",
+        "height": 2.3,
+        "weight": 88.8,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

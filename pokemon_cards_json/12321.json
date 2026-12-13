@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12321,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7E7E219B0C29471FA06E5B550042D8F8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7E7E219B0C29471FA06E5B550042D8F8.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "008/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/VYopYv5BiOChVowKpFrNR0lXcV1TkjO2.png",
+        "commodityCode": "CSVH1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "4",
+        "yorenCode": "Y1223",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "皮卡拳",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "强劲伏特",
+                "abilityText": "抛掷1次硬币如果为反面，则将这只宝可梦身上附着的能量，全部放于弃牌区。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "220"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 皮卡丘&皮皮&草苗龟&索财灵",
+                "commodityCode": "CSVH1C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

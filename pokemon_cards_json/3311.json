@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3311,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EC26CCAC054E4DB1940AA469412B6365.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EC26CCAC054E4DB1940AA469412B6365.png",
+        "evolveText": "基础",
+        "cardName": "露力丽",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "082/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "9",
+        "yorenCode": "P298",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "滚滚充能",
+                "featureDesc": "在自己的回合可以使用1次，如果使用了，则自己的回合结束。抛掷1次硬币如果为正面，则将自己弃牌区中的1张基本能量，附着于战斗宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "none",
+                "abilityText": "none",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "水珠宝可梦",
+        "retreatCost": 0,
+        "pokedexCode": "298",
+        "pokedexText": "坐在大尾巴上跳动的话，就可以在地上快速移动。是生活在水边的宝可梦。",
+        "height": 0.2,
+        "weight": 2.0,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

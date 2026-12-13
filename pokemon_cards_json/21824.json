@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21824,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B031CEBBA5D44D239A061CBFB5AFBEBE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B031CEBBA5D44D239A061CBFB5AFBEBE.png",
+        "evolveText": "基础",
+        "cardName": "黑暗鸦",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "018/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/08/aI50fjjI2zH4y7b1LaBYuK0wow001OVK.png",
+        "commodityCode": "30thDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P198",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "轻轻抓住",
+                "abilityText": "抛掷1次硬币，如果为正面，则在下一个对手的回合，受到这个招式影响的宝可梦无法撤退。",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "黑暗宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0198",
+        "pokedexText": "遇见黑暗鸦时，若是毫无提防地跟随其后就会受到迷惑，并被丢在山路上。",
+        "height": 0.5,
+        "weight": 2.1,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30 周年庆典 豪华卡组套装",
+                "commodityCode": "30thDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

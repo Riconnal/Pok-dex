@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6525,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7E2F1C0D4CBD4C9B8E97E54DD8783806.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7E2F1C0D4CBD4C9B8E97E54DD8783806.png",
+        "evolveText": "1阶进化",
+        "cardName": "萌芽鹿",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "009/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P586",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "寒冬角击",
+                "abilityText": "如果场上有自己的竞技场的话，则追加造成80点伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "季节宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "586",
+        "pokedexText": "会随着季节的变迁改变住所，所以也有人说，萌芽鹿会带来春天。",
+        "height": 1.9,
+        "weight": 92.5,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

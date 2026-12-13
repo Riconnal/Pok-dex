@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1163,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/76B2D7C1849A4D45BFFB0A3C4D175A97.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/76B2D7C1849A4D45BFFB0A3C4D175A97.png",
+        "evolveText": "2阶进化",
+        "cardName": "西狮海壬",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "076/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P730",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "和声",
+                "featureDesc": "只要这只宝可梦在场上，当从手牌将能量附着于自己的宝可梦身上时，可以同时最多附着2张。（因招式、「和声」以外的特性、训练家而附着能量的情况除外。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "催眠飞溅",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "独唱者宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "730",
+        "pokedexText": "用歌声操纵水做的气球。这个旋律会在伙伴间学习，被一代代地群体传承下去。",
+        "height": 1.8,
+        "weight": 44.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

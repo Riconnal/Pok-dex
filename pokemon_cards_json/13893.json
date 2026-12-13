@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13893,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5914AC08BDA41E08D7EE3E5C26CF4A3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5914AC08BDA41E08D7EE3E5C26CF4A3.png",
+        "evolveText": "1阶进化",
+        "cardName": "仙子伊布",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "09 11/15",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/09/mf87r3dhJuXKiyGGiM6kuKveiNBYoNnZ.png",
+        "commodityCode": "CBB2C",
+        "rarity": "20",
+        "rarityText": "★★",
+        "hp": 110,
+        "attribute": "9",
+        "yorenCode": "P700",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "月亮之力",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦所使用的招式的伤害「-30」。",
+                "abilityCost": "9",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "亲密波动",
+                "abilityText": "在这个回合，如果从手牌使出了「TAG TEAM」的支援者的话，则追加造成80点伤害。",
+                "abilityCost": "9,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "连结宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "700",
+        "pokedexText": "一旦进入战斗状态，即使面对比自己大几倍的龙宝可梦，也会毫不畏惧地飞扑过去。",
+        "height": 1.0,
+        "weight": 23.5,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.2",
+                "commodityCode": "CBB2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

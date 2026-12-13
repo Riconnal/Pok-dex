@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6886,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A7B1068565BC412AAF7A70A8855C78EE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A7B1068565BC412AAF7A70A8855C78EE.png",
+        "evolveText": "1阶进化",
+        "cardName": "长鼻叶",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "087/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P274",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "击掌奇袭",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "捉弄宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "274",
+        "pokedexText": "长鼻叶居住在大树上的洞穴里，它吹奏出的草笛声会让听到的人感到不安。",
+        "height": 1.0,
+        "weight": 28.0,
+        "illustratorName": [
+            "Atsuko Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

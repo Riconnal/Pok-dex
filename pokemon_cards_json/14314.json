@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14314,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D6E5984246324549BE13D3C99A68AEB6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D6E5984246324549BE13D3C99A68AEB6.png",
+        "evolveText": "2阶进化",
+        "cardName": "盐石巨灵ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "075/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 340,
+        "attribute": "6",
+        "yorenCode": "Y1311",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "岩盐之躯",
+                "featureDesc": "这只宝可梦不会陷入特殊状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "格挡之锤",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-60」。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14139,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/04BADFBBE85D4D3DAA741F8D705B2021.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/04BADFBBE85D4D3DAA741F8D705B2021.png",
+        "evolveText": "基础",
+        "cardName": "毕力吉翁",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "009/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P640",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "同心协力",
+                "abilityText": "如果自己的备战区中有「勾帕路翁」「代拉基翁」「凯路迪欧」的话，则追加造成70点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "绿叶吸取",
+                "abilityText": "回复这只宝可梦「20」点HP。",
+                "abilityCost": "1,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "草原宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "640",
+        "pokedexText": "与勾帕路翁和代拉基翁并肩保护合众地区宝可梦的传说一直流传至今。",
+        "height": 2.0,
+        "weight": 200.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

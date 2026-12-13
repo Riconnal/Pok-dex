@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13959,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0B44A5CFDD4141EBBABA40D4FF1E4DA1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0B44A5CFDD4141EBBABA40D4FF1E4DA1.png",
+        "evolveText": "基础",
+        "cardName": "帕底亚 肯泰罗",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "032/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "Y1245",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愤怒之角",
+                "abilityText": "追加造成这只宝可梦身上放置的伤害指示物数量×10伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "战斗冲撞",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "暴牛宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0128",
+        "pokedexText": "特征是厚实有力的肌肉以及粗鲁暴躁的性格。这种样子被称为斗战种。",
+        "height": 1.4,
+        "weight": 115.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

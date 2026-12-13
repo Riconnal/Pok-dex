@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20390,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/51176CAB8A56448CAA8F759DE2980B81.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/51176CAB8A56448CAA8F759DE2980B81.png",
+        "evolveText": "基础",
+        "cardName": "赫普的卡比兽",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "175/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P0143",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "慷慨",
+                "featureDesc": "只要这只宝可梦在场上，自己「赫普的宝可梦」所使用的招式给对手战斗宝可梦造成的伤害「+30」。无论拥有这个特性的宝可梦有多少只，这个效果都不会重复。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "强劲压制",
+                "abilityText": "给这只宝可梦也造成80伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "瞌睡宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0143",
+        "pokedexText": "是个睡觉之外的时间都在吃个不停的大胃王。１天能吃光４００公斤的食物。",
+        "height": 2.1,
+        "weight": 460.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

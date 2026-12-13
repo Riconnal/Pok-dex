@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 360,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/71AE20251F6D47E78B014CD80AECCFB3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/71AE20251F6D47E78B014CD80AECCFB3.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 三地鼠",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "066/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 100,
+        "attribute": "8",
+        "yorenCode": "P051",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "卷发",
+                "featureDesc": "只要这只宝可梦在场上，对手战斗宝可梦【撤退】所需能量，就会增加1个。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "潜入地面",
+                "abilityText": "给对手的1只宝可梦，造成50点伤害。这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "鼹鼠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "051",
+        "pokedexText": "用金光闪烁的胡子保护身体。听说，如果把脱落的胡须带回家，会招来不幸。",
+        "height": 0.7,
+        "weight": 66.6,
+        "illustratorName": [
+            "match"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

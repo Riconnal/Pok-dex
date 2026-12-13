@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3061,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/24BBDDCF371F44E3B8B9CB4FCB317CE6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/24BBDDCF371F44E3B8B9CB4FCB317CE6.png",
+        "evolveText": "基础",
+        "cardName": "火焰鸟",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "014/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P146",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "燃山",
+                "abilityText": "将附着于这只宝可梦身上的【火】能量全部放于弃牌区，然后将对手牌库上方与这些能量数量相同数量的卡牌放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火焰旋涡",
+                "abilityText": "将附着于这只宝可梦身上的3个能量，放于弃牌区。",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "146",
+        "pokedexText": "从很久以前就因火鸟传说而闻名。每次拍动翅膀，羽毛都会明亮地燃烧起来，非常美丽。",
+        "height": 2.0,
+        "weight": 60.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

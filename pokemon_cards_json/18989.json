@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18989,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1C0B0E8C78DF4D19993D0F89CE518214.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1C0B0E8C78DF4D19993D0F89CE518214.png",
+        "evolveText": "基础",
+        "cardName": "太乐巴戈斯",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "174/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P1024",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "棱镜充能",
+                "abilityText": "选择自己牌库中，最多3张属性各不同的基本能量，以任意方式附着于自己的「太晶」宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "坚硬冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "太晶宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "1024",
+        "pokedexText": "若太晶的甲壳受到对手招式的攻击，就会将其能量吸收，供自己使用。",
+        "height": 0.3,
+        "weight": 16.0,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9800,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CA5749FD4E23463C89E2B7759616DF63.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CA5749FD4E23463C89E2B7759616DF63.png",
+        "evolveText": "1阶进化",
+        "cardName": "双刃丸",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "016/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P502",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "贝壳刃",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "修行宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "502",
+        "pokedexText": "或许是拜平日的锻炼所赐，运用两枚扇贝贝刀的高超技术令剑豪也甘拜下风。",
+        "height": 0.8,
+        "weight": 24.5,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

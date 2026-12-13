@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8790,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9EA3DC3AFCDF43B4A05D65EB203FC0B4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9EA3DC3AFCDF43B4A05D65EB203FC0B4.png",
+        "evolveText": "基础",
+        "cardName": "肯泰罗",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "336/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P128",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怒牛",
+                "abilityText": "追加造成放置于这只宝可梦身上的伤害指示物数量×20点伤害。使这只宝可梦陷入【混乱】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "猛撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "暴牛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "128",
+        "pokedexText": "会组成一个群体生活。在群体中，谁的角最粗最长，并伤痕累累，谁就是老大。",
+        "height": 1.4,
+        "weight": 88.4,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

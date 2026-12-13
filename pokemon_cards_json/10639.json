@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10639,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C6F480FD43A34070AEE626384DD6BCF9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C6F480FD43A34070AEE626384DD6BCF9.png",
+        "evolveText": "1阶进化",
+        "cardName": "焰后蜥",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "054/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P758",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摆尾迷惑",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "火焰灼烧",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "毒蜥宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "758",
+        "pokedexText": "焰后蜥只有雌性。会释放出费洛蒙气体，让雄性的夜盗火蜥为之着迷。",
+        "height": 1.2,
+        "weight": 22.2,
+        "illustratorName": [
+            "aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

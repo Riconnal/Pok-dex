@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10728,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/82BDB74C7EDA42C3B371783E0203742A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/82BDB74C7EDA42C3B371783E0203742A.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 喵头目V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "143/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 200,
+        "attribute": "8",
+        "yorenCode": "Y1123",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "心情愉悦",
+                "abilityText": "从自己牌库上方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "宝物突进",
+                "abilityText": "造成自己手牌张数×20点伤害。",
+                "abilityCost": "8,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Yamashita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

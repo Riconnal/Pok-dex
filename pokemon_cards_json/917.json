@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 917,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F2C01940A21F484598E0BBFE4A3D999F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F2C01940A21F484598E0BBFE4A3D999F.png",
+        "evolveText": "基础",
+        "cardName": "拉鲁拉丝",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "162/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 60,
+        "attribute": "9",
+        "yorenCode": "P280",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸取之吻",
+                "abilityText": "回复这只宝可梦「10」点HP。",
+                "abilityCost": "9",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "心情宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "280",
+        "pokedexText": "用红色的角捕捉到人和宝可梦的温情后，全身也会稍稍变暖起来。",
+        "height": 0.4,
+        "weight": 6.6,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

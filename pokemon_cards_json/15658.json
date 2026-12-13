@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15658,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BE387FF7980B4FF8B3E2D9141AA31CD0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BE387FF7980B4FF8B3E2D9141AA31CD0.png",
+        "evolveText": "1阶进化",
+        "cardName": "师父鼬",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "071/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P620",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三段突刺",
+                "abilityText": "抛掷3次硬币，造成正面次数×20伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "达人之鞭",
+                "abilityText": "在这个回合，如果从手牌将「宝可梦道具」放于这只宝可梦身上的话，则追加造成70伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "武术宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0620",
+        "pokedexText": "以迅雷不及掩耳的速度使出踢击，即使是巨大的岩石也能击得粉碎。",
+        "height": 1.4,
+        "weight": 35.5,
+        "illustratorName": [
+            "Mousho"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17370,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/133173AA4B0D4F79AD9D72E5F8394A76.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/133173AA4B0D4F79AD9D72E5F8394A76.png",
+        "evolveText": "基础",
+        "cardName": "电海燕",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "233/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/UHUgkv64xgfu8zHTWfmSW8yHbJqM8u8z.png",
+        "commodityCode": "PROMOGIFT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P0940",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电击",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "海燕宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0940",
+        "pokedexText": "在海岸的悬崖上筑巢。它的巢具有在嘴里蹦跳的神奇口感，因此是受欢迎的珍味佳肴。",
+        "height": 0.4,
+        "weight": 3.6,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动奖赏包 第二弹",
+                "commodityCode": "PROMOGIFT02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

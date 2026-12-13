@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1172,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/ADAEE7B0C89F482C9E97634AFA0A746E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/ADAEE7B0C89F482C9E97634AFA0A746E.png",
+        "evolveText": "基础",
+        "cardName": "雷公GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "085/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "4",
+        "yorenCode": "Y182",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "亮爪",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "打雷",
+                "abilityText": "抛掷1次硬币如果为反面，则给这只宝可梦也造成50点伤害。",
+                "abilityCost": "4,4,11,11",
+                "abilityDamage": "150"
+            },
+            {
+                "abilityName": "雷雨GX",
+                "abilityText": "给所有身上附有能量的对手宝可梦，各造成100点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4,4,4,4",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5677,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4CC55A4CAC454F249B92EA1F67542CB4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4CC55A4CAC454F249B92EA1F67542CB4.png",
+        "evolveText": "基础",
+        "cardName": "盖欧卡",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "006/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "12",
+        "rarityText": "A",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P382",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "奇幻浪涌",
+                "abilityText": "给对手的所有宝可梦，各造成80点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,4,8,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "海底宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "382",
+        "pokedexText": "据说能用下大雨的能力扩张海洋。一直沉睡在海沟的底部。",
+        "height": 4.5,
+        "weight": 352.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

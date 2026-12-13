@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8621,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E909EC68D8F24EB6A4764BBF73ADF993.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E909EC68D8F24EB6A4764BBF73ADF993.png",
+        "evolveText": "基础",
+        "cardName": "沙丘娃",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "195/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P769",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "震动",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "幽魂射击",
+                "abilityText": "none",
+                "abilityCost": "5,5",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "沙丘宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "769",
+        "pokedexText": "玩沙子时堆成的沙山，如果没有在回家时破坏掉，就有可能会被魂魄附着，成为沙丘娃。",
+        "height": 0.5,
+        "weight": 70.0,
+        "illustratorName": [
+            "KIYOTAKA OSHIYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3092,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EFCC1CD578564418B3117049DE4E9B06.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EFCC1CD578564418B3117049DE4E9B06.png",
+        "evolveText": "基础",
+        "cardName": "超级勾魂眼&班基拉斯GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "045/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 280,
+        "attribute": "7",
+        "yorenCode": "Y367",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "贪婪粉碎",
+                "abilityText": "如果因这个招式的伤害，对手的「宝可梦GX・EX」【昏厥】的话，则多拿取1张奖赏卡。",
+                "abilityCost": "7,7,7,7,11",
+                "abilityDamage": "210"
+            },
+            {
+                "abilityName": "终极坠落GX",
+                "abilityText": "如果追加附有5个能量的话，则从对手的牌库上方将15张卡牌放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "7,7,7,7,11,12",
+                "abilityDamage": "250"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

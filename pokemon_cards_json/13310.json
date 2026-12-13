@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13310,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2D96FC4497FC44908854F6FE688D6BC0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2D96FC4497FC44908854F6FE688D6BC0.png",
+        "evolveText": "1阶进化",
+        "cardName": "飘香豚ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "147/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 260,
+        "attribute": "11",
+        "yorenCode": "Y1286",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "狂乱香气",
+                "abilityText": "追加造成对手备战宝可梦数量×30伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "重磅高压",
+                "abilityText": "抛掷1次硬币如果为反面，则在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

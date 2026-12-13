@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19412,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/252E43AC04A04E13BDB4434DD4B7D728.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/252E43AC04A04E13BDB4434DD4B7D728.png",
+        "evolveText": "1阶进化",
+        "cardName": "仙子伊布",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "075/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P700",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "神秘回转",
+                "abilityText": "抛掷1次硬币如果为正面，则选择对手的1只备战宝可梦，将那只宝可梦，以及放于其身上的所有卡牌，放回对手牌库并重洗牌库。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "魅惑之声",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "连结宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0700",
+        "pokedexText": "摇曳着触角跳着轻快的舞蹈的样子十分优雅，但招式却会直击对手要害。",
+        "height": 1.0,
+        "weight": 23.5,
+        "illustratorName": [
+            "Susumu Maeya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

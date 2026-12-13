@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21269,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D6B613778FF14AD9B1E837CFCA3B722D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D6B613778FF14AD9B1E837CFCA3B722D.png",
+        "evolveText": "1阶进化",
+        "cardName": "水伊布",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "035/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/17/21/b6sn9mS2JX9ifiMMgSF2i4vFRvdxFRjI.png",
+        "commodityCode": "CSV9.5C_Coin",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P134",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "螺旋吸取",
+                "abilityText": "回复这只宝可梦「30」HP。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "斗志潮漩",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦【ex】・V」的话，则追加造成90伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "吐泡宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0134",
+        "pokedexText": "虽然栖息在水边，但由于尾巴上有像鱼的鳍，因此也有人会把它错认为人鱼。",
+        "height": 1.0,
+        "weight": 29.0,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "伊布“们”的硬币套装",
+                "commodityCode": "CSV9.5C_Coin"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20315,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8B18AC864BD9421DA5E0D3096D822588.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8B18AC864BD9421DA5E0D3096D822588.png",
+        "evolveText": "1阶进化",
+        "cardName": "大吾的念力土偶",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "088/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P0344",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥之光",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "黏土爆破",
+                "abilityText": "将这只宝可梦身上附着的能量全部放于弃牌区。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "220"
+            }
+        ],
+        "pokemonCategory": "泥偶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0344",
+        "pokedexText": "似乎是从古代人做的泥偶诞生而来的宝可梦。能靠念力浮在空中移动。",
+        "height": 1.5,
+        "weight": 108.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

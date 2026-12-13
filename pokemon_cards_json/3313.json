@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3313,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DC6C63D725684B7D86FB3D3050B9EC07.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DC6C63D725684B7D86FB3D3050B9EC07.png",
+        "evolveText": "1阶进化",
+        "cardName": "风妖精",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "084/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "9",
+        "yorenCode": "P547",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "缝隙口袋",
+                "abilityText": "将自己的1张手牌，放于放逐区。然后，从自己牌库上方抽取3张卡牌。\n",
+                "abilityCost": "9",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "放逐行军",
+                "abilityText": "造成自己放逐区中宝可梦（除◇（棱镜之星）外）的张数×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "风隐宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "547",
+        "pokedexText": "潜入民居，藏起重要的东西，或是在屋子里到处撒棉花，是个捣蛋的家伙。",
+        "height": 0.7,
+        "weight": 6.6,
+        "illustratorName": [
+            "Yumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

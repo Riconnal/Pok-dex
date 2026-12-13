@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7528,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E2026BA4DDB9445C99FB49A533E91C5F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E2026BA4DDB9445C99FB49A533E91C5F.png",
+        "evolveText": "2阶进化",
+        "cardName": "布莉姆温",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "037/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P858",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "女巫回旋曲",
+                "featureDesc": "在自己的回合可以使用1次。将自己的战斗宝可梦与备战宝可梦互换。然后，对手将其战斗宝可梦与备战宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "寂静宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "858",
+        "pokedexText": "又被称为森林魔女。如果有人大吵大闹，可能会被它用触手上的爪子撕碎。",
+        "height": 2.1,
+        "weight": 5.1,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

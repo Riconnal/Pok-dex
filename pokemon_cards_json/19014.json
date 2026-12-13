@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19014,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6263B121466343D082B2DA3678A706B4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6263B121466343D082B2DA3678A706B4.png",
+        "evolveText": "基础",
+        "cardName": "蛋蛋",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "001/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 30,
+        "attribute": "1",
+        "yorenCode": "P102",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "早熟进化",
+                "abilityText": "这个招式，即使是先攻玩家的最初回合也可以使用。选择自己牌库中1张，从这只宝可梦进化而来的卡牌，放于这只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0102",
+        "pokedexText": "因为会互相发出仅能在蛋蛋之间传递的心灵感应，所以无论何时都能集齐６只。",
+        "height": 0.4,
+        "weight": 2.5,
+        "illustratorName": [
+            "Tetsu Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

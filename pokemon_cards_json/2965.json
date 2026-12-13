@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2965,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F876C4405CAD41C2BDE00F41C2E2E822.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F876C4405CAD41C2BDE00F41C2E2E822.png",
+        "evolveText": "2阶进化",
+        "cardName": "黑夜魔灵",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "061/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "P477",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "死之刻印",
+                "featureDesc": "当这只宝可梦，在战斗场上因受到对手宝可梦的招式的伤害而【昏厥】时，将4个伤害指示物，以任意方式放置于对手的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "自我暗示",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「自我暗示」的伤害「+60」。",
+                "abilityCost": "5",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "抓握宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "477",
+        "pokedexText": "据说，会把无处可去的魂魄吸入它那具有弹力的身体中，并带往另一个世界。",
+        "height": 2.2,
+        "weight": 106.6,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

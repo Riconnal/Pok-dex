@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11015,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/65C27467E81E4EFF959403EB4F9C8947.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/65C27467E81E4EFF959403EB4F9C8947.png",
+        "evolveText": "基础",
+        "cardName": "雷吉铎拉戈V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "081/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 220,
+        "attribute": "10",
+        "yorenCode": "Y1167",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "天之呐喊",
+                "abilityText": "将自己牌库上方3张卡牌放于弃牌区，将其中所有能量，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "巨龙镭射",
+                "abilityText": "给对手的1只备战宝可梦，也造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1,1,2",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 3,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

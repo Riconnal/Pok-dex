@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14437,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3629DC12062949EEBE45A833343C4427.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3629DC12062949EEBE45A833343C4427.png",
+        "evolveText": "基础",
+        "cardName": "啪嚓海胆",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "035/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P871",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "尖刺粉碎",
+                "abilityText": "选择对手战斗宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "4,4,4",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "海胆宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0871",
+        "pokedexText": "消化食物时会制造电力。５颗坚硬的牙齿能把海藻连根拔起来吃。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17323,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BB4169270BF8451F97A72BD407B96D99.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BB4169270BF8451F97A72BD407B96D99.png",
+        "evolveText": "1阶进化",
+        "cardName": "河马兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "191/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "6",
+        "yorenCode": "P450",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "大沙暴",
+                "abilityText": "给身上放置有伤害指示物的双方所有的备战宝可梦，也各造成40伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "重量宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0450",
+        "pokedexText": "嘴巴张得大大的，炫耀自己的强大。向上卷起大量的沙子进行攻击。",
+        "height": 2.0,
+        "weight": 300.0,
+        "illustratorName": [
+            "Minahamu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

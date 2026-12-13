@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7619,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E82A207F40EC4CCE8D9C6439A6A6D222.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E82A207F40EC4CCE8D9C6439A6A6D222.png",
+        "evolveText": "1阶进化",
+        "cardName": "沼跃鱼",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "030/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P259",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "掷泥",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "能量环",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放回手牌。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "沼鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "259",
+        "pokedexText": "生活在粘稠泥泞的地上，久而久之就锻炼出了强韧的腰腿。",
+        "height": 0.7,
+        "weight": 28.0,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

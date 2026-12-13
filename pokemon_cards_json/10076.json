@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10076,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/457ADA88A2ED4BB28E6BB45D27CE2785.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/457ADA88A2ED4BB28E6BB45D27CE2785.png",
+        "evolveText": "1阶进化",
+        "cardName": "大尾狸",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "161/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P400",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "勤奋门牙",
+                "featureDesc": "在自己的回合可以使用1次。从牌库上方抽取卡牌，直到自己的手牌变为5张为止。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "长尾粉碎",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "河狸宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "400",
+        "pokedexText": "用树干和泥巴筑坝堵住河流，建造住所。以勤劳而闻名。",
+        "height": 1.0,
+        "weight": 31.5,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

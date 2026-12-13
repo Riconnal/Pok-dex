@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 872,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AF15F49E2AE14C9698FEADBB76015CF5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AF15F49E2AE14C9698FEADBB76015CF5.png",
+        "evolveText": "1阶进化",
+        "cardName": "银伴战兽GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "117/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "11",
+        "yorenCode": "Y142",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "陀螺装置",
+                "featureDesc": "只要这只宝可梦在场上，自己的所有【基础】宝可梦的【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "涡轮俯冲",
+                "abilityText": "将自己弃牌区中1张基本能量，附着于备战宝可梦身上。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "反叛GX",
+                "abilityText": "造成对手的备战宝可梦数量×50点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

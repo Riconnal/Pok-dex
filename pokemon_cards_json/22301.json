@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22301,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/80F11FEC58CA422399DFD8571AFE5C28.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/80F11FEC58CA422399DFD8571AFE5C28.png",
+        "evolveText": "基础",
+        "cardName": "雷吉洛克",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "033/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P377",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "岩石盔甲",
+                "featureDesc": "如果这只宝可梦身上附着了能量的话，则这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "爆破金勾臂",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "岩山宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0377",
+        "pokedexText": "人们通过最新的科学技术对它的岩石身体做了调查，但是并未发现大脑和心脏。",
+        "height": 1.7,
+        "weight": 230.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

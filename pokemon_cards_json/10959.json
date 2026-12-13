@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10959,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B1B30E77458F41F3A4DA0D624D43D42F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B1B30E77458F41F3A4DA0D624D43D42F.png",
+        "evolveText": "基础",
+        "cardName": "光辉虫电宝",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "025/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "16",
+        "rarityText": "K",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "Y1163",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "酥麻拦截",
+                "featureDesc": "只要这只宝可梦在场上，每当双方玩家，从手牌将能量附着于「宝可梦【V】」身上时，给那只宝可梦身上放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "直击弹",
+                "abilityText": "给对手的1只宝可梦，造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "蓄电池宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "737",
+        "pokedexText": "用结实的外壳保护自己。会从颚部的尖端放出电流反击对手。",
+        "height": 0.5,
+        "weight": 10.5,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

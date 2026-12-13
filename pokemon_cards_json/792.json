@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 792,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E7E87FEA1FF84FE3861F475BD928B6B7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E7E87FEA1FF84FE3861F475BD928B6B7.png",
+        "evolveText": "基础",
+        "cardName": "树才怪",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "037/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P185",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "拦路",
+                "featureDesc": "只要这只宝可梦在场上，对手可放于备战区的宝可梦，就会变为4只。当对手的备战区有5只以上宝可梦（包含5只）时，对手将备战宝可梦放于弃牌区直到备战宝可梦变为4只。［关于变更备战宝可梦的数量的效果，优先执行数量更少的效果。］"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "模仿宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "185",
+        "pokedexText": "为了不被袭击而模仿成树木的样子，但如果被讨厌的水泼到，就会慌慌张张地逃走。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "Hajime Kusajima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

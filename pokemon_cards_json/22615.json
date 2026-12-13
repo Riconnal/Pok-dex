@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22615,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/957481B58D074FF88241A61C24767E01.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/957481B58D074FF88241A61C24767E01.png",
+        "evolveText": "基础",
+        "cardName": "酋雷姆ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "160/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 230,
+        "attribute": "3",
+        "yorenCode": "Y1675",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "暴雪爆破",
+                "abilityText": "给对手所有备战宝可梦也各造成对手已经获得的奖赏卡张数×10伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

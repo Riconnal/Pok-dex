@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15283,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CBF23CE14A854EB4B43ABD8A9F89F7AC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CBF23CE14A854EB4B43ABD8A9F89F7AC.png",
+        "evolveText": "基础",
+        "cardName": "大岩蛇",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "086/2V-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/bPde7s9bOyp2QYd94rfWXKEpoGoPDMJl.png",
+        "commodityCode": "PROMO21",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P095",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "轰隆崩塌",
+                "abilityText": "将自己牌库上方5张卡牌放于弃牌区，造成其中【撤退】所需能量数为4个的宝可梦张数×80伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "80×"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "NONE",
+                "abilityCost": "6,6,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "岩蛇宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0095",
+        "pokedexText": "弯曲扭动巨大结实的身体，以时速８０公里的猛烈劲头向前挖进。",
+        "height": 8.8,
+        "weight": 210.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡 朱&紫",
+                "commodityCode": "PROMO21"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

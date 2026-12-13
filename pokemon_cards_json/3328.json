@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3328,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F3AD3520BC184BDA9B703FB1251CD638.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F3AD3520BC184BDA9B703FB1251CD638.png",
+        "evolveText": "1阶进化",
+        "cardName": "音波龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "101/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P715",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "爆音波",
+                "abilityText": "给对手的所有宝可梦，各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "龙之波动",
+                "abilityText": "将自己牌库上方1张卡牌放于弃牌区。",
+                "abilityCost": "5,7,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "音波宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "715",
+        "pokedexText": "性格粗暴，但如果给它喜爱吃的成熟水果，就会一反常态，变得很亲切。",
+        "height": 1.5,
+        "weight": 85.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

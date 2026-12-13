@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14737,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9CDC35E67B9442538FD399EC6BEADBE7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9CDC35E67B9442538FD399EC6BEADBE7.png",
+        "evolveText": "1阶进化",
+        "cardName": "帕底亚 土王",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "080/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "7",
+        "yorenCode": "P0980",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "四散毒液",
+                "abilityText": "令双方的战斗宝可梦，各陷入【中毒】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "毒液冲击",
+                "abilityText": "如果对手的战斗宝可梦处于【中毒】状态的话，则追加造成120伤害。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "刺鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0980",
+        "pokedexText": "一旦遭到敌人袭击，就会从躯体伸出粗粗的刺来反击。此招式很危险，需有切断身体的觉悟。",
+        "height": 1.8,
+        "weight": 223.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

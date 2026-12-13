@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7923,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8D22ED3DE8094A128D13F876ADA2BF61.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8D22ED3DE8094A128D13F876ADA2BF61.png",
+        "evolveText": "1阶进化",
+        "cardName": "茸茸羊",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "039/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P180",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "电气发电机",
+                "featureDesc": "在自己的回合可以使用1次。选择自己弃牌区中的1张【雷】能量，附着于备战宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "电球",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "绵毛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "180",
+        "pokedexText": "能将电力储存在松软的毛发中。因为储存了太多电力，所以身上有些地方已经变得光秃秃的了。",
+        "height": 0.8,
+        "weight": 13.3,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

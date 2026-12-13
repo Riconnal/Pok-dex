@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6137,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E0C1078EB6904441B77924444C0AB1B3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E0C1078EB6904441B77924444C0AB1B3.png",
+        "evolveText": "基础",
+        "cardName": "腕力",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "022/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P066",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢倒",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "连攻重拳",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成40点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "怪力宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "066",
+        "pokedexText": "全身都是肌肉，虽然只有小孩那么大，却可以扔飞１００个成年人。",
+        "height": 0.8,
+        "weight": 19.5,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

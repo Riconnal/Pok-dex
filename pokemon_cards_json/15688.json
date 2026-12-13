@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15688,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/551B75E949DC42488ED2040F38EE4596.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/551B75E949DC42488ED2040F38EE4596.png",
+        "evolveText": "基础",
+        "cardName": "多边兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "101/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P137",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "数据排斥",
+                "abilityText": "抛掷1次硬币如果为正面，则选择对手战斗宝可梦身上附着的1个能量，转附于对手的备战宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0137",
+        "pokedexText": "近年来十分活跃于电脑空间。到处检查有没有可疑的数据。",
+        "height": 0.8,
+        "weight": 36.5,
+        "illustratorName": [
+            "Taiga Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

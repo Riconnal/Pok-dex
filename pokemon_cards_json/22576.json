@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22576,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C64B42130CD64DEDB2E6BE774689B2C6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C64B42130CD64DEDB2E6BE774689B2C6.png",
+        "evolveText": "基础",
+        "cardName": "食梦梦",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "121/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P517",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "睡觉",
+                "abilityText": "令这只宝可梦陷入【睡眠】状态。回复这只宝可梦「30」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "喃喃自语",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "食梦宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0517",
+        "pokedexText": "总是飘浮在空中。如果被食梦梦吃掉了梦，就会忘记梦的内容。",
+        "height": 0.6,
+        "weight": 23.3,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

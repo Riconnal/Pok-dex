@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15987,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7EECA18FF3714EF18979462A7F281A7F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7EECA18FF3714EF18979462A7F281A7F.png",
+        "evolveText": "基础",
+        "cardName": "晶光芽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "106/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/yuuv4PAaHpw02HsFb8F1vt6NhW18C51g.png",
+        "commodityCode": "MISSION05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P0969",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "铁壁",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "垂吊",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "矿石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0969",
+        "pokedexText": "从洞窟的壁上吸取营养。包覆在身上的花瓣是用毒所凝聚的结晶做成的。",
+        "height": 0.7,
+        "weight": 8.0,
+        "illustratorName": [
+            "Sanosuke Sakuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第五弹",
+                "commodityCode": "MISSION05"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

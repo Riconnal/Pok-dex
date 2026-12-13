@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10307,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2A1023DCCEB4184A8D1ECA518CF371D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2A1023DCCEB4184A8D1ECA518CF371D.png",
+        "evolveText": "1阶进化",
+        "cardName": "海刺龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "004/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P117",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "随心游动",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "水炮喷射",
+                "abilityText": "给对手的1只宝可梦，造成这只宝可梦身上附有的【水】能量数量×20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "117",
+        "pokedexText": "由雄性来抚育孩子。育儿时，背上刺的毒素浓度会增加，变得更烈。",
+        "height": 1.2,
+        "weight": 25.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

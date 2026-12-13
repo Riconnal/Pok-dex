@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18465,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/000B6421D30D4D668ED04B2CAB588EF9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/000B6421D30D4D668ED04B2CAB588EF9.png",
+        "evolveText": "基础",
+        "cardName": "电电虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "15 01/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/17/15/pvwRPUhsrX1mH92Sqsv4E2bLSFIfQ2FN.png",
+        "commodityCode": "CBB5C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 30,
+        "attribute": "4",
+        "yorenCode": "P595",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电电充能",
+                "abilityText": "选择自己牌库中的「基本【草】能量」和「基本【雷】能量」各最多2张，以任意方式附着于自己宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "吸附宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0595",
+        "pokedexText": "因为自己不能制造电，所以会附在其它大型宝可梦身上吸取静电。",
+        "height": 0.1,
+        "weight": 0.6,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.5",
+                "commodityCode": "CBB5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

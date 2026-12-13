@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17837,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/66B325E7D58B4D8FA5C6BF7E85C61205.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/66B325E7D58B4D8FA5C6BF7E85C61205.png",
+        "evolveText": "1阶进化",
+        "cardName": "啪咚猴",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "021/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P811",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "咚咚大鼓",
+                "featureDesc": "如果自己的战斗宝可梦是拥有特性「祭典乐舞」的宝可梦的话，则在自己的回合可以使用1次。选择自己牌库中任意1张卡牌，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "1,1",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "节拍宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0811",
+        "pokedexText": "越是能用２根木棒敲奏出激烈节拍的啪咚猴，越是能获得伙伴们的尊敬。",
+        "height": 0.7,
+        "weight": 14.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4189,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2678BAC0AE344003B21AA7C1931B5560.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2678BAC0AE344003B21AA7C1931B5560.png",
+        "evolveText": "1阶进化",
+        "cardName": "白蓬蓬",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "023/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P830",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "恩惠棉絮",
+                "abilityText": "选择自己牌库中最多3张【草】能量，以任意方式附着于自己的备战宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "树叶",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "棉饰宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "830",
+        "pokedexText": "棉絮的种子营养丰富。它会通过风散播种子，让草木和宝可梦变得活力十足。",
+        "height": 0.5,
+        "weight": 2.5,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

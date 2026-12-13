@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13859,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4ADA4898A5A7409BAC7EEB3F08E98200.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4ADA4898A5A7409BAC7EEB3F08E98200.png",
+        "evolveText": "1阶进化",
+        "cardName": "叶伊布",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "07 06/15",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/09/mf87r3dhJuXKiyGGiM6kuKveiNBYoNnZ.png",
+        "commodityCode": "CBB2C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P470",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量花园",
+                "abilityText": "选择自己牌库中，最多3张属性各不同的基本能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "飞叶旋风",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "新绿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "470",
+        "pokedexText": "从体毛中可检出近似植物的细胞。坚硬的尾部能将大树一刀两断，锋利程度更胜名刀一筹。",
+        "height": 1.0,
+        "weight": 25.5,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.2",
+                "commodityCode": "CBB2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

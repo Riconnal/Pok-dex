@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8188,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/18C35CF933C244639C7AE438411D007D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/18C35CF933C244639C7AE438411D007D.png",
+        "evolveText": "1阶进化",
+        "cardName": "仙子伊布",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "128/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P700",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "延后踢",
+                "abilityText": "若希望，可选择附着于对手战斗宝可梦身上的1个能量，放回对手的手牌。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "和谐鞭打",
+                "abilityText": "在这个回合，如果从手牌使出了支援者的话，则追加造成70点伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "连结宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "700",
+        "pokedexText": "伽勒尔地区的童话中有着美丽的仙子伊布击退了可怕的龙宝可梦的故事。",
+        "height": 1.0,
+        "weight": 23.5,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

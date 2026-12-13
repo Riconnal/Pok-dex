@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21773,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF22F49E2D084798AD201B4BB65189F8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF22F49E2D084798AD201B4BB65189F8.png",
+        "evolveText": "2阶进化",
+        "cardName": "巨金怪",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "146/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "4",
+        "yorenCode": "P376",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "德尔塔控制（宝可力量）",
+                "featureDesc": "在自己的回合可以使用1次这个力量。查看自己牌库上方4张卡牌，选择任意1张卡牌，加入手牌。然后，将剩余的卡牌以任意顺序重新排列，放回牌库下方。如果这只宝可梦处于特殊状态的话，则无法使用这个力量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "粉碎燃烧",
+                "abilityText": "若希望，可以将自己场上任意数量的能量放于弃牌区。在这种情况下，追加造成放于弃牌区的能量张数×20伤害。",
+                "abilityCost": "4,8",
+                "abilityDamage": "30+"
+            }
+        ],
+        "ruleText": "这只宝可梦是同时拥有【雷】和【钢】两种属性的宝可梦。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

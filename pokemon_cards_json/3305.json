@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3305,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9A44E8677E9D40C1B29213A213C08D1C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9A44E8677E9D40C1B29213A213C08D1C.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 九尾",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "076/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "9",
+        "yorenCode": "P038",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "灰尘暴雪",
+                "abilityText": "造成自己弃牌区中的「宝可梦道具」张数×10点伤害。",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "038",
+        "pokedexText": "它之所以会将雪山中迷路的人们带到山脚下，是因为想快点赶走他们。",
+        "height": 1.1,
+        "weight": 19.9,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

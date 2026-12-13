@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9757,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1F10FE4684E5437F9271A32D09D583B1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1F10FE4684E5437F9271A32D09D583B1.png",
+        "evolveText": "基础",
+        "cardName": "席多蓝恩",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "097/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P485",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "防守利爪",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "烙铁重锤",
+                "abilityText": "如果这只宝可梦身上附有【火】能量的话，则追加造成80点伤害。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "火山口宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "485",
+        "pokedexText": "像熔岩般沸腾的血液在体内流动着。栖息在火山的洞穴里。",
+        "height": 1.7,
+        "weight": 430.0,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

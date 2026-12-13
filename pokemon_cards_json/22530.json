@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22530,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9295458D07D541C6BD4BC4F61DD66291.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9295458D07D541C6BD4BC4F61DD66291.png",
+        "evolveText": "2阶进化",
+        "cardName": "高傲雉鸡",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "075/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P521",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "叼",
+                "abilityText": "从自己牌库上方抽取4张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "高速飞翔",
+                "abilityText": "抛掷1次硬币，如果为正面，则在下一个对手的回合，这只宝可梦不会受到招式的伤害和效果影响。",
+                "abilityCost": "11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "自尊心宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0521",
+        "pokedexText": "雄性会摇晃头上的冠羽威吓对手。雌性的飞行能力在雄性之上。",
+        "height": 1.2,
+        "weight": 29.0,
+        "illustratorName": [
+            "Tomomi Ozaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13026,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/27F1BF0E810747B59DDE209C810FFABB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/27F1BF0E810747B59DDE209C810FFABB.png",
+        "evolveText": "1阶进化",
+        "cardName": "幸福蛋",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "101/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P242",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "细心护士",
+                "featureDesc": "在自己的回合可以使用1次。将自己战斗宝可梦的特殊状态，全部恢复。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "幸福旋风",
+                "abilityText": "将这只宝可梦身上附着的所有能量，转附于1只备战宝可梦身上。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "幸福宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0242",
+        "pokedexText": "幸福蛋生的蛋里饱含幸福，只要吃上一口，不管是谁都会笑逐颜开。",
+        "height": 1.5,
+        "weight": 46.8,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

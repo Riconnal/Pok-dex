@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10974,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/67A6A1B77BC34F92BAA3B7DF4FB88CF4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/67A6A1B77BC34F92BAA3B7DF4FB88CF4.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌鸦头头",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "040/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P430",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三重抽取",
+                "abilityText": "从自己牌库上方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "无情之翼",
+                "abilityText": "若希望，可将这只宝可梦与备战区中的「黑暗鸦」互换。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "大头目宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "430",
+        "pokedexText": "和敌人战斗的基本都是跟班。只有在最后刺入对手的致命一击才会弄脏自己的手。",
+        "height": 0.9,
+        "weight": 27.3,
+        "illustratorName": [
+            "aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

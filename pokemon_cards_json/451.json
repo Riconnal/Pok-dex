@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 451,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9C674C93CED54E03BCC37BA117773687.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9C674C93CED54E03BCC37BA117773687.png",
+        "evolveText": "1阶进化",
+        "cardName": "铁面忍者",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "020/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P291",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "金蝉脱壳",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。将自己弃牌区中的1张「脱壳忍者」，放于备战区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "十字剪",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成40点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "40+"
+            }
+        ],
+        "pokemonCategory": "忍者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "291",
+        "pokedexText": "由于移动的速度过快，有时很难看到它的身影。会聚集在树汁周围。",
+        "height": 0.8,
+        "weight": 12.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

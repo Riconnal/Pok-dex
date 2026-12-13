@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22930,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/77072B863EED44C58C8D09FD39397D65.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/77072B863EED44C58C8D09FD39397D65.png",
+        "evolveText": "1阶进化",
+        "cardName": "索罗亚克",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "141/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P571",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "意志劫持",
+                "abilityText": "造成对手备战宝可梦数量×30伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "移花接木",
+                "abilityText": "选择对手战斗宝可梦所拥有的1个招式，作为这个招式使用。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "妖狐宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0571",
+        "pokedexText": "是能够通过迷惑对手来保护族群安全的宝可梦。同类伙伴之间非常团结。",
+        "height": 1.6,
+        "weight": 81.1,
+        "illustratorName": [
+            "Iwamoto05"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

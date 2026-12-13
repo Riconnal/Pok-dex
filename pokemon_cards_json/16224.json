@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16224,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/268BA4505B3E49A49366F67F24F128BB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/268BA4505B3E49A49366F67F24F128BB.png",
+        "evolveText": "1阶进化",
+        "cardName": "冰鬼护",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "058/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P362",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "伤害打击",
+                "abilityText": "造成对手战斗宝可梦身上放置的伤害指示物数量×20伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "狂热头击",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "脸面宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0362",
+        "pokedexText": "通过一瞬间冻住空气中的水分，让猎物无处可逃。",
+        "height": 1.5,
+        "weight": 256.5,
+        "illustratorName": [
+            "Oku"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

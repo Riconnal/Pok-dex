@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22242,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/52B68E37A91448D9B40A0094E42BD059.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/52B68E37A91448D9B40A0094E42BD059.png",
+        "evolveText": "基础",
+        "cardName": "象征鸟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "023/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P561",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重抽取",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "念力",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "似鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0561",
+        "pokedexText": "利用精神力量在空中飞翔，被称为古代都市的守护神。也有人认为它是守护神的使者。",
+        "height": 1.4,
+        "weight": 14.0,
+        "illustratorName": [
+            "svlt"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

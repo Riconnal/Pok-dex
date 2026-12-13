@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1605,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/572AF83EC5BF4759B26A332B0724A343.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/572AF83EC5BF4759B26A332B0724A343.png",
+        "evolveText": "1阶进化",
+        "cardName": "岩殿居蟹",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "020/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P558",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "硬壳盔甲",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "连斩",
+                "abilityText": "抛掷3次硬币。如果出现1次正面，则追加造成40点伤害。如果出现2次正面，则追加造成80点伤害。如果全部都是正面，则追加造成150点伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "岩居宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "558",
+        "pokedexText": "脚力非常的好，身上背负着很重的岩石，还能在干燥的土地上移动多日。",
+        "height": 1.4,
+        "weight": 200.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

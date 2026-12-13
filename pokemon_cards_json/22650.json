@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22650,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/23AF4FE852164ECB9CBC63D158BBAA84.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/23AF4FE852164ECB9CBC63D158BBAA84.png",
+        "evolveText": "基础",
+        "cardName": "圆蝌蚪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "022/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P535",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "轮唱",
+                "abilityText": "造成自己场上的拥有招式「轮唱」的宝可梦数量×20伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "蝌蚪宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0535",
+        "pokedexText": "通过振动脸颊发出高亢的警告声，以此来告知伙伴有危险。",
+        "height": 0.5,
+        "weight": 4.5,
+        "illustratorName": [
+            "Yukihiro Tada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

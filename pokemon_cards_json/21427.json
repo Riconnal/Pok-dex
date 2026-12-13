@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21427,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/041A58AC8C0241F7B314C35DD6477871.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/041A58AC8C0241F7B314C35DD6477871.png",
+        "evolveText": "基础",
+        "cardName": "啃果虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "19 03/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 40,
+        "attribute": "1",
+        "yorenCode": "P840",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "微微吸取",
+                "abilityText": "回复这只宝可梦「10」HP。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "苹果居宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0840",
+        "pokedexText": "吃苹果的果肉长大。会用体液提高苹果外皮的强度，同时避免苹果腐烂。",
+        "height": 0.2,
+        "weight": 0.5,
+        "illustratorName": [
+            "Tetsu Kayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

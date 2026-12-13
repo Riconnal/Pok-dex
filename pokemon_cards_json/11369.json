@@ -1,0 +1,69 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11369,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DB36E3B8D00B4FAEA6D3CDF456900A9D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DB36E3B8D00B4FAEA6D3CDF456900A9D.png",
+        "evolveText": "2阶进化",
+        "cardName": "喷火龙ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "006/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 330,
+        "attribute": "2",
+        "yorenCode": "Y1181",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "英勇之翼",
+                "abilityText": "如果这只宝可梦身上放置有伤害指示物的话，则追加造成100伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "爆炎漩涡",
+                "abilityText": "选择这只宝可梦身上附着的3个能量，放于弃牌区。",
+                "abilityCost": "2,2,2,2",
+                "abilityDamage": "330"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

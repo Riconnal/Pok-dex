@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6040,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EE6DC222AF2648DBA80AC86EC4068795.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EE6DC222AF2648DBA80AC86EC4068795.png",
+        "evolveText": "基础",
+        "cardName": "时拉比",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "001/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "12",
+        "rarityText": "A",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P251",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量压制",
+                "abilityText": "造成对手战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "奇幻绽放",
+                "abilityText": "从自己的牌库中选择从自己备战区的所有宝可梦进化而来的卡牌各1张，分别放于各只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "4,5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "时空穿越宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "251",
+        "pokedexText": "拥有能够穿越时光的力量。在许多时代都留下了将它视为森林之神的记录。",
+        "height": 0.6,
+        "weight": 5.0,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

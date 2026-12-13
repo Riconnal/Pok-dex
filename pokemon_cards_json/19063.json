@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19063,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/52A7DDAC5C7C44D4AB65312FBCD86640.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/52A7DDAC5C7C44D4AB65312FBCD86640.png",
+        "evolveText": "基础",
+        "cardName": "电击兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "058/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P125",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己牌库上方抽取1张卡牌。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "增量拳",
+                "abilityText": "none",
+                "abilityCost": "4,4",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "电击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0125",
+        "pokedexText": "人们正在研究如何把雷电储存到电击兽体内，以便随时使用。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12824,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8022C1795985485EAD6FBE2B20494CD2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8022C1795985485EAD6FBE2B20494CD2.png",
+        "evolveText": "基础",
+        "cardName": "三蜜蜂",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "003/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P415",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重旋转",
+                "abilityText": "抛掷2次硬币，造成正面次数×10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "幼蜂宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0415",
+        "pokedexText": "到了夜晚就会有大约１００只的三蜜蜂聚成一团，互相依偎着入睡。",
+        "height": 0.3,
+        "weight": 5.5,
+        "illustratorName": [
+            "Yoriyuki Ikegami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

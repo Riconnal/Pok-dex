@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5184,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/34202D9995274799B1F1547458A56D97.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/34202D9995274799B1F1547458A56D97.png",
+        "evolveText": "基础",
+        "cardName": "破破舵轮V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "001/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "1",
+        "yorenCode": "Y575",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怒锚",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的【草】宝可梦【昏厥】的话，则追加造成90点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "终极重锤",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「终极重锤」。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

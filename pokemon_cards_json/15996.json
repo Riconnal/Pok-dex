@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15996,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/38A262DDB20B485AA764C618BBBA6D96.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/38A262DDB20B485AA764C618BBBA6D96.png",
+        "evolveText": "1阶进化",
+        "cardName": "佛烈托斯ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "003/052",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/05/10/xRZYQ7OO2OAPAog4T609qIqvD3zQxN15.png",
+        "commodityCode": "CSVL2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 270,
+        "attribute": "1",
+        "yorenCode": "Y1272",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "爆裂能量",
+                "featureDesc": "在自己的回合可以使用1次，如果使用了，则令这只宝可梦【昏厥】。选择自己牌库中最多5张「基本【草】能量」，以任意方式附着于自己的宝可梦身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "1,1",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "游历专题包",
+                "commodityCode": "CSVL2C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": [],
+        "specialCard": "6"
+    }
+}

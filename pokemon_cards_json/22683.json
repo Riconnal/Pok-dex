@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22683,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AA64144FBBEC4C8785EE4FDD1852B6D5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AA64144FBBEC4C8785EE4FDD1852B6D5.png",
+        "evolveText": "2阶进化",
+        "cardName": "蜈蚣王",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "059/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "7",
+        "yorenCode": "P545",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毒刺",
+                "featureDesc": "当这只宝可梦在战斗场上受到对手宝可梦的招式的伤害时，令使用了招式的宝可梦陷入【中毒】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "毒液冲击",
+                "abilityText": "如果对手的战斗宝可梦处于【中毒】状态的话，则追加造成90伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "巨蜈蚣宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0545",
+        "pokedexText": "以敏捷的动作穷追敌人，用头上的角进行攻击。在敌人毙命前绝不罢手。",
+        "height": 2.5,
+        "weight": 200.5,
+        "illustratorName": [
+            "okayamatakatoshi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

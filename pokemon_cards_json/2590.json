@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2590,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CDFCD11E99B8498DA54259CE1C9E406F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CDFCD11E99B8498DA54259CE1C9E406F.png",
+        "evolveText": "1阶进化",
+        "cardName": "卡咪龟",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "007/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P008",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "坚硬甲壳",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水流斩",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "3,3",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "龟宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "008",
+        "pokedexText": "被“啪”地打到头的时候，它就会缩起身体躲进甲壳里。但是会露出一小段尾巴呢。",
+        "height": 1.0,
+        "weight": 22.5,
+        "illustratorName": [
+            "Hiroki Asanuma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7168,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/19EFC7EAD6214F4693215E719EE24864.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/19EFC7EAD6214F4693215E719EE24864.png",
+        "evolveText": "基础",
+        "cardName": "伊布",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "037/053",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/16/17/jq5CI4weRzGsQMFdkHM9pWbY3CDtLRZH.png",
+        "commodityCode": "CS2DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P133",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续舞步",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×30点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "进化宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "133",
+        "pokedexText": "由于不稳定的遗传基因，蕴含着各种各样进化可能性的特殊宝可梦。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "0313"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌 家庭组合",
+                "commodityCode": "CS2DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

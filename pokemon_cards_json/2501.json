@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2501,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4E93D2615D7C43E7A908DBDF49348221.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4E93D2615D7C43E7A908DBDF49348221.png",
+        "evolveText": "基础",
+        "cardName": "迷你龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "109/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "10",
+        "yorenCode": "P147",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "守护鳞片",
+                "featureDesc": "这只宝可梦，不会受到对手宝可梦所使用招式的效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "泼水",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "147",
+        "pokedexText": "由于还很弱小，所以会潜伏在水底悄悄地生活。靠着吃沉入水中的东西为生。",
+        "height": 1.8,
+        "weight": 3.3,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

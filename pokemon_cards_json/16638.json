@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16638,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DE29E3E7FEFB4732BF8E201B6663E6BB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DE29E3E7FEFB4732BF8E201B6663E6BB.png",
+        "evolveText": "基础",
+        "cardName": "熔蚁兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "044/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "2",
+        "yorenCode": "P631",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火种",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "火舌炙烤",
+                "abilityText": "抛掷3次硬币，选择与出现反面次数相同数量的这只宝可梦身上附着的能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "食蚁兽宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0631",
+        "pokedexText": "从尾部的孔洞吸入空气，燃起火焰。如果孔洞被堵住了，身体就会不舒服。",
+        "height": 1.4,
+        "weight": 58.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

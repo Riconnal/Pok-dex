@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7661,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AC887C68509F4D6484857802D88E355C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AC887C68509F4D6484857802D88E355C.png",
+        "evolveText": "1阶进化",
+        "cardName": "南瓜怪人",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "072/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P711",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "群魔乱舞",
+                "abilityText": "将自己牌库上方6张卡牌翻到正面。造成其中【超】宝可梦数量×60点伤害。将正面朝上的【超】宝可梦放回牌库并重洗牌库。将剩余的卡牌放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "南瓜宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "711",
+        "pokedexText": "南瓜怪人会在朔月的夜里去别人家门口敲门。开了门的人会被它带往另一个世界。",
+        "height": 0.9,
+        "weight": 12.5,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

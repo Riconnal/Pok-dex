@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10092,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F77F54F197F948A9BF52F568C1D7CAE8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F77F54F197F948A9BF52F568C1D7CAE8.png",
+        "evolveText": "基础",
+        "cardName": "赤面龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "011/012",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/18/15/NuPfC3IQWgPsaczO9EWxymM1733sErFo.png",
+        "commodityCode": "CSMC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P621",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "报复",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成120点伤害。",
+                "abilityCost": "2,3",
+                "abilityDamage": "40+"
+            },
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "2,3,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "洞穴宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "621",
+        "pokedexText": "性情凶暴而狡猾。会把其他宝可梦挖出的巢穴抢来当做自己的住处。",
+        "height": 1.6,
+        "weight": 139.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌展示套礼盒",
+                "commodityCode": "CSMC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

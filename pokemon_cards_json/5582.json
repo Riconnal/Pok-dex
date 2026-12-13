@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5582,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5C4740267BBF44B7818F80BA5D8379DD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5C4740267BBF44B7818F80BA5D8379DD.png",
+        "evolveText": "1阶进化",
+        "cardName": "远古巨蜓",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "009/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P469",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "急速折返",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "利刃之风",
+                "abilityText": "none",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "勾蜓宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "469",
+        "pokedexText": "可以用６条腿抱住成年人，轻轻松松地飞行。用尾翅保持平衡。",
+        "height": 1.9,
+        "weight": 51.5,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

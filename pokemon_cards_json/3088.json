@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3088,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/71C2448F6E314A81868569FB64D5C499.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/71C2448F6E314A81868569FB64D5C499.png",
+        "evolveText": "1阶进化",
+        "cardName": "焰后蜥",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "041/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "2",
+        "yorenCode": "P758",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "火烤现形",
+                "featureDesc": "在自己的回合可以使用1次。将自己手牌中的1张【火】能量放于弃牌区。然后，从牌库上方抽取3张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "毒蜥宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "758",
+        "pokedexText": "居住在洞窟的深处，让那些因费洛蒙而着迷的夜盗火蜥侍奉自己。",
+        "height": 1.2,
+        "weight": 22.2,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

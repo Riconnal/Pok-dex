@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1034,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF050560D8134A0DBF1DFBF5D501E4A7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF050560D8134A0DBF1DFBF5D501E4A7.png",
+        "evolveText": "1阶进化",
+        "cardName": "蝶结萌虻",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "088/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 60,
+        "attribute": "9",
+        "yorenCode": "P743",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "神奇羽音",
+                "featureDesc": "只要这只宝可梦在备战区，自己场上的所有【妖】宝可梦，当对手从手牌使出支援者时，不受其效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "9",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "蜂虻宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "743",
+        "pokedexText": "蝶结萌虻的花粉团里也有富含营养的东西。有时候也作为营养补给品出售。",
+        "height": 0.2,
+        "weight": 0.5,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

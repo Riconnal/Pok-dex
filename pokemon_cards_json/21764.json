@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21764,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2349CD8855BE46FD97323FB60A15461A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2349CD8855BE46FD97323FB60A15461A.png",
+        "evolveText": "2阶进化",
+        "cardName": "喷火龙",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "137/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P006",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "能量烈焰（特殊能力）",
+                "featureDesc": "附着在喷火龙身上的「火」以外的能量，都视作「火」能量。在「混乱」状态下不生效。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火焰旋涡",
+                "abilityText": "将这只宝可梦身上的2张能量卡放于弃牌区。",
+                "abilityCost": "2,2,2,2",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0006",
+        "pokedexText": "能用翅膀飞到距地面１４００米的高度。会吐出高温火焰。",
+        "height": 1.7,
+        "weight": 90.5,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3403,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8CD384392F504B7A808E430F6F18DE0E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8CD384392F504B7A808E430F6F18DE0E.png",
+        "evolveText": "基础",
+        "cardName": "超梦GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "012/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/1VhamQKpG01wsr5I9pu35ZEkamXlFY8L.png",
+        "commodityCode": "CSMJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "5",
+        "yorenCode": "Y8",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "全力爆破",
+                "abilityText": "造成这只宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "超强吸收",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "5,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "精神击破GX",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒：闪耀宝可梦",
+                "commodityCode": "CSMJC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

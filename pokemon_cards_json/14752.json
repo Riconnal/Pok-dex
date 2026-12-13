@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14752,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/35C2FD964FDD4BD79BC7D92C92734E5A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/35C2FD964FDD4BD79BC7D92C92734E5A.png",
+        "evolveText": "1阶进化",
+        "cardName": "坚果哑铃",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "095/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P598",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "坚硬身躯",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "旋压尖刺",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「旋压尖刺」的伤害「+100」。",
+                "abilityCost": "8,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "刺球宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0598",
+        "pokedexText": "拥有比钢铁还坚硬的尖刺。会利用触手上的尖刺攀附在岩壁上移动。",
+        "height": 1.0,
+        "weight": 110.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

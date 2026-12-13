@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15528,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3E4870F2F78C48038927A0BD92E99F17.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3E4870F2F78C48038927A0BD92E99F17.png",
+        "evolveText": "基础",
+        "cardName": "达克莱伊",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "092/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P491",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶梦",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "漆黑之刃",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "暗黑宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "491",
+        "pokedexText": "以往曾有过在无月的夜里，村子里所有的人都做了恶梦的怪事。村民们宣称恶梦中出现的宝可梦就是此宝可梦。",
+        "height": 1.5,
+        "weight": 50.5,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

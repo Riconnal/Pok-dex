@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5832,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F1F25327B9E744D1A011D6F2B9429F61.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F1F25327B9E744D1A011D6F2B9429F61.png",
+        "evolveText": "1阶进化",
+        "cardName": "戽斗尖梭",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "023/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P847",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瞄准刺穿",
+                "abilityText": "给对手的1只备战宝可梦，造成其身上放置的伤害指示物数量×20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "喷射头击",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "穿刺宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "847",
+        "pokedexText": "像长矛一样尖锐的下巴拥有钢铁般的硬度。据说它的肉好吃得惊人。",
+        "height": 1.3,
+        "weight": 30.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16251,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D23E4D072CAE4B5C937B0E7E784C3247.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D23E4D072CAE4B5C937B0E7E784C3247.png",
+        "evolveText": "基础",
+        "cardName": "卡璞・鸣鸣ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "085/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 200,
+        "attribute": "4",
+        "yorenCode": "P0785",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闪电连接",
+                "abilityText": "追加造成自己备战宝可梦数量×20伤害。",
+                "abilityCost": "4,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

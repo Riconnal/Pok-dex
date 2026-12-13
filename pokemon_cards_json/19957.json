@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19957,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8F6AA699B7A44E4D8A321A43D77C729C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8F6AA699B7A44E4D8A321A43D77C729C.png",
+        "evolveText": "基础",
+        "cardName": "切割洛托姆",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "006/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P479",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "切割利刃",
+                "abilityText": "将场上的竞技场放于弃牌区。",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "配件秀",
+                "abilityText": "造成自己所有宝可梦身上放有的「宝可梦道具」数量×30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "等离子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0479",
+        "pokedexText": "成为了洛托姆图鉴的诞生契机的其中一个家电产品就是割草机。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "Rianti Hidayat"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

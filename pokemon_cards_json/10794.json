@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10794,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6FE92DD42E5D488384F3E616B2E0CD98.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6FE92DD42E5D488384F3E616B2E0CD98.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈箭鹰",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "048/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P663",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速俯冲",
+                "abilityText": "给对手的1只宝可梦，造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "残忍一击",
+                "abilityText": "如果对手的战斗宝可梦身上放置有伤害指示物的话，则追加造成80点伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "烈火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "663",
+        "pokedexText": "主要以鸟宝可梦为食。会从羽毛的缝隙里喷出火花来威吓对手。",
+        "height": 1.2,
+        "weight": 24.5,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6805,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/15E614DDDDF54EB9B27D9795829630F0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/15E614DDDDF54EB9B27D9795829630F0.png",
+        "evolveText": "基础",
+        "cardName": "赫拉克罗斯",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "006/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P214",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "角撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "一力上投",
+                "abilityText": "抛掷2次硬币，如果全为正面，则追加造成160点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "pokemonCategory": "独角宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "214",
+        "pokedexText": "会在森林中四处寻找甜甜蜜。虽然对于自己的一身怪力很是自豪，但却不怎么擅长飞行。",
+        "height": 1.5,
+        "weight": 54.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

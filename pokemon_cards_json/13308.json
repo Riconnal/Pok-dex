@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13308,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C4C3D13B4EF14FB8B5FFC726799C6D63.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C4C3D13B4EF14FB8B5FFC726799C6D63.png",
+        "evolveText": "1阶进化",
+        "cardName": "电肚蛙ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "145/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 280,
+        "attribute": "4",
+        "yorenCode": "Y1279",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "跳跃压制",
+                "abilityText": "给对手的1只宝可梦，造成50伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "麻痹球",
+                "abilityText": "若希望，可将这只宝可梦身上附着的2个【雷】能量放于弃牌区，令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Yamashita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

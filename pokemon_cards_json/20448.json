@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20448,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E7ABD269B686479EABB65121DED4F6AE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E7ABD269B686479EABB65121DED4F6AE.png",
+        "evolveText": "1阶进化",
+        "cardName": "裹蜜虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "013/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P1011",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量环",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放回手牌。",
+                "abilityCost": "1",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "糖苹果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "1011",
+        "pokedexText": "以仅能在某地区栽培的特殊苹果进化而成。是２只为一体的宝可梦。",
+        "height": 0.4,
+        "weight": 4.4,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

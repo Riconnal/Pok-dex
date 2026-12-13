@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22676,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/564CCD85810F4023BFCD4F3574DF79E7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/564CCD85810F4023BFCD4F3574DF79E7.png",
+        "evolveText": "2阶进化",
+        "cardName": "修建老匠",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "052/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P0534",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "大师武技",
+                "featureDesc": "这只宝可梦身上每附着1个【斗】能量，这只宝可梦的最大HP「+40」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "挥舞",
+                "abilityText": "抛掷2次硬币，追加造成正面次数×50伤害。",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "筋骨宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0534",
+        "pokedexText": "制作混凝土的技术，被认为是２０００年前从修建老匠那儿学来的。",
+        "height": 1.4,
+        "weight": 87.0,
+        "illustratorName": [
+            "Shinya Mizuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

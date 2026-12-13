@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7507,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/35032AA5FB454F36A7AC5B5CA1902E07.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/35032AA5FB454F36A7AC5B5CA1902E07.png",
+        "evolveText": "1阶进化",
+        "cardName": "炒炒猪",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "011/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "2",
+        "yorenCode": "P499",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "火猪宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "499",
+        "pokedexText": "如果体内的火焰燃起，动作就会变得非常敏捷。危机时刻会喷出烟雾。",
+        "height": 1.0,
+        "weight": 55.5,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

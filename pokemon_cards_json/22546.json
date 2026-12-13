@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22546,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D234D8102A964902B7FD529A30F3CDF2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D234D8102A964902B7FD529A30F3CDF2.png",
+        "evolveText": "基础",
+        "cardName": "百合根娃娃",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "091/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P548",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "躲藏",
+                "abilityText": "抛掷1次硬币，如果为正面，则在下一个对手的回合，这只宝可梦不会受到招式的伤害和效果影响。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "树叶",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "根茎宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0548",
+        "pokedexText": "头上的叶子咬起来非常苦。但是具有缓解身体疲劳，恢复精神的效果。",
+        "height": 0.5,
+        "weight": 6.6,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

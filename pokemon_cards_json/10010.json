@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10010,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8A296EC0056840C5855C515B19B2D68E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8A296EC0056840C5855C515B19B2D68E.png",
+        "evolveText": "2阶进化",
+        "cardName": "叉字蝠",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "068/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P169",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒牙",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "重伤啃咬",
+                "abilityText": "给对手的1只宝可梦，造成30点伤害。如果因为这个招式的伤害，对手的宝可梦【昏厥】的话，则多拿取2张奖赏卡。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "蝙蝠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "169",
+        "pokedexText": "双脚变成了翅膀。可以悄无声息地高速飞行，亮出牙齿咬向猎物的后颈。",
+        "height": 1.8,
+        "weight": 75.0,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

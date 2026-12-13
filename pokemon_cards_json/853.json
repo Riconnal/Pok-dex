@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 853,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6CFD1FA7CA1742BF97D2D84954DE9823.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6CFD1FA7CA1742BF97D2D84954DE9823.png",
+        "evolveText": "基础",
+        "cardName": "赤面龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "098/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "10",
+        "yorenCode": "P621",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "粗糙皮肤",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，将3个伤害指示物放置于使用了招式的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "2,3,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "洞穴宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "621",
+        "pokedexText": "用翅膀接收阳光，温暖身体。如果体温下降就会变得无法动弹。",
+        "height": 1.6,
+        "weight": 139.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

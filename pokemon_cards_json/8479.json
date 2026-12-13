@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8479,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F59EF8DED9184F1BBAD9FE0EE867D31A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F59EF8DED9184F1BBAD9FE0EE867D31A.png",
+        "evolveText": "基础",
+        "cardName": "比克提尼V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "059/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "2",
+        "yorenCode": "Y495",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "胜利子弹",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦V」的话，则追加造成50点伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "闪焰射击",
+                "abilityText": "将附着于这只宝可梦身上的能量，全部放于弃牌区。",
+                "abilityCost": "2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

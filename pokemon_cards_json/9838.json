@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9838,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E66834D282234A97AE56ACE08AB81EBB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E66834D282234A97AE56ACE08AB81EBB.png",
+        "evolveText": "基础",
+        "cardName": "飘飘球",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "054/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P425",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三重旋转",
+                "abilityText": "抛掷3次硬币，造成正面次数×10点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "10×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "气球宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "425",
+        "pokedexText": "传说会迷惑幼童，将其带往另一个世界的宝可梦。也有传闻说它是由鬼魂转生而成，但不知是真是假。",
+        "height": 0.4,
+        "weight": 1.2,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

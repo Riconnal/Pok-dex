@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21682,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B4A500C4D70F41B0A891FC73E1D7CCDE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B4A500C4D70F41B0A891FC73E1D7CCDE.png",
+        "evolveText": "1阶进化",
+        "cardName": "颤弦蝾螈",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "051/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 140,
+        "attribute": "4",
+        "yorenCode": "P849",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "殴打",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "雷电伏特",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "庞克宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0849",
+        "pokedexText": "会凶暴地弹奏胸部的突起物。弹奏时释放出的电击可轻易超过１５０００伏特。",
+        "height": 1.6,
+        "weight": 40.0,
+        "illustratorName": [
+            "Yuriko Akase"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

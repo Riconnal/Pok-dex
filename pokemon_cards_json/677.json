@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 677,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/46F78011A9524C2AAE6F2D392782F01A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/46F78011A9524C2AAE6F2D392782F01A.png",
+        "evolveText": "基础",
+        "cardName": "咩利羊",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "052/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "4",
+        "yorenCode": "P179",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "松软枕头",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。使对手的战斗宝可梦陷入【睡眠】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "绵毛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "179",
+        "pokedexText": "蓬松的体毛里含有大量空气，冬暖夏凉是其特征。",
+        "height": 0.6,
+        "weight": 7.8,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

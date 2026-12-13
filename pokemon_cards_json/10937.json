@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10937,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/417D0C8EA03E4C8C9CCDB6E7076E5E78.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/417D0C8EA03E4C8C9CCDB6E7076E5E78.png",
+        "evolveText": "1阶进化",
+        "cardName": "长鼻叶",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "003/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P274",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞飞",
+                "abilityText": "若希望，可将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "捉弄宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "274",
+        "pokedexText": "栖息于森林的深处。会用头上的叶子做成笛子，吹出令人感到不安的音色。",
+        "height": 1.0,
+        "weight": 28.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

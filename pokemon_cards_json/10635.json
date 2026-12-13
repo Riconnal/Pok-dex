@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10635,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/80CBCFC275E34B17B2B5C66EF1BB8C69.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/80CBCFC275E34B17B2B5C66EF1BB8C69.png",
+        "evolveText": "基础",
+        "cardName": "火斑喵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "050/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P725",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啃咬",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "回击",
+                "abilityText": "造成放置于这只宝可梦身上的伤害指示物数量×20点伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "火猫宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "725",
+        "pokedexText": "１年要换２次毛。到了换毛的时候，就会用火点燃自己的身体，烧掉旧毛。",
+        "height": 0.4,
+        "weight": 4.3,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

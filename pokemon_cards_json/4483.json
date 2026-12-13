@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4483,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7809114FE3CB4A93A8394A3745F2C1DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7809114FE3CB4A93A8394A3745F2C1DE.png",
+        "evolveText": "2阶进化",
+        "cardName": "坚盾剑怪",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "095/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P681",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "巨盾",
+                "featureDesc": "只要这只宝可梦在场上，自己的所有宝可梦，受到对手宝可梦的招式的伤害「-30」。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "力量利刃",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "王剑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "681",
+        "pokedexText": "处于防御状态时，会用钢之身体和灵力的屏障来减弱一切的攻击。",
+        "height": 1.7,
+        "weight": 53.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

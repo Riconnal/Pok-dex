@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4537,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BEB5AA8BBCE9491596C0A39692D969B5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BEB5AA8BBCE9491596C0A39692D969B5.png",
+        "evolveText": "1阶进化",
+        "cardName": "诈唬魔",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "149/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P860",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "假跪真撞",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "坏心眼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "860",
+        "pokedexText": "会先装成要下跪道歉的样子，然后用后脑勺尖如长矛的头发刺向对手。",
+        "height": 0.8,
+        "weight": 12.5,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

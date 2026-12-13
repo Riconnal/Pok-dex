@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2972,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/149C5C297E8241E0830D56009699E977.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/149C5C297E8241E0830D56009699E977.png",
+        "evolveText": "基础",
+        "cardName": "泥偶小人",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "069/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P622",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "报恩",
+                "abilityText": "若希望，可从牌库上方抽取卡牌，直到自己的手牌数量为5张为止。",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "魔像宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "622",
+        "pokedexText": "因谜一般的能量而活动。因为从古代开始就持续活动，说不定很快就会用尽力量。",
+        "height": 1.0,
+        "weight": 92.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

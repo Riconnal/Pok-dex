@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14901,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F27E6146E1F440A595A437B9A4687B2D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F27E6146E1F440A595A437B9A4687B2D.png",
+        "evolveText": "1阶进化",
+        "cardName": "猾大狐",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "091/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P828",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "横夺",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。查看对手的手牌，选择其中2张能量，放回对手牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0828",
+        "pokedexText": "靠着轻盈的身体和锐利的爪子到处去偷食物和蛋。逐电犬是它的天敌。",
+        "height": 1.2,
+        "weight": 19.9,
+        "illustratorName": [
+            "SIE NANAHARA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

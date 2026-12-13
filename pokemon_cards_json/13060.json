@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13060,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/43DF70C5A50F4A06AE3AED9EFD7EBD23.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/43DF70C5A50F4A06AE3AED9EFD7EBD23.png",
+        "evolveText": "基础",
+        "cardName": "海地鼠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "007/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/24/14/TiHbB436RtFxQghuIQJMHEGNS1QFclQ9.png",
+        "commodityCode": "MISSION01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "3",
+        "yorenCode": "P0960",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤乱突",
+                "abilityText": "抛掷3次硬币，造成正面次数×10伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "糯鳗宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0960",
+        "pokedexText": "就算身处２０米之外，它也能嗅出轻身鳕散发出的气味，然后躲进沙子里藏身。",
+        "height": 1.2,
+        "weight": 1.8,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第一弹",
+                "commodityCode": "MISSION01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

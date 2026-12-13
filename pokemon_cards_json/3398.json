@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3398,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7142C9D4D8864222B789C7B77DC97697.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7142C9D4D8864222B789C7B77DC97697.png",
+        "evolveText": "基础",
+        "cardName": "闪耀烈空坐",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "007/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/1VhamQKpG01wsr5I9pu35ZEkamXlFY8L.png",
+        "commodityCode": "CSMJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "Y410",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙之波动",
+                "abilityText": "将自己牌库上方2张卡牌放于弃牌区。",
+                "abilityCost": "4",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "天空的裁决",
+                "abilityText": "将附着于这只宝可梦身上的3个能量，放于弃牌区。",
+                "abilityCost": "2,4,4,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "pokemonCategory": "天空宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "384",
+        "pokedexText": "因为栖息在高高的云层之上的臭氧层，所以从地面无法看见它的样子。",
+        "height": 7.0,
+        "weight": 206.5,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒：闪耀宝可梦",
+                "commodityCode": "CSMJC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

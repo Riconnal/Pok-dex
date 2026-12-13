@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2474,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8F36872BD9C44104A6DD9B2AA97F2BAA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8F36872BD9C44104A6DD9B2AA97F2BAA.png",
+        "evolveText": "基础",
+        "cardName": "科斯莫古",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "082/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P789",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "纯朴",
+                "featureDesc": "这只宝可梦，不会受到对手宝可梦所使用招式的效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "偷袭",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "星云宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "789",
+        "pokedexText": "那不可靠的气体状身体只要稍微有点风就会被吹走，但却总是完全不在意的样子。",
+        "height": 0.2,
+        "weight": 0.1,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

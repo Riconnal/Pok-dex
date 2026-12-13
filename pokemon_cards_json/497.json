@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 497,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D6930CBF75654F5AADFEF413D09C60F0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D6930CBF75654F5AADFEF413D09C60F0.png",
+        "evolveText": "2阶进化",
+        "cardName": "锹农炮虫GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "066/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 240,
+        "attribute": "4",
+        "yorenCode": "Y70",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "充电光束",
+                "abilityText": "将自己弃牌区中的1张能量，附着于这只宝可梦身上。",
+                "abilityCost": "4",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "超电磁炮",
+                "abilityText": "将附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "4,11,11,11",
+                "abilityDamage": "180"
+            },
+            {
+                "abilityName": "终极音频GX",
+                "abilityText": "给对手的所有备战宝可梦，各造成60点伤害。[备战宝可梦不计算弱点、抗性。][对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4,11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

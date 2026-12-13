@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12999,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F675418CDCE44E5997F796BAF95F0B6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F675418CDCE44E5997F796BAF95F0B6.png",
+        "evolveText": "1阶进化",
+        "cardName": "巧锻匠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "069/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P0958",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "殴打",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "潜力",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "5,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "锤子宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0958",
+        "pokedexText": "为了制造又大又坚固的锤子，会去袭击劈斩司令的群体然后收集金属。",
+        "height": 0.7,
+        "weight": 59.1,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

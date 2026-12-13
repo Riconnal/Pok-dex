@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21713,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F1C09475B374E77842770ED0303D074.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F1C09475B374E77842770ED0303D074.png",
+        "evolveText": "基础",
+        "cardName": "帝牙卢卡",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "082/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P483",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆动时钟",
+                "abilityText": "选择自己弃牌区中的宝可梦和基本能量合计最多3张，在给对手看过之后放回牌库并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "时间宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0483",
+        "pokedexText": "由于帝牙卢卡的诞生，时间才开始流动。是有着这样传说的宝可梦。",
+        "height": 5.4,
+        "weight": 683.0,
+        "illustratorName": [
+            "toriyufu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

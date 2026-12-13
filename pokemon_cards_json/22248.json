@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22248,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/305668A685EF4716BE2251760F0CD9F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/305668A685EF4716BE2251760F0CD9F5.png",
+        "evolveText": "1阶进化",
+        "cardName": "穿山王",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "029/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "Y891",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "亮爪",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "地震",
+                "abilityText": "给自己所有备战宝可梦，也各造成10伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0028",
+        "pokedexText": "身上的刺是皮肤硬化后变成的。会将身体蜷成一团，用刺刺向对手进行攻击。",
+        "height": 1.0,
+        "weight": 29.5,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

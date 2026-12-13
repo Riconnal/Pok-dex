@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12503,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2EB7A2353D76483B81B4FD3D9C745C45.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2EB7A2353D76483B81B4FD3D9C745C45.png",
+        "evolveText": "基础",
+        "cardName": "洗翠 霹雳电球",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "004/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "Y965",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愉快充能",
+                "abilityText": "这个招式，只有在后攻玩家的最初回合才可使用。选择自己最多2只备战宝可梦，各附着1张牌库中的基本能量。并重洗牌库。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "丸宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "100",
+        "pokedexText": "形状颇似精灵球的奇异宝可梦。当情绪高涨时，积蓄在腹部的电流就会放出，同时发出大笑。",
+        "height": 0.5,
+        "weight": 13.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11306,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1062F65359C542F1B2B38F88D7FD85DC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1062F65359C542F1B2B38F88D7FD85DC.png",
+        "evolveText": "基础",
+        "cardName": "爱吃豚",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "16 04/05",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/03/13/Ga2jU9KS6RXn0kVC5tVNueiPXHVmfiEQ.png",
+        "commodityCode": "CBB1C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P0915",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "猪宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0915",
+        "pokedexText": "一整天都在觅食。明明拥有优秀的嗅觉，\n却只用来寻找食物。",
+        "height": 0.5,
+        "weight": 10.2,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.1",
+                "commodityCode": "CBB1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1540,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AD8E7808299B4F7F800DF808A6AB6D83.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AD8E7808299B4F7F800DF808A6AB6D83.png",
+        "evolveText": "基础",
+        "cardName": "骑拉帝纳",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "013/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P487",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毁坏之门",
+                "featureDesc": "如果这张卡牌在弃牌区的话，则在自己的回合可以使用1次。将这张卡牌放于备战区。然后，给对手2只备战宝可梦身上，各放置1个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗影冲击",
+                "abilityText": "给自己的1只宝可梦身上，放置4个伤害指示物。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "反抗宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "487",
+        "pokedexText": "因为性格粗暴而被驱逐，一直待在毁坏的世界里，静静地看着原来的世界。",
+        "height": 4.5,
+        "weight": 750.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

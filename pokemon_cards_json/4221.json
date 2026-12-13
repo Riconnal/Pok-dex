@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4221,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0C30C3239F9A4F2C977E7870671E830B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0C30C3239F9A4F2C977E7870671E830B.png",
+        "evolveText": "1阶进化",
+        "cardName": "冻原熊",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "055/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P614",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "冰雪劈裂",
+                "abilityText": "给这只宝可梦也造成50点伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "冻结宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "614",
+        "pokedexText": "吐出的气息冻结而成的冰牙比钢铁还硬。为了寻找食物，会在寒冷的海里游动徘徊。",
+        "height": 2.6,
+        "weight": 260.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

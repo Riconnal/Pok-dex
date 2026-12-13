@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6203,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0351FA1CD71E45418AC4388E220C6D65.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0351FA1CD71E45418AC4388E220C6D65.png",
+        "evolveText": "基础",
+        "cardName": "燃烧虫",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "019/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P636",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蓄能焰袭",
+                "abilityText": "选择自己牌库中的1张【火】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "火炬宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "636",
+        "pokedexText": "使用火焰保护身体。过去的人们相信它的巢穴在太阳上。",
+        "height": 1.1,
+        "weight": 28.8,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

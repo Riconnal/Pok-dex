@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15142,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/366EF121B18E4202B6FE2F3FE7DEFD49.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/366EF121B18E4202B6FE2F3FE7DEFD49.png",
+        "evolveText": "基础",
+        "cardName": "炎帝",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "001/064",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/q5utefB9qM85RM0OD1z4H0gvcTJ1JlML.png",
+        "commodityCode": "CSVH3C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P244",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "压迫感",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手战斗宝可梦使用的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火焰之球",
+                "abilityText": "追加造成这只宝可梦身上附着的【火】能量数量×20伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "火山宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0244",
+        "pokedexText": "据说如果炎帝吼叫的话，世界上的某处火山就会喷发。",
+        "height": 2.1,
+        "weight": 198.0,
+        "illustratorName": [
+            "toriyufu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠",
+                "commodityCode": "CSVH3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

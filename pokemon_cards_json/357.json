@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 357,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5DB5EECA189C42A9893C797EC3301724.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5DB5EECA189C42A9893C797EC3301724.png",
+        "evolveText": "1阶进化",
+        "cardName": "四颚针龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "062/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P804",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "充能",
+                "featureDesc": "在自己的回合可以使用1次。将自己弃牌区中1张基本能量，附着于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "转折点",
+                "abilityText": "如果自己的剩余奖赏卡张数为3张的话，则追加造成80点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "毒针宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "804",
+        "pokedexText": "体内储存着几百升的毒液。是被称为究极异兽的生物中的一种。",
+        "height": 3.6,
+        "weight": 150.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "5",
+        "collectionFlag": 0
+    }
+}

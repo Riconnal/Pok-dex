@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3001,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6078D715F7F5477C85B5A909F4C34311.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6078D715F7F5477C85B5A909F4C34311.png",
+        "evolveText": "1阶进化",
+        "cardName": "太古羽虫",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "100/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P347",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "虫咬",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "古虾宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "347",
+        "pokedexText": "从化石复原而来的太古羽虫即使放到海里，也不会有精神。因为现在的水质已和当时不同了。",
+        "height": 0.7,
+        "weight": 12.5,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

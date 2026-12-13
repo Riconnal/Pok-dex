@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 115,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/804AD9BEB03F4AD0B6BAF8DA001DFFC7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/804AD9BEB03F4AD0B6BAF8DA001DFFC7.png",
+        "evolveText": "基础",
+        "cardName": "火稚鸡",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "015/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "2",
+        "yorenCode": "P255",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火花",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "雏鸡宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "255",
+        "pokedexText": "因为体内燃烧着火焰，所以抱在怀里非常温暖。可以喷出１０００度的火球。",
+        "height": 0.4,
+        "weight": 2.5,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

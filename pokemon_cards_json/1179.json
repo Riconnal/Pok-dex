@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1179,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E0F59578EC0E42A681EC67DF3140DB01.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E0F59578EC0E42A681EC67DF3140DB01.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷电斑马",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "092/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P523",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "袭击",
+                "abilityText": "在这个回合，如果这只宝可梦从「斑斑马」进化而来的话，则追加造成90点伤害。",
+                "abilityCost": "4,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "音速伏特",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "雷电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "523",
+        "pokedexText": "有着闪电般的瞬间爆发力。如果雷电斑马以全速奔跑，就会雷声轰鸣。",
+        "height": 1.6,
+        "weight": 79.5,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

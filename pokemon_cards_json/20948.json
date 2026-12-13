@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20948,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A26CB322525A4DA5B9D3F0439EAB55AA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A26CB322525A4DA5B9D3F0439EAB55AA.png",
+        "evolveText": "基础",
+        "cardName": "厄诡椪 碧草面具",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "003/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/SzX0m6oyd6s6tpfnITA1JQtfDOcXq94x.png",
+        "commodityCode": "CSVH5C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P1017",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "草之神乐",
+                "abilityText": "选择自己牌库中1张「基本【草】能量」，附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "厄诡重锤",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「厄诡重锤」。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "面具宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1017",
+        "pokedexText": "属性根据身着的面具而改变。会以敏捷的身手和踢技将敌人玩弄于鼓掌之中。",
+        "height": 1.2,
+        "weight": 39.8,
+        "illustratorName": [
+            "Tomomi Ozaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 快龙&超梦&喷火驼&来悲粗茶",
+                "commodityCode": "CSVH5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

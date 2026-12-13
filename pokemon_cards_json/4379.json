@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4379,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D288C4F3289485E92BECB4641C9A7CE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D288C4F3289485E92BECB4641C9A7CE.png",
+        "evolveText": "1阶进化",
+        "cardName": "霜奶仙",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "213/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P869",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "装饰",
+                "abilityText": "选择自己手牌中任意数量的基本能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "吸取之吻",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "5,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "鲜奶油宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "869",
+        "pokedexText": "它会把自己用鲜奶油装饰过的树果送给自己信任的训练家。",
+        "height": 0.3,
+        "weight": 0.5,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

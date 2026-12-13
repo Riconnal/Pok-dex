@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10846,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2384A91F67F54BB09C7C807AC0F6B8DC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2384A91F67F54BB09C7C807AC0F6B8DC.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 勇士雄鹰",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "115/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "Y947",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥叫声",
+                "abilityText": "给身上放置有伤害指示物的所有对手宝可梦身上，各放置3个伤害指示物。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神幻觉",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "战吼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "628",
+        "pokedexText": "勇猛的大鸟。狩猎时会发出气势骇人的战吼，朝湖水发出冲击波，捕捉浮出水面的猎物。",
+        "height": 1.7,
+        "weight": 43.4,
+        "illustratorName": [
+            "Jiro Sasumo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

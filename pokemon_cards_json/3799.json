@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3799,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0BE3714195014538997F3411DEFBB4B8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0BE3714195014538997F3411DEFBB4B8.png",
+        "evolveText": "1阶进化",
+        "cardName": "诅咒娃娃",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "004/021",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/lC1cSmTHAZqr2tjvrYHFDU07Fe1jronv.png",
+        "commodityCode": "CSMPeC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P354",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "赤色之瞳",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。将对手弃牌区中的1张【基础】宝可梦，放于对手的备战区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "敌阵陈列",
+                "abilityText": "将与对手场上宝可梦数量相同数量的伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "布偶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "354",
+        "pokedexText": "强烈的怨念将玩偶变成了宝可梦。如果张开嘴，诅咒的能量就会从口中逃走。",
+        "height": 1.1,
+        "weight": 12.5,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 超",
+                "commodityCode": "CSMPeC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

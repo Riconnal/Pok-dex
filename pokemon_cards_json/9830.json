@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9830,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F442DCB5403427F80C2694D791FF029.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F442DCB5403427F80C2694D791FF029.png",
+        "evolveText": "基础",
+        "cardName": "光辉沙奈朵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "046/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "16",
+        "rarityText": "K",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "Y1008",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "慈爱帘幕",
+                "featureDesc": "只要这只宝可梦在场上，自己的所有宝可梦，受到对手「宝可梦【V】」的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神强念",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70+"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "包容宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "282",
+        "pokedexText": "有着预知未来的能力。在保护训练家的时候，会发挥出最强的力量。",
+        "height": 1.6,
+        "weight": 48.4,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

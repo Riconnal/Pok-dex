@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10982,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5C6E20D7C71E4FB8A0959501E1303397.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5C6E20D7C71E4FB8A0959501E1303397.png",
+        "evolveText": "基础",
+        "cardName": "苍响",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "048/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P888",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "战斗军团",
+                "abilityText": "追加造成自己备战宝可梦数量×10点伤害。这个招式的伤害，不计算弱点、以及对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "8",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "薄片利刃",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "强者宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "888",
+        "pokedexText": "用过去使用的兵器武装自己。即使是超极巨化宝可梦，也能以一剑将之拿下。",
+        "height": 2.8,
+        "weight": 355.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

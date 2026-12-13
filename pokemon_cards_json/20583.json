@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20583,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DBB520D655484F248A490F3ACC2D3D7C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DBB520D655484F248A490F3ACC2D3D7C.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的喵喵",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "169/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P0052",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "占为己有",
+                "abilityText": "在不看正面的前提下选择对手1张手牌，查看那张卡牌的正面后放回对手牌库并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "乱抓",
+                "abilityText": "抛掷3次硬币，造成正面次数×20伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "妖怪猫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0052",
+        "pokedexText": "白天一直在睡觉。一到夜晚眼睛就会放光，在自己的地盘徘徊。",
+        "height": 0.4,
+        "weight": 4.2,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

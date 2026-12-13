@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15321,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/67D6F7A99A8F4A79BAF72486F5AF5D0F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/67D6F7A99A8F4A79BAF72486F5AF5D0F.png",
+        "evolveText": "基础",
+        "cardName": "喵喵",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "02 06/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/12/14/H7gH44foH9kEBIaBRU3eiaORGsCpcavj.png",
+        "commodityCode": "CBB3C",
+        "rarity": "20",
+        "rarityText": "★★",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "Y397",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招财猫",
+                "abilityText": "抛掷1次硬币如果为正面，则选择对手的1只备战宝可梦，将其与战斗宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "亮爪",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "妖怪猫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0052",
+        "pokedexText": "白天一直在睡觉。一到夜晚眼睛就会放光，在自己的地盘徘徊。",
+        "height": 0.4,
+        "weight": 4.2,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.3",
+                "commodityCode": "CBB3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

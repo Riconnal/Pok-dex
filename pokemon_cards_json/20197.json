@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20197,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CA4AF55773774FCCA9C66B612F92389D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CA4AF55773774FCCA9C66B612F92389D.png",
+        "evolveText": "1阶进化",
+        "cardName": "派帕的獒教父ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "246/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 270,
+        "attribute": "7",
+        "yorenCode": "Y1596",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "活力冲撞",
+                "abilityText": "如果这只宝可梦身上没有放置伤害指示物的话，则追加造成120伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "大佬头击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「大佬头击」。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3066,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C1789EB9A772489DB9E73D5050ABA023.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C1789EB9A772489DB9E73D5050ABA023.png",
+        "evolveText": "1阶进化",
+        "cardName": "喷火驼",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "019/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P323",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "强力闪焰",
+                "abilityText": "将附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "2,11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "喷火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "323",
+        "pokedexText": "背上的驼峰火山每１０年就会进行一次大喷发，但暴怒时也会喷发。",
+        "height": 1.9,
+        "weight": 220.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

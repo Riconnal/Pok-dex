@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23050,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E5F4B02191DB415DAE9E7FCCA0687035.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E5F4B02191DB415DAE9E7FCCA0687035.png",
+        "evolveText": "基础",
+        "cardName": "小嘴蜗",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "008/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P616",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "刺激进化",
+                "featureDesc": "如果自己场上有「盖盖虫」的话，则这只宝可梦即使在自己最初的回合，以及刚出场的回合也可以进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "鲁莽头击",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "蜗牛宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0616",
+        "pokedexText": "一旦被敌人袭击就会闭上壳盖进行防御。会从壳盖的缝隙中喷出黏糊糊的毒液。",
+        "height": 0.4,
+        "weight": 7.7,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

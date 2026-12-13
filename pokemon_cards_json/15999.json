@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15999,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9A4C3164B5764275B84085F1AB1CDC65.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9A4C3164B5764275B84085F1AB1CDC65.png",
+        "evolveText": "2阶进化",
+        "cardName": "奥利瓦",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "006/052",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/05/10/xRZYQ7OO2OAPAog4T609qIqvD3zQxN15.png",
+        "commodityCode": "CSVL2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P0930",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "香醇全满油",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。将自己1只宝可梦的HP，全部回复。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "橄榄宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0930",
+        "pokedexText": "性情温和，慈悲为怀。会把营养丰富且美味可口的油分享给虚弱的宝可梦。",
+        "height": 1.4,
+        "weight": 48.2,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "游历专题包",
+                "commodityCode": "CSVL2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18007,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0C2D9E15F5C8490A8C3096A3B189A66F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0C2D9E15F5C8490A8C3096A3B189A66F.png",
+        "evolveText": "基础",
+        "cardName": "故勒顿ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "005/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Dfsg0PshlXwbrZ1Ywi837AgBBn07nY1w.png",
+        "commodityCode": "CSVH4pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "6",
+        "yorenCode": "Y1201",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "分叉光束",
+                "abilityText": "给对手的2只备战宝可梦，也各造成20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "大地压制",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "230"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 奖赏包",
+                "commodityCode": "CSVH4pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

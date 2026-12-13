@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 674,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/89EDB9836A38412C8F12EB530F2FB49F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/89EDB9836A38412C8F12EB530F2FB49F.png",
+        "evolveText": "2阶进化",
+        "cardName": "阿罗拉 隆隆岩",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "048/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "4",
+        "yorenCode": "P076",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电磁岩石炮",
+                "abilityText": "抛掷与这只宝可梦身上附有的【雷】能量数量相同次数的硬币，造成正面次数×80点伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "80×"
+            },
+            {
+                "abilityName": "重磅冲撞",
+                "abilityText": "这个招式的伤害，会被减少相当于对手战斗宝可梦【撤退】所需能量数量×30点伤害的数值。",
+                "abilityCost": "4,11,11,11",
+                "abilityDamage": "200-"
+            }
+        ],
+        "pokemonCategory": "重量级宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "076",
+        "pokedexText": "发射出带着电的岩石。哪怕没有命中，只是擦到，对手也会麻痹而失去意识。",
+        "height": 1.7,
+        "weight": 316.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

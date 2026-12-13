@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17788,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9F2452A64CA34A3BA005DD87DAA3FCC3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9F2452A64CA34A3BA005DD87DAA3FCC3.png",
+        "evolveText": "1阶进化",
+        "cardName": "舞天鹅",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "168/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P581",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "斗志之翼",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦【ex】・V」的话，则追加造成90伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "起风",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "白鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0581",
+        "pokedexText": "会在黎明时分跳起优美的舞蹈，据说许多艺术家从中得到过灵感。",
+        "height": 1.3,
+        "weight": 24.2,
+        "illustratorName": [
+            "Susumu Maeya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

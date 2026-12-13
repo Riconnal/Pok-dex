@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16615,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/10093ED6D2E84029BE97C1C1D8B598F2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/10093ED6D2E84029BE97C1C1D8B598F2.png",
+        "evolveText": "基础",
+        "cardName": "草苗龟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "017/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P387",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "坚硬甲壳",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "树叶",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "嫩叶宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0387",
+        "pokedexText": "沐浴着阳光，用全身进行光合作用。甲壳是泥土变硬后形成的。",
+        "height": 0.4,
+        "weight": 10.2,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

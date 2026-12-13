@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19972,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/232478C65CF246F59100F79ABB43DA90.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/232478C65CF246F59100F79ABB43DA90.png",
+        "evolveText": "1阶进化",
+        "cardName": "奥利纽",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "021/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P0929",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "营养素",
+                "abilityText": "回复自己1只宝可梦「40」HP。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "橄榄宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0929",
+        "pokedexText": "乐于分享自己香气新鲜又美味可口的油。自古以来直至今日都与人类共存。",
+        "height": 0.6,
+        "weight": 11.9,
+        "illustratorName": [
+            "Felicia Chen"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

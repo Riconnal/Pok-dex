@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2513,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E0333026E9A04C03B2E3A5C7A812107C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E0333026E9A04C03B2E3A5C7A812107C.png",
+        "evolveText": "基础",
+        "cardName": "长尾怪手",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "121/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P190",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "哒哒长尾",
+                "featureDesc": "在自己的回合可以使用1次。在不看正面的前提下，将对手牌库上方的1张卡牌，放回对手的牌库下方。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "尾巴敲打",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "长尾宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "190",
+        "pokedexText": "习惯用尾巴做各种事情后，手就变得不怎么灵活了。会在很高的树上筑巢。",
+        "height": 0.8,
+        "weight": 11.5,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17010,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/23E0E7C780A94466B3FCD4E361D1BF73.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/23E0E7C780A94466B3FCD4E361D1BF73.png",
+        "evolveText": "2阶进化",
+        "cardName": "长毛巨魔",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "143/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/hxaNb6SBtkyB6PeWxN2k5d8IZGS7dhpd.png",
+        "commodityCode": "PROMOSVEVENT01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "5",
+        "yorenCode": "P861",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "影绳结",
+                "abilityText": "造成对手战斗宝可梦【撤退】所需能量数量×50伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "百万吨重拳",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "健美宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0861",
+        "pokedexText": "生活在森林深处。即使进化后变得挺拔强壮，还是会继续做无聊的坏事和恶作剧。",
+        "height": 1.5,
+        "weight": 61.0,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第一弹",
+                "commodityCode": "PROMOSVEVENT01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

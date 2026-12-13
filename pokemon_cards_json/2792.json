@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2792,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B0B4EEDD24BC48A09826922712EE0892.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B0B4EEDD24BC48A09826922712EE0892.png",
+        "evolveText": "1阶进化",
+        "cardName": "超能妙喵",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "072/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P678",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猫日和",
+                "abilityText": "从自己的牌库上方抽取3张卡牌。然后，使这只宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "迷惑之瞳",
+                "abilityText": "在下一个自己的回合结束前，受到这个招式影响的宝可梦弱点变为【超】属性。［弱点按「×2」计算。］",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "抑制宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "678",
+        "pokedexText": "如果危险逼近，就会竖起耳朵，释放出能拧碎１０吨重卡车的精神力量。",
+        "height": 0.6,
+        "weight": 8.5,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

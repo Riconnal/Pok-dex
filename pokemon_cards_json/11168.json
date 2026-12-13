@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11168,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/53F2157A357946E4A2F5C3A114962F91.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/53F2157A357946E4A2F5C3A114962F91.png",
+        "evolveText": "基础",
+        "cardName": "草苗龟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "006/011",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/12/05/11/gPqAIEdHJTm5EeIKzu819LL5LCbP4gXx.png",
+        "commodityCode": "CSYC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P387",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "鲁莽头击",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "嫩叶宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "387",
+        "pokedexText": "用全身进行光合作用，制造氧气。如果口渴，头上的叶子就会枯萎。",
+        "height": 0.4,
+        "weight": 10.2,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球/等级球礼盒：宝可梦艺术插画庆典 聚",
+                "commodityCode": "CSYC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

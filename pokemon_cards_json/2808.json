@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2808,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/15EF7B68CF13442EB08059BE972D06BE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/15EF7B68CF13442EB08059BE972D06BE.png",
+        "evolveText": "1阶进化",
+        "cardName": "钻角犀兽",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "088/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P112",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "肮脏差事",
+                "abilityText": "将对手牌库上方的1张卡牌放于弃牌区。在这个回合，如果从手牌使出了「坂木的放逐」的话，则额外将对手牌库上方的4张卡牌放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "角撞",
+                "abilityText": "none",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "钻锥宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "112",
+        "pokedexText": "全身被铠甲般的皮肤保护着。甚至能在２０００度的熔岩里生存。",
+        "height": 1.9,
+        "weight": 120.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

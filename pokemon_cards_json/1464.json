@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1464,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CE918D3BB8EF44E99C5442A0FD070145.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CE918D3BB8EF44E99C5442A0FD070145.png",
+        "evolveText": "基础",
+        "cardName": "奈克洛兹玛 拂晓之翼GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "021/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 180,
+        "attribute": "5",
+        "yorenCode": "Y241",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "入侵",
+                "featureDesc": "如果这只宝可梦在备战区的话，则在自己的回合可以使用1次。将这只宝可梦与自己的战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗之闪光",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "暗月GX",
+                "abilityText": "这个招式，只有在自己的剩余奖赏卡张数，比对手多的时候才可使用。在下一个对手的回合，这只宝可梦不会受到招式的伤害和效果影响。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21954,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F097243DECF3475992E7DAA96042646F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F097243DECF3475992E7DAA96042646F.png",
+        "evolveText": "基础",
+        "cardName": "盖诺赛克特",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "415/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/6iFWwNIekOKeup9Jk5YU1khcoJI8o1Zm.png",
+        "commodityCode": "PROMOGIFT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "8",
+        "yorenCode": "P649",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "ACE消除器",
+                "featureDesc": "如果这只宝可梦身上放有「宝可梦道具」的话，则对手无法从手牌使出「【ACE SPEC】」卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "磁力爆破",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "古生代宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0649",
+        "pokedexText": "被等离子队改造过的古代的虫宝可梦。背上的大炮力量得到了提升。",
+        "height": 1.5,
+        "weight": 82.5,
+        "illustratorName": [
+            "Kazumasa Yasukuni"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动奖赏包 第五弹",
+                "commodityCode": "PROMOGIFT05"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

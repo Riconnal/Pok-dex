@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10338,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7C3B89EE7DA74829B704273FFAAA0D5F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7C3B89EE7DA74829B704273FFAAA0D5F.png",
+        "evolveText": "基础",
+        "cardName": "大嘴娃",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "035/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P303",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "甜甜陷阱",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。在下一个自己的回合，受到这个招式影响的宝可梦所受到的招式的伤害「+90」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "欺骗宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "303",
+        "pokedexText": "会用温顺的长相让对手大意，然后再用大颚一口咬住对手。咬住后就绝不会松口。",
+        "height": 0.6,
+        "weight": 11.5,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

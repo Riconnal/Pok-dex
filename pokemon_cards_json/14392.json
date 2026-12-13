@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14392,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E450AE87ED404F17B1D3F158961E7702.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E450AE87ED404F17B1D3F158961E7702.png",
+        "evolveText": "1阶进化",
+        "cardName": "具甲武者ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "153/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 270,
+        "attribute": "3",
+        "yorenCode": "Y1306",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水流锋刃",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "一刀脱离",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。然后，将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Oku"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

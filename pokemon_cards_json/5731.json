@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5731,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/92A59C4A687A4D0B9BAC312B29706550.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/92A59C4A687A4D0B9BAC312B29706550.png",
+        "evolveText": "1阶进化",
+        "cardName": "哥德小童",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "060/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P575",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撒娇之声",
+                "abilityText": "在不看正面的前提下选择对手1张手牌，在查看过该卡牌的正面之后，放回对手牌库并重洗牌库。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "双重旋转",
+                "abilityText": "抛掷2次硬币，造成正面次数×30点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "操纵宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "575",
+        "pokedexText": "据说会在星光闪耀的夜晚把睡着的孩子们带走。也有人称它为惩罚魔女。",
+        "height": 0.7,
+        "weight": 18.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

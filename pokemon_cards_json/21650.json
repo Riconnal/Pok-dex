@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21650,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0C0121F777EF442EA85EF41C6DE14DF6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0C0121F777EF442EA85EF41C6DE14DF6.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "019/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电光",
+                "abilityText": "给对手的1只备战宝可梦也造成20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0025",
+        "pokedexText": "脸颊两边有着小小的电力袋。遇到危险时就会放电。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "satoma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "anniversaryCode": "03/30"
+    }
+}

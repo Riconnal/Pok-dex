@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2437,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BA800CD231E644CD95EF784D97EAD209.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BA800CD231E644CD95EF784D97EAD209.png",
+        "evolveText": "基础",
+        "cardName": "凯路迪欧GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "045/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 170,
+        "attribute": "3",
+        "yorenCode": "Y322",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "神圣之心",
+                "featureDesc": "这只宝可梦，不会受到对手「宝可梦GX・EX」的招式的伤害和效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "音速利刃",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "110"
+            },
+            {
+                "abilityName": "觉悟之剑GX",
+                "abilityText": "造成对手的备战宝可梦数量×50点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16096,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/200B18F35CD3433CBB75AA0F0E7BD185.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/200B18F35CD3433CBB75AA0F0E7BD185.png",
+        "evolveText": "1阶进化",
+        "cardName": "虫甲圣",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "103/052",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/05/10/xRZYQ7OO2OAPAog4T609qIqvD3zQxN15.png",
+        "commodityCode": "CSVL2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P0954",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "复生祈祷",
+                "abilityText": "选择自己弃牌区中的1张宝可梦，放于备战区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "幻象光线",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,5",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "滚动宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0954",
+        "pokedexText": "支撑着球的身体几乎不动，因此人们认为它的本体其实是在球里面。",
+        "height": 0.3,
+        "weight": 3.5,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "游历专题包",
+                "commodityCode": "CSVL2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

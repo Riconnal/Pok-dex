@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2612,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F6ECDE83A06A4352BD387A91F4C3032F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F6ECDE83A06A4352BD387A91F4C3032F.png",
+        "evolveText": "1阶进化",
+        "cardName": "冰鬼护",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "031/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P362",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰冻牙",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。另外，将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "冰霜台风",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「冰霜台风」。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "脸面宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "362",
+        "pokedexText": "将猎物冻住，整个咬住。但喜欢吃的是迷你冰等原本就冻着的宝可梦。",
+        "height": 1.5,
+        "weight": 256.5,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

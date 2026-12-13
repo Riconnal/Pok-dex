@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20402,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/602E11719AD947D5A1BF396417083C28.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/602E11719AD947D5A1BF396417083C28.png",
+        "evolveText": "基础",
+        "cardName": "赫普的古月鸟",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "188/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P0845",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "随性喷吐",
+                "abilityText": "如果对手的剩余奖赏卡张数不为4张、3张的话，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "一口吞宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0845",
+        "pokedexText": "拥有将什么东西都一口吞下的习性。越是为喉咙卡住过大猎物而烦恼的古月鸟就越难对付。",
+        "height": 0.8,
+        "weight": 18.0,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

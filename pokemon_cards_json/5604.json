@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5604,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B73B6C87BF68443191C6466E3A935348.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B73B6C87BF68443191C6466E3A935348.png",
+        "evolveText": "基础",
+        "cardName": "脱壳忍者",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "038/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 30,
+        "attribute": "5",
+        "yorenCode": "P292",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "脱壳束缚",
+                "featureDesc": "这张卡牌，只有通过铁面忍者的特性「脱壳」的效果才能被放于场上。（这张卡牌，在对战准备的时候也无法被放于场上。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "生命榨取",
+                "abilityText": "在对手的战斗宝可梦身上放置伤害指示物，直到其剩余HP变为「10」点。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "空壳宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "292",
+        "pokedexText": "它是一种在土居忍士进化时，会神不知鬼不觉地出现在精灵球里的神奇宝可梦。",
+        "height": 0.8,
+        "weight": 1.2,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

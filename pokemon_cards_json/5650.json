@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5650,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4A6B68BF52B34EA4B4E99CCBB486CF40.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4A6B68BF52B34EA4B4E99CCBB486CF40.png",
+        "evolveText": "基础",
+        "cardName": "姆克儿",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "094/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P396",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "空中杂耍",
+                "featureDesc": "在这个回合，如果从自己的手牌使出了「养鸟人」的话，则这只宝可梦使用招式所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "锐利目光",
+                "abilityText": "选择自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "椋鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "396",
+        "pokedexText": "以庞大的群体在山野间飞来飞去，追捕虫宝可梦。叫声非常吵闹。",
+        "height": 0.3,
+        "weight": 2.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

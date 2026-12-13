@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1683,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2A7134FF00F044E99C69482412C24B36.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2A7134FF00F044E99C69482412C24B36.png",
+        "evolveText": "基础",
+        "cardName": "泥巴鱼",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "098/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P618",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "落雷",
+                "abilityText": "给自己的1只备战宝可梦，也造成10点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "麻麻陷阱",
+                "abilityText": "造成自己场上身上放置有伤害指示物的宝可梦数量×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "618",
+        "pokedexText": "皮肤坚硬，所以即使被相扑力士踩踏也照样淡定自如。释放电流时，会喜笑颜开。",
+        "height": 0.7,
+        "weight": 11.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

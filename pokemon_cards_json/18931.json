@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18931,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CC93332659CB411CB0A469EDB083AA21.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CC93332659CB411CB0A469EDB083AA21.png",
+        "evolveText": "1阶进化",
+        "cardName": "八爪武师",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "108/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P853",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈击",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "愤怒触手",
+                "abilityText": "这个招式，如果这只宝可梦身上放置有伤害指示物的话，则仅需1个【斗】能量便可使用。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "柔术宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0853",
+        "pokedexText": "全身都是肌肉。会用触手施展绞技，威力无与伦比。",
+        "height": 1.6,
+        "weight": 39.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

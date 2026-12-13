@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9346,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4609B94B2C304379B7F8D80DF078E11C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4609B94B2C304379B7F8D80DF078E11C.png",
+        "evolveText": "2阶进化",
+        "cardName": "洗翠 狙射树枭",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "071/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "6",
+        "yorenCode": "Y943",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "深嵌钩爪",
+                "abilityText": "造成放置于对手战斗宝可梦身上的伤害指示物数量×30点伤害。",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "直冲箭矢",
+                "abilityText": "给对手的1只宝可梦，造成80点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "箭羽宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "724",
+        "pokedexText": "为抵抗洗翠的严寒气候，羽毛的芯中含有空气，因而能够防寒。由此可见环境会对进化产生影响。",
+        "height": 1.6,
+        "weight": 37.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "pokemonType": "10",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1108,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B208EC73A8BB4ECAA02AAAD4BB0B5EA4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B208EC73A8BB4ECAA02AAAD4BB0B5EA4.png",
+        "evolveText": "1阶进化",
+        "cardName": "朽木妖",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "021/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P709",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "灵骚",
+                "abilityText": "查看对手的手牌，造成其中训练家张数×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "木角",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "老树宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "709",
+        "pokedexText": "据说会把毁坏森林者吃掉的宝可梦。对生活在森林中的生物们非常温柔。",
+        "height": 1.5,
+        "weight": 71.0,
+        "illustratorName": [
+            "Hiroyuki Yamamoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

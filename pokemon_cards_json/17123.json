@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17123,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CF76E64D4D874B02A37C45E66C44BAA9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CF76E64D4D874B02A37C45E66C44BAA9.png",
+        "evolveText": "1阶进化",
+        "cardName": "树林龟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "08 04/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P388",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "居合劈",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "甲壳冲撞",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-20」。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "树丛宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0388",
+        "pokedexText": "生活在森林中的水边。白天会去森林的外面，让甲壳上的树木晒晒阳光。",
+        "height": 1.1,
+        "weight": 97.0,
+        "illustratorName": [
+            "Uninori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

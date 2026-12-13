@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 509,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8570839D7AE44E3AA432FDD7F2D06F9B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8570839D7AE44E3AA432FDD7F2D06F9B.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 猫老大",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "078/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P053",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "装腔作势",
+                "abilityText": "这个招式的伤害，会被减少相当于对手的战斗宝可梦身上附有的能量数量×30点伤害的数值。",
+                "abilityDamage": "90-"
+            }
+        ],
+        "pokemonCategory": "暹罗猫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "053",
+        "pokedexText": "蔑视除自己之外的一切。喜欢突袭和夜袭等卑劣无耻的战法。",
+        "height": 1.1,
+        "weight": 33.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

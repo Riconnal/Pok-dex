@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22504,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F1DFA6FC5A674775BCB7571B78071446.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F1DFA6FC5A674775BCB7571B78071446.png",
+        "evolveText": "1阶进化",
+        "cardName": "龙头地鼠ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "049/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 270,
+        "attribute": "6",
+        "yorenCode": "Y1678",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "贯穿钻头",
+                "abilityText": "给对手身上放置有伤害指示物的1只备战宝可梦也造成60伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,6",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "岩石坠落",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

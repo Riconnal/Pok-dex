@@ -1,0 +1,47 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13810,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/750AB32D43D84F2582A4862EA10D4A94.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/750AB32D43D84F2582A4862EA10D4A94.png",
+        "evolveText": "V进化",
+        "cardName": "雷伊布VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "03 14/14",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/09/mf87r3dhJuXKiyGGiM6kuKveiNBYoNnZ.png",
+        "commodityCode": "CBB2C",
+        "rarity": "21",
+        "rarityText": "★★★",
+        "hp": 300,
+        "attribute": "4",
+        "yorenCode": "Y814",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极巨迅雷",
+                "abilityText": "给身上放置有伤害指示物的对手的1只备战宝可梦，也造成100点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "当宝可梦【VMAX】【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.2",
+                "commodityCode": "CBB2C"
+            }
+        ],
+        "pokemonType": "2",
+        "collectionFlag": 0
+    }
+}

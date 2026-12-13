@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4471,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF04BCB67CBC48A8884F0CD00C116B4D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF04BCB67CBC48A8884F0CD00C116B4D.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨钳螳螂",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "083/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P212",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "袭击",
+                "abilityText": "在这个回合，如果这只宝可梦从「飞天螳螂」进化而来的话，则追加造成90点伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "防守利爪",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "钳子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "212",
+        "pokedexText": "一旦将对方认定为敌人，就会用钢铁般坚硬的钳子持续殴打对方，直到其粉身碎骨。",
+        "height": 1.8,
+        "weight": 118.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

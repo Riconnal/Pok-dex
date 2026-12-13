@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6282,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/251B1D86088A4D38923B53A6E986CED4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/251B1D86088A4D38923B53A6E986CED4.png",
+        "evolveText": "2阶进化",
+        "cardName": "蜈蚣王",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "098/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "7",
+        "yorenCode": "P545",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒针",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "毒液冲击",
+                "abilityText": "如果对手的战斗宝可梦处于【中毒】状态的话，则追加造成120点伤害。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "巨蜈蚣宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "545",
+        "pokedexText": "以敏捷的动作穷追敌人，用头上的角进行攻击。在敌人毙命前绝不罢手。",
+        "height": 2.5,
+        "weight": 200.5,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

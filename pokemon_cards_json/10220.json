@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10220,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7B9D833B67A64B5F81B069E7F77FEF53.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7B9D833B67A64B5F81B069E7F77FEF53.png",
+        "evolveText": "基础",
+        "cardName": "毕力吉翁V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "068/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 200,
+        "attribute": "1",
+        "yorenCode": "Y1063",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "嫩叶之风",
+                "featureDesc": "只要这只宝可梦在场上，身上附有【草】能量的所有自己的宝可梦，不会陷入特殊状态，已经存在的特殊状态，也会全部恢复。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "绿宝石利刃",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Saki Hayashiro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

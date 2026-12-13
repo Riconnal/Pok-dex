@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18246,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/09B8CA7BCD5E4FA29E2998FD8F5F2462.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/09B8CA7BCD5E4FA29E2998FD8F5F2462.png",
+        "evolveText": "基础",
+        "cardName": "铁脖颈",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "030/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/yqIIR4IwIhp5XCgiSLSbdwWehPkFCybD.png",
+        "commodityCode": "CSVH4C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P0993",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "自动还击",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，将3个伤害指示物放置于使用了招式的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "爆破疾风",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0993",
+        "pokedexText": "古老的书籍中所记载的叫做铁脖颈的物体说不定就是这只宝可梦。",
+        "height": 1.3,
+        "weight": 111.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿",
+                "commodityCode": "CSVH4C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

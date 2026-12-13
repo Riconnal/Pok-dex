@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6616,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/919F2789930645C7B468CBA13427376E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/919F2789930645C7B468CBA13427376E.png",
+        "evolveText": "基础",
+        "cardName": "长毛狗V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "100/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "11",
+        "yorenCode": "Y717",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "再续獠牙",
+                "abilityText": "如果因为这个招式的伤害，对手的【基础】宝可梦【昏厥】的话，则多拿取1张奖赏卡。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "疯狂冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

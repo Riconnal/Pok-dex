@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3653,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A4372D24BAFB45AD9567431F6D153830.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A4372D24BAFB45AD9567431F6D153830.png",
+        "evolveText": "基础",
+        "cardName": "铁火辉夜",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "005/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/hPHjqyyHFsKURpyqNHFQmkk1EkL59E42.png",
+        "commodityCode": "CSMPhC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P797",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "月帆",
+                "abilityText": "这个招式，如果双方的剩余奖赏卡张数共计6张的话，则仅需1个【钢】能量便可使用。",
+                "abilityCost": "8,11,11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "发射宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "797",
+        "pokedexText": "究极异兽的一种。从２条手臂喷出气体烧毁森林的样子已被确认无疑。",
+        "height": 9.2,
+        "weight": 999.9,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 钢",
+                "commodityCode": "CSMPhC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

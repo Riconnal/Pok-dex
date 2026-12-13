@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19204,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/28AAEB785F6F43BE894150CCF529895F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/28AAEB785F6F43BE894150CCF529895F.png",
+        "evolveText": "基础",
+        "cardName": "角金鱼",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "014/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/ZTYtkmFEbLThafqWmJ9UJs8RhEyKTFOw.png",
+        "commodityCode": "CSVNC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "3",
+        "yorenCode": "P118",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "祭典乐舞",
+                "featureDesc": "如果场上有「祭典会场」的话，则这只宝可梦，可以连续使用2次拥有的招式。（如果第1次的招式令对手的战斗宝可梦【昏厥】的话，则在下一只对手的宝可梦被放于战斗场后，继续使用第2次招式。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "潮旋",
+                "abilityText": "抛掷1次硬币如果为正面，则选择对手战斗宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "金鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0118",
+        "pokedexText": "会优雅地摇摆背鳍、胸鳍和尾鳍，所以被称之为水中的舞者。",
+        "height": 0.6,
+        "weight": 15.0,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "北上乡专题包（5张装）",
+                "commodityCode": "CSVNC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

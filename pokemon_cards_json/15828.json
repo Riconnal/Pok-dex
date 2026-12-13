@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15828,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/54720166B74044C580909F91D0B793F6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/54720166B74044C580909F91D0B793F6.png",
+        "evolveText": "2阶进化",
+        "cardName": "叉字蝠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "087/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P169",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "疯狂回响",
+                "abilityText": "自己选择物品或支援者其中一种类型。在下一个对手的回合，对手无法从手牌使出被选择的类型的训练家。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "利刃之风",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "蝙蝠宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0169",
+        "pokedexText": "可以自由地控制４根翅膀振翅而飞。即使在狭窄的洞窟内也能保持速度飞来飞去。",
+        "height": 1.8,
+        "weight": 75.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

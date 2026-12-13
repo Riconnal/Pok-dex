@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21639,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B29F9847C0FC4BE5AE15D41316F8077B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B29F9847C0FC4BE5AE15D41316F8077B.png",
+        "evolveText": "基础",
+        "cardName": "莱希拉姆",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "008/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P643",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "镭射火焰",
+                "abilityText": "如果这只宝可梦身上附着了【雷】能量的话，则追加造成80伤害。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "白阳宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0643",
+        "pokedexText": "用火焰让世界燃烧殆尽的传说的宝可梦。会帮助构筑真实世界的人。",
+        "height": 3.2,
+        "weight": 330.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

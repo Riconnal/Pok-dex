@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2447,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E6AB0CFFADE845F68CE75B02451BC03B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E6AB0CFFADE845F68CE75B02451BC03B.png",
+        "evolveText": "基础",
+        "cardName": "雷丘&阿罗拉 雷丘GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "055/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 260,
+        "attribute": "4",
+        "yorenCode": "Y324",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "串联冲击",
+                "abilityText": "在这个回合，如果这只宝可梦从备战区被放于战斗场上的话，则追加造成80点伤害，并使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "80+"
+            },
+            {
+                "abilityName": "雷电骑行GX",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。如果追加附有2个【雷】能量的话，则追加造成100点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4,4,11,12",
+                "abilityDamage": "150+"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "pokemonType": "4|6",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

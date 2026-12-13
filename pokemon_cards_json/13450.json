@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13450,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/473BFED5DD62495BAF88D58D0776C9B4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/473BFED5DD62495BAF88D58D0776C9B4.png",
+        "evolveText": "1阶进化",
+        "cardName": "雨翅蛾",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "007/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P284",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恐慌花纹",
+                "abilityText": "抛掷硬币直到出现反面，在不看正面的前提下，选择与出现正面次数相同数量的对手的手牌，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "虫鸣",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "眼珠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0284",
+        "pokedexText": "能用４根翅膀浮在空中，并前后左右自由地飞来飞去。",
+        "height": 0.8,
+        "weight": 3.6,
+        "illustratorName": [
+            "Haru Akasaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

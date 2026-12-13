@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10140,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3FB7E664D76C4CC09DBC6688A5DA0D35.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3FB7E664D76C4CC09DBC6688A5DA0D35.png",
+        "evolveText": "V进化",
+        "cardName": "一击武道熊师VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "021/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/08/14/M2Q429435mnyEhHYmS9nA8opMe7ANx9L.png",
+        "commodityCode": "CS5.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 330,
+        "attribute": "6",
+        "yorenCode": "Y734",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "正拳突刺",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            },
+            {
+                "abilityName": "超极巨夺命一击",
+                "abilityText": "将附着于这只宝可梦身上的能量，全部放于弃牌区。这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。",
+                "abilityCost": "6,6,6,11",
+                "abilityDamage": "270"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第二弹",
+                "commodityCode": "CS5.1C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

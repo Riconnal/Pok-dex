@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10163,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/32F6745200764F97884F0C52DAC2470D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/32F6745200764F97884F0C52DAC2470D.png",
+        "evolveText": "2阶进化",
+        "cardName": "水晶灯火灵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "011/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "2",
+        "yorenCode": "P609",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "放火烧山",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。将对手牌库上方的3张卡牌放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "引诱宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "609",
+        "pokedexText": "住在古老的洋楼里。诡异地摇晃手臂上的火焰，以此来催眠对手。",
+        "height": 1.0,
+        "weight": 34.3,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

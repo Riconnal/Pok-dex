@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22491,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/25FD9CC7330745D194406F064D5E0B58.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/25FD9CC7330745D194406F064D5E0B58.png",
+        "evolveText": "基础",
+        "cardName": "雷电云",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "036/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P642",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "充电",
+                "abilityText": "选择自己牌库中的1张「基本【雷】能量」，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "灾难伏特",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "雷击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0642",
+        "pokedexText": "在雷电云经过的土地上，残留着落雷造成的无数焦黑的痕迹。",
+        "height": 1.5,
+        "weight": 61.0,
+        "illustratorName": [
+            "hncl"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

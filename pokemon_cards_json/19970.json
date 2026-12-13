@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19970,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/067ADAC63E3346D0A810B1599E4D6110.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/067ADAC63E3346D0A810B1599E4D6110.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的操陷蛛",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "019/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "Y1571",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "充能",
+                "featureDesc": "在自己的回合可以使用1次。选择自己弃牌区中的1张基本能量，附着于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火箭突进",
+                "abilityText": "造成自己场上的「火箭队的宝可梦」数量×30伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0918",
+        "pokedexText": "用丝线吸附在树枝或天花板上无声无息地行动。会在自己被发现之前将猎物打倒。",
+        "height": 1.0,
+        "weight": 16.5,
+        "illustratorName": [
+            "Taiga Kasai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

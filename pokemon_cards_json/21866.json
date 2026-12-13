@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21866,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/097F854C0E92419D870A34838561BDB1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/097F854C0E92419D870A34838561BDB1.png",
+        "evolveText": "基础",
+        "cardName": "破破袋",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "377/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/13/dDv2Mkfxrt9r8Rs97A99FQQQbvMFZ9jj.png",
+        "commodityCode": "MISSION10",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P568",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瓦斯包围",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "毒液一击",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "垃圾袋宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0568",
+        "pokedexText": "喜欢不卫生的地方。如果不及时清理家里的垃圾，破破袋就会过来居住。",
+        "height": 0.6,
+        "weight": 31.0,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第十弹",
+                "commodityCode": "MISSION10"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

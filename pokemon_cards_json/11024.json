@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11024,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FB15CC2EA70643BAB3E5B0E6DD9859AA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FB15CC2EA70643BAB3E5B0E6DD9859AA.png",
+        "evolveText": "V进化",
+        "cardName": "未知图腾VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "090/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 250,
+        "attribute": "5",
+        "yorenCode": "Y1165",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三重力量",
+                "abilityText": "抛掷3次硬币，造成正面次数×70点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "70×"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "星耀暗号",
+                "desc": "这只宝可梦，在离开场上之前都拥有效果为「对手场上所有宝可梦的弱点，变为【超】属性。」的特性。［弱点按「×2」计算。］[对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "11,11,11"
+            }
+        ]
+    }
+}

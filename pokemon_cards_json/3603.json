@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3603,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6C5F5684181E4DABB93EC89B863A5846.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6C5F5684181E4DABB93EC89B863A5846.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴鲤龙GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "003/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/J7H7Zq2pvrcR0QfWheM5wzD2pSvIrAEg.png",
+        "commodityCode": "CSMPiC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 240,
+        "attribute": "3",
+        "yorenCode": "Y453",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "攀瀑",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "龙之灾厄",
+                "abilityText": "如果场上有竞技场的话，则追加造成100点伤害。然后，将该竞技场放于弃牌区。",
+                "abilityCost": "3,11,11,11,11",
+                "abilityDamage": "100+"
+            },
+            {
+                "abilityName": "恐怖风暴GX",
+                "abilityText": "将附着于对手场上所有宝可梦身上的能量各1个，放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 奖赏包",
+                "commodityCode": "CSMPiC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

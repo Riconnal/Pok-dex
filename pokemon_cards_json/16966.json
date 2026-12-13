@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16966,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/50C145E2B4D94274BC110C737EB88E6A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/50C145E2B4D94274BC110C737EB88E6A.png",
+        "evolveText": "1阶进化",
+        "cardName": "陆地水母ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "128/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/hxaNb6SBtkyB6PeWxN2k5d8IZGS7dhpd.png",
+        "commodityCode": "PROMOSVEVENT01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 270,
+        "attribute": "1",
+        "yorenCode": "Y1330",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "守护菌丝",
+                "featureDesc": "只要这只宝可梦在场上，身上附着了能量的自己所有的宝可梦，不会受到对手宝可梦所使用的招式的效果影响。（已经受到的效果，不会消失。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "聚落突进",
+                "abilityText": "追加造成自己备战区中附着了【草】能量的宝可梦数量×40伤害。",
+                "abilityCost": "1,1",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第一弹",
+                "commodityCode": "PROMOSVEVENT01"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

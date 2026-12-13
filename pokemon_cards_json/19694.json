@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19694,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/941FEF95D0154501BE2AD88D8F6A6BD1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/941FEF95D0154501BE2AD88D8F6A6BD1.png",
+        "evolveText": "1阶进化",
+        "cardName": "青铜钟",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "121/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P437",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "守护之钟",
+                "featureDesc": "只要这只宝可梦在场上，自己所有的宝可梦，受到对手宝可梦的招式的伤害「-10」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "铜钟宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0437",
+        "pokedexText": "打开通往其他世界的洞，然后就会从那里降下雨来。因此被叫做丰收之神。",
+        "height": 1.3,
+        "weight": 187.0,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

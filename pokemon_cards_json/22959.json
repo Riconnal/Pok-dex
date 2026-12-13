@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22959,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2310508D78A44A3CAF8B1B9FC788CA0D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2310508D78A44A3CAF8B1B9FC788CA0D.png",
+        "evolveText": "1阶进化",
+        "cardName": "胖嘟嘟ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "170/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 270,
+        "attribute": "5",
+        "yorenCode": "Y1684",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "海之咒术",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手无法从手牌使出「物品」，也无法使出「宝可梦道具」放于宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "力量压制",
+                "abilityText": "如果身上附着的能量比使用这个招式所需能量多2个的话，则追加造成80伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Narano"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

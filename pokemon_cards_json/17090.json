@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17090,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D51C1A119664A9791BE33853E8CB827.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D51C1A119664A9791BE33853E8CB827.png",
+        "evolveText": "基础",
+        "cardName": "凯罗斯",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "03 06/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "20",
+        "rarityText": "★★",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P127",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "缓慢咀嚼",
+                "abilityText": "将这只宝可梦身上附着的能量，全部放于弃牌区。在下一个对手的回合结束时，受到这个招式影响的宝可梦会【昏厥】。",
+                "abilityCost": "1,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "怪力角击",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "锹形虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0127",
+        "pokedexText": "同类之间以角的成色划分等级。一只凯罗斯的角越粗越结实，它就越受异性欢迎。",
+        "height": 1.5,
+        "weight": 55.0,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

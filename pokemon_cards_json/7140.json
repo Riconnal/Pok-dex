@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7140,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E04ED087C4314083A70057FD45E18153.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E04ED087C4314083A70057FD45E18153.png",
+        "evolveText": "1阶进化",
+        "cardName": "焚焰蚣",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "012/053",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/16/17/jq5CI4weRzGsQMFdkHM9pWbY3CDtLRZH.png",
+        "commodityCode": "CS2DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P851",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吐火",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "发热宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "851",
+        "pokedexText": "性格极具攻击性。危险的不只是它烧烫的身体，大大的獠牙也锐利无比。",
+        "height": 3.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌 家庭组合",
+                "commodityCode": "CS2DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

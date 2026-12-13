@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20181,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6287425A25474615A191F4128CDEB023.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6287425A25474615A191F4128CDEB023.png",
+        "evolveText": "2阶进化",
+        "cardName": "奥利瓦ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "230/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 310,
+        "attribute": "1",
+        "yorenCode": "Y1572",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "油之机关枪",
+                "abilityText": "选择6次对手的宝可梦，给被选择的所有宝可梦在不计算弱点、抗性的前提下造成被选择次数×20伤害。（同1只宝可梦可以选择多次。）",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "芳香射击",
+                "abilityText": "恢复这只宝可梦的全部特殊状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

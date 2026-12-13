@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10028,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CEEF5ADEA41541B692A0F10D5DF5CC49.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CEEF5ADEA41541B692A0F10D5DF5CC49.png",
+        "evolveText": "基础",
+        "cardName": "卡比兽",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "093/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "11",
+        "yorenCode": "P143",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "挡道",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手的战斗宝可梦，无法撤退。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "瘫倒",
+                "abilityText": "使这只宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "瞌睡宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "143",
+        "pokedexText": "每天不吃上４００公斤的食物心里就不畅快。吃饱了就会开始睡觉。",
+        "height": 2.1,
+        "weight": 460.0,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

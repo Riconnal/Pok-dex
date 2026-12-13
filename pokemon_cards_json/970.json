@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 970,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/02013B9F46A847D2B42BE16F758E07CD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/02013B9F46A847D2B42BE16F758E07CD.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 六尾",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "003/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P037",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "指路",
+                "abilityText": "将自己牌库中最多2张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "雪花冰",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "037",
+        "pokedexText": "会喷出零下５０度的冷气。阿罗拉的老人也会用凯欧凯欧这个过去的名字称呼它。",
+        "height": 0.6,
+        "weight": 9.9,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

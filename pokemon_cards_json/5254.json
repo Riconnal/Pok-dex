@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5254,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D41C1D9E40164554AD7020AF62DE20ED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D41C1D9E40164554AD7020AF62DE20ED.png",
+        "evolveText": "基础",
+        "cardName": "掘掘兔",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "071/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 40,
+        "attribute": "11",
+        "yorenCode": "P659",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "疯狂派对",
+                "abilityText": "造成自己弃牌区中，拥有招式「疯狂派对」的宝可梦的数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "挖洞宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "659",
+        "pokedexText": "擅长用耳朵挖洞。只需一个晚上就能挖出深至地下１０米的巢穴。",
+        "height": 0.4,
+        "weight": 5.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

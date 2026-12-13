@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19558,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4CC09448B25A4E6988363293B71EEF61.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4CC09448B25A4E6988363293B71EEF61.png",
+        "evolveText": "1阶进化",
+        "cardName": "叶伊布ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "221/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 270,
+        "attribute": "1",
+        "yorenCode": "Y1555",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "绿叶风暴",
+                "abilityText": "造成对手所有宝可梦身上附着的能量数量×60伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "60×"
+            },
+            {
+                "abilityName": "苔纹玛瑙",
+                "abilityText": "将自己所有备战宝可梦的HP，各回复「100」。",
+                "abilityCost": "1,2,3",
+                "abilityDamage": "230"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Jiro Sasumo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

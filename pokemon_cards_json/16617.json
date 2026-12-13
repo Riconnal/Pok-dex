@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16617,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/204729EA1AF14B53827F4E643AAB357E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/204729EA1AF14B53827F4E643AAB357E.png",
+        "evolveText": "1阶进化",
+        "cardName": "叶伊布",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "020/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P470",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "新叶之恩",
+                "abilityText": "选择自己手牌中的1张「基本【草】能量」，附着于备战宝可梦身上。然后，回复被附着能量的宝可梦的全部HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "新绿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0470",
+        "pokedexText": "越是年幼的叶伊布，越是有冲鼻的青草香味。年老后就变成好像落叶的味道。",
+        "height": 1.0,
+        "weight": 25.5,
+        "illustratorName": [
+            "Kuroimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

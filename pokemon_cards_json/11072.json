@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11072,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CAD32C37FD104F059BA16F40EAFFF150.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CAD32C37FD104F059BA16F40EAFFF150.png",
+        "evolveText": "基础",
+        "cardName": "多边兽",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "057/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P137",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "多维运算",
+                "abilityText": "查看自己或者对手牌库上方4张卡牌，以任意顺序重新排列，放回牌库上方。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "137",
+        "pokedexText": "它是世界上第一个由程序编成的人工宝可梦。运用最先进的科技制成。",
+        "height": 0.8,
+        "weight": 36.5,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

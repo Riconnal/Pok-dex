@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16195,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4B2FAECA62164B43B2DC9005F9F19E89.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4B2FAECA62164B43B2DC9005F9F19E89.png",
+        "evolveText": "1阶进化",
+        "cardName": "怖纳噬草",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "029/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P0947",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "杂草精神",
+                "featureDesc": "这只宝可梦的最大HP，会因为每张对手已经获得的奖赏卡而「+50」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "强力尖刺",
+                "abilityText": "抛掷与这只宝可梦身上附着的能量数量相同次数的硬币，造成正面次数×80伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "80×"
+            }
+        ],
+        "pokemonCategory": "滚草宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0947",
+        "pokedexText": "会在干燥地带流浪。有极低的概率会大量出现，把一座城镇塞得满满当当。",
+        "height": 1.2,
+        "weight": 6.0,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

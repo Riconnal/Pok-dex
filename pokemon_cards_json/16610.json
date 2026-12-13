@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16610,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DC5896FF39DB4266B18E91E764B8979B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DC5896FF39DB4266B18E91E764B8979B.png",
+        "evolveText": "2阶进化",
+        "cardName": "狡猾天狗",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "012/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P275",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "驱逐龙卷风",
+                "abilityText": "选择对手3只备战宝可梦。然后，将未选择的对手所有的备战宝可梦，以及放于其身上的所有卡牌，放回对手牌库并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "能量环",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放回手牌。",
+                "abilityCost": "11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "邪恶宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0275",
+        "pokedexText": "过去被敬畏为森林之神的宝可梦。有着读取对手想法并抢先一步行动的能力。",
+        "height": 1.3,
+        "weight": 59.6,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

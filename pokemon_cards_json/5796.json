@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5796,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/39C3E94A807C4BF2ADC48087DEB200B0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/39C3E94A807C4BF2ADC48087DEB200B0.png",
+        "evolveText": "基础",
+        "cardName": "胡地V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "125/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 190,
+        "attribute": "5",
+        "yorenCode": "Y634",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "意念汤匙",
+                "abilityText": "将3个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "意志控制者",
+                "abilityText": "造成对手手牌张数×30点伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "30×"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

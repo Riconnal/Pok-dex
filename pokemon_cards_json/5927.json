@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5927,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AC55D18E98E34C4FB2F891CC1FA1BF5E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AC55D18E98E34C4FB2F891CC1FA1BF5E.png",
+        "evolveText": "基础",
+        "cardName": "啃果虫",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "051/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 40,
+        "attribute": "1",
+        "yorenCode": "P840",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续滚动",
+                "abilityText": "抛掷硬币直到出现反面，追加造成正面次数×30点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "苹果居宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "840",
+        "pokedexText": "终其一生都在苹果里度过。遇到天敌鸟宝可梦时，会装成苹果保护自己。",
+        "height": 0.2,
+        "weight": 0.5,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

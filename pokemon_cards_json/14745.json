@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14745,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/945B03F51A084B2FB6D84B51A63EDC9A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/945B03F51A084B2FB6D84B51A63EDC9A.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌贼王",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "088/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P687",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "精神视界",
+                "featureDesc": "在自己的回合可以使用1次。查看对手牌库上方1张卡牌，再放回原处。然后，查看自己牌库上方1张卡牌，再放回原处。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "催眠光线",
+                "abilityText": "令对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "倒转宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0687",
+        "pokedexText": "据说那些能够改变历史的重大事件其实都和乌贼王的催眠能力有关。",
+        "height": 1.5,
+        "weight": 47.0,
+        "illustratorName": [
+            "Nelnal"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

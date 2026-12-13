@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18877,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/977557A7BA474634A204E33975AC14AC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/977557A7BA474634A204E33975AC14AC.png",
+        "evolveText": "基础",
+        "cardName": "润水鸭",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "048/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P0912",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "燕返",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "小鸭宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0912",
+        "pokedexText": "脚力之强，即使在水流湍急的河川也能自在游动。爱干净，性格有些顽固。",
+        "height": 0.5,
+        "weight": 6.1,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

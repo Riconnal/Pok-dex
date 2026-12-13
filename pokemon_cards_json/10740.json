@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10740,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CF9F5B6C22C141B2B679D1CFA108B027.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CF9F5B6C22C141B2B679D1CFA108B027.png",
+        "evolveText": "V进化",
+        "cardName": "爆香猿VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "155/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 260,
+        "attribute": "2",
+        "yorenCode": "Y1117",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火球狂热",
+                "abilityText": "若希望，可将自己牌库上方最多5张卡牌放于弃牌区。然后，追加造成其张数×40点伤害。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "nagano"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "余烬星耀",
+                "desc": "造成自己弃牌区中能量张数×30点伤害。[对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "2",
+                "damage": "30×"
+            }
+        ]
+    }
+}

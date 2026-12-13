@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7853,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D459F3805B5644028FD705EDA98EEA2B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D459F3805B5644028FD705EDA98EEA2B.png",
+        "evolveText": "基础",
+        "cardName": "帝牙卢卡",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "099/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "10",
+        "yorenCode": "P483",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "时间扭转",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的「宝可梦V」，无法使用招式。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "5,8,8,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "pokemonCategory": "时间宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "483",
+        "pokedexText": "拥有操纵时间的力量，在神奥地区的神话里被描述成神。",
+        "height": 5.4,
+        "weight": 683.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

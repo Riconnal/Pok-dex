@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10947,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/14C6C213839249CBBBDB0DA6A1C2A922.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/14C6C213839249CBBBDB0DA6A1C2A922.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 六尾V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "013/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 190,
+        "attribute": "3",
+        "yorenCode": "Y1158",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "苍白坠击",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦V」的话，则追加造成50点伤害。",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "冰霜粉碎",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

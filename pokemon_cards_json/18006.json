@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18006,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4359FB7969634FADB5136E515B9FB567.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4359FB7969634FADB5136E515B9FB567.png",
+        "evolveText": "2阶进化",
+        "cardName": "巨锻匠ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "004/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Dfsg0PshlXwbrZ1Ywi837AgBBn07nY1w.png",
+        "commodityCode": "CSVH4pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 300,
+        "attribute": "5",
+        "yorenCode": "Y1198",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大锤",
+                "abilityText": "造成自己手牌张数×30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "粉碎压制",
+                "abilityText": "这个招式的伤害，不计算对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "takuyoa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 奖赏包",
+                "commodityCode": "CSVH4pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

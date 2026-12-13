@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9308,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EE04A5A895B2478080128A8B2EB118B2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EE04A5A895B2478080128A8B2EB118B2.png",
+        "evolveText": "1阶进化",
+        "cardName": "浮潜鼬",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "033/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P419",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "浮起",
+                "abilityText": "选择自己弃牌区中最多2张物品，在给对手看过之后，加入手牌。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "海鼬宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "419",
+        "pokedexText": "在追逐水中猎物的过程中，浮囊变得发达了。可以像橡皮船一样让人乘坐。",
+        "height": 1.1,
+        "weight": 33.5,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

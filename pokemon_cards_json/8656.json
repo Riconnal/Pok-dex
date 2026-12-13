@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8656,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/257FF212444E45DAB7FE0E737AC694E0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/257FF212444E45DAB7FE0E737AC694E0.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 迭失板",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "231/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P867",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "怨恨石板",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手「宝可梦【VMAX】」的招式的伤害时，将与受到的伤害数值相同的伤害指示物，放置于使用了招式的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "能量压制",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "怨念宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "867",
+        "pokedexText": "绝对不能触摸它影子般的身体，否则它会让你看到印刻在它画中的恐怖记忆。",
+        "height": 1.6,
+        "weight": 66.6,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

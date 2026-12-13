@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18041,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7FFD0DAE66304FFDAAB8F48EC10A93DD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7FFD0DAE66304FFDAAB8F48EC10A93DD.png",
+        "evolveText": "基础",
+        "cardName": "帕底亚 肯泰罗",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "025/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "Y1245",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "格挡重压",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的【基础】宝可梦，无法使用招式。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "暴牛宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0128",
+        "pokedexText": "特征是厚实有力的肌肉以及粗鲁暴躁的性格。这种样子被称为斗战种。",
+        "height": 1.4,
+        "weight": 115.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

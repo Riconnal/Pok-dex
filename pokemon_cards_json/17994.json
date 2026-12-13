@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17994,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D6C2095E8BA445C08993311E3414F9DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D6C2095E8BA445C08993311E3414F9DE.png",
+        "evolveText": "基础",
+        "cardName": "妙蛙种子",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "001/30th-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/03/10/JDkMlms2Jjz4NZBPOdu3kJVa1qGbe4M9.png",
+        "commodityCode": "30th-P-01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P001",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "寄生种子",
+                "abilityText": "回复这只宝可梦「10」HP。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "种子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0001",
+        "pokedexText": "从出生的时候开始，背上就有一颗植物种子。这颗种子会渐渐长大。",
+        "height": 0.7,
+        "weight": 6.9,
+        "illustratorName": [
+            "Saboteri"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30周年庆典 最初的伙伴特别插画闪卡套装 Vol.1",
+                "commodityCode": "30th-P-01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

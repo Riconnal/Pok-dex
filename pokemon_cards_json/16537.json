@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16537,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/309F05031278439188180E347534F405.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/309F05031278439188180E347534F405.png",
+        "evolveText": "1阶进化",
+        "cardName": "大炭车",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "128/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P838",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "弹飞",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成40伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "岩石粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0838",
+        "pokedexText": "只要情绪激昂起来，体内的温度就会上升，会一边喷出火焰一边匆忙地奔跑。",
+        "height": 1.1,
+        "weight": 78.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

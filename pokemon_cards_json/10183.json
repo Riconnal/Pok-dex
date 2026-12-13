@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10183,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3C24D3F636714D378A6DCE1D61D7DE40.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3C24D3F636714D378A6DCE1D61D7DE40.png",
+        "evolveText": "1阶进化",
+        "cardName": "梦妖魔",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "031/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P429",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "怨恨符咒",
+                "featureDesc": "这只宝可梦在HP为全满的状态下，受到对手宝可梦的招式的伤害而【昏厥】时，给使用了招式的宝可梦身上放置8个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "不祥歌声",
+                "abilityText": "给对手的所有宝可梦身上，各放置2个伤害指示物。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "魔法宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "429",
+        "pokedexText": "会吟诵诅咒的语言，让对方极度头疼，或是看到恐怖的幻觉，深受折磨。",
+        "height": 0.9,
+        "weight": 4.4,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

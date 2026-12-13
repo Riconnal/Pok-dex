@@ -1,0 +1,47 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21855,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/00BEB31FD24F4529B974BD3F81E2F2C6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/00BEB31FD24F4529B974BD3F81E2F2C6.png",
+        "evolveText": "1阶进化",
+        "cardName": "月亮伊布ex",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "029/30th-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/15/09/Xa1anJmRxM28JDIwjogX6YabSg8DNT5y.png",
+        "commodityCode": "30thSCZSLH",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 270,
+        "attribute": "7",
+        "yorenCode": "Y1561",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "月光之爪",
+                "abilityText": "如果对手的战斗宝可梦身上放置有伤害指示物的话，则追加造成140伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "REND"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收藏展示礼盒 太阳伊布ex&月亮伊布ex",
+                "commodityCode": "30thSCZSLH"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

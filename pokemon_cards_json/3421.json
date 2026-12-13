@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3421,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1E5E0C02F6784F4F9EF5F2CADD54FE79.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1E5E0C02F6784F4F9EF5F2CADD54FE79.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷伊布",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "015/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "4",
+        "yorenCode": "P135",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "高速声援",
+                "featureDesc": "只要这只宝可梦在场上，自己场上的从「伊布」进化而来的「宝可梦GX」使用招式所需能量，各减少1个【无】能量。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "伏特头击",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "雷宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "135",
+        "pokedexText": "肺中有能产生电力的器官。从它的吐息中，能听到里面混杂着噼里啪啦的电流声。",
+        "height": 0.8,
+        "weight": 24.5,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

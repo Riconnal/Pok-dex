@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19244,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C5CF9DAAB3044175B8B6327A6039EA48.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C5CF9DAAB3044175B8B6327A6039EA48.png",
+        "evolveText": "1阶进化",
+        "cardName": "恰雷姆ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "267/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/10/9L5ubPJMBi4ZdJlrevOrgikNJ6VaNPCp.png",
+        "commodityCode": "PROMOSVEVENT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 260,
+        "attribute": "6",
+        "yorenCode": "Y1451",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "气功压",
+                "abilityText": "在对手战斗宝可梦身上放置伤害指示物，直到其剩余HP变为「50」为止。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "瑜伽踢",
+                "abilityText": "这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Yamashita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第三弹",
+                "commodityCode": "PROMOSVEVENT03"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

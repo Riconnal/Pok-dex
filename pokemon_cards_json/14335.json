@@ -1,0 +1,48 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14335,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/644D745D402D4F7993ADD7B457D0CFA7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/644D745D402D4F7993ADD7B457D0CFA7.png",
+        "evolveText": "基础",
+        "cardName": "老翁龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "096/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P780",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆鳞",
+                "abilityText": "追加造成这只宝可梦身上放置的伤害指示物数量×10伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "悠游宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0780",
+        "pokedexText": "心地善良爱亲近人，但只要生气就会刮起强风吹倒一切。",
+        "height": 3.0,
+        "weight": 185.0,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

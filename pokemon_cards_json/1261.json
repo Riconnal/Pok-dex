@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1261,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A3BAE450725040098AA3B6EC21088BD3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A3BAE450725040098AA3B6EC21088BD3.png",
+        "evolveText": "基础",
+        "cardName": "帝牙卢卡",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "174/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P483",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "时间削退",
+                "abilityText": "从对手的已经进化的战斗宝可梦身上，移除1张「进化卡」使其退化。将被移除的卡牌，放回对手的手牌。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "力量爆破",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "8,8,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "时间宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "483",
+        "pokedexText": "拥有操纵时间的力量，在神奥地区的神话里被描述成神。",
+        "height": 5.4,
+        "weight": 683.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

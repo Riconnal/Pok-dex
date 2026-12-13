@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18724,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B13D12D2E4EE4DBAA6BA7A63DB2CB463.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B13D12D2E4EE4DBAA6BA7A63DB2CB463.png",
+        "evolveText": "基础",
+        "cardName": "咕咕",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "154/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P163",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三刺击",
+                "abilityText": "抛掷3次硬币，造成正面次数×10伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "猫头鹰宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0163",
+        "pokedexText": "因为它能够准确报时，所以在某些国家它被当成通晓世界真理的智慧之神。",
+        "height": 0.7,
+        "weight": 21.2,
+        "illustratorName": [
+            "Yukihiro Tada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

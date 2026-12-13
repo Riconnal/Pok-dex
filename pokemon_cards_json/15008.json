@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15008,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F29A1913F300430796310EFEC0DEA4EF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F29A1913F300430796310EFEC0DEA4EF.png",
+        "evolveText": "基础",
+        "cardName": "阿勃梭鲁",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "083/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P359",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抽取感知",
+                "abilityText": "从牌库上方抽取卡牌，直到自己的手牌变为5张为止。若希望，在抽取卡牌前，可将任意数量的自己的手牌放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "强化之刃",
+                "abilityText": "如果这只宝可梦身上放有「宝可梦道具」的话，则追加造成60伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "灾祸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0359",
+        "pokedexText": "由于拥有感知危险的能力，因此它被人们误解为是会招来灾祸的宝可梦。",
+        "height": 1.2,
+        "weight": 47.0,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

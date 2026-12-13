@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4877,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6B6CF9D479F1451EB8E972C21719983D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6B6CF9D479F1451EB8E972C21719983D.png",
+        "evolveText": "基础",
+        "cardName": "巨石丁",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "174/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P874",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "百万吨重踢",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "力量压制",
+                "abilityText": "如果比起使用这个招式的所需能量，身上多附有1个能量的话，则追加造成60点伤害。",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "巨石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "874",
+        "pokedexText": "伫立在大草原里，每天眺望着日升日落。擅长强而有力的踢技。",
+        "height": 2.5,
+        "weight": 520.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

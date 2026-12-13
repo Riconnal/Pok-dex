@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8349,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B47FC5FEEDBE465C9323353BB0204896.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B47FC5FEEDBE465C9323353BB0204896.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 急冻鸟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "021/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "Y887",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "冷酷充能",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。选择自己手牌中最多2张【超】能量，附着于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神镭射",
+                "abilityText": "将附着于这只宝可梦身上的【超】能量，全部放于弃牌区，给对手的1只宝可梦，造成120点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "冷酷宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "144",
+        "pokedexText": "拥有急冻鸟之名的宝可梦。发射出的光束能让对方的身体像结冰一样失去自由。",
+        "height": 1.7,
+        "weight": 50.9,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

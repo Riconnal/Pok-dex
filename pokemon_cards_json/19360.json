@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19360,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E5D73D0DC2BD415D8923A8368307DC4D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E5D73D0DC2BD415D8923A8368307DC4D.png",
+        "evolveText": "1阶进化",
+        "cardName": "火伊布ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "023/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 270,
+        "attribute": "2",
+        "yorenCode": "Y1556",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "燃烧充能",
+                "abilityText": "选择自己牌库中最多2张基本能量，附着于自己的1只宝可梦身上。并重洗牌库。",
+                "abilityCost": "2,11",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "红玉髓",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "2,3,4",
+                "abilityDamage": "280"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

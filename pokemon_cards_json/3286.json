@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3286,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/23DFFE93C3F54000AB787F1A102BA9D1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/23DFFE93C3F54000AB787F1A102BA9D1.png",
+        "evolveText": "基础",
+        "cardName": "花岩怪",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "055/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P442",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "积怨",
+                "featureDesc": "在自己的回合可以使用1次。给这只宝可梦身上放置1个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "苦闷呐喊",
+                "abilityText": "追加造成放置于这只宝可梦身上的伤害指示物数量×30点伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "封印宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "442",
+        "pokedexText": "１０８个魂魄聚集在一起生成的宝可梦。被绑缚在楔石的裂缝里。",
+        "height": 1.0,
+        "weight": 108.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14855,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1F8403DDF20B4D9E9B7EE009F4CCF2BD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1F8403DDF20B4D9E9B7EE009F4CCF2BD.png",
+        "evolveText": "基础",
+        "cardName": "灯笼鱼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "040/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P170",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "照耀",
+                "abilityText": "查看自己牌库上方1张卡牌，再放回原处。若希望，可将那张卡牌放回牌库下方。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "小型电击",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "琵琶鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0170",
+        "pokedexText": "在黑暗的海底，触手上不断闪烁着的光是它们唯一的通信手段。",
+        "height": 0.5,
+        "weight": 12.0,
+        "illustratorName": [
+            "yuu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21909,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9FDE1BAF07E0455FAC8D93DAAAF3C4B5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9FDE1BAF07E0455FAC8D93DAAAF3C4B5.png",
+        "evolveText": "1阶进化",
+        "cardName": "随风球",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "392/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/5jzmpowgK8i3zXKwqvteHNnHizsrchhT.png",
+        "commodityCode": "PROMOSVEVENT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P426",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥之风",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "气球回转",
+                "abilityText": "将这只宝可梦以及放于其身上的全部的卡牌放回手牌。",
+                "abilityCost": "5,5",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "热气球宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0426",
+        "pokedexText": "会在体内制造或是吐出气体，以此来调节飞在空中的高度。",
+        "height": 1.2,
+        "weight": 15.0,
+        "illustratorName": [
+            "Shimaris Yukichi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第五弹",
+                "commodityCode": "PROMOSVEVENT05"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

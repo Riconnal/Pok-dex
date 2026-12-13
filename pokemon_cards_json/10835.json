@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10835,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/393E3FEDE2594F82AFCF5E7DEBD4A28C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/393E3FEDE2594F82AFCF5E7DEBD4A28C.png",
+        "evolveText": "基础",
+        "cardName": "大奶罐",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "101/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P241",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "奇迹身躯",
+                "featureDesc": "这只宝可梦，不会受到对手「宝可梦【V】」的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "踢散",
+                "abilityText": "追加造成对手备战宝可梦数量×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "奶牛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "241",
+        "pokedexText": "能挤出营养十足的鲜奶，因此从很久以前开始就一直支持着人类和宝可梦的生活。",
+        "height": 1.2,
+        "weight": 75.5,
+        "illustratorName": [
+            "saino misaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

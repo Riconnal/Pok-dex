@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21179,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1AEF87AF2BBA4F708047ED60A9FEF44F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1AEF87AF2BBA4F708047ED60A9FEF44F.png",
+        "evolveText": "1阶进化",
+        "cardName": "龙头地鼠",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "033/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P530",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "挖洞利爪",
+                "abilityText": "将对手牌库上方1张卡牌放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "粉碎钻",
+                "abilityText": "如果自己的备战区中有【钢】宝可梦的话，则追加造成80伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "地底宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0530",
+        "pokedexText": "进化成钢的钻头拥有穿透铁板的破坏力。在隧道工程里非常活跃。",
+        "height": 0.7,
+        "weight": 40.4,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

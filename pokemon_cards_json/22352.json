@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22352,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/82D703233D2649B181F7E4C9A3D91669.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/82D703233D2649B181F7E4C9A3D91669.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 椰蛋树",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "036/30th-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/bPde7s9bOyp2QYd94rfWXKEpoGoPDMJl.png",
+        "commodityCode": "PROMO21",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P103",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "枝繁叶茂",
+                "featureDesc": "如果这只宝可梦身上附着了6个及以上【草】能量的话，则这只宝可梦的最大HP「+250」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超级吸取",
+                "abilityText": "‌回复这只宝可梦「50」HP。",
+                "abilityCost": "1,11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "椰子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0103",
+        "pokedexText": "悠然惬意地长大之后，它便不再需要原来的精神力量，沉睡于体内的龙之力量已经觉醒。",
+        "height": 10.9,
+        "weight": 415.6,
+        "illustratorName": [
+            "yuu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡 朱&紫",
+                "commodityCode": "PROMO21"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

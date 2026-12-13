@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17469,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E49BCA2AA3094AED8234C222CD071433.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E49BCA2AA3094AED8234C222CD071433.png",
+        "evolveText": "基础",
+        "cardName": "飘飘雏",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "092/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "5",
+        "yorenCode": "P0955",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "跃起躲避",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害和效果影响。",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "褶边宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0955",
+        "pokedexText": "会在荒地跑来跑去来度过时间。如果最喜欢的树果被拿走，就会穷追不舍地展开报复。",
+        "height": 0.2,
+        "weight": 1.5,
+        "illustratorName": [
+            "buchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

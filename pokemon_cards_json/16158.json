@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16158,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5E70D6FBA5664A398F1C1A9D1C664BD7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5E70D6FBA5664A398F1C1A9D1C664BD7.png",
+        "evolveText": "基础",
+        "cardName": "密勒顿",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "123/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/12/02/10/0Kcap2EZKw2nUVlCg8gdvZOVfK940Q0W.png",
+        "commodityCode": "PROMOSV07",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P1008",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之牙",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "雷电镭射",
+                "abilityText": "给对手的1只备战宝可梦，也造成30伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1008",
+        "pokedexText": "关于它的详情尚且不明。与摩托蜥有着相似的印象，但强大与冷酷的程度远超摩托蜥。",
+        "height": 3.5,
+        "weight": 240.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "古代未来道馆特别包",
+                "commodityCode": "PROMOSV07"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

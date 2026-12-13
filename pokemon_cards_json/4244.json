@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4244,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A1D4B1F67F814EC1B4A77552363F8258.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A1D4B1F67F814EC1B4A77552363F8258.png",
+        "evolveText": "基础",
+        "cardName": "啪嚓海胆",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "078/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P871",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "麻麻尖刺",
+                "abilityText": "抛掷4次硬币，造成正面次数×30点伤害。如果出现2次以上（包含2次）正面的话，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4,4",
+                "abilityDamage": "30×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "海胆宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "871",
+        "pokedexText": "能从刺的尖端放电。会用锐利的牙齿刮取附在岩石上的海藻吃。",
+        "height": 0.3,
+        "weight": 1.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

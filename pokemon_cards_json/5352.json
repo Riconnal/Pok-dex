@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5352,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8B2A4277D110440C93E79AB8EB692EFF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8B2A4277D110440C93E79AB8EB692EFF.png",
+        "evolveText": "基础",
+        "cardName": "咩利羊",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "035/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P179",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲击伏特",
+                "abilityText": "将附着于这只宝可梦身上的【雷】能量，全部放于弃牌区。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "绵毛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "179",
+        "pokedexText": "蓬松的体毛里含有大量空气，冬暖夏凉是其特征。",
+        "height": 0.6,
+        "weight": 7.8,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

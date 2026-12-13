@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1619,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2CE64BA05CA94E81B38364A18F4A66FB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2CE64BA05CA94E81B38364A18F4A66FB.png",
+        "evolveText": "基础",
+        "cardName": "鸭嘴火兽",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "034/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P126",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰拳",
+                "abilityText": "none",
+                "abilityCost": "2,2",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "吐火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "126",
+        "pokedexText": "全身都在燃烧，光是呼出的气息就带着高温，打喷嚏时会同时喷出火焰。",
+        "height": 1.3,
+        "weight": 44.5,
+        "illustratorName": [
+            "Satoshi Shirai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

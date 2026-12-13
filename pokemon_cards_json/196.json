@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 196,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/15BBE5C7B0934977928BB33CC4F6E2EB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/15BBE5C7B0934977928BB33CC4F6E2EB.png",
+        "evolveText": "基础",
+        "cardName": "宝贝龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "096/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "10",
+        "yorenCode": "P371",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突击",
+                "abilityText": "给这只宝可梦也造成10点伤害。",
+                "abilityCost": "2,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "坚硬脑袋宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "371",
+        "pokedexText": "用钢铁般坚硬的脑袋胡乱地头锤攻击。这是无法飞到空中的精神压力造成的。",
+        "height": 0.6,
+        "weight": 42.1,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

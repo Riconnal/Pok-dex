@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21666,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/67D9A38853B04A6A8B9012A9661B9505.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/67D9A38853B04A6A8B9012A9661B9505.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "035/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "垂吊",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "电气踢",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0025",
+        "pokedexText": "脸颊两边有着小小的电力袋。遇到危险时就会放电。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "Rianti Hidayat"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "anniversaryCode": "19/30"
+    }
+}

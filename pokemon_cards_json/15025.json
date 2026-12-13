@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15025,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2CC4EEBDFDD248A3A2F017A6D343B780.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2CC4EEBDFDD248A3A2F017A6D343B780.png",
+        "evolveText": "1阶进化",
+        "cardName": "双剑鞘",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "100/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P680",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "剑舞",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「薄片利刃」的伤害「+80」。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "薄片利刃",
+                "abilityText": "none",
+                "abilityCost": "8,8",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "刀剑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0680",
+        "pokedexText": "２把剑会用令人眼花缭乱的速度不断交替攻击和防御，借以制服猎物。",
+        "height": 0.8,
+        "weight": 4.5,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

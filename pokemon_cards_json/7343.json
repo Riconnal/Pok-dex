@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7343,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8319917FEFF849E088D4983841A63093.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8319917FEFF849E088D4983841A63093.png",
+        "evolveText": "基础",
+        "cardName": "卡璞・蝶蝶",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "004/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/kG5S4QsUo6B8pz9LEotWXWkWy4C1I7vj.png",
+        "commodityCode": "CSMPnC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P786",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神波",
+                "abilityText": "造成对手战斗宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "魔法互换",
+                "abilityText": "选择对手场上宝可梦身上放置的任意数量的伤害指示物，以任意方式转放于对手的场上宝可梦身上。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "土地神宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "786",
+        "pokedexText": "天真无邪，残酷的阿卡拉的守护神。鲜花的芳香气息是它能量的来源。",
+        "height": 1.2,
+        "weight": 18.6,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 超",
+                "commodityCode": "CSMPnC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

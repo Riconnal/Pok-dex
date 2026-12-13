@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6072,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FBBE681B37A14AE7847FD44641B54B14.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FBBE681B37A14AE7847FD44641B54B14.png",
+        "evolveText": "2阶进化",
+        "cardName": "齿轮怪",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "033/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "8",
+        "yorenCode": "P601",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光束",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "时钟装置",
+                "abilityText": "如果自己的备战区没有「齿轮儿」和「齿轮组」的话，则这个招式失败。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "601",
+        "pokedexText": "会从尖刺的前端发出强力电击。红色核心里填充着非常多的能量。",
+        "height": 0.6,
+        "weight": 81.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

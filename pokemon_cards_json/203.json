@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 203,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/65CAF9FC046142F0A9FA2ED68E9170D4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/65CAF9FC046142F0A9FA2ED68E9170D4.png",
+        "evolveText": "基础",
+        "cardName": "心鳞宝",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "103/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "10",
+        "yorenCode": "P782",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "硬直",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-20」。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "鳞片宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "782",
+        "pokedexText": "生活在渺无人烟的山里。心鳞宝们一边互相战斗，一边渐渐地成长。",
+        "height": 0.6,
+        "weight": 29.7,
+        "illustratorName": [
+            "Yusuke Ohmura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13181,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6F2298A26D1D409693F92D821E597556.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6F2298A26D1D409693F92D821E597556.png",
+        "evolveText": "1阶进化",
+        "cardName": "风速狗ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "018/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 280,
+        "attribute": "2",
+        "yorenCode": "Y1274",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愤怒之爪",
+                "abilityText": "追加造成这只宝可梦身上放置的伤害指示物数量×10伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "红莲火焰",
+                "abilityText": "选择这只宝可梦身上附着的2个【火】能量，放于弃牌区。",
+                "abilityCost": "2,2,2",
+                "abilityDamage": "250"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": [],
+        "specialCard": "6"
+    }
+}

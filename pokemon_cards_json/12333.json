@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12333,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4D3155DB6CBD46D9BA6D1A461D86D462.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4D3155DB6CBD46D9BA6D1A461D86D462.png",
+        "evolveText": "1阶进化",
+        "cardName": "椰蛋树",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "020/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/VYopYv5BiOChVowKpFrNR0lXcV1TkjO2.png",
+        "commodityCode": "CSVH1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "Y402",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力风暴",
+                "abilityText": "造成自己场上宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "椰子宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "103",
+        "pokedexText": "３个脑袋分别在想不同的事。似乎对自己以外的事物没有什么兴趣。",
+        "height": 2.0,
+        "weight": 120.0,
+        "illustratorName": [
+            "Toshinao Aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 皮卡丘&皮皮&草苗龟&索财灵",
+                "commodityCode": "CSVH1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

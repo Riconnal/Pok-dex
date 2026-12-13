@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16668,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CBFC63DFF7DB40959235EBEF59B5C115.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CBFC63DFF7DB40959235EBEF59B5C115.png",
+        "evolveText": "基础",
+        "cardName": "小猫怪",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "078/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P403",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "好奇心",
+                "abilityText": "查看对手的手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈啪作响",
+                "abilityText": "none",
+                "abilityCost": "4,4",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "闪光宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0403",
+        "pokedexText": "通过伸缩肌肉来产生电流。当它陷入危机时，体毛会发出刺眼的亮光。",
+        "height": 0.5,
+        "weight": 9.5,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

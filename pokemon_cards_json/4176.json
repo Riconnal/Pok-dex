@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4176,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A1A9193840FF42B2AE63797F087CD2A5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A1A9193840FF42B2AE63797F087CD2A5.png",
+        "evolveText": "1阶进化",
+        "cardName": "罗丝雷朵",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "010/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P407",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "麻痹毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。抛掷1次硬币如果为正面，则追加使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "超级吸取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "花束宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "407",
+        "pokedexText": "会用馥郁芬芳的花香迷惑敌人，并用荆棘上的鞭子猛力抽打对方。",
+        "height": 0.9,
+        "weight": 14.5,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

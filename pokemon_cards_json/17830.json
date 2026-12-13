@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17830,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8DCC474CE00F40C8848BAE46BE914255.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8DCC474CE00F40C8848BAE46BE914255.png",
+        "evolveText": "基础",
+        "cardName": "木木枭",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "014/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P722",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "叼",
+                "abilityText": "从自己牌库上方抽取1张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "树叶",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "草羽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0722",
+        "pokedexText": "一边飞行一边射出刀刃般锐利的羽毛，距离近时会使出猛烈的踢击。",
+        "height": 0.3,
+        "weight": 1.5,
+        "illustratorName": [
+            "Yoshimi Miyoshi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

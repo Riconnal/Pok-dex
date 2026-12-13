@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3404,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6DDA59D941AD4C2FB7EEAC91CED6C69C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6DDA59D941AD4C2FB7EEAC91CED6C69C.png",
+        "evolveText": "基础",
+        "cardName": "伊裴尔塔尔GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "013/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/1VhamQKpG01wsr5I9pu35ZEkamXlFY8L.png",
+        "commodityCode": "CSMJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "7",
+        "yorenCode": "Y185",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精力吸取",
+                "abilityText": "回复这只宝可梦与给对手战斗宝可梦造成的伤害相同数值的HP。",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "邪恶音波",
+                "abilityText": "这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            },
+            {
+                "abilityName": "归天计数GX",
+                "abilityText": "如果对手的战斗宝可梦身上放置有4个伤害指示物的话，则使该宝可梦【昏厥】。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒：闪耀宝可梦",
+                "commodityCode": "CSMJC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

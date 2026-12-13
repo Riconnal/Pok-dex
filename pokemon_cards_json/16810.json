@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16810,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A9887C2455E3435A88263FEFA7B6026C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A9887C2455E3435A88263FEFA7B6026C.png",
+        "evolveText": "基础",
+        "cardName": "基拉祈",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "039/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "8",
+        "yorenCode": "P385",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "弥漫愿景",
+                "abilityText": "选择自己弃牌区中的1张基本能量，附着于备战宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "巴掌",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "祈愿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0385",
+        "pokedexText": "据说它在１０００年之中醒来的时间只有７天，醒来后可使用能实现任何愿望的力量。",
+        "height": 0.3,
+        "weight": 1.1,
+        "illustratorName": [
+            "Kuroimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

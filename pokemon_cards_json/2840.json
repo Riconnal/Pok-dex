@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2840,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8F2652C831F941B5A0D4AD7C05DD4906.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8F2652C831F941B5A0D4AD7C05DD4906.png",
+        "evolveText": "1阶进化",
+        "cardName": "猫老大GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "120/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 200,
+        "attribute": "11",
+        "yorenCode": "Y351",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "猫步",
+                "featureDesc": "在上一个对手的回合，如果自己的「宝可梦GX・EX」【昏厥】的话，则在自己的回合可以使用1次。将自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。在这个回合，如果已经使用了其他的「猫步」了的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "复仇",
+                "abilityText": "追加造成自己弃牌区中的宝可梦张数×20点伤害。最多可追加的伤害为相当于9张宝可梦的数值。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "斩返GX",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

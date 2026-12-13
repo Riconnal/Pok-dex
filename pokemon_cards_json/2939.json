@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2939,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DA79BB7AAA194562B667C0223BB6FFE0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DA79BB7AAA194562B667C0223BB6FFE0.png",
+        "evolveText": "1阶进化",
+        "cardName": "原盖海龟",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "030/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P564",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "甲壳攻击",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "岩石粉碎",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "古代龟宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "564",
+        "pokedexText": "由古代的化石复活而来。曾生活在海里，但也会到陆地上来寻找猎物。",
+        "height": 0.7,
+        "weight": 16.5,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

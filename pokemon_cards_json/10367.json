@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10367,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/85C1AB653D2B46D9B31FE65092A5A819.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/85C1AB653D2B46D9B31FE65092A5A819.png",
+        "evolveText": "1阶进化",
+        "cardName": "顿甲",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "064/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P232",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超频旋转",
+                "abilityText": "如果在这个回合，这只宝可梦刚完成进化的话，则这个招式失败。",
+                "abilityCost": "6",
+                "abilityDamage": "110"
+            },
+            {
+                "abilityName": "巨大之牙",
+                "abilityText": "none",
+                "abilityCost": "6,6,6,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "铠甲宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "232",
+        "pokedexText": "牙齿越长越大，在族群里的地位就越高。牙齿长长需要很多时间。",
+        "height": 1.1,
+        "weight": 120.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

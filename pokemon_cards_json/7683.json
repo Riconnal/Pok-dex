@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7683,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E9C1C537FD4046AD9DD98FDB78B273C6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E9C1C537FD4046AD9DD98FDB78B273C6.png",
+        "evolveText": "2阶进化",
+        "cardName": "长毛巨魔",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "094/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "7",
+        "yorenCode": "P861",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "殿后攻击",
+                "abilityText": "如果自己的备战宝可梦的数量在2只以下（包含2只）的话，则追加造成140点伤害。",
+                "abilityCost": "7,7",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "健美宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "861",
+        "pokedexText": "毛发能发挥肌肉纤维般的作用。伸展开来时会像触手那样把对手缠绕起来。",
+        "height": 1.5,
+        "weight": 61.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

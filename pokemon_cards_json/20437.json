@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20437,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F926D7EE1A484C418D035CAC6E6689C9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F926D7EE1A484C418D035CAC6E6689C9.png",
+        "evolveText": "基础",
+        "cardName": "阿响的凯罗斯",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "001/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P0127",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "夹住",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "一力反攻",
+                "abilityText": "在上一个对手的回合，如果自己的「阿响的宝可梦」受到招式的伤害而【昏厥】的话，则追加造成100伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "锹形虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0127",
+        "pokedexText": "用角夹住猎物后，不是直接把对方切成两半，就是强行把对方扔飞。",
+        "height": 1.5,
+        "weight": 55.0,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

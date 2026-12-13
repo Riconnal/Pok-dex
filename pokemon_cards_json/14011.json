@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14011,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2EC52D472D1147A09F8466721EEB2B0F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2EC52D472D1147A09F8466721EEB2B0F.png",
+        "evolveText": "1阶进化",
+        "cardName": "大嘴鸥",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "084/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P279",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "传信",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择自己的牌库或弃牌区。选择其中1张支援者，在给对手看过之后，加入手牌。如果查看过牌库的话，则重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "翅膀攻击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "水鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0279",
+        "pokedexText": "把小型宝可梦放进鸟嘴里飞翔的空中快递员。会浮在海上让翅膀休息。",
+        "height": 1.2,
+        "weight": 28.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

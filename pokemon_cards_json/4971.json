@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4971,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2A1C384848BF4C98A6B768A304F3CC46.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2A1C384848BF4C98A6B768A304F3CC46.png",
+        "evolveText": "1阶进化",
+        "cardName": "灯罩夜菇",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "066/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P756",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "闪烁光芒",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，受到这个招式影响的宝可梦，无法使用招式。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "森林恐惧",
+                "abilityText": "如果场上有「迷光森林」的话，则追加造成60点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "发光宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "756",
+        "pokedexText": "用孢子闪烁着的光吸引猎物，让对方睡着。会从指尖吸收精气。",
+        "height": 1.0,
+        "weight": 11.5,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

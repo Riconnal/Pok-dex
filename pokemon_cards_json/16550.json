@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16550,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CE40EB7CA9E54A5EB180C6898C23124B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CE40EB7CA9E54A5EB180C6898C23124B.png",
+        "evolveText": "基础",
+        "cardName": "大嘴娃",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "145/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P303",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "引诱摧残",
+                "abilityText": "选择对手的1只备战宝可梦，将其与战斗宝可梦互换。然后，给新出场的宝可梦造成30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "锐利之牙",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "欺骗宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0303",
+        "pokedexText": "会用温顺的长相让对手大意，然后再用大颚一口咬住对手。咬住后就绝不会松口。",
+        "height": 0.6,
+        "weight": 11.5,
+        "illustratorName": [
+            "aspara"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2464,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/71A271615E064EF8A0E907EF17FA6BB6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/71A271615E064EF8A0E907EF17FA6BB6.png",
+        "evolveText": "2阶进化",
+        "cardName": "麻麻鳗鱼王",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "072/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "4",
+        "yorenCode": "P604",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "电气沼泽",
+                "featureDesc": "在自己的回合，如果这张卡牌在手牌中，且自己场上的【雷】能量共计有4张以上（包含4张）的话，则可以使用1次。将这张卡牌放于备战区。然后，将任意数量的附着于自己场上宝可梦身上的【雷】能量，转附于这张卡牌身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "紧紧抓住",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "4,11,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "电鱼宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "604",
+        "pokedexText": "用吸盘一样的嘴巴吸住猎物，并从刺入的牙齿中释放电流，使对方触电。",
+        "height": 2.1,
+        "weight": 80.5,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

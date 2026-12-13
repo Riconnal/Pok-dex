@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22457,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A3CD055E9E04CAF8D7F73BED326D77D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A3CD055E9E04CAF8D7F73BED326D77D.png",
+        "evolveText": "1阶进化",
+        "cardName": "青藤蛇",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "002/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P0496",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "紧束",
+                "abilityText": "抛掷1次硬币，如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "藤鞭",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "草蛇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0496",
+        "pokedexText": "像滑行一样在地面奔跑。用敏捷的动作迷惑敌人，然后用藤鞭了结。",
+        "height": 0.8,
+        "weight": 16.0,
+        "illustratorName": [
+            "Susumu Maeya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

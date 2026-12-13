@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23072,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7A6409A01ED042448885CE688665B410.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7A6409A01ED042448885CE688665B410.png",
+        "evolveText": "基础",
+        "cardName": "泥巴鱼",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "032/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P618",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泥巴伏特",
+                "abilityText": "如果这只宝可梦身上附着了【斗】能量的话，则追加造成20伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "活蹦乱跳",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0618",
+        "pokedexText": "皮肤坚硬，所以即使被相扑力士踩踏也照样淡定自如。释放电流时，会喜笑颜开。",
+        "height": 0.7,
+        "weight": 11.0,
+        "illustratorName": [
+            "Yuya Oka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

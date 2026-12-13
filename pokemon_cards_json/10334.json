@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10334,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/61FEE20A87C747FB972A80B27EE83DC0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/61FEE20A87C747FB972A80B27EE83DC0.png",
+        "evolveText": "基础",
+        "cardName": "蛋蛋",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "031/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P102",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "念力",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "102",
+        "pokedexText": "别看它看上去像蛋，其实是如假包换的宝可梦。据说它会用心灵感应来和伙伴通讯。",
+        "height": 0.4,
+        "weight": 2.5,
+        "illustratorName": [
+            "zig"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

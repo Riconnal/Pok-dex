@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6182,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9B3D4F4B985D4F81893B292EA5A2A0B3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9B3D4F4B985D4F81893B292EA5A2A0B3.png",
+        "evolveText": "V进化",
+        "cardName": "无极汰那VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "088/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/ekTtVRqPqjkHDM6nMjSwOhSy7yiI6VWU.png",
+        "commodityCode": "PROMO10",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 340,
+        "attribute": "7",
+        "yorenCode": "Y641",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "无极领域",
+                "featureDesc": "这个特性只有当自己场上所有的宝可梦都是【恶】属性的场合才生效。能够放于自己备战区的【恶】宝可梦的数量变为8只，且无法将其他属性的宝可梦放于自己场上。（当这个特性失效时，将备战宝可梦放于弃牌区，直到备战宝可梦的数量变为5只为止。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "恐惧终焉",
+                "abilityText": "造成自己场上【恶】宝可梦数量×30点伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "一周年纪念礼盒",
+                "commodityCode": "PROMO10"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

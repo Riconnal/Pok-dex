@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15800,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D924DDD500374BFF806EEECA1D734271.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D924DDD500374BFF806EEECA1D734271.png",
+        "evolveText": "1阶进化",
+        "cardName": "心蝙蝠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "055/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P528",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "迷人波",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。因这个【混乱】而放置的伤害指示物数量变为6个。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "求爱宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0528",
+        "pokedexText": "据说有些地区的人觉得它鼻子的形状很吉利，而把它当成幸福的象征来祭拜。",
+        "height": 0.9,
+        "weight": 10.5,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

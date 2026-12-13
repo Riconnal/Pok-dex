@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 111,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AB9E54922BF7427383E0B7254DE9A400.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AB9E54922BF7427383E0B7254DE9A400.png",
+        "evolveText": "1阶进化",
+        "cardName": "熔岩蜗牛",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "011/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P219",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "重踏",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中任意1张卡牌。将剩余的牌库重洗，并将选择的卡牌放回牌库上方。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "熔岩宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "219",
+        "pokedexText": "身体总在不断起伏着，像熔岩一样灼热。时不时地会从壳里冒出火花。",
+        "height": 0.8,
+        "weight": 55.0,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6618,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4C5A78160FD744E3952289C75C7236EC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4C5A78160FD744E3952289C75C7236EC.png",
+        "evolveText": "1阶进化",
+        "cardName": "勇士雄鹰",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "102/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P628",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "勇猛之爪",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成60点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "勇鸟猛攻",
+                "abilityText": "给这只宝可梦也造成50点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "勇猛宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "628",
+        "pokedexText": "性格粗暴、血气方刚，因此被钢铠鸦夺走了伽勒尔运送员的地位。",
+        "height": 1.5,
+        "weight": 41.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

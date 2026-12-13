@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10930,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2EA1ED7CA8F74F4298612B24153E4B60.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2EA1ED7CA8F74F4298612B24153E4B60.png",
+        "evolveText": "1阶进化",
+        "cardName": "七夕青鸟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "012/012",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/04/19/N2JrkhCWJKjaItWrk13bEbRdXbDfFy3h.png",
+        "commodityCode": "CSUC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P334",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "魔法回声",
+                "abilityText": "选择自己的1只备战宝可梦，将所有放置于被选择的宝可梦身上的伤害指示物，转放于对手的战斗宝可梦身上。 ",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "爆破疾风",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "哼唱宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "334",
+        "pokedexText": "一边舒适地在天空中飞翔，一边发出优美的哼唱，让听到之人都为之沉醉。",
+        "height": 1.1,
+        "weight": 20.6,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦展示套礼盒",
+                "commodityCode": "CSUC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

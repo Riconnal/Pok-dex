@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6606,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/26459D4B998B4C23936E6F58261434F9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/26459D4B998B4C23936E6F58261434F9.png",
+        "evolveText": "2阶进化",
+        "cardName": "波士可多拉",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "090/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 180,
+        "attribute": "8",
+        "yorenCode": "P306",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "100"
+            },
+            {
+                "abilityName": "地球劈",
+                "abilityText": "给自己的所有宝可梦，也各造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "8,8,11,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "pokemonCategory": "铁铠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "306",
+        "pokedexText": "会一边用钢角撞毁坚硬的岩盘，一边挖隧道寻找铁矿来作为自己的食物。",
+        "height": 2.1,
+        "weight": 360.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

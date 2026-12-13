@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10306,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F98AAD15D8514B0C899069FB38F172AB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F98AAD15D8514B0C899069FB38F172AB.png",
+        "evolveText": "基础",
+        "cardName": "墨海马",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "003/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "3",
+        "yorenCode": "P116",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆向喷射",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "116",
+        "pokedexText": "栖息在海浪平稳的海里。受到袭击时，会喷出漆黑墨汁并趁机逃跑。",
+        "height": 0.4,
+        "weight": 8.0,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22863,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A60FFEC7AFD744729DABDFB4A88FF3E3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A60FFEC7AFD744729DABDFB4A88FF3E3.png",
+        "evolveText": "2阶进化",
+        "cardName": "长毛狗",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "074/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "11",
+        "yorenCode": "P508",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "气味侦测",
+                "abilityText": "抛掷3次硬币，选择自己弃牌区中最多与出现正面次数相同数量的任意卡牌，在给对手看过之后加入手牌。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "特殊獠牙",
+                "abilityText": "如果这只宝可梦身上附着了特殊能量的话，则追加造成100伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "宽大宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0508",
+        "pokedexText": "会进入被暴风雪封锁的山拯救遇难的人。长长的毛发能抵御寒冷。",
+        "height": 1.2,
+        "weight": 61.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

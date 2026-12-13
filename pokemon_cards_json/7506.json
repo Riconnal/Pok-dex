@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7506,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B9731117FDC345E1946C7FD54E1030B8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B9731117FDC345E1946C7FD54E1030B8.png",
+        "evolveText": "基础",
+        "cardName": "暖暖猪",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "010/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P498",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "火猪宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "498",
+        "pokedexText": "非常喜欢吃烤过的树果，但因为太兴奋而时常烤得焦黑。",
+        "height": 0.5,
+        "weight": 9.9,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

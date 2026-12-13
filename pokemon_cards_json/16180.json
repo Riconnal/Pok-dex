@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16180,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EA7964C1A1B34881915F8E62D4F75A50.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EA7964C1A1B34881915F8E62D4F75A50.png",
+        "evolveText": "1阶进化",
+        "cardName": "斗笠菇",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "014/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P286",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "重拳",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "拳斗冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "1,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0286",
+        "pokedexText": "尾巴上的种子是由毒孢子构成的。会以肉眼无法看清的速度出拳打倒敌人。",
+        "height": 1.2,
+        "weight": 39.2,
+        "illustratorName": [
+            "Taiga Kasai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

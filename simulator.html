@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17141c">
+  <title>开包实验室 · CARDEX</title>
+  <link rel="preload" href="assets/packs/m2a/booster.png" as="image">
+  <link rel="stylesheet" href="css/simulator.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="simulator.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span><strong>CARDEX</strong><small>开包实验室</small></span>
+      </a>
+      <nav class="views" aria-label="开包实验室">
+        <a href="#opening" aria-current="page">开包台</a>
+        <a href="#collection">收藏与统计</a>
+      </nav>
+      <a href="index.html" class="catalog-link"><span aria-hidden="true">↗</span> 返回图鉴</a>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <section class="intro" aria-labelledby="set-title">
+      <div>
+        <div class="eyebrow"><span class="set-code" id="set-code">M2a</span><span id="edition">日版 · MEGA DREAM ex</span></div>
+        <h1 id="set-title">超级进化梦想<em>ex</em></h1>
+      </div>
+      <div class="intro-actions">
+        <label class="set-select" id="set-select" hidden>卡包 <select aria-label="选择卡包"></select></label>
+        <button class="quiet-button" data-dialog="rules-dialog"><span aria-hidden="true">ⓘ</span> 封包规则</button>
+      </div>
+    </section>
+    <div id="loading-error" class="error-message" role="alert" hidden></div>
+
+    <div class="workspace" id="opening">
+      <section class="opening-panel" aria-label="拆包">
+        <div class="stage" id="stage" data-mode="sealed">
+          <div class="stage-header">
+            <span class="live-indicator"><i aria-hidden="true"></i><span id="stage-status">未拆封</span></span>
+            <span class="stage-position" id="stage-position">第 01 包 / 10</span>
+          </div>
+          <div id="stage-content" class="stage-content"></div>
+          <div class="stage-bottom">
+            <span id="stage-instruction">每包 10 张 · 单盒 10 包</span>
+            <div class="step-dots" id="step-dots" aria-hidden="true" hidden></div>
+            <button class="peek-action" id="peek-action" type="button" aria-pressed="false" aria-controls="stage-content" hidden>搓看后续</button>
+          </div>
+        </div>
+        <div class="control-bar">
+          <div class="card-caption">
+            <strong id="caption-title">准备拆包</strong>
+            <span id="caption-detail">平卡、镜面闪与秘密稀有卡</span>
+          </div>
+          <div class="controls">
+            <button class="quiet-button" id="quick-action" type="button" hidden></button>
+            <button class="primary-button" id="main-action" type="button" disabled>拆开卡包 <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <p class="sr-only" id="announcement" aria-live="polite"></p>
+      </section>
+
+      <aside class="sidebar" aria-label="开包进度与统计">
+        <section class="panel box-panel">
+          <div class="panel-title">
+            <div><span class="section-label">BOX</span><h2>挑盒挑包</h2></div>
+            <div class="box-amount"><b id="box-opened">0</b><span id="box-total"> / 10</span></div>
+          </div>
+          <div class="box-picker">
+            <select id="box-select" aria-label="选择卡盒"></select>
+            <button class="quiet-button" id="add-box" type="button">＋ 新盒</button>
+          </div>
+          <div id="box-meter" class="box-meter" role="group" aria-label="选择卡包"></div>
+          <div class="box-note"><span>盒内保底</span><span class="promise" id="guarantees"></span></div>
+        </section>
+        <section class="panel stats-panel">
+          <div class="panel-title">
+            <div><span class="section-label">RECORDS</span><h2>累计统计</h2></div>
+            <a class="text-link" href="#collection">查看收藏 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="counter-grid" id="quick-stats"></div>
+          <div class="rarity-grid" id="quick-rarities"></div>
+          <p class="save-note" id="save-note"><i aria-hidden="true"></i> 进度保存在当前浏览器</p>
+        </section>
+        <section class="panel tip-panel">
+          <span class="tip-icon" aria-hidden="true">✧</span>
+          <div>
+            <h2>沿边搓卡</h2>
+            <p>从卡边横拖，松手会保留露边宽度。点卡边可跳翻，跨过的卡也会入藏。按 Esc 可收拢。</p>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+    <section id="collection" class="collection-view" aria-label="收藏与统计" hidden>
+      <div class="panel collection-overview">
+        <div class="panel-title">
+          <div><span class="section-label">RECORDS</span><h2>开包统计</h2></div>
+          <a class="text-link" href="#opening">回到开包台 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="counter-grid" id="collection-stats"></div>
+        <div class="rarity-grid" id="all-rarities"></div>
+      </div>
+      <div class="panel collection-cards">
+        <div class="panel-title">
+          <h2 id="collection-title">我的收藏</h2>
+          <label class="filter-label">按闪膜筛选<select id="finish-filter" aria-label="按闪膜筛选"></select></label>
+        </div>
+        <p class="empty-copy" id="collection-empty"></p>
+        <div class="collection-grid" id="collection-grid" aria-labelledby="collection-title"></div>
+      </div>
+      <div class="panel recent-panel">
+        <div class="panel-title"><h2>最近开包</h2><span class="section-label">最近 24 包</span></div>
+        <p class="empty-copy" id="history-empty">拆完一包后，会在这里留下本包记录。</p>
+        <div id="recent-packs"></div>
+      </div>
+    </section>
+
+    <footer class="footer"><span>CARDEX 开包实验室</span><span>非官方模拟 · 卡牌图像版权归权利方所有</span></footer>
+  </main>
+
+  <dialog id="rules-dialog" class="dialog" aria-labelledby="rules-title">
+    <div class="dialog-heading"><h2 id="rules-title">封包规则</h2><button class="close-button" type="button" aria-label="关闭">×</button></div>
+    <div id="rules-content"></div>
+  </dialog>
+  <dialog id="card-dialog" class="dialog card-dialog" aria-labelledby="preview-title">
+    <div class="dialog-heading"><h2 id="preview-title"></h2><button class="close-button" type="button" aria-label="关闭">×</button></div>
+    <div id="preview-art"></div>
+    <p class="dialog-note">移动鼠标或用手指滑动，观察闪膜反光。</p>
+  </dialog>
+  <script defer src="data/packs/m2a.js"></script>
+  <script defer src="js/simulator/packs.js"></script>
+  <script defer src="js/simulator/collation.js"></script>
+  <script defer src="js/simulator/storage.js"></script>
+  <script defer src="js/simulator/foil.js"></script>
+  <script defer src="js/simulator/app.js"></script>
+</body>
+</html>

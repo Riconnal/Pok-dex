@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14593,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E126841A451D4150B78109A3C3623F2D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E126841A451D4150B78109A3C3623F2D.png",
+        "evolveText": "基础",
+        "cardName": "大嘴娃",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "082/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "8",
+        "yorenCode": "P303",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "特殊吞噬者",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。选择对手战斗宝可梦身上附着的1个特殊能量，放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之牙",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "欺骗宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0303",
+        "pokedexText": "大嘴娃能用自己那由钢角变化而成的巨大颚部将对手一口紧紧咬住。",
+        "height": 0.6,
+        "weight": 11.5,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

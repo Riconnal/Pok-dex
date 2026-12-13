@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1724,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A46403085A7E4A42AD39EBF5157F8216.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A46403085A7E4A42AD39EBF5157F8216.png",
+        "evolveText": "1阶进化",
+        "cardName": "钻角犀兽",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "139/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P112",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩石坠落",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "超级角击",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "6,6,6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "钻锥宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "112",
+        "pokedexText": "全身被铠甲般的皮肤保护着。甚至能在２０００度的熔岩里生存。",
+        "height": 1.9,
+        "weight": 120.0,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1053,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B3F9A7862A784B23A86EDF9800471AA4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B3F9A7862A784B23A86EDF9800471AA4.png",
+        "evolveText": "1阶进化",
+        "cardName": "猫鼬探长",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "113/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P735",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "彻底查明",
+                "abilityText": "查看对手的手牌，如果其中有宝可梦卡的话，追加造成80点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "打倒",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "蹲守宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "735",
+        "pokedexText": "喜欢吃小拉达和拉达，但因为昼行性而无法遇到。是以忍耐力强而自豪的宝可梦。",
+        "height": 0.7,
+        "weight": 14.2,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

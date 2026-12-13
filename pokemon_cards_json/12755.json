@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12755,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/409BA6983BB0481FB7980E92F71499F0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/409BA6983BB0481FB7980E92F71499F0.png",
+        "evolveText": "基础",
+        "cardName": "盔甲鸟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "097/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P227",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "钢铁之刃",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「钢铁之刃」。",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "钢甲鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0227",
+        "pokedexText": "由于它身上掉落下来的羽毛可以用来制剑，因此作为纹章的图案也很有人气。",
+        "height": 1.7,
+        "weight": 50.5,
+        "illustratorName": [
+            "Takeshi Nakamura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

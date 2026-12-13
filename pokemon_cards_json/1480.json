@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1480,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8DD274FED0154D128FE46AAEB0B700AD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8DD274FED0154D128FE46AAEB0B700AD.png",
+        "evolveText": "基础",
+        "cardName": "百变怪◇",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "037/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "4",
+        "rarityText": "PR",
+        "hp": 40,
+        "attribute": "11",
+        "yorenCode": "P132",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "万能进化",
+                "featureDesc": "在自己的回合，可以从手牌中使出【1阶进化】宝可梦，放于这只宝可梦身上进行进化。（在自己最初的回合，以及这只宝可梦刚出场的回合除外。）"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "none",
+                "abilityText": "none",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "在1副卡组中只能放入1张同名的◇（棱镜之星）卡。这张卡牌不会被放入弃牌区，而会被放入放逐区。",
+        "pokemonCategory": "变身宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "132",
+        "pokedexText": "因其惊人的变身能力，无论与谁都能成为伙伴。但是百变怪同类间关系恶劣。",
+        "height": 0.3,
+        "weight": 4.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "4"
+    }
+}

@@ -8,10 +8,19 @@
     searchQuery: '',
     filters: {},
     sortRules: [{ field: 'number', order: 'asc' }],
-    collapseMode: false
+    collapseMode: false,
+    collapseArtworkMode: false,
+    zhCnEditMode: false
   };
 
   const elements = {};
+  const filterControls = new Map();
+  const ZH_CN_FILTER = '简中卡包';
+  const ZH_CN_NONE = '__zh_cn_none__';
+  const ZH_CN_FILE = 'zh-cn-sets.json';
+  const ZH_CN_STORAGE = 'cardex.zh-cn-sets.v2';
+  const LEGACY_ZH_CN_STORAGE = 'cardex.zh-cn-sets.v1';
+  const zhCnSets = { published: null, draft: new Map() };
 
   const SORT_FIELDS = [
     { value: 'number', label: '编号' },
@@ -26,10 +35,12 @@
 
   async function init() {
     cacheElements();
-    await loadData();
+    await Promise.all([loadData(), loadZhCnSets()]);
     setupFilters();
+    setupZhCnEditor();
     setupSortRules();
     setupEventListeners();
+    setupFilterDock();
     setupRouter();
     applyFilters();
     updateView();
@@ -38,6 +49,14 @@
   function cacheElements() {
     elements.searchInput = document.getElementById('search-input');
     elements.filtersGroup = document.getElementById('filters-group');
+    elements.siteHeader = document.querySelector('.site-header');
+    elements.filterDock = document.getElementById('filter-dock');
+    elements.filtersBar = document.getElementById('filters-bar');
+    elements.filterPanel = document.getElementById('filter-panel');
+    elements.filterPanelInner = document.getElementById('filter-panel-inner');
+    elements.filterSpace = document.getElementById('filter-space');
+    elements.filterToggle = document.getElementById('filter-toggle');
+    elements.filterSummary = document.getElementById('filter-summary');
     elements.resetBtn = document.getElementById('reset-btn');
     elements.cardsGrid = document.getElementById('cards-grid');
     elements.emptyState = document.getElementById('empty-state');
@@ -48,10 +67,21 @@
     elements.sortRules = document.getElementById('sort-rules');
     elements.addSortBtn = document.getElementById('add-sort-btn');
     elements.collapseToggle = document.getElementById('collapse-toggle');
+    elements.collapseArtworkToggle = document.getElementById('collapse-artwork-toggle');
     elements.viewGrid = document.getElementById('view-grid');
     elements.viewDetail = document.getElementById('view-detail');
     elements.detailContainer = document.getElementById('detail-container');
     elements.backBtn = document.getElementById('back-btn');
+    elements.exportZhCnSets = document.getElementById('export-zh-cn-sets');
+    elements.zhCnEditToggle = document.getElementById('zh-cn-edit-toggle');
+    elements.zhCnEditor = document.getElementById('zh-cn-editor');
+    elements.zhCnEditorTitle = document.getElementById('zh-cn-editor-title');
+    elements.zhCnForm = document.getElementById('zh-cn-form');
+    elements.zhCnInput = document.getElementById('zh-cn-input');
+    elements.zhCnQuickPick = document.getElementById('zh-cn-quick-pick');
+    elements.zhCnPackOptions = document.getElementById('zh-cn-pack-options');
+    elements.zhCnError = document.getElementById('zh-cn-error');
+    elements.cancelZhCnEditor = document.getElementById('cancel-zh-cn-editor');
   }
 
   async function loadData() {
@@ -70,47 +100,156 @@
   }
 
   function setupFilters() {
-    if (!state.config || !state.config.filterCategories) return;
-
-    state.config.filterCategories.forEach(cat => {
+    (state.config?.filterCategories || []).forEach(cat => {
       const values = [...new Set(state.cards.map(c => c[cat.key]).filter(Boolean))];
-      if (values.length === 0) return;
-
-      const select = document.createElement('select');
-      select.className = 'filter-select';
-      select.dataset.filterKey = cat.key;
-      select.multiple = true;
-      select.size = 1;
-      select.title = cat.label + '（按住 Cmd/Ctrl 多选）';
-
-      const defaultOption = document.createElement('option');
-      defaultOption.value = '';
-      defaultOption.textContent = cat.label + '：全部';
-      select.appendChild(defaultOption);
-
-      values.forEach(val => {
-        const option = document.createElement('option');
-        option.value = val;
-        option.textContent = val;
-        select.appendChild(option);
-      });
-
-      select.addEventListener('change', (e) => {
-        const selected = Array.from(e.target.selectedOptions)
-          .map(opt => opt.value)
-          .filter(val => val !== '');
-        state.filters[cat.key] = selected;
-        updateFilterTags();
-        applyFilters();
-      });
-
-      select.addEventListener('dblclick', function() {
-        this.selectedIndex = 0;
-        this.dispatchEvent(new Event('change'));
-      });
-
-      elements.filtersGroup.appendChild(select);
+      if (cat.order) {
+        const positions = new Map(cat.order.map((value, index) => [value, index]));
+        values.sort((a, b) => {
+          const rankA = positions.get(a) ?? positions.size;
+          const rankB = positions.get(b) ?? positions.size;
+          return rankA - rankB || String(a).localeCompare(String(b), 'en', { numeric: true });
+        });
+      }
+      if (values.length) setupFilterControl(cat.key, cat.label, values);
     });
+    setupFilterControl(ZH_CN_FILTER, ZH_CN_FILTER, [ZH_CN_NONE, ...getZhCnFilterValues()]);
+  }
+
+  function setupFilterControl(key, name, values) {
+    const menu = document.createElement('details');
+    menu.className = 'filter-menu';
+    const summary = document.createElement('summary');
+    summary.className = 'filter-trigger';
+    const label = document.createElement('span');
+    label.textContent = name;
+    const selection = document.createElement('span');
+    selection.className = 'filter-selection';
+    summary.append(label, selection);
+
+    const options = document.createElement('div');
+    options.className = 'filter-options';
+    options.setAttribute('role', 'group');
+    options.setAttribute('aria-label', name);
+    const checks = new Map();
+
+    options.addEventListener('change', () => {
+      state.filters[key] = [...checks].filter(([, checkbox]) => checkbox.checked).map(([value]) => value);
+      syncFilterControl(key);
+      updateFilterTags();
+      applyFilters();
+    });
+
+    menu.append(summary, options);
+    filterControls.set(key, { menu, summary, selection, checks, options });
+    elements.filtersGroup.appendChild(menu);
+    setFilterOptions(key, values);
+  }
+
+  function setFilterOptions(key, values) {
+    const { checks, options } = filterControls.get(key);
+    checks.clear();
+    options.replaceChildren();
+    if (!values.length) {
+      const empty = document.createElement('p');
+      empty.className = 'filter-options-empty';
+      empty.textContent = '开启「折叠同卡图」和「录入简中卡包」，再从对应卡片录入。';
+      options.appendChild(empty);
+    }
+    values.forEach(value => {
+      const option = document.createElement('label');
+      const checkbox = document.createElement('input');
+      checkbox.type = 'checkbox';
+      checks.set(value, checkbox);
+      const label = key === ZH_CN_FILTER && value === ZH_CN_NONE ? '（无）' : value;
+      option.append(checkbox, document.createTextNode(label));
+      options.appendChild(option);
+    });
+    state.filters[key] = (state.filters[key] || []).filter(value => checks.has(value));
+    syncFilterControl(key);
+  }
+
+  function syncFilterControl(key) {
+    const { selection, checks } = filterControls.get(key);
+    const values = state.filters[key] || [];
+    checks.forEach((checkbox, value) => {
+      checkbox.checked = values.includes(value);
+    });
+    selection.textContent = values.length ? `已选 ${values.length}` : '全部';
+  }
+
+  function setupFilterDock() {
+    let compact = false;
+    let expanded = true;
+    let dockTop = 0;
+    let barHeight = 0;
+
+    function setExpanded(open) {
+      expanded = open;
+      if (!open) {
+        filterControls.forEach(({ menu }) => { menu.open = false; });
+        if (elements.filterPanel.contains(document.activeElement)) {
+          elements.filterToggle.focus({ preventScroll: true });
+        }
+      }
+      elements.filterDock.classList.toggle('is-expanded', open);
+      elements.filterToggle.setAttribute('aria-expanded', String(open));
+    }
+
+    function updateScrollState() {
+      if (!elements.viewGrid.classList.contains('active')) return;
+      const nextCompact = elements.filterSpace.getBoundingClientRect().bottom <= dockTop + barHeight + 1;
+      if (nextCompact === compact) return;
+
+      compact = nextCompact;
+      elements.filterToggle.hidden = !compact;
+      elements.filterDock.classList.toggle('is-compact', compact);
+      setExpanded(!compact);
+    }
+
+    // The spacer keeps the grid in place when the same panel becomes an overlay.
+    function measureDock() {
+      if (!elements.viewGrid.classList.contains('active')) return;
+      dockTop = elements.siteHeader.getBoundingClientRect().height;
+      barHeight = elements.filtersBar.getBoundingClientRect().height;
+      elements.filterDock.style.setProperty('--dock-top', `${dockTop}px`);
+      elements.filterDock.style.setProperty('--bar-height', `${barHeight}px`);
+      const panelHeight = elements.filterPanelInner.getBoundingClientRect().height
+        + 2 * elements.filterPanel.clientTop;
+      elements.filterSpace.style.height = `${panelHeight}px`;
+      updateScrollState();
+    }
+
+    const resizeObserver = new ResizeObserver(measureDock);
+    [elements.siteHeader, elements.filtersBar, elements.filterPanelInner].forEach(element => {
+      resizeObserver.observe(element);
+    });
+    window.addEventListener('scroll', updateScrollState, { passive: true });
+    elements.filterToggle.addEventListener('click', () => setExpanded(!expanded));
+
+    document.addEventListener('click', event => {
+      filterControls.forEach(({ menu }) => {
+        if (!menu.contains(event.target)) menu.open = false;
+      });
+      if (compact && expanded && !event.composedPath().includes(elements.filterDock)) {
+        setExpanded(false);
+      }
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || !expanded || elements.zhCnEditor.open) return;
+      const activeMenu = Array.from(filterControls.values()).find(({ menu }) => menu.open);
+      if (activeMenu) {
+        event.preventDefault();
+        activeMenu.menu.open = false;
+        activeMenu.summary.focus({ preventScroll: true });
+      } else if (compact && elements.filterDock.contains(document.activeElement)) {
+        event.preventDefault();
+        setExpanded(false);
+        elements.filterToggle.focus({ preventScroll: true });
+      }
+    });
+
+    measureDock();
   }
 
   function setupSortRules() {
@@ -118,13 +257,13 @@
     elements.addSortBtn.addEventListener('click', () => {
       state.sortRules.push({ field: 'number', order: 'asc' });
       renderSortRules();
+      elements.sortRules.lastElementChild.querySelector('select').focus({ preventScroll: true });
+      updateFilterSummary();
     });
   }
 
   function renderSortRules() {
     elements.sortRules.innerHTML = '';
-
-    const naturalAvailable = isNaturalSortAvailable();
 
     state.sortRules.forEach((rule, index) => {
       const ruleDiv = document.createElement('div');
@@ -132,27 +271,18 @@
 
       const fieldSelect = document.createElement('select');
       fieldSelect.className = 'sort-select';
-      fieldSelect.dataset.index = index;
+      fieldSelect.setAttribute('aria-label', `第 ${index + 1} 项排序字段`);
       SORT_FIELDS.forEach(field => {
         const opt = document.createElement('option');
         opt.value = field.value;
         opt.textContent = field.label;
         if (field.value === rule.field) opt.selected = true;
-        // 自然排序选项在条件不满足时禁用
-        if (field.value === 'natural' && !naturalAvailable) {
-          opt.disabled = true;
-        }
         fieldSelect.appendChild(opt);
       });
 
-      // 如果当前选中了自然排序但条件不满足，自动切换到编号
-      if (rule.field === 'natural' && !naturalAvailable) {
-        rule.field = 'number';
-      }
-
       const orderSelect = document.createElement('select');
       orderSelect.className = 'sort-select sort-order-select';
-      orderSelect.dataset.index = index;
+      orderSelect.setAttribute('aria-label', `第 ${index + 1} 项排序方向`);
       ['asc', 'desc'].forEach(order => {
         const opt = document.createElement('option');
         opt.value = order;
@@ -163,9 +293,11 @@
 
       const removeBtn = document.createElement('button');
       removeBtn.className = 'sort-remove-btn';
+      removeBtn.type = 'button';
       removeBtn.textContent = '×';
       removeBtn.title = '移除此排序规则';
-      removeBtn.style.display = state.sortRules.length > 1 ? '' : 'none';
+      removeBtn.setAttribute('aria-label', `移除第 ${index + 1} 项排序`);
+      removeBtn.hidden = state.sortRules.length === 1;
 
       fieldSelect.addEventListener('change', (e) => {
         state.sortRules[index].field = e.target.value;
@@ -178,11 +310,11 @@
       });
 
       removeBtn.addEventListener('click', () => {
-        if (state.sortRules.length > 1) {
-          state.sortRules.splice(index, 1);
-          renderSortRules();
-          applyFilters();
-        }
+        state.sortRules.splice(index, 1);
+        renderSortRules();
+        const nextRule = elements.sortRules.children[index] || elements.sortRules.lastElementChild;
+        nextRule.querySelector('select').focus({ preventScroll: true });
+        applyFilters();
       });
 
       ruleDiv.appendChild(fieldSelect);
@@ -190,35 +322,48 @@
       ruleDiv.appendChild(removeBtn);
       elements.sortRules.appendChild(ruleDiv);
     });
+
+    syncNaturalSort();
+  }
+
+  function syncNaturalSort() {
+    const naturalAvailable = isNaturalSortAvailable();
+    elements.sortRules.querySelectorAll('.sort-select:not(.sort-order-select)').forEach((select, index) => {
+      select.querySelector('option[value="natural"]').disabled = !naturalAvailable;
+      if (!naturalAvailable && state.sortRules[index].field === 'natural') {
+        state.sortRules[index].field = 'number';
+        select.value = 'number';
+      }
+    });
+  }
+
+  function updateFilterSummary() {
+    const valueCount = Object.values(state.filters).reduce((sum, values) => sum + values.length, 0);
+    const customSort = state.sortRules.length > 1
+      || state.sortRules[0].field !== 'number' || state.sortRules[0].order !== 'asc';
+    const count = valueCount + Number(customSort)
+      + Number(state.collapseMode || state.collapseArtworkMode);
+    elements.filterSummary.textContent = count ? `${count} 项筛选` : '筛选';
   }
 
   function updateFilterTags() {
     elements.filterTags.innerHTML = '';
 
     Object.entries(state.filters).forEach(([key, values]) => {
-      if (values.length > 0) {
-        values.forEach(value => {
-          const tag = document.createElement('span');
-          tag.className = 'filter-tag-item';
-          tag.innerHTML = `${escapeHtml(value)}<span class="remove-tag" data-key="${key}" data-value="${value}">×</span>`;
-          elements.filterTags.appendChild(tag);
-        });
-      }
-    });
-
-    document.querySelectorAll('.filter-tag-item .remove-tag').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        const key = e.target.dataset.key;
-        const value = e.target.dataset.value;
-        const select = document.querySelector(`.filter-select[data-filter-key="${key}"]`);
-        if (select) {
-          Array.from(select.options).forEach(opt => {
-            if (opt.value === value) opt.selected = false;
-          });
+      values.forEach(value => {
+        const tag = document.createElement('button');
+        tag.type = 'button';
+        tag.className = 'filter-tag-item';
+        const label = key === ZH_CN_FILTER && value === ZH_CN_NONE ? '（无）' : value;
+        tag.textContent = `${label} ×`;
+        tag.setAttribute('aria-label', `移除筛选 ${label}`);
+        tag.addEventListener('click', () => {
           state.filters[key] = state.filters[key].filter(v => v !== value);
+          syncFilterControl(key);
           updateFilterTags();
           applyFilters();
-        }
+        });
+        elements.filterTags.appendChild(tag);
       });
     });
   }
@@ -234,12 +379,11 @@
       state.filters = {};
       state.sortRules = [{ field: 'number', order: 'asc' }];
       state.collapseMode = false;
+      state.collapseArtworkMode = false;
+      state.zhCnEditMode = false;
       elements.searchInput.value = '';
-      elements.collapseToggle.checked = false;
-      document.querySelectorAll('.filter-select').forEach(sel => {
-        Array.from(sel.options).forEach(opt => opt.selected = false);
-        sel.selectedIndex = 0;
-      });
+      syncCollapseControls();
+      filterControls.forEach((control, key) => syncFilterControl(key));
       updateFilterTags();
       renderSortRules();
       applyFilters();
@@ -251,6 +395,27 @@
 
     elements.collapseToggle.addEventListener('change', (e) => {
       state.collapseMode = e.target.checked;
+      state.collapseArtworkMode = false;
+      state.zhCnEditMode = false;
+      syncCollapseControls();
+      applyFilters();
+    });
+
+    elements.collapseArtworkToggle.addEventListener('change', (e) => {
+      state.collapseArtworkMode = e.target.checked;
+      state.collapseMode = false;
+      state.zhCnEditMode = false;
+      syncCollapseControls();
+      applyFilters();
+    });
+
+    elements.zhCnEditToggle.addEventListener('change', (e) => {
+      state.zhCnEditMode = e.target.checked;
+      if (state.zhCnEditMode) {
+        state.collapseArtworkMode = true;
+        state.collapseMode = false;
+      }
+      syncCollapseControls();
       applyFilters();
     });
   }
@@ -277,7 +442,8 @@
   }
 
   function showDetailView(cardId) {
-    const card = state.cards.find(c => c.id === cardId);
+    const card = state.filteredCards.find(c => String(c.id) === String(cardId))
+      || state.cards.find(c => String(c.id) === String(cardId));
     if (!card) {
       window.location.hash = '#/';
       return;
@@ -290,6 +456,11 @@
   }
 
   function applyFilters() {
+    if (hasZhCnFilter() && !state.collapseMode) {
+      state.collapseArtworkMode = true;
+      state.collapseMode = false;
+    }
+    syncCollapseControls();
     let result = [...state.cards];
 
     if (state.searchQuery) {
@@ -320,20 +491,56 @@
 
     Object.entries(state.filters).forEach(([key, values]) => {
       if (values.length > 0) {
-        result = result.filter(card => values.includes(card[key]));
+        if (key === ZH_CN_FILTER && state.collapseMode) return;
+        result = key === ZH_CN_FILTER
+          ? result.filter(card => {
+            const names = getZhCnSets(getArtworkId(card));
+            return names.length
+              ? names.some(setName => values.includes(setName))
+              : values.includes(ZH_CN_NONE);
+          })
+          : result.filter(card => values.includes(card[key]));
       }
     });
 
-    if (state.collapseMode) {
+    if (state.collapseMode && hasZhCnFilter()) {
+      const matchingKeys = getSameNameKeysForZhCnFilter(state.filters[ZH_CN_FILTER]);
+      result = result.filter(card => matchingKeys.has(getSameNameKey(card)));
+    }
+
+    if (state.collapseArtworkMode) {
+      result = collapseSameArtworkCards(result);
+    } else if (state.collapseMode) {
       result = collapseSameNameCards(result);
     }
 
+    syncNaturalSort();
     result = sortCards(result);
     state.filteredCards = result;
     renderCards();
     updateResultCount();
-    // 筛选变化后重新渲染排序选项（更新自然排序可用性）
-    renderSortRules();
+    updateFilterSummary();
+  }
+
+  function getSameNameKeysForZhCnFilter(values) {
+    const selectedSets = values.filter(value => value !== ZH_CN_NONE);
+    const includeNoSet = values.includes(ZH_CN_NONE);
+    const groups = new Map();
+    state.cards.forEach(card => {
+      const key = getSameNameKey(card);
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(card);
+    });
+
+    const matchingKeys = new Set();
+    groups.forEach((group, key) => {
+      const allHaveNoSet = group.every(card => getZhCnSets(getArtworkId(card)).length === 0);
+      const anyHasSelectedSet = selectedSets.length > 0 && group.some(card => (
+        getZhCnSets(getArtworkId(card)).some(name => selectedSets.includes(name))
+      ));
+      if ((includeNoSet && allHaveNoSet) || anyHasSelectedSet) matchingKeys.add(key);
+    });
+    return matchingKeys;
   }
 
   // 属性排序顺序
@@ -362,25 +569,45 @@
   const RARITY_ORDER = {
     '': 0,
     'C': 1,
+    'Common': 1,
     'U': 2,
+    'Uncommon': 2,
     'R': 3,
+    'Rare': 3,
     'RR': 4,
+    'Double Rare': 4,
     'AR': 5,
+    'Art Rare': 5,
     'SR': 6,
+    'Secret Rare': 6,
+    'Super Rare': 6,
     'SAR': 7,
-    'UR': 8
+    'Special Art Rare': 7,
+    'MA': 8,
+    'MUR': 9,
+    'UR': 10,
+    'Ultra Rare': 10
   };
 
   // Pokemon 属性列表（用于自然排序条件检测）
   const POKEMON_TYPES = ['Grass', 'Fire', 'Water', 'Lightning', 'Psychic', 'Fighting', 'Darkness', 'Metal', 'Dragon', 'Colorless'];
 
-  // 判断是否满足自然排序条件：开启折叠 + 筛选了Pokemon属性
+  // 自然排序在任一折叠模式下可用，但仍要求筛选Pokemon属性。
   function isNaturalSortAvailable() {
-    if (!state.collapseMode) return false;
+    if (!state.collapseMode && !state.collapseArtworkMode) return false;
     const attrFilter = state.filters['子类别'];
     if (!attrFilter || attrFilter.length === 0) return false;
     // 检查是否只筛选了Pokemon属性
     return attrFilter.every(attr => POKEMON_TYPES.includes(attr));
+  }
+
+  function getCardRarityOrder(card) {
+    const rarities = card._allRarities?.length
+      ? card._allRarities
+      : [card['稀有度'] || card.rarity || ''];
+    return Math.min(...rarities.map(rarity => (
+      Object.prototype.hasOwnProperty.call(RARITY_ORDER, rarity) ? RARITY_ORDER[rarity] : 10
+    )));
   }
 
   // 构建进化链映射：日文名称 -> 进化链信息
@@ -445,7 +672,12 @@
 
         const depthA = getDepth(a['宝可梦日文名称']);
         const depthB = getDepth(b['宝可梦日文名称']);
-        return depthA - depthB;
+        if (depthA !== depthB) return depthA - depthB;
+
+        const nameA = a.name || a['名称'] || a['宝可梦日文名称'] || '';
+        const nameB = b.name || b['名称'] || b['宝可梦日文名称'] || '';
+        if (nameA === nameB) return getCardRarityOrder(a) - getCardRarityOrder(b);
+        return 0;
       });
     });
 
@@ -462,48 +694,202 @@
     return `${name}|||${feature}|||${skill1}|||${skill2}|||${desc}`;
   }
 
-  // 折叠同名卡，保留发售时间最早、卡牌序号最小的卡
-  function collapseSameNameCards(cards) {
-    const groups = {};
+  function getArtworkId(card) {
+    return card.artworkId || card.id || getSameNameKey(card);
+  }
 
-    cards.forEach(card => {
-      const key = getSameNameKey(card);
-      if (!groups[key]) {
-        groups[key] = [];
+  function hasZhCnFilter() {
+    return (state.filters[ZH_CN_FILTER] || []).length > 0;
+  }
+
+  function parseZhCnSets(data) {
+    return new Map(Object.entries(data || {}).filter(([, names]) => (
+      Array.isArray(names) && names.every(name => typeof name === 'string')
+    )));
+  }
+
+  function readZhCnDraft() {
+    return parseZhCnSets(JSON.parse(localStorage.getItem(ZH_CN_STORAGE)));
+  }
+
+  async function loadZhCnSets() {
+    try {
+      localStorage.removeItem(LEGACY_ZH_CN_STORAGE);
+    } catch (error) {
+      console.error('Failed to clear legacy Simplified Chinese set edits:', error);
+    }
+    try {
+      const response = await fetch(`data/${ZH_CN_FILE}`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      zhCnSets.published = parseZhCnSets(await response.json());
+    } catch (error) {
+      console.error('Failed to load Simplified Chinese sets:', error);
+    }
+    try {
+      zhCnSets.draft = readZhCnDraft();
+    } catch (error) {
+      console.error('Failed to read local set edits:', error);
+    }
+  }
+
+  function getZhCnSets(key) {
+    return zhCnSets.draft.get(key) ?? zhCnSets.published?.get(key) ?? [];
+  }
+
+  function getZhCnFilterValues() {
+    const knownKeys = new Set(state.cards.map(getArtworkId));
+    const values = new Set();
+    knownKeys.forEach(key => getZhCnSets(key).forEach(name => values.add(name)));
+    return [...values].sort((a, b) => a.localeCompare(b, 'zh-CN'));
+  }
+
+  function parseZhCnNames(text) {
+    return [...new Set(text.split(/[\r\n,，、]+/).map(name => name.trim()).filter(Boolean))];
+  }
+
+  function syncZhCnQuickPick() {
+    const selected = new Set(parseZhCnNames(elements.zhCnInput.value));
+    Array.from(elements.zhCnPackOptions.children).forEach(button => {
+      button.setAttribute('aria-pressed', String(selected.has(button.textContent)));
+    });
+  }
+
+  function renderZhCnQuickPick() {
+    const names = getZhCnFilterValues();
+    elements.zhCnQuickPick.hidden = !names.length;
+    elements.zhCnPackOptions.replaceChildren();
+    names.forEach(name => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'zh-cn-action';
+      button.textContent = name;
+      button.addEventListener('click', () => {
+        const selected = new Set(parseZhCnNames(elements.zhCnInput.value));
+        if (selected.has(name)) selected.delete(name);
+        else selected.add(name);
+        elements.zhCnInput.value = [...selected].join('\n');
+        syncZhCnQuickPick();
+      });
+      elements.zhCnPackOptions.appendChild(button);
+    });
+    syncZhCnQuickPick();
+    elements.zhCnPackOptions.scrollTop = 0;
+  }
+
+  function setupZhCnEditor() {
+    function refreshZhCnSets() {
+      elements.exportZhCnSets.hidden = !zhCnSets.published
+        || !(zhCnSets.published.size || zhCnSets.draft.size);
+      setFilterOptions(ZH_CN_FILTER, [ZH_CN_NONE, ...getZhCnFilterValues()]);
+    }
+
+    refreshZhCnSets();
+    elements.zhCnInput.addEventListener('input', syncZhCnQuickPick);
+    elements.cancelZhCnEditor.addEventListener('click', () => elements.zhCnEditor.close());
+    elements.zhCnForm.addEventListener('submit', event => {
+      event.preventDefault();
+      const { artworkId, cardId } = elements.zhCnEditor.dataset;
+      const names = parseZhCnNames(elements.zhCnInput.value);
+      try {
+        const draft = readZhCnDraft();
+        draft.set(artworkId, names);
+        localStorage.setItem(ZH_CN_STORAGE, JSON.stringify(Object.fromEntries(draft)));
+        zhCnSets.draft = draft;
+      } catch (error) {
+        elements.zhCnError.textContent = '浏览器未能保存。请保留输入，检查此网站的存储设置后重试。';
+        return;
       }
-      groups[key].push(card);
+      elements.zhCnEditor.close();
+      refreshZhCnSets();
+      updateFilterTags();
+      applyFilters();
+      const editButton = elements.cardsGrid.querySelector(
+        `[data-card-id="${CSS.escape(cardId)}"] .zh-cn-edit`
+      );
+      (editButton || elements.searchInput).focus({ preventScroll: true });
     });
 
-    return Object.values(groups).map(group => {
-      if (group.length === 1) {
-        const card = group[0];
-        card._allRarities = card['稀有度'] ? [card['稀有度']] : [];
-        return card;
-      }
+    elements.exportZhCnSets.addEventListener('click', () => {
+      const merged = new Map([...zhCnSets.published, ...zhCnSets.draft]);
+      const saved = Object.fromEntries([...merged].filter(([, names]) => names.length));
+      const file = new Blob([JSON.stringify(saved, null, 2) + '\n'], { type: 'application/json' });
+      const url = URL.createObjectURL(file);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = ZH_CN_FILE;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
 
-      // 按发售时间排序（早的在前），发售时间相同按卡牌序号排序（小的在前）
-      const sortedGroup = group.sort((a, b) => {
+    window.addEventListener('storage', event => {
+      if (event.key !== ZH_CN_STORAGE && event.key !== null) return;
+      zhCnSets.draft = readZhCnDraft();
+      refreshZhCnSets();
+      updateFilterTags();
+      applyFilters();
+    });
+  }
+
+  function syncCollapseControls() {
+    elements.collapseToggle.checked = state.collapseMode;
+    elements.collapseArtworkToggle.checked = state.collapseArtworkMode;
+    elements.zhCnEditToggle.closest('label').hidden = !state.collapseArtworkMode;
+    if (!state.collapseArtworkMode) state.zhCnEditMode = false;
+    elements.zhCnEditToggle.checked = state.zhCnEditMode;
+  }
+
+  // 同名模式会合并组内卡图的简中卡包；同卡图模式只合并插图相同的卡。
+  function collapseSameNameCards(cards) {
+    return collapseCardsByKey(cards, getSameNameKey, true);
+  }
+
+  function collapseSameArtworkCards(cards) {
+    return collapseCardsByKey(cards, getArtworkId, false);
+  }
+
+  function collapseCardsByKey(cards, getKey, mergeSimplifiedSets) {
+    const groups = new Map();
+    cards.forEach(card => {
+      const key = getKey(card);
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(card);
+    });
+
+    return [...groups.values()].map(group => {
+      const sortedGroup = [...group].sort((a, b) => {
         const dateA = a['发售时间'] || '';
         const dateB = b['发售时间'] || '';
-        if (dateA !== dateB) {
-          return dateA < dateB ? -1 : 1;
-        }
-        const numA = parseInt(a['卡牌序号']) || 0;
-        const numB = parseInt(b['卡牌序号']) || 0;
-        return numA - numB;
+        if (dateA !== dateB) return dateA < dateB ? -1 : 1;
+        return (parseInt(a['卡牌序号']) || 0) - (parseInt(b['卡牌序号']) || 0);
       });
-
       const selectedCard = { ...sortedGroup[0] };
-
-      // 收集所有稀有度（去重，排除空值，按稀有度顺序排序）
+      selectedCard._foldedCards = sortedGroup;
       const raritySet = new Set();
-      sortedGroup.forEach(c => {
-        if (c['稀有度']) raritySet.add(c['稀有度']);
+      const raritiesBySet = new Map();
+      sortedGroup.forEach(card => {
+        const rarity = card['稀有度'];
+        const setCode = card['商品序号'];
+        if (rarity) raritySet.add(rarity);
+        if (!setCode) return;
+        if (!raritiesBySet.has(setCode)) raritiesBySet.set(setCode, new Set());
+        if (rarity) raritiesBySet.get(setCode).add(rarity);
       });
-      selectedCard._allRarities = Array.from(raritySet).sort((a, b) => {
-        return (RARITY_ORDER[a] || 0) - (RARITY_ORDER[b] || 0);
+      selectedCard._allRarities = Array.from(raritySet).sort((a, b) => (
+        (RARITY_ORDER[a] || 0) - (RARITY_ORDER[b] || 0)
+      ));
+      selectedCard._setLabels = Array.from(raritiesBySet, ([setCode, rarities]) => {
+        const orderedRarities = Array.from(rarities).sort((a, b) => (
+          (RARITY_ORDER[a] || 0) - (RARITY_ORDER[b] || 0)
+        ));
+        return orderedRarities.length ? `${setCode}-${orderedRarities.join(', ')}` : setCode;
       });
-
+      if (mergeSimplifiedSets) {
+        selectedCard._zhCnSets = [...new Set(sortedGroup.flatMap(card => (
+          getZhCnSets(getArtworkId(card))
+        )))];
+      }
       return selectedCard;
     });
   }
@@ -704,6 +1090,12 @@
     const cardEl = document.createElement('div');
     cardEl.className = 'card-item';
     cardEl.dataset.cardId = card.id;
+    const name = card.name || card['宝可梦中文名称'] || card['名称'] || '';
+    const artworkId = getArtworkId(card);
+    const zhCnNames = card._zhCnSets || (
+      state.collapseArtworkMode || state.collapseMode ? getZhCnSets(artworkId) : []
+    );
+    const zhCnTags = zhCnNames.map(setName => `<span class="card-tag">${escapeHtml(setName)}</span>`).join('');
 
     const cardImageHtml = card.image
       ? `<img src="${escapeHtml(card.image)}" alt="${escapeHtml(card.name)}" class="card-img">`
@@ -717,13 +1109,16 @@
       rarityTags = `<span class="card-tag">${escapeHtml(card['稀有度'])}</span>`;
     }
 
+    const setLabels = card._setLabels || (card['商品序号'] ? [card['商品序号']] : []);
+    const setValues = escapeHtml(setLabels.join(' | '));
+
     cardEl.innerHTML = `
       <div class="card-image">
         ${cardImageHtml}
       </div>
       <div class="card-body">
         <div class="card-header">
-          <div class="card-name">${escapeHtml(card.name || card['宝可梦中文名称'] || card['名称'] || '')}</div>
+          <div class="card-name">${escapeHtml(name)}</div>
           <div class="card-number">#${card.number || ''}</div>
         </div>
         <div class="card-tags">
@@ -733,13 +1128,31 @@
         </div>
         <div class="card-stats">
           ${card.hp !== undefined ? `<div class="card-stat"><span class="card-stat-value">${card.hp}</span><span>HP</span></div>` : ''}
-          ${card['商品序号'] ? `<div class="card-stat"><span class="card-stat-value" style="font-size:11px;">${escapeHtml(card['商品序号'])}</span><span>SET</span></div>` : ''}
+          ${setValues ? `<div class="card-stat card-stat-set"><div class="card-stat-value card-set-values">${setValues}</div><span>SET</span></div>` : ''}
         </div>
+        ${zhCnTags || state.zhCnEditMode ? `
+          <div class="zh-cn-card">
+            ${zhCnTags ? `<span class="zh-cn-label">简中卡包</span><div class="card-tags">${zhCnTags}</div>` : ''}
+            ${state.zhCnEditMode ? `<button type="button" class="zh-cn-action zh-cn-edit">${zhCnTags ? '编辑简中卡包' : '＋ 录入简中卡包'}</button>` : ''}
+          </div>
+        ` : ''}
       </div>
     `;
 
     cardEl.addEventListener('click', () => {
       window.location.hash = `#/card/${card.id}`;
+    });
+
+    const editButton = cardEl.querySelector('.zh-cn-edit');
+    editButton?.addEventListener('click', event => {
+      event.stopPropagation();
+      elements.zhCnEditor.dataset.artworkId = artworkId;
+      elements.zhCnEditor.dataset.cardId = card.id;
+      elements.zhCnEditorTitle.textContent = `${name} · 简中卡包`;
+      elements.zhCnInput.value = getZhCnSets(artworkId).join('\n');
+      elements.zhCnError.textContent = '';
+      renderZhCnQuickPick();
+      elements.zhCnEditor.showModal();
     });
 
     return cardEl;
@@ -897,6 +1310,8 @@
       `;
     }
 
+    const foldedCardsHtml = renderFoldedCardDetails(card._foldedCards || []);
+
     elements.detailContainer.innerHTML = `
       <div class="detail-image-section">
         <div class="detail-image">
@@ -930,6 +1345,45 @@
         ${descHtml}
         ${metaHtml}
       </div>
+      ${foldedCardsHtml}
+    `;
+  }
+
+  function renderFoldedCardDetails(cards) {
+    if (cards.length < 2) return '';
+    const records = cards.map(card => {
+      const name = card.name || card['宝可梦中文名称'] || card['名称'] || '';
+      const titleParts = [card['商品名'], card['商品序号'], card['卡牌序号'] && `#${card['卡牌序号']}`, card['稀有度']]
+        .filter(Boolean);
+      const rows = Object.entries(card)
+        .filter(([key, value]) => !['_foldedCards', '_allRarities', '_setLabels', '_zhCnSets'].includes(key)
+          && !key.startsWith('_') && !['image', '卡牌图片', 'artworkId'].includes(key)
+          && value !== undefined && value !== null && value !== '')
+        .map(([key, value]) => {
+          const displayValue = typeof value === 'string' ? value : JSON.stringify(value);
+          return `<tr><th>${escapeHtml(key)}</th><td>${escapeHtml(displayValue)}</td></tr>`;
+        }).join('');
+      const imageHtml = card.image
+        ? `<img class="folded-print-thumb" src="${escapeHtml(card.image)}" alt="${escapeHtml(name)} 卡图" loading="lazy">`
+        : '';
+      return `
+        <details class="folded-print" open>
+          <summary>
+            ${imageHtml}
+            <span class="folded-print-summary">
+              <strong>${escapeHtml(name)}</strong>
+              <span>${escapeHtml(titleParts.join(' · '))}</span>
+            </span>
+          </summary>
+          <table class="stats-table folded-print-table"><tbody>${rows}</tbody></table>
+        </details>
+      `;
+    }).join('');
+    return `
+      <section class="detail-folded-cards" aria-label="折叠卡牌详情">
+        <h2>折叠的卡牌 <span>(${cards.length})</span></h2>
+        <div class="folded-print-list">${records}</div>
+      </section>
     `;
   }
 

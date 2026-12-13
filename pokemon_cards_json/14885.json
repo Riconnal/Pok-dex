@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14885,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/21E7525A2C954D9DAA6F53240A06DEA0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/21E7525A2C954D9DAA6F53240A06DEA0.png",
+        "evolveText": "基础",
+        "cardName": "缠红鹤",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "074/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P0973",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "啄",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "战斗鸟嘴",
+                "abilityText": "追加造成对手备战宝可梦数量×20伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "同步宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0973",
+        "pokedexText": "为了避免积蓄在肚子里的能量流出，它似乎会把自己的脖子系在颈根部上。",
+        "height": 1.6,
+        "weight": 37.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1195,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/249A36EB3F824AB9AEBA06D0A08836EE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/249A36EB3F824AB9AEBA06D0A08836EE.png",
+        "evolveText": "1阶进化",
+        "cardName": "随风球",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "108/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P426",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "伤害搬运",
+                "abilityText": "将自己场上所有宝可梦身上放置的伤害指示物各4个，转放于对手战斗宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "盘旋之风",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换。［放于战斗场的宝可梦由对手选择。］",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "热气球宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "426",
+        "pokedexText": "日暮时分飞行的大群随风球，即使一直盯着观察，也会在一不留神间消失。",
+        "height": 1.2,
+        "weight": 15.0,
+        "illustratorName": [
+            "Yumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

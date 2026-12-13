@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8946,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/090F8155E9AC4D65803E70EDCF824438.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/090F8155E9AC4D65803E70EDCF824438.png",
+        "evolveText": "基础",
+        "cardName": "冰砌鹅",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "123/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P875",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "雪花冰",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "格挡头",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到【基础】宝可梦的招式的伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "企鹅宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "875",
+        "pokedexText": "无论何时都用冰块冰镇着自己怕热的脸。会把头顶上的毛垂到海里钓食物吃。",
+        "height": 1.4,
+        "weight": 89.0,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

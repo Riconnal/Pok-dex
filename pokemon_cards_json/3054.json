@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3054,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DA50917A497E4F71B8F565BE20FEFA95.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DA50917A497E4F71B8F565BE20FEFA95.png",
+        "evolveText": "1阶进化",
+        "cardName": "九尾",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "007/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "2",
+        "yorenCode": "Y394",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "九尾狐诱惑",
+                "featureDesc": "在自己的回合可以使用1次。将自己手牌中的2张【火】能量，放于弃牌区。然后，选择对手的1只备战宝可梦，将其与战斗宝可梦互换。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火之尾",
+                "abilityText": "none",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "038",
+        "pokedexText": "性格执拗，爱记仇。一旦遭到它的怨恨，它便会在１０００年间不断作祟，连对方的子孙都不放过。",
+        "height": 1.1,
+        "weight": 19.9,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

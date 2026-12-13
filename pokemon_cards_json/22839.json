@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22839,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0987DA649E884BCCB10907C65F418574.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0987DA649E884BCCB10907C65F418574.png",
+        "evolveText": "1阶进化",
+        "cardName": "师父鼬",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "050/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P620",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "下盘踢",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "冲天粉碎",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,6",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "武术宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0620",
+        "pokedexText": "手臂上的体毛运用得像鞭子一样灵活。双臂的攻击速度快到迅雷不及掩耳。",
+        "height": 1.4,
+        "weight": 35.5,
+        "illustratorName": [
+            "Keisin"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

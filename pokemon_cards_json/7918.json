@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7918,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A294D9CA5F9E4706B2AC50C3310176B5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A294D9CA5F9E4706B2AC50C3310176B5.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 达摩狒狒",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "034/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "Y555",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "细雪",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "不倒翁头击",
+                "abilityText": "这个招式，如果这只宝可梦身上放置有伤害指示物的话，则仅需1个【水】能量便可使用。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "不倒翁宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "555",
+        "pokedexText": "性格敦厚的大力士。会一口气冻住头上的雪球，然后用头锤撞击对手。",
+        "height": 1.7,
+        "weight": 120.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

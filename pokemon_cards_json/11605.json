@@ -1,0 +1,68 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11605,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A90C18FE8B54B66B1E1A03EA59358E1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A90C18FE8B54B66B1E1A03EA59358E1.png",
+        "evolveText": "基础",
+        "cardName": "凯西",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "063/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "5",
+        "yorenCode": "P0063",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神射击",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "念力宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0063",
+        "pokedexText": "能够在睡梦中使出瞬间移动。据说它睡得越熟，就能移动到越遥远的地方。",
+        "height": 0.9,
+        "weight": 19.5,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

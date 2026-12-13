@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5756,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/503543AAA2CA42148308D63981023D8D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/503543AAA2CA42148308D63981023D8D.png",
+        "evolveText": "基础",
+        "cardName": "破破袋",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "085/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P568",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "意外收获",
+                "abilityText": "选择自己牌库中1张物品，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "污泥投掷",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "垃圾袋宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "568",
+        "pokedexText": "喜欢不卫生的地方。如果不及时清理家里的垃圾，破破袋就会过来居住。",
+        "height": 0.6,
+        "weight": 31.0,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

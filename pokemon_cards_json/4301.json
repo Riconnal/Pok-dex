@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4301,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/56AE9A4D6DBF40F89AB0935160E33D23.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/56AE9A4D6DBF40F89AB0935160E33D23.png",
+        "evolveText": "2阶进化",
+        "cardName": "波士可多拉",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "135/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "8",
+        "yorenCode": "P306",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "结实",
+                "featureDesc": "在这只宝可梦的HP为全满状态下，当这只宝可梦受到招式伤害而【昏厥】时，这只宝可梦不会【昏厥】，而会以剩余「10」点HP的状态留在场上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "亿万吨重压",
+                "abilityText": "none",
+                "abilityCost": "8,11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "铁铠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "306",
+        "pokedexText": "会一边用钢角撞毁坚硬的岩盘，一边挖隧道寻找铁矿来作为自己的食物。",
+        "height": 2.1,
+        "weight": 360.0,
+        "illustratorName": [
+            "Hasuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

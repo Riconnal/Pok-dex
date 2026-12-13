@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2568,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DE0891A4F3B648899FCD3518829A169B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DE0891A4F3B648899FCD3518829A169B.png",
+        "evolveText": "2阶进化",
+        "cardName": "快龙GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "176/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 250,
+        "attribute": "10",
+        "yorenCode": "Y80",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "3,4,11",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "天空的裁决",
+                "abilityText": "将附着于这只宝可梦身上的3个能量，放于弃牌区。",
+                "abilityCost": "11,11,11,11,11",
+                "abilityDamage": "270"
+            },
+            {
+                "abilityName": "音速配送GX",
+                "abilityText": "从牌库上方抽取卡牌，直到自己的手牌变为10张为止。若希望，在抽取卡牌前，可将任意数量的自己的手牌放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "ConceptLab"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

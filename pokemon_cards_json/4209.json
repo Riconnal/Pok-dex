@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4209,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/83D29CCB0F514C3E9E16B5A4D87236B1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/83D29CCB0F514C3E9E16B5A4D87236B1.png",
+        "evolveText": "1阶进化",
+        "cardName": "刺甲贝",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "043/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P091",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "贝壳夹紧",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "水炮粉碎",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "双壳贝宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "091",
+        "pokedexText": "贝壳非常坚硬，连燃烧弹都无法破坏。只有攻击的时候才会张开。",
+        "height": 1.5,
+        "weight": 132.5,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

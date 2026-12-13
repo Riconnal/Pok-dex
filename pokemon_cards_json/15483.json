@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15483,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C44FC0397CE54135BA7BAD0DCF96E995.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C44FC0397CE54135BA7BAD0DCF96E995.png",
+        "evolveText": "基础",
+        "cardName": "呆火驼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "019/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P322",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "致焦",
+                "abilityText": "令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "迟钝宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0322",
+        "pokedexText": "体内燃烧着１２００度的熔岩。一旦气温变低，熔岩就会凝固。动作也会因此变得迟缓。",
+        "height": 0.7,
+        "weight": 24.0,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

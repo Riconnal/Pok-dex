@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9356,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/37B06B329F43474AA2F62ECEDB7CF515.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/37B06B329F43474AA2F62ECEDB7CF515.png",
+        "evolveText": "基础",
+        "cardName": "阿勃梭鲁",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "081/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P359",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "漩涡灾祸",
+                "abilityText": "给对手的所有宝可梦，各造成10点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "深挖伤口",
+                "abilityText": "如果对手的战斗宝可梦身上放置有伤害指示物的话，则追加造成70点伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "灾祸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "359",
+        "pokedexText": "如风一般在山野中奔跑。能用它像弓一样的角来感知自然灾害的预兆。",
+        "height": 1.2,
+        "weight": 47.0,
+        "illustratorName": [
+            "GIDORA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

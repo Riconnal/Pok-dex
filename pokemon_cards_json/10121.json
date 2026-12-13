@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10121,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E2C5F648D0FF4EA7A116F4495F4DCA80.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E2C5F648D0FF4EA7A116F4495F4DCA80.png",
+        "evolveText": "基础",
+        "cardName": "皮卡丘",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "002/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/08/14/M2Q429435mnyEhHYmS9nA8opMe7ANx9L.png",
+        "commodityCode": "CS5.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P025",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "皮卡球",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "025",
+        "pokedexText": "有积存电力的特质。在皮卡丘群居的森林里会落雷不断，十分危险。",
+        "height": 0.4,
+        "weight": 6.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第二弹",
+                "commodityCode": "CS5.1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 784,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D77C0165EF0248FCB568EA58DCD8FBA7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D77C0165EF0248FCB568EA58DCD8FBA7.png",
+        "evolveText": "基础",
+        "cardName": "帕路奇亚GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "029/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 180,
+        "attribute": "3",
+        "yorenCode": "Y124",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "空间操控",
+                "abilityText": "将附着于自己备战宝可梦身上任意数量的能量，转附于这只宝可梦身上。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "高压水炮",
+                "abilityText": "追加造成这只宝可梦身上附有的【水】能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "回归原点GX",
+                "abilityText": "将附着于对手场上宝可梦身上的能量，全部放回牌库并重洗牌库。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "3,3,3,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

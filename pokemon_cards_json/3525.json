@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3525,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7BC3BF539E734D1498A8C163439640DB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7BC3BF539E734D1498A8C163439640DB.png",
+        "evolveText": "基础",
+        "cardName": "岩狗狗",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "025/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P744",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吼叫",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "744",
+        "pokedexText": "随着成长，性格也会变得粗暴而有攻击性。因难以应付而丢弃它的训练家也不少。",
+        "height": 0.5,
+        "weight": 9.2,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

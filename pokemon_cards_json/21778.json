@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21778,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6828B7FEBCD04FEB8A98C7421DE43F07.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6828B7FEBCD04FEB8A98C7421DE43F07.png",
+        "evolveText": "传说",
+        "cardName": "达克莱伊&克雷色利亚LEGEND",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "151/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "7",
+        "yorenCode": "Y1660",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "放逐危机",
+                "abilityText": "将这只宝可梦身上附着的2个能量放于放逐区。将受到这个招式的伤害而【昏厥】的宝可梦以及放于其身上的所有卡牌放于放逐区。",
+                "abilityCost": "7,7,11,11",
+                "abilityDamage": "100"
+            },
+            {
+                "abilityName": "月之诱惑",
+                "abilityText": "选择对手宝可梦身上放置的任意数量的伤害指示物，以任意方式转放于对手的宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "将手牌中的2种达克莱伊&克雷色利亚LEGEND组合后，放于备战区。当这只宝可梦【昏厥】时，对手将拿取2张奖赏卡。|这只宝可梦是同时拥有【恶】和【超】两种属性的宝可梦。|这只宝可梦同时拥有两个弱点【斗】x2和【超】x2。",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "Shinji Higuchi\nNoriko Takaya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

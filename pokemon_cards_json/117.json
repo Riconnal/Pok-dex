@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 117,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6ED01C02144A4BD59D3CDF648A12E7BD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6ED01C02144A4BD59D3CDF648A12E7BD.png",
+        "evolveText": "2阶进化",
+        "cardName": "火焰鸡GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "017/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 240,
+        "attribute": "2",
+        "yorenCode": "Y5",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "爆炎飞腿",
+                "abilityText": "将附着于这只宝可梦身上的2个【火】能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "210"
+            },
+            {
+                "abilityName": "烧毁GX",
+                "abilityText": "将附着于对手场上宝可梦身上的2个能量，放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

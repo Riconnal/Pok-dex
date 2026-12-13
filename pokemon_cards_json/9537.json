@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9537,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4CAB955BF71647A2A1C492ACC6AEAAD9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4CAB955BF71647A2A1C492ACC6AEAAD9.png",
+        "evolveText": "V进化",
+        "cardName": "君主蛇VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "033/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 270,
+        "attribute": "1",
+        "yorenCode": "Y969",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "皇家搅拌",
+                "abilityText": "选择附着于自己场上宝可梦身上的任意数量的能量，以任意方式转附于自己的宝可梦身上。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexText": "",
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "‌星耀缠卷",
+                "desc": "造成这只宝可梦身上附有的能量数量×60点伤害。‌将这只宝可梦与备战宝可梦互换。[对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "1",
+                "damage": "60×"
+            }
+        ]
+    }
+}

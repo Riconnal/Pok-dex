@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20810,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E69292FD6A8149BF82262810ACB475B1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E69292FD6A8149BF82262810ACB475B1.png",
+        "evolveText": "基础",
+        "cardName": "清洗洛托姆",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "325/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/13/hiqDAeUcxCXm24GhjeKlEMSqkcMGGMex.png",
+        "commodityCode": "PROMOSVEVENT04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P479",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "搓洗",
+                "abilityText": "回复自己所有宝可梦的HP各「10」。",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "配件秀",
+                "abilityText": "造成自己所有宝可梦身上放有的「宝可梦道具」数量×30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "等离子宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0479",
+        "pokedexText": "钻进洗衣机里的样子。会用水淹没四周，然后心满意足地点头。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第四弹",
+                "commodityCode": "PROMOSVEVENT04"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

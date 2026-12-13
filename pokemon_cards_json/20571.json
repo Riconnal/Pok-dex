@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20571,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4216182D9AFC4C82A0634B1636479DB7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4216182D9AFC4C82A0634B1636479DB7.png",
+        "evolveText": "1阶进化",
+        "cardName": "大吾的金属怪",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "154/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "8",
+        "yorenCode": "P0375",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "金属之刃",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "8,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "铁爪宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0375",
+        "pokedexText": "由２只铁哑铃组合而成。因为２个大脑结合了，所以精神力量也变得更强了。",
+        "height": 1.2,
+        "weight": 202.5,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

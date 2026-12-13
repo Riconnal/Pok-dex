@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17465,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/29C85CE6D5204955AF14FCEDEED21AAE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/29C85CE6D5204955AF14FCEDEED21AAE.png",
+        "evolveText": "基础",
+        "cardName": "哲尔尼亚斯ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "088/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "5",
+        "yorenCode": "Y1450",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极光束",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "璀璨角击",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦【ex】」的话，则追加造成100伤害。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

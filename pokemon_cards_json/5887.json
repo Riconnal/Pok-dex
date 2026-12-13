@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5887,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/96F71699DD3B4D199AE486D60E63C95A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/96F71699DD3B4D199AE486D60E63C95A.png",
+        "evolveText": "1阶进化",
+        "cardName": "乌贼王",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "088/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P687",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "不祥念波",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "7,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "乱啄",
+                "abilityText": "抛掷2次硬币，追加造成正面次数×40点伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "倒转宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "687",
+        "pokedexText": "要是盯着乌贼王的发光体看，就会马上陷入催眠状态，并且受到它的控制。",
+        "height": 1.5,
+        "weight": 47.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10791,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/28C015FDCA624C8A96D620438054A7D1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/28C015FDCA624C8A96D620438054A7D1.png",
+        "evolveText": "1阶进化",
+        "cardName": "长尾火狐",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "045/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P654",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "闪焰巡游",
+                "abilityText": "造成自己弃牌区中「莎莉娜」的张数×60点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "654",
+        "pokedexText": "将树枝从尾巴上拔出时，会因为摩擦而起火。挥动树枝的火焰向伙伴传递信号。",
+        "height": 1.0,
+        "weight": 14.5,
+        "illustratorName": [
+            "Ligton"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

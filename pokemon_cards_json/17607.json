@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17607,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BB9AB34A399445CCAB2DC6971989B3B7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BB9AB34A399445CCAB2DC6971989B3B7.png",
+        "evolveText": "1阶进化",
+        "cardName": "幸福蛋ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "230/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 300,
+        "attribute": "11",
+        "yorenCode": "Y1460",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "幸福切换",
+                "featureDesc": "在自己的回合可以使用1次。选择自己场上宝可梦身上附着的1个基本能量，转附于自己其他宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "报恩",
+                "abilityText": "若希望，可从牌库上方抽取卡牌，直到自己的手牌数量变为6张为止。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

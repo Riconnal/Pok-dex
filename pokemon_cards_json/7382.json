@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7382,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8492D468CB974286A74BE0DAA40BB2FC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8492D468CB974286A74BE0DAA40BB2FC.png",
+        "evolveText": "基础",
+        "cardName": "煤炭龟",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "003/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/a6Sb3mRsM2WpvUhn4O2OqASvugUS21yQ.png",
+        "commodityCode": "CSMPkC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "P324",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "燃烧警笛",
+                "abilityText": "将自己牌库上方4张卡牌放于弃牌区，将其中的所有【火】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "烧焦",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "煤炭宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "324",
+        "pokedexText": "如果甲壳中的火焰消失就会死亡。要在家里培育的话，必须常备燃料。",
+        "height": 0.5,
+        "weight": 80.4,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 火",
+                "commodityCode": "CSMPkC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

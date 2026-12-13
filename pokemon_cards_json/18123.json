@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18123,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EBB1AF6E7CD542819B6E6FF17A71A3A0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EBB1AF6E7CD542819B6E6FF17A71A3A0.png",
+        "evolveText": "基础",
+        "cardName": "帕底亚 肯泰罗",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "009/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Vk3ObMbEaIdPryvUHrBq9fSsPVIMqrIJ.png",
+        "commodityCode": "CSVH4eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "Y1245",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抬高角击",
+                "abilityText": "若希望，可选择对手战斗场上的【2阶进化】宝可梦身上附着的2个能量，放回对手的手牌。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "喷射头击",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "暴牛宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0128",
+        "pokedexText": "会从角喷出水来游泳。因脂肪含量高而容易浮在水面上，这是水澜种的特征。",
+        "height": 1.4,
+        "weight": 110.0,
+        "illustratorName": [
+            "toi8"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 嗨皮包",
+                "commodityCode": "CSVH4eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

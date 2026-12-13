@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 377,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4BB8C404CD9D4B8CAC88415111C20AC6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4BB8C404CD9D4B8CAC88415111C20AC6.png",
+        "evolveText": "2阶进化",
+        "cardName": "坚盾剑怪",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "089/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P681",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "皇家防守",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-40」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "盾牌猛击",
+                "abilityText": "这个招式的伤害，不计算对手的战斗宝可梦身上所附加的效果。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "王剑宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "681",
+        "pokedexText": "好像能看出哪个人有成为国王的潜质。据说，被它认可的人最终会成为国王。",
+        "height": 1.7,
+        "weight": 53.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

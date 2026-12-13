@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14186,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/62285DBE43B840A78B08ED304A704655.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/62285DBE43B840A78B08ED304A704655.png",
+        "evolveText": "基础",
+        "cardName": "酋雷姆",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "115/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P646",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极限冷冻",
+                "abilityText": "将附着于自己场上宝可梦身上的任意数量的【水】能量放于弃牌区，造成其张数×60点伤害。",
+                "abilityCost": "3,3,8",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "境界宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "646",
+        "pokedexText": "在体内制造出强力的冰冻能量，但身体因为泄漏的冷气而冻住了。",
+        "height": 3.0,
+        "weight": 325.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

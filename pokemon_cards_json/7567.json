@@ -1,0 +1,79 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7567,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3B579BA7597A4387A5830FD3C32FD9C1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3B579BA7597A4387A5830FD3C32FD9C1.png",
+        "evolveText": "V-UNION",
+        "cardName": "甲贺忍蛙V-UNION",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "002/020",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/01/09/14/74m9BxLpbRnxW68gaoeF9wGLQjpskmRC.png",
+        "commodityCode": "CSEC1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 300,
+        "attribute": "3",
+        "yorenCode": "Y798",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "忍之身躯",
+                "featureDesc": "这只宝可梦，当对手从手牌使出物品时，不受其效果影响。"
+            },
+            {
+                "featureName": "解毒术",
+                "featureDesc": "这只宝可梦不会陷入【中毒】状态。"
+            },
+            {
+                "featureName": "足步探索",
+                "featureDesc": "在自己的回合可以使用1次。查看对手的手牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "同盟增辉",
+                "abilityText": "选择自己弃牌区中最多2张【水】能量，附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水流利刃",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "130"
+            },
+            {
+                "abilityName": "龙卷手里剑",
+                "abilityText": "给对手的所有备战宝可梦，各造成100点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "瀑布束缚",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "对战中有1次机会，在自己的回合，可将自己弃牌区中的4种甲贺忍蛙V-UNION组合起来，放于备战区。|当宝可梦V-UNION【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "四方联结礼盒：甲贺忍蛙V-UNION",
+                "commodityCode": "CSEC1"
+            }
+        ],
+        "pokemonType": "1|8",
+        "collectionFlag": 0
+    }
+}

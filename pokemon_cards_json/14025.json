@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14025,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F450AE4AB4F34C2383A2057298870CB3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F450AE4AB4F34C2383A2057298870CB3.png",
+        "evolveText": "基础",
+        "cardName": "催眠貘",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "098/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/06/09/09/bwjh8iujKjPBfgAYqAOunuS1dG2TuT7M.png",
+        "commodityCode": "CSVL1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P096",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强行催眠",
+                "abilityText": "对手选择对手自己的1只备战宝可梦，将其与战斗宝可梦互换。然后，令新出场的宝可梦陷入【睡眠】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "催眠宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0096",
+        "pokedexText": "据说它那突出的鼻子在抽动时，无论是谁在哪里做着怎样的梦，都会被它知道得一清二楚。",
+        "height": 1.0,
+        "weight": 32.4,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "启程专题包",
+                "commodityCode": "CSVL1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

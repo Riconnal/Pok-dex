@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21777,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EF53004E6BD64F689B0C0B31526828BA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EF53004E6BD64F689B0C0B31526828BA.png",
+        "evolveText": "2阶进化",
+        "cardName": "耿鬼",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "150/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P094",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "灾变（宝可体质）",
+                "featureDesc": "只要这只宝可梦在战斗场上，如果对手的宝可梦【昏厥】的话，将那只宝可梦放于放逐区。[除宝可梦以外的卡牌全部放于弃牌区。]"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "打入黑暗",
+                "abilityText": "查看对手的手牌，选择其中最多与这只宝可梦身上附着的【超】能量数量相同数量的宝可梦，放于放逐区。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "咒术水滴",
+                "abilityText": "将4个伤害指示物以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "11",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexText": "",
+        "illustratorName": [
+            "Takashi Yamaguchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

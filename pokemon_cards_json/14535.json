@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14535,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/25179C0877DF4A1880CDED4E5927F1A4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/25179C0877DF4A1880CDED4E5927F1A4.png",
+        "evolveText": "基础",
+        "cardName": "炎帝",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "016/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P244",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "压迫感",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手战斗宝可梦使用的招式的伤害「-20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火焰之球",
+                "abilityText": "追加造成这只宝可梦身上附着的【火】能量数量×20伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "火山宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0244",
+        "pokedexText": "据说如果炎帝吼叫的话，世界上的某处火山就会喷发。",
+        "height": 2.1,
+        "weight": 198.0,
+        "illustratorName": [
+            "toriyufu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

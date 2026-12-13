@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10935,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8B2A258FD25D4EC8B52481106E044E46.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8B2A258FD25D4EC8B52481106E044E46.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 椰蛋树V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "001/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 240,
+        "attribute": "1",
+        "yorenCode": "Y1155",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "茁壮成长",
+                "abilityText": "抛掷1次硬币如果为正面，则选择自己牌库中最多5张【草】能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "嗡嗡头击",
+                "abilityText": "给对手的1只宝可梦，造成这只宝可梦身上附有的【草】能量数量×30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "MUGENUP"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

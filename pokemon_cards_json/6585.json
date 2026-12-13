@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6585,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C32060E34A884D01AAB7D08275AB05D7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C32060E34A884D01AAB7D08275AB05D7.png",
+        "evolveText": "1阶进化",
+        "cardName": "三地鼠",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "069/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "Y396",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "三重头击",
+                "abilityText": "抛掷3次硬币，造成正面次数×60点伤害。如果全部都是正面，则在下一个对手的回合，这只宝可梦不会受到招式的伤害和效果影响。",
+                "abilityCost": "6,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "鼹鼠宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "051",
+        "pokedexText": "三胞胎的地鼠，拥有能够挖掘到地下１００公里深的潜力。没人知道它在地下的部分究竟长成什么样子。",
+        "height": 0.7,
+        "weight": 33.3,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

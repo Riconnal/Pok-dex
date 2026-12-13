@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13194,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4D3FBD5D8C9F44B7907F2179812FE8D4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4D3FBD5D8C9F44B7907F2179812FE8D4.png",
+        "evolveText": "基础",
+        "cardName": "古玉鱼ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "031/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 190,
+        "attribute": "2",
+        "yorenCode": "Y1275",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "妒火中烧",
+                "abilityText": "将对手牌库上方2张卡牌放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火焰巨浪",
+                "abilityText": "选择自己最多3只备战宝可梦，各附着1张牌库中的「基本【火】能量」。并重洗牌库。",
+                "abilityCost": "2,2",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

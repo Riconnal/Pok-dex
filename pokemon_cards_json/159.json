@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 159,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E603B1688D314EF0AD663976CFE3A64D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E603B1688D314EF0AD663976CFE3A64D.png",
+        "evolveText": "基础",
+        "cardName": "奈克洛兹玛GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "059/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 180,
+        "attribute": "5",
+        "yorenCode": "Y14",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "光明终焉",
+                "featureDesc": "这只宝可梦不会受到【无】宝可梦的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "棱镜爆破",
+                "abilityText": "将附着于这只宝可梦身上的【超】能量全部放于弃牌区，追加造成其张数×60点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "暗黑射线GX",
+                "abilityText": "给对手场上所有「宝可梦GX・EX」，各造成100点伤害。这个招式的伤害不计算弱点、抗性。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

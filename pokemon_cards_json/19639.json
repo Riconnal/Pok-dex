@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19639,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D631963D101E4DEB8BBDF8D8361E459E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D631963D101E4DEB8BBDF8D8361E459E.png",
+        "evolveText": "基础",
+        "cardName": "铁包袱",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "053/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P0991",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "强力吹风机",
+                "featureDesc": "如果这只宝可梦在备战区的话，则在自己的回合可以使用1次。将对手的战斗宝可梦与备战宝可梦互换（放于战斗场的宝可梦由对手选择）。然后，将这只宝可梦，以及放于其身上的所有卡牌，放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冷却喷射",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的进化宝可梦，无法使用招式。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0991",
+        "pokedexText": "与古老的书籍中记载的神秘物体相似的宝可梦。过去只被目击过２次。",
+        "height": 0.6,
+        "weight": 11.0,
+        "illustratorName": [
+            "Lee HyunJung"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

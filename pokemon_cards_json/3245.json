@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3245,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9B3C89C3920A407391E6D2CEDD0742FC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9B3C89C3920A407391E6D2CEDD0742FC.png",
+        "evolveText": "基础",
+        "cardName": "卡蒂狗",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "008/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P058",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火种",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2,2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "058",
+        "pokedexText": "熟悉后便会与人亲近，但野生的卡蒂狗会和岩狗狗就领地而展开激烈的争夺。",
+        "height": 0.7,
+        "weight": 19.0,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

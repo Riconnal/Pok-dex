@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22299,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/44183D0EF7744E6497FCC6F7DE35E2F7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/44183D0EF7744E6497FCC6F7DE35E2F7.png",
+        "evolveText": "基础",
+        "cardName": "玛沙那",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "031/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P307",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连攻重拳",
+                "abilityText": "抛掷1次硬币，如果为正面，则追加造成20伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "冥想宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0307",
+        "pokedexText": "对它来说每天的瑜伽修行是不可或缺的，会通过冥想来提高精神力。",
+        "height": 0.6,
+        "weight": 11.2,
+        "illustratorName": [
+            "MINAMINAMI Take"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

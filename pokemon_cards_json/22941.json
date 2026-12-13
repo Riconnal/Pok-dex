@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22941,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9577165E6C72451C82EB9D8C4F1084FA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9577165E6C72451C82EB9D8C4F1084FA.png",
+        "evolveText": "1阶进化",
+        "cardName": "步哨鼠",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "152/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P0505",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "聚气",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「终结门牙」的伤害变为「240」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "终结门牙",
+                "abilityText": "抛掷1次硬币，如果为反面，则这个招式失败。",
+                "abilityCost": "11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "警戒宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0505",
+        "pokedexText": "射出藏在颊囊里的树果种子进行攻击。一旦发现敌人，尾巴会竖起来。",
+        "height": 1.1,
+        "weight": 27.0,
+        "illustratorName": [
+            "Mousho"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

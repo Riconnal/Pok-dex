@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6140,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/26F5E5892F674559A8093BBB242F730C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/26F5E5892F674559A8093BBB242F730C.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 蛇纹熊",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "026/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P263",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞弹针",
+                "abilityText": "抛掷4次硬币，造成正面次数×10点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "豆狸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "263",
+        "pokedexText": "一直在奔跑，永远静不下来。如果发现了其他的宝可梦，就会故意撞上去挑起事端。",
+        "height": 0.4,
+        "weight": 17.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20085,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6E197621B9CE4CFCA08F42CE5EE6494F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6E197621B9CE4CFCA08F42CE5EE6494F.png",
+        "evolveText": "1阶进化",
+        "cardName": "火箭队的双弹瓦斯",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "134/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P0110",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "一齐爆炸",
+                "abilityText": "造成双方场上的名字中带有「瓦斯弹」或「双弹瓦斯」的宝可梦数量×40伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "40×"
+            }
+        ],
+        "pokemonCategory": "毒气宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0110",
+        "pokedexText": "将它体内所含的毒瓦斯稀释到极限，就能做出最高级的香水。",
+        "height": 1.2,
+        "weight": 9.5,
+        "illustratorName": [
+            "matazo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

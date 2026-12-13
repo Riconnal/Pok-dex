@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1171,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E543217ED59A42758CEEEA5738F70551.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E543217ED59A42758CEEEA5738F70551.png",
+        "evolveText": "基础",
+        "cardName": "雷公",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "084/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P243",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "轰隆雷鸣",
+                "abilityText": "将自己弃牌区中的1张【雷】能量，附着于备战宝可梦身上。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "雷电球",
+                "abilityText": "none",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "天雷宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "243",
+        "pokedexText": "因为背着雨云，所以无论何时都能释放雷电。据说是和雷电一同降临的宝可梦。",
+        "height": 1.9,
+        "weight": 178.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

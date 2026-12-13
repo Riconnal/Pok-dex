@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7436,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A385FE7724F84052B264C1ECD1192E5D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A385FE7724F84052B264C1ECD1192E5D.png",
+        "evolveText": "1阶进化",
+        "cardName": "连击武道熊师",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "027/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P892",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "利爪挥砍",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "连弹突进",
+                "abilityText": "造成自己场上「连击」宝可梦数量×30点伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "拳法宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "892",
+        "pokedexText": "把多击制胜作为自己的信条。会像水流一样毫不停息地用打击招式攻击对手。",
+        "height": 1.9,
+        "weight": 105.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

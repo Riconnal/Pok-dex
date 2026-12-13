@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6832,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6211D09125864DF381F8F8F14B6ECDE8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6211D09125864DF381F8F8F14B6ECDE8.png",
+        "evolveText": "基础",
+        "cardName": "电飞鼠",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "033/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P587",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电击",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "飞鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "587",
+        "pokedexText": "一边到处放电一边飞翔，因此鸟宝可梦们都不会靠近。得益于此，可以独占食物。",
+        "height": 0.4,
+        "weight": 5.0,
+        "illustratorName": [
+            "Nagomi Nijo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

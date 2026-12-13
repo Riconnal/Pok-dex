@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16533,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C6F9DA12E5704027BF440F53389EA0BC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C6F9DA12E5704027BF440F53389EA0BC.png",
+        "evolveText": "基础",
+        "cardName": "摔角鹰人",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "124/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P701",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劣势反击",
+                "abilityText": "如果自己的剩余奖赏卡张数，比对手的剩余奖赏卡张数多的话，则追加造成90伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "摔角宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0701",
+        "pokedexText": "不集结成群，静静地生活。天敌是喜欢集体大闹的火暴猴，它们时不时就会起争执。",
+        "height": 0.8,
+        "weight": 21.5,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

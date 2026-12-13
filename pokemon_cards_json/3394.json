@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3394,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/46B45030C47944B39131B17B2DAD6758.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/46B45030C47944B39131B17B2DAD6758.png",
+        "evolveText": "基础",
+        "cardName": "闪耀凤王",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "003/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/1VhamQKpG01wsr5I9pu35ZEkamXlFY8L.png",
+        "commodityCode": "CSMJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "Y406",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "金凤展翼",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手的招式的伤害而【昏厥】时，将附着于这只宝可梦身上的最多2张基本能量，以任意方式转附于自己的备战宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "大字爆炎",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2,11,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "虹色宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "250",
+        "pokedexText": "记载于神话中的宝可梦。说其身体闪耀着七彩光芒，飞过的地方会形成彩虹。",
+        "height": 3.8,
+        "weight": 199.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒：闪耀宝可梦",
+                "commodityCode": "CSMJC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

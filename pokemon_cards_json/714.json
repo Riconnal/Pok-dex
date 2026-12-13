@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 714,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5286F101D29B43E0AFE821CAA9823BD8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5286F101D29B43E0AFE821CAA9823BD8.png",
+        "evolveText": "1阶进化",
+        "cardName": "哈克龙",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "102/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "10",
+        "yorenCode": "P148",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙之祈祷",
+                "abilityText": "在下一个自己的回合，自己可以从手牌将任意张能量附着于宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "尾巴敲打",
+                "abilityText": "none",
+                "abilityCost": "1,4,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "148",
+        "pokedexText": "自太古时代起就被从事农业的人们当做掌管天气者而崇拜着。",
+        "height": 4.0,
+        "weight": 16.5,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

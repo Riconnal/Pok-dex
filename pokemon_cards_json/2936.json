@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2936,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BD55CE4F47514A2D9AA177F5F606A11C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BD55CE4F47514A2D9AA177F5F606A11C.png",
+        "evolveText": "2阶进化",
+        "cardName": "狙射树枭",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "027/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "P724",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "狙击",
+                "abilityText": "给对手的1只宝可梦，造成40点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "追踪射击",
+                "abilityText": "给身上放置有伤害指示物的1只对手的备战宝可梦，也造成80点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "箭羽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "724",
+        "pokedexText": "会搭上箭羽射向对手。在绝对不想射偏时，会拉紧头上的藤蔓集中精神。",
+        "height": 1.6,
+        "weight": 36.6,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

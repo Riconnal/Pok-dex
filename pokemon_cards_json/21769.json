@@ -1,0 +1,64 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21769,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4058E0FA33AC444D84A8A6FCDDF2E3D6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4058E0FA33AC444D84A8A6FCDDF2E3D6.png",
+        "evolveText": "基础",
+        "cardName": "洛奇亚",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "142/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P249",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "水晶属性（宝可体质）",
+                "featureDesc": "如果从手牌将「火」「水」「超」中任意1种「基本能量卡」附着于这只宝可梦身上的话，则在那个回合结束前，这只宝可梦的「属性」变为和附着的「基本能量卡」相同。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神强念",
+                "abilityText": "造成对手的战斗宝可梦身上附着的「能量卡」张数×10伤害。",
+                "abilityCost": "5,2",
+                "abilityDamage": "10×"
+            },
+            {
+                "abilityName": "蒸汽爆破",
+                "abilityText": "将这只宝可梦身上附着的1张「能量卡」放于弃牌区。",
+                "abilityCost": "3,3,2,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "潜水宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0249",
+        "pokedexText": "",
+        "height": 5.2,
+        "weight": 216.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

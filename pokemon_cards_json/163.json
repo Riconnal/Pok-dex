@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 163,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FD593E57FFC647A5B131054DF8373A91.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FD593E57FFC647A5B131054DF8373A91.png",
+        "evolveText": "1阶进化",
+        "cardName": "四颚针龙GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "063/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "5",
+        "yorenCode": "Y15",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "异兽突袭",
+                "abilityText": "造成自己场上「究极异兽」数量×20点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "喷射钉刺",
+                "abilityText": "这个招式的伤害不计算弱点、抗性。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "110"
+            },
+            {
+                "abilityName": "针刺GX",
+                "abilityText": "双方玩家，各将自己所有的奖赏卡放回牌库并重洗牌库。然后，各从牌库上方抽取3张卡牌，作为奖赏卡放置。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0
+    }
+}

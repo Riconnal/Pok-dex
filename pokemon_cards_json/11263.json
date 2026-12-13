@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11263,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/633D2228F3DB4CAFAC8D5ECD82FC9496.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/633D2228F3DB4CAFAC8D5ECD82FC9496.png",
+        "evolveText": "基础",
+        "cardName": "六尾",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "08 01/05",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/03/13/Ga2jU9KS6RXn0kVC5tVNueiPXHVmfiEQ.png",
+        "commodityCode": "CBB1C",
+        "rarity": "17",
+        "rarityText": "●",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "Y393",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰灼烧",
+                "abilityText": "抛掷1次硬币如果为正面,则令对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0037",
+        "pokedexText": "随着身体的成长，6根尾巴的毛发也会变得更漂亮。\n紧紧抱着它时能感到微微的温暖。",
+        "height": 0.6,
+        "weight": 9.9,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.1",
+                "commodityCode": "CBB1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

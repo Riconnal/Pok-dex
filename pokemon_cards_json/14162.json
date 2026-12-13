@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14162,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/51250CD4C83E40E4B2F5CEF6D1682A0A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/51250CD4C83E40E4B2F5CEF6D1682A0A.png",
+        "evolveText": "2阶进化",
+        "cardName": "戟脊龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "046/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "3",
+        "yorenCode": "P0998",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "极低温",
+                "featureDesc": "在自己的回合可以使用任意次。选择自己手牌中的1张「基本【水】能量」，附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "爆破之尾",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "冰龙宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0998",
+        "pokedexText": "从嘴里喷射极低温的冷气。即使是灼热的熔岩，也能使其在一瞬间变成冰块。",
+        "height": 2.1,
+        "weight": 210.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

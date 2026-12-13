@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7694,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/82BD1427A1034C608D0AA32D03F5626C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/82BD1427A1034C608D0AA32D03F5626C.png",
+        "evolveText": "基础",
+        "cardName": "老翁龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "105/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P780",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "推打",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "怒火冲天",
+                "abilityText": "如果自己的备战宝可梦身上放置有伤害指示物的话，则追加造成90点伤害。",
+                "abilityCost": "3,6",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "悠游宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "780",
+        "pokedexText": "心地善良爱亲近人，但只要生气就会刮起强风吹倒一切。",
+        "height": 3.0,
+        "weight": 185.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

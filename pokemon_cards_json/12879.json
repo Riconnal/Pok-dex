@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12879,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/821A7608E7D94E3DA930F831DD9C7D61.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/821A7608E7D94E3DA930F831DD9C7D61.png",
+        "evolveText": "2阶进化",
+        "cardName": "哥德小姐",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "064/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "5",
+        "yorenCode": "P576",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "观星",
+                "featureDesc": "在自己的回合可以使用1次。查看对手牌库上方2张卡牌，选择其中1张卡牌，放回牌库上方。将剩余的卡牌，放回牌库下方。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神驱逐",
+                "abilityText": "在不看对手手牌正面的前提下，选择其中1张放于弃牌区。",
+                "abilityCost": "5,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "天体宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0576",
+        "pokedexText": "释放强大的精神力量，让对手陷入宇宙终结的梦境。内容似乎既虚幻又美丽。",
+        "height": 1.5,
+        "weight": 44.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

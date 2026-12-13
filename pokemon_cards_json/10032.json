@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10032,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/574F42E0A761460AB75DB43350ACDD9A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/574F42E0A761460AB75DB43350ACDD9A.png",
+        "evolveText": "1阶进化",
+        "cardName": "圈圈熊",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "097/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P217",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续掌掴",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×40点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "40×"
+            },
+            {
+                "abilityName": "怪力",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "冬眠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "217",
+        "pokedexText": "在洗翠大地被严寒笼罩的季节里，徘徊于山野之中寻找爱吃的树果。空腹带来的焦躁使它变得极为凶暴。",
+        "height": 1.8,
+        "weight": 125.8,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11913,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/12B36FB5291949F38528EC2640206A3F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/12B36FB5291949F38528EC2640206A3F.png",
+        "evolveText": "基础",
+        "cardName": "阿勃梭鲁ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "086/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "7",
+        "yorenCode": "Y1202",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "预知未来",
+                "abilityText": "查看自己或者对手牌库上方3张卡牌，以任意顺序重新排列，放回牌库上方。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "怨恨猛击",
+                "abilityText": "如果对手的手牌在3张及以下的话，则追加造成120伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

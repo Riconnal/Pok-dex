@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22752,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A53EF5BE0BA94F95BA115C695CD6E839.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A53EF5BE0BA94F95BA115C695CD6E839.png",
+        "evolveText": "1阶进化",
+        "cardName": "泥偶巨人",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "046/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "P623",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重粉碎",
+                "abilityText": "抛掷2次硬币，造成正面次数×80伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80×"
+            },
+            {
+                "abilityName": "泥偶巨人之锤",
+                "abilityText": "none",
+                "abilityCost": "5,5,11,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "pokemonCategory": "魔像宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "0623",
+        "pokedexText": "以音速在天空飞行。如果解开胸口的封印，能量就会失控。",
+        "height": 2.8,
+        "weight": 330.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

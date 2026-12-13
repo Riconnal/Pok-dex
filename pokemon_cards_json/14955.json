@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14955,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C0594396A0684CDAA2EE476A41F49AAE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C0594396A0684CDAA2EE476A41F49AAE.png",
+        "evolveText": "基础",
+        "cardName": "拉普拉斯",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "023/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P131",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "深潜",
+                "abilityText": "选择自己弃牌区中最多3张基本能量，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冷冻干燥",
+                "abilityText": "抛掷1次硬币如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "乘载宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0131",
+        "pokedexText": "十分耐寒，不畏冰海。皮肤滑滑的，摸上去会有点凉。",
+        "height": 2.5,
+        "weight": 220.0,
+        "illustratorName": [
+            "Gemi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4906,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2D4DA7311A7143A59B22862063F09991.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2D4DA7311A7143A59B22862063F09991.png",
+        "evolveText": "V进化",
+        "cardName": "颤弦蝾螈VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "203/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 320,
+        "attribute": "4",
+        "yorenCode": "Y560",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨狂乱暴走",
+                "abilityText": "如果对手的战斗宝可梦处于【中毒】状态的话，则追加造成80点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "160+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

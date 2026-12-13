@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3289,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A64C5C1B44274EA8986DEDD7F397C6F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A64C5C1B44274EA8986DEDD7F397C6F5.png",
+        "evolveText": "1阶进化",
+        "cardName": "酷豹",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "058/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P510",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "暗影锐爪",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的【基础】宝可梦，无法使用招式。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "冷酷宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "510",
+        "pokedexText": "优美的身姿归功于全身发达的肌肉。能悄无声息地在夜间飞奔。",
+        "height": 1.1,
+        "weight": 37.5,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

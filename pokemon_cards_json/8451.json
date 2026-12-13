@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8451,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/385B5B26C91747C3A41752FD369D1B0F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/385B5B26C91747C3A41752FD369D1B0F.png",
+        "evolveText": "基础",
+        "cardName": "敲音猴",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "035/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P810",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "二连敲",
+                "abilityText": "抛掷2次硬币，造成正面次数×30点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30×"
+            }
+        ],
+        "pokemonCategory": "小猴宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "810",
+        "pokedexText": "会用木棒连续击打来攻击。在以飞快的速度击打的同时，情绪也会变得越来越高涨。",
+        "height": 0.3,
+        "weight": 5.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

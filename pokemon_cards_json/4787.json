@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4787,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/22D7E591A4EB416FBBDF7E490A1B7019.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/22D7E591A4EB416FBBDF7E490A1B7019.png",
+        "evolveText": "基础",
+        "cardName": "快拳郎",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "084/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P107",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "携手打击",
+                "abilityText": "如果自己的备战区有「飞腿郎」的话，则追加造成20点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "音速直击",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "拳击宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "107",
+        "pokedexText": "打出的拳击甚至能劈开空气。但攻击３分钟后，它似乎就会想休息一下。",
+        "height": 1.4,
+        "weight": 50.2,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

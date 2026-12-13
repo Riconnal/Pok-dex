@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6930,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/777866087E134A3D9D798CB765AC96F0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/777866087E134A3D9D798CB765AC96F0.png",
+        "evolveText": "基础",
+        "cardName": "时拉比V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "131/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 190,
+        "attribute": "1",
+        "yorenCode": "Y494",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "新叶之舞",
+                "abilityText": "选择自己手牌中任意数量的【草】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "斩返",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "1,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

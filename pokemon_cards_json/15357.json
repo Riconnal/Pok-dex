@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15357,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B9D7FB2CB5AE48639D0AB3B74CE944C1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B9D7FB2CB5AE48639D0AB3B74CE944C1.png",
+        "evolveText": "1阶进化",
+        "cardName": "诅咒娃娃ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "07 07/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/12/14/H7gH44foH9kEBIaBRU3eiaORGsCpcavj.png",
+        "commodityCode": "CBB3C",
+        "rarity": "19",
+        "rarityText": "★",
+        "hp": 250,
+        "attribute": "5",
+        "yorenCode": "Y1197",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暗夜难明",
+                "abilityText": "在下一个对手的回合，对手无法从手牌使出物品。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "灵骚",
+                "abilityText": "查看对手的手牌，造成其中训练家张数×60伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.3",
+                "commodityCode": "CBB3C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

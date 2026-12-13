@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7655,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AC10BA9F8F974175886069B13C7D3E98.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AC10BA9F8F974175886069B13C7D3E98.png",
+        "evolveText": "1阶进化",
+        "cardName": "花叶蒂",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "066/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P670",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "妖精之风",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "双重旋转",
+                "abilityText": "抛掷2次硬币，造成正面次数×50点伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "单朵宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "670",
+        "pokedexText": "把自己的力量给花，用心地照料。绝不原谅那些破坏花坛者。",
+        "height": 0.2,
+        "weight": 0.9,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

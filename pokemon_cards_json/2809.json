@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2809,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1CFCF269286144998C60D6103BBFBCBF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1CFCF269286144998C60D6103BBFBCBF.png",
+        "evolveText": "2阶进化",
+        "cardName": "超甲狂犀",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "089/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "6",
+        "yorenCode": "P464",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "巨大加农炮",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的【基础】宝可梦，无法使用招式。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "大地破坏",
+                "abilityText": "给自己的所有备战宝可梦，也各造成20点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "钻锥宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "464",
+        "pokedexText": "从手掌的洞里发射出小拳石。全身的护具连火山喷发都能经受住。",
+        "height": 2.4,
+        "weight": 282.8,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

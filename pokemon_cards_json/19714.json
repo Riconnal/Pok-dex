@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19714,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F09BBFC042FE46BB8F3CCC742BDA25BB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F09BBFC042FE46BB8F3CCC742BDA25BB.png",
+        "evolveText": "基础",
+        "cardName": "大奶罐",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "145/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P241",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "哞哞翻滚",
+                "abilityText": "这个招式，只有在上一个自己的回合，这只宝可梦使用了「滚动」的情况下才可以使用。",
+                "abilityCost": "11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "奶牛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0241",
+        "pokedexText": "能挤出营养十足的鲜奶，因此从很久以前开始就一直支持着人类和宝可梦的生活。",
+        "height": 1.2,
+        "weight": 75.5,
+        "illustratorName": [
+            "Keisin"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12989,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/50433BEFBF434B8AAFB030B348640ABD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/50433BEFBF434B8AAFB030B348640ABD.png",
+        "evolveText": "基础",
+        "cardName": "拉帝亚斯",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "059/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P380",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "薄雾飘浮",
+                "featureDesc": "如果这只宝可梦身上附着了【超】能量的话，则这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "念动弹",
+                "abilityText": "none",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "无限宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0380",
+        "pokedexText": "通过心灵感应和人类交流情感。用能令光发生折射的羽毛变成其他的样子。",
+        "height": 1.4,
+        "weight": 40.0,
+        "illustratorName": [
+            "hncl"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5509,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6FB71A29548F437DB0558834ECEABD32.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6FB71A29548F437DB0558834ECEABD32.png",
+        "evolveText": "基础",
+        "cardName": "种子铁球",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "079/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P597",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "后坐",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "8",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "刺果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "597",
+        "pokedexText": "会发射尖刺来保护自己。需要反复训练才能将尖刺准确地射中目标。",
+        "height": 0.6,
+        "weight": 18.8,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

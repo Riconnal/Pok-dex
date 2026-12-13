@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7351,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0023957DA9CF409B8DB4284317EC108E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0023957DA9CF409B8DB4284317EC108E.png",
+        "evolveText": "基础",
+        "cardName": "打击鬼",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "002/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/OpmOtXphznhXnidzJVq7Ik4IuRbXeNIu.png",
+        "commodityCode": "CSMPoC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P539",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速防守",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到【基础】宝可梦的招式的伤害。在下一个自己的回合，这只宝可梦无法使用「快速防守」。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈瓦",
+                "abilityText": "这个招式的伤害，不计算抗性以及对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "6,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "空手道宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "539",
+        "pokedexText": "因追求最强的空手劈而隐居在深山里，不眠不休地修行。",
+        "height": 1.4,
+        "weight": 51.0,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 斗",
+                "commodityCode": "CSMPoC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

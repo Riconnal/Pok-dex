@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1684,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1671A5F44C3945119DDC9B96C802F86F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1671A5F44C3945119DDC9B96C802F86F.png",
+        "evolveText": "基础",
+        "cardName": "雷电云",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "099/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P642",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "疾风闪电",
+                "abilityText": "如果自己的备战区有「龙卷云」的话，则追加造成50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "落雷",
+                "abilityText": "给自己的1只备战宝可梦，也造成40点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "雷击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "642",
+        "pokedexText": "用尾巴上的尖刺射电攻击。在合众地区的天空飞来飞去制造雷电。",
+        "height": 1.5,
+        "weight": 61.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

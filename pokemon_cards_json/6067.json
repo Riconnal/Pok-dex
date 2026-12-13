@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6067,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9290EE90080046C38A608FD9256DF495.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9290EE90080046C38A608FD9256DF495.png",
+        "evolveText": "2阶进化",
+        "cardName": "伽勒尔 堵拦熊",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "028/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "7",
+        "yorenCode": "P862",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "作恶裁定者",
+                "featureDesc": "在自己的回合可以使用1次。对手将对手自己的手牌放于弃牌区，直到手牌变为4张为止。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "拳斗冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "停止宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "862",
+        "pokedexText": "能够发出惊人的音量。它在大叫的同时威吓对手的样子被称为“拦堵”。",
+        "height": 1.6,
+        "weight": 46.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

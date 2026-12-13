@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11674,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9BC733A188104CC6B59960320B2CC31A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9BC733A188104CC6B59960320B2CC31A.png",
+        "evolveText": "1阶进化",
+        "cardName": "火伊布",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "136/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P136",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "破坏之火",
+                "abilityText": "抛掷1次硬币如果为正面，则选择对手战斗宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "斗志猛火",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦【ex】・V」的话，则追加造成90伤害。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "火宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0136",
+        "pokedexText": "会将吸入的空气传送到自己体内的火囊里，制造成１７００度的火焰再吐出。",
+        "height": 0.9,
+        "weight": 25.0,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

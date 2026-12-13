@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3103,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EA4DD82735E74075BFE9B872BEC6ACF9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EA4DD82735E74075BFE9B872BEC6ACF9.png",
+        "evolveText": "1阶进化",
+        "cardName": "龙王蝎",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "056/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "7",
+        "yorenCode": "P452",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "十字毒刃",
+                "abilityText": "抛掷4次硬币，造成正面次数×50点伤害。如果出现2次以上（包含2次）正面的话，则使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "薄片利刃",
+                "abilityText": "none",
+                "abilityCost": "7,7,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "蝎怪宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "452",
+        "pokedexText": "用引以为傲的力量把对手打得七零八落，而且还要用剧毒给对手致命一击。",
+        "height": 1.3,
+        "weight": 61.5,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

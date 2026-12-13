@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16542,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3A4DF97AB6D1454B9F18CB502EB12B09.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3A4DF97AB6D1454B9F18CB502EB12B09.png",
+        "evolveText": "基础",
+        "cardName": "古鼎鹿",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "133/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P1003",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大地龟裂",
+                "abilityText": "如果场上有竞技场的话，则给对手所有的备战宝可梦，也各造成30伤害，将那张竞技场放于弃牌区。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "灾厄宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "1003",
+        "pokedexText": "当它缓缓挥下自己笨重的头部时，会让地面出现深度达５０米的巨大裂缝。",
+        "height": 2.7,
+        "weight": 699.7,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

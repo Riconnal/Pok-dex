@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3322,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DBED3FE078EC44938378F49C746707E3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DBED3FE078EC44938378F49C746707E3.png",
+        "evolveText": "基础",
+        "cardName": "迷你龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "095/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "10",
+        "yorenCode": "P147",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "水流漂浮",
+                "featureDesc": "如果这只宝可梦身上附着有【水】能量的话，则这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "飞扑",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "龙宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "147",
+        "pokedexText": "由于还很弱小，所以会潜伏在水底悄悄地生活。靠着吃沉入水中的东西为生。",
+        "height": 1.8,
+        "weight": 3.3,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

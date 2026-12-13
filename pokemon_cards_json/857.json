@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 857,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FA22F6A2C772431B9A8252A980060BD3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FA22F6A2C772431B9A8252A980060BD3.png",
+        "evolveText": "基础",
+        "cardName": "卡比兽GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "102/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 190,
+        "attribute": "11",
+        "yorenCode": "Y140",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瘫倒",
+                "abilityText": "使这只宝可梦陷入【睡眠】状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "鼾声如雷",
+                "abilityText": "这个招式，如果这只宝可梦处于【睡眠】状态的话，则可以使用。如果这只宝可梦未处于【睡眠】状态，则这个招式失败。",
+                "abilityCost": "11,11,11,11,11",
+                "abilityDamage": "180"
+            },
+            {
+                "abilityName": "认真起来GX",
+                "abilityText": "使这只宝可梦陷入【睡眠】状态。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11,11,11,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

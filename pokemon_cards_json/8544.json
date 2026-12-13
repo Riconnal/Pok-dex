@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8544,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/86494FF082E94416910A9872F796927D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/86494FF082E94416910A9872F796927D.png",
+        "evolveText": "基础",
+        "cardName": "古月鸟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "122/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P845",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喷涌射击",
+                "abilityText": "给对手的1只备战宝可梦，造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "一口吞宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "845",
+        "pokedexText": "非常贪吃，会把刺梭鱼整只吞进嘴里。偶尔也会搞错对象去咬其他的宝可梦。",
+        "height": 0.8,
+        "weight": 18.0,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

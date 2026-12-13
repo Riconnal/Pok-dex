@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6255,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BFFBDC9B1F784735821B7DBD423379F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BFFBDC9B1F784735821B7DBD423379F5.png",
+        "evolveText": "基础",
+        "cardName": "哲尔尼亚斯",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "071/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P716",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大地狩猎",
+                "abilityText": "选择自己弃牌区中的任意1张卡牌，在给对手看过之后，加入手牌。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "极光增辉",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "生命宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "716",
+        "pokedexText": "据说，当头上的角闪着七色光时，会分享永恒的生命。",
+        "height": 3.0,
+        "weight": 215.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

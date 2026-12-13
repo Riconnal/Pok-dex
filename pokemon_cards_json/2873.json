@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2873,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/168EECE0B77A45ECB75FD7BE2B4244A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/168EECE0B77A45ECB75FD7BE2B4244A8.png",
+        "evolveText": "基础",
+        "cardName": "时拉比&妙蛙花GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "153/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 270,
+        "attribute": "1",
+        "yorenCode": "Y267",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "危险花粉",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】和【灼伤】和【混乱】状态。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "日光束",
+                "abilityText": "none",
+                "abilityCost": "1,1,11,11",
+                "abilityDamage": "150"
+            },
+            {
+                "abilityName": "万古长青GX",
+                "abilityText": "将这只宝可梦的HP，全部回复。如果追加附有1个【草】能量的话，则将自己弃牌区中的所有卡牌放回牌库并重洗牌库。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "1,1,11,11,12",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

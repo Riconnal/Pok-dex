@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4421,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EED91129D7D94A5DAA72C6B18404DCA8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EED91129D7D94A5DAA72C6B18404DCA8.png",
+        "evolveText": "1阶进化",
+        "cardName": "九尾",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "033/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "2",
+        "yorenCode": "Y394",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "祸不单行",
+                "abilityText": "如果对手的战斗宝可梦处于特殊状态的话，则追加造成90点伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "摇曳之火",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "038",
+        "pokedexText": "每一根尾巴里都蕴含着神通力。据说它的寿命长达１０００年。",
+        "height": 1.1,
+        "weight": 19.9,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

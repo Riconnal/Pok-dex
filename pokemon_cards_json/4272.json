@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4272,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/777BC148D60F4F04BA0E8FE0C22C0A4B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/777BC148D60F4F04BA0E8FE0C22C0A4B.png",
+        "evolveText": "基础",
+        "cardName": "龟脚脚",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "106/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P688",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "二连劈",
+                "abilityText": "抛掷2次硬币，造成正面次数×50点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "双手宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "688",
+        "pokedexText": "２只龟脚脚会在海边找一块大小合适的岩石，附在上面一起生活。涨潮的时候会互相合作寻找食物。",
+        "height": 0.5,
+        "weight": 31.0,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

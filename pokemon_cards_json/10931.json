@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10931,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1764D66E581A46FDBBF9D7426F8CEB9F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1764D66E581A46FDBBF9D7426F8CEB9F.png",
+        "evolveText": "1阶进化",
+        "cardName": "长尾火狐",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "013/012",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/04/19/N2JrkhCWJKjaItWrk13bEbRdXbDfFy3h.png",
+        "commodityCode": "CSUC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P654",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "烈焰",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "闪焰巡游",
+                "abilityText": "造成自己弃牌区中「莎莉娜」的张数×60点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "654",
+        "pokedexText": "将树枝从尾巴上拔出时，会因为摩擦而起火。挥动树枝的火焰向伙伴传递信号。",
+        "height": 1.0,
+        "weight": 14.5,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦展示套礼盒",
+                "commodityCode": "CSUC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

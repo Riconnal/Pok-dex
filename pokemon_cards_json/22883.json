@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22883,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/947019B426BC44B8B70DDFBC210DE2CA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/947019B426BC44B8B70DDFBC210DE2CA.png",
+        "evolveText": "1阶进化",
+        "cardName": "敏捷虫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "094/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 100,
+        "attribute": "1",
+        "yorenCode": "P617",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "酸液炸弹",
+                "abilityText": "抛掷1次硬币，如果为正面，则选择对手战斗宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "1",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "脱壳宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0617",
+        "pokedexText": "身体干燥的话就会变弱。身上卷着一层又一层的薄膜，用来防止干燥。",
+        "height": 0.8,
+        "weight": 25.3,
+        "illustratorName": [
+            "Taiga Kasai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

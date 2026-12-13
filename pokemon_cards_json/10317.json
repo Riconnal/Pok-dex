@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10317,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D0825D7CB56D48C0B3EF266158FA237A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D0825D7CB56D48C0B3EF266158FA237A.png",
+        "evolveText": "基础",
+        "cardName": "古空棘鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "014/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P369",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "化石探索",
+                "abilityText": "选择自己弃牌区中的「谜之化石」和「稀有化石」合计最多4张，在给对手看过之后，放回牌库并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "水之波动",
+                "abilityText": "使对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "长寿宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "369",
+        "pokedexText": "如岩石般坚硬的鳞片和富含脂肪的浮囊使它能够耐得住深海的水压。",
+        "height": 1.0,
+        "weight": 23.4,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

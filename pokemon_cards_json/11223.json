@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11223,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/31CF540936084D758FCFEAC980682304.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/31CF540936084D758FCFEAC980682304.png",
+        "evolveText": "基础",
+        "cardName": "呆火鳄",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "03 04/09",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/03/13/Ga2jU9KS6RXn0kVC5tVNueiPXHVmfiEQ.png",
+        "commodityCode": "CBB1C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P0909",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "发呆",
+                "abilityText": "抛掷1次硬币如果为正面，则回复这只宝可梦「30」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "火鳄宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0909",
+        "pokedexText": "会躺在温暖的岩石上，利用四边形的鳞片吸收的热量来制造火之能量。",
+        "height": 0.4,
+        "weight": 9.8,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.1",
+                "commodityCode": "CBB1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

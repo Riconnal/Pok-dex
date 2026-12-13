@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9668,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B415D7F3A0DA438C82C7DB074804C5F0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B415D7F3A0DA438C82C7DB074804C5F0.png",
+        "evolveText": "V进化",
+        "cardName": "劈斧螳螂VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "164/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 270,
+        "attribute": "6",
+        "yorenCode": "Y982",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "破坏之斧",
+                "abilityText": "给对手备战区的1只「宝可梦V」，也造成60点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "狂暴星耀",
+                "desc": "造成自己弃牌区中的宝可梦张数×30点伤害。[对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "6",
+                "damage": "30×"
+            }
+        ]
+    }
+}

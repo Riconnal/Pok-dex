@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 205,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3921BEC72DE542A2B2CFEC43B73DFA1B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3921BEC72DE542A2B2CFEC43B73DFA1B.png",
+        "evolveText": "2阶进化",
+        "cardName": "杖尾鳞甲龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "105/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "10",
+        "yorenCode": "P784",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "防守压制",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "4,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "愤怒冲天劈",
+                "abilityText": "如果这只宝可梦身上放置有8个以上（包含8个）伤害指示物的话，则追加造成120点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "鳞片宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "784",
+        "pokedexText": "坚硬的鳞片集攻防于一体。过去曾被加工成武器和日用品来使用。",
+        "height": 1.6,
+        "weight": 78.2,
+        "illustratorName": [
+            "so-taro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

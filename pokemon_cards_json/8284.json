@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8284,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DDD92EFEFF674E0BB7136CE521922701.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DDD92EFEFF674E0BB7136CE521922701.png",
+        "evolveText": "1阶进化",
+        "cardName": "索罗亚克",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "035/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P571",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "幻影变幻",
+                "featureDesc": "在自己的回合可以使用1次。选择自己弃牌区中的1张【1阶进化】宝可梦（除「索罗亚克」外）。然后，将这只宝可梦，以及放于其身上的所有卡牌，放于弃牌区，将被选择的宝可梦放于这只宝可梦原先的位置。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗黑爆破",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "妖狐宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "571",
+        "pokedexText": "据说，栖息地快要暴露在人类面前时，它就会制造出幻象，让人在森林里不断徘徊。",
+        "height": 1.6,
+        "weight": 81.1,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

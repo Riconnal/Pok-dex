@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19470,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6516F018C35A4E53ABFD584EA602167D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6516F018C35A4E53ABFD584EA602167D.png",
+        "evolveText": "1阶进化",
+        "cardName": "多龙奇",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "133/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "10",
+        "yorenCode": "P886",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "侦察指令",
+                "featureDesc": "在自己的回合可以使用1次。查看自己牌库上方2张卡牌，选择其中1张卡牌，加入手牌。将剩余的卡牌，放回牌库下方。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "龙之头击",
+                "abilityText": "none",
+                "abilityCost": "2,5",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "保姆宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "0886",
+        "pokedexText": "会在肺部储存能量并进行攻击。在多龙梅西亚能独当一面之前，会和它一起战斗并照顾它。",
+        "height": 1.4,
+        "weight": 11.0,
+        "illustratorName": [
+            "cochi8i"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

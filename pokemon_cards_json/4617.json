@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4617,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0DB8C6464DC34C6EBFC4B49D161F62A0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0DB8C6464DC34C6EBFC4B49D161F62A0.png",
+        "evolveText": "基础",
+        "cardName": "卡蒂狗",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "035/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P058",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "气味侦测",
+                "abilityText": "抛掷1次硬币如果为正面，则选择自己弃牌区中任意1张卡牌，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火之爪",
+                "abilityText": "none",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "058",
+        "pokedexText": "能毫无畏惧地去对抗比自己更强更大的对手。性格勇敢非常可靠。",
+        "height": 0.7,
+        "weight": 19.0,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

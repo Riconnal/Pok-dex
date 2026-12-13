@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1703,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FDF9130CF2C943C6BD4EFD5103BBB27D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FDF9130CF2C943C6BD4EFD5103BBB27D.png",
+        "evolveText": "2阶进化",
+        "cardName": "艾路雷朵",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "118/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "P475",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "双重属性",
+                "featureDesc": "只要这只宝可梦在场上，就会变为【超】和【斗】2种属性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "力量旋风",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，转附于备战宝可梦身上。",
+                "abilityCost": "11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "利刃宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "475",
+        "pokedexText": "因为有着能敏锐感知对手想法的能力，所以可以率先攻击。",
+        "height": 1.6,
+        "weight": 52.0,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7799,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C06AB55B743D4F0CBD0A1FF93D11ED90.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C06AB55B743D4F0CBD0A1FF93D11ED90.png",
+        "evolveText": "1阶进化",
+        "cardName": "美纳斯",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "033/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P350",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "水滴守护",
+                "featureDesc": "只要这只宝可梦在场上，这张卡牌的持有者和他的手牌，当对手从手牌使出支援者时，不受其效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "双重粉碎",
+                "abilityText": "抛掷2次硬币，造成正面次数×70点伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "70×"
+            }
+        ],
+        "pokemonCategory": "慈爱宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "350",
+        "pokedexText": "据说目睹了美纳斯美丽身姿的人，心中一切的愤恨都能得到抚慰。",
+        "height": 6.2,
+        "weight": 162.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

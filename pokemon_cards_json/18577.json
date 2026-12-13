@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18577,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B4322B57A35B4D72BA63DE794B1F81A6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B4322B57A35B4D72BA63DE794B1F81A6.png",
+        "evolveText": "基础",
+        "cardName": "强颚鸡母虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "007/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P736",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猛袭",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "幼虫宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0736",
+        "pokedexText": "会吐出黏黏的丝缠住树枝，并摇摆身躯在树木之间轻巧地飞跃移动。",
+        "height": 0.4,
+        "weight": 4.4,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

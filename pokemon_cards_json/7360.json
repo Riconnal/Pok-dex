@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7360,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/089D6D8252B3485BAD40191A49458D27.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/089D6D8252B3485BAD40191A49458D27.png",
+        "evolveText": "基础",
+        "cardName": "阿勃梭鲁",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "001/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/t4K4l1w4dvmKGKE5AVCJZcgcD7enIZfG.png",
+        "commodityCode": "CSMPpC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P359",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "恶之霸气",
+                "featureDesc": "只要这只宝可梦在场上，对手战斗场上的【基础】宝可梦【撤退】所需能量，就会增加1个。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗影搜索",
+                "abilityText": "追加造成对手战斗宝可梦的【撤退】所需能量数量×30点伤害。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "灾祸宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "359",
+        "pokedexText": "被认为会带来灾祸，而实际上性格很温和。会向人传递灾害危机的信息。",
+        "height": 1.2,
+        "weight": 47.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 恶",
+                "commodityCode": "CSMPpC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

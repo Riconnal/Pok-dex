@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7307,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F2C26AFB61C40A08E6C86049C525E91.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F2C26AFB61C40A08E6C86049C525E91.png",
+        "evolveText": "基础",
+        "cardName": "盖欧卡",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "006/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P382",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水流风暴",
+                "abilityText": "将自己牌库上方5张卡牌放于弃牌区，给对手的2只备战宝可梦，各造成其中能量的张数×50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "海底宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "382",
+        "pokedexText": "据说能用下大雨的能力扩张海洋。一直沉睡在海沟的底部。",
+        "height": 4.5,
+        "weight": 352.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18912,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CF4B0EA5623D43A2A9263387E5B582F7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CF4B0EA5623D43A2A9263387E5B582F7.png",
+        "evolveText": "基础",
+        "cardName": "哭哭面具",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "086/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P562",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喃喃自语",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "小哀怨",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "魂宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0562",
+        "pokedexText": "每天夜里都在遗迹中徘徊。据说它拿着的面具是它还是人类时的脸。",
+        "height": 0.5,
+        "weight": 1.5,
+        "illustratorName": [
+            "IKEDA Saki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16198,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F76B189B2913401BB8339652E450AD97.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F76B189B2913401BB8339652E450AD97.png",
+        "evolveText": "基础",
+        "cardName": "铁斑叶",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "032/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P1010",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "复原网",
+                "abilityText": "选择自己弃牌区中最多2张宝可梦，在给对手看过之后，加入手牌。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "复仇利刃",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成60伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "1010",
+        "pokedexText": "根据极少的目击报告，它用散发着光辉的剑将大树和大石头切成了丝。",
+        "height": 1.5,
+        "weight": 125.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "8"
+    }
+}

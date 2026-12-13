@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3120,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F242DF45D0F6414D8AC5D7580453400C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F242DF45D0F6414D8AC5D7580453400C.png",
+        "evolveText": "基础",
+        "cardName": "皮宝宝",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "073/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "9",
+        "yorenCode": "P173",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "活力抽取",
+                "featureDesc": "在自己的回合可以使用1次，如果使用了，则自己的回合结束。抛掷1次硬币如果为正面，则将自己的所有手牌放回牌库并重洗牌库。然后，从牌库上方抽取6张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "none",
+                "abilityText": "none",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "星形宝可梦",
+        "retreatCost": 0,
+        "pokedexCode": "173",
+        "pokedexText": "在流星众多的晚上，它们会聚集起来并围成一圈跳舞．如果能在那时看到它们，就会遇到一些好事情哦。",
+        "height": 0.3,
+        "weight": 3.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

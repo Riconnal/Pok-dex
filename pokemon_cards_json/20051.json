@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20051,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D3887BF4BCE7400BA55994B90DB80C2E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D3887BF4BCE7400BA55994B90DB80C2E.png",
+        "evolveText": "2阶进化",
+        "cardName": "弃世猴",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "100/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P0979",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "怒之穴位",
+                "featureDesc": "如果这只宝可梦身上放置有2个及以上伤害指示物的话，则这只宝可梦所使用的招式给对手战斗宝可梦造成的伤害「+120」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冲击重拳",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「冲击重拳」。",
+                "abilityCost": "6,6",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "愤怒猴宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0979",
+        "pokedexText": "当怒气突破临界点时，它获得了能够摆脱肉体束缚的力量。",
+        "height": 1.2,
+        "weight": 56.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

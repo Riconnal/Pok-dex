@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13566,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/87411AB9041C46ADB4490CDE78158679.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/87411AB9041C46ADB4490CDE78158679.png",
+        "evolveText": "基础",
+        "cardName": "凯路迪欧",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "006/058",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/BF26VcCOoSRchOKfkBasEFswQRW1gtEi.png",
+        "commodityCode": "CSVH2C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P647",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "队列之力",
+                "abilityText": "追加造成自己备战宝可梦数量×20点伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "幼马宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "647",
+        "pokedexText": "通过令自己觉悟，让全身充满力量，变得敏捷，如果跳起来，只能看到残影。",
+        "height": 1.4,
+        "weight": 48.5,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 路卡利欧&甲贺忍蛙&藏玛然特&獒教父",
+                "commodityCode": "CSVH2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

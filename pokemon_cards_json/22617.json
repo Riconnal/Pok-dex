@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22617,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B6B090B1E2B4421C884CAFBE5B4875F1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B6B090B1E2B4421C884CAFBE5B4875F1.png",
+        "evolveText": "基础",
+        "cardName": "美洛耶塔ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "162/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 200,
+        "attribute": "5",
+        "yorenCode": "Y1677",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "出道演出",
+                "featureDesc": "这只宝可梦即使在先攻玩家的最初回合也可以使用招式。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "回声",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「回声」的伤害「+80」。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

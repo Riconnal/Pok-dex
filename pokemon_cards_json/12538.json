@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12538,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DE145665DD714E00BF6A464404EC7A15.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DE145665DD714E00BF6A464404EC7A15.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 急冻鸟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "053/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "Y887",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "冷酷充能",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。选择自己手牌中最多2张【超】能量，附着于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神镭射",
+                "abilityText": "将附着于这只宝可梦身上的【超】能量，全部放于弃牌区，给对手的1只宝可梦，造成120点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "冷酷宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "144",
+        "pokedexText": "拥有急冻鸟之名的宝可梦。发射出的光束能让对方的身体像结冰一样失去自由。",
+        "height": 1.7,
+        "weight": 50.9,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

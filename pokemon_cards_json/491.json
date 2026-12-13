@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 491,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8174AC1DB419430BB7C461F19BE77F6B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8174AC1DB419430BB7C461F19BE77F6B.png",
+        "evolveText": "基础",
+        "cardName": "洛托姆",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "060/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P479",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "洛托引擎",
+                "featureDesc": "如果自己的弃牌区中有9张以上（包含9张）「宝可梦道具」的话，则这只宝可梦使用招式所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "等离子斩",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "4,4,4",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "等离子宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "479",
+        "pokedexText": "身体由等离子构成。因潜入电器中搞恶作剧而闻名。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

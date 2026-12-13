@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10387,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A2763E1245344AC59C06842722E17924.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A2763E1245344AC59C06842722E17924.png",
+        "evolveText": "基础",
+        "cardName": "巨石丁",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "084/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P874",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "落石",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "神秘压制",
+                "abilityText": "如果自己的弃牌区中没有支援者的话，则追加造成130点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "巨石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "874",
+        "pokedexText": "伫立在大草原里，每天眺望着日升日落。擅长强而有力的踢技。",
+        "height": 2.5,
+        "weight": 520.0,
+        "illustratorName": [
+            "Hataya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

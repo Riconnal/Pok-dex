@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9697,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C3784E7DF8C5415CA2ABF561202452FC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C3784E7DF8C5415CA2ABF561202452FC.png",
+        "evolveText": "1阶进化",
+        "cardName": "盾甲茧",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "016/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P268",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "变硬",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到「60」点以下（包含60点）的招式的伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "蛹宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "268",
+        "pokedexText": "就算进化了也不会忘记待在茧中时受到的攻击。一定会想方设法进行报复。",
+        "height": 0.7,
+        "weight": 11.5,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

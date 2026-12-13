@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14434,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/078CE9B515214049B410F8A4147C6928.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/078CE9B515214049B410F8A4147C6928.png",
+        "evolveText": "基础",
+        "cardName": "轻身鳕",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "031/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P0976",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "轻盈螺旋",
+                "abilityText": "这个招式，如果自己没有手牌的话，则仅需1个【水】能量便可使用。",
+                "abilityCost": "3,11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "卸除宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0976",
+        "pokedexText": "舍弃不必要的肉，能让心灵得以磨砺，精神力量得以提升。赘肉口味清淡，却十分美味。",
+        "height": 2.5,
+        "weight": 90.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

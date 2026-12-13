@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1682,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D5B168849E494848B9C9470250BB78CC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D5B168849E494848B9C9470250BB78CC.png",
+        "evolveText": "基础",
+        "cardName": "泥巴鱼",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "097/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P618",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓狂",
+                "abilityText": "造成放置于这只宝可梦身上的伤害指示物数量×10点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "10×"
+            },
+            {
+                "abilityName": "雷电爆破",
+                "abilityText": "将附着于这只宝可梦身上的1个【雷】能量，放于弃牌区。",
+                "abilityCost": "4",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "陷阱宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "618",
+        "pokedexText": "会埋进海边的泥里等待猎物。猎物一旦碰到，就会放出电来使其麻痹。",
+        "height": 0.7,
+        "weight": 11.0,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

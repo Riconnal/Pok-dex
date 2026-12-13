@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5286,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0759F8B35D654C919D149DB8144ACF4B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0759F8B35D654C919D149DB8144ACF4B.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 魔墙人偶",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "010/055",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/06/09/09/7w1fAilEeR1qwStE7vqk8qA37jxEQHM2.png",
+        "commodityCode": "CS1.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "Y552",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "反射壁",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "雪花冰",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "122",
+        "pokedexText": "擅长踢踏舞。会用冷气制造出冰之地板并将其踢起，以此作为保护自己的障壁。",
+        "height": 1.4,
+        "weight": 56.8,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 极巨攻防",
+                "commodityCode": "CS1.5C"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10924,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0E4D29B5D94446FF8FE60D1A20EFA332.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0E4D29B5D94446FF8FE60D1A20EFA332.png",
+        "evolveText": "基础",
+        "cardName": "迷唇姐",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "006/012",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/04/19/N2JrkhCWJKjaItWrk13bEbRdXbDfFy3h.png",
+        "commodityCode": "CSUC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P124",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "任性嘴唇",
+                "featureDesc": "这只宝可梦，即使受到对手「宝可梦【V】」的招式的伤害而【昏厥】，对手也无法拿取奖赏卡。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神伤害",
+                "abilityText": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "人形宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "124",
+        "pokedexText": "在伽勒尔的某些地方，迷唇姐被称作冰之女王，受到人们的畏惧与崇拜。",
+        "height": 1.4,
+        "weight": 40.6,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦展示套礼盒",
+                "commodityCode": "CSUC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

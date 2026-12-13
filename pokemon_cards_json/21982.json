@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21982,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0EEA274A5E1F458BABEADD19BA86C4FE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0EEA274A5E1F458BABEADD19BA86C4FE.png",
+        "evolveText": "1阶进化",
+        "cardName": "小霞的宝石海星",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "011/054",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/sRMfzARySQ9SwEoCCrtzT2qzdHa0lazZ.png",
+        "commodityCode": "CSVH6C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P0121",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "骤然闪光",
+                "abilityText": "在这个回合，如果这只宝可梦从「小霞的海星星」进化而来的话，则追加造成80伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "谜宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0121",
+        "pokedexText": "会高速旋转着身体一边游泳一边吸收微小的浮游生物。",
+        "height": 1.1,
+        "weight": 80.0,
+        "illustratorName": [
+            "Natsumi Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦",
+                "commodityCode": "CSVH6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

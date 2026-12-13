@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1250,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EF40060E7C064DE0A8D8A84AEDA76CE7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EF40060E7C064DE0A8D8A84AEDA76CE7.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 地鼠",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "163/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "8",
+        "yorenCode": "P050",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "将自己牌库中1张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "鼹鼠宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "050",
+        "pokedexText": "金色的胡子拥有感应器的功能。从洞里伸出，查探周围的状态。",
+        "height": 0.2,
+        "weight": 1.0,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

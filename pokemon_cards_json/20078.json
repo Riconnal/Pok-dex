@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20078,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9219F092831E4C51A7D6DFA37EA4581F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9219F092831E4C51A7D6DFA37EA4581F.png",
+        "evolveText": "2阶进化",
+        "cardName": "火箭队的尼多王ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "127/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 330,
+        "attribute": "7",
+        "yorenCode": "Y1590",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶劣角击",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为8个。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "100"
+            },
+            {
+                "abilityName": "王者冲击",
+                "abilityText": "none",
+                "abilityCost": "7,7,7,11",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

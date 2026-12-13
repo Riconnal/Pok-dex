@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3526,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1468546554864804AFFF1661EF81D46E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1468546554864804AFFF1661EF81D46E.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬃岩狼人",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "026/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P745",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "热血沸腾",
+                "featureDesc": "如果对手场上有「宝可梦GX・EX」的话，则这只宝可梦使用招式所需能量，减少3个【无】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "怒气爪",
+                "abilityText": "如果对手的战斗宝可梦身上附有特殊能量的话，则追加造成70点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "狼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "745",
+        "pokedexText": "对于不喜欢的命令会淡定地无视。为了解决对手，即使受伤了也完全不在意。",
+        "height": 1.1,
+        "weight": 25.0,
+        "illustratorName": [
+            "so-taro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

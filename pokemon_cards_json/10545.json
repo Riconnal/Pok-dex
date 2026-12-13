@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10545,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/76699124346D4AE79E7C23C541BA292F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/76699124346D4AE79E7C23C541BA292F.png",
+        "evolveText": "基础",
+        "cardName": "岩狗狗",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "079/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P744",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "诱出",
+                "abilityText": "抛掷1次硬币如果为正面，则选择对手的1只备战宝可梦，将其与战斗宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "744",
+        "pokedexText": "虽然很容易亲近，但是因为它喜欢乱咬，所以培育起来也很伤神。",
+        "height": 0.5,
+        "weight": 9.2,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

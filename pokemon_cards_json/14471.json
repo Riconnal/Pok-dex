@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14471,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/ED0CE20CF3F34493A58A259698FF80AB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/ED0CE20CF3F34493A58A259698FF80AB.png",
+        "evolveText": "2阶进化",
+        "cardName": "盐石巨灵",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "074/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "6",
+        "yorenCode": "P0934",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "恩惠之盐",
+                "featureDesc": "只要这只宝可梦在场上，每当宝可梦检查时，自己所有宝可梦的HP，各回复「20」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "敲打重锤",
+                "abilityText": "将对手牌库上方1张卡牌放于弃牌区。",
+                "abilityCost": "6,6",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "岩盐宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0934",
+        "pokedexText": "只要它摩擦指尖，搓出盐来撒在受伤的宝可梦身上，无论再重的伤都能瞬间愈合。",
+        "height": 2.3,
+        "weight": 240.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

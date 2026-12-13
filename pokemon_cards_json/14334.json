@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14334,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6D4CFFEC5F1045B998158A29CA2696E3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6D4CFFEC5F1045B998158A29CA2696E3.png",
+        "evolveText": "1阶进化",
+        "cardName": "音波龙ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "095/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 260,
+        "attribute": "10",
+        "yorenCode": "Y1303",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "隐秘飞行",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到【基础】宝可梦的招式的伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "支配回响",
+                "abilityText": "在下一个对手的回合，对手无法从手牌使出并附着特殊能量，也无法放置竞技场。",
+                "abilityCost": "5,7",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 0,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

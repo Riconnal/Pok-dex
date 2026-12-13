@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6222,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F728ED2963041C99A26584AC99D6994.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F728ED2963041C99A26584AC99D6994.png",
+        "evolveText": "1阶进化",
+        "cardName": "冰岩怪",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "038/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P713",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰霜屏障",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-30」。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "冰山宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "713",
+        "pokedexText": "虽然身体的裂缝会因白天的活动而变大，但只要一晚就能全部长好。",
+        "height": 2.0,
+        "weight": 505.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

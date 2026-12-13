@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15523,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/455CF7656CF34319B12426578B3112FC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/455CF7656CF34319B12426578B3112FC.png",
+        "evolveText": "1阶进化",
+        "cardName": "鬃岩狼人",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "084/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P745",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "午夜獠牙",
+                "abilityText": "这个招式的伤害，会被减少相当于对手的战斗宝可梦身上附有的能量数量×80点伤害的数值。",
+                "abilityCost": "6,11",
+                "abilityDamage": "240-"
+            }
+        ],
+        "pokemonCategory": "狼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "745",
+        "pokedexText": "性格冒失莽撞。会猛烈地扑向对手发动攻击，就算自己受伤也毫不在乎。",
+        "height": 1.1,
+        "weight": 25.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18166,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/634850E30EB748C3AF489E447A53911C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/634850E30EB748C3AF489E447A53911C.png",
+        "evolveText": "基础",
+        "cardName": "卡比兽",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "003/023",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/QElRGhZmC0RDIrrUDY1uiMAL9Ry7On9U.png",
+        "commodityCode": "CSVH4aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "11",
+        "yorenCode": "P143",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "填饱肚子",
+                "abilityText": "选择自己手牌中的1张能量，附着于这只宝可梦身上。然后，回复这只宝可梦「60」HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "瞌睡宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0143",
+        "pokedexText": "胃里的消化液能消化掉任何毒。即使吃了掉在地上的东西也没有问题。",
+        "height": 2.1,
+        "weight": 460.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 改造包",
+                "commodityCode": "CSVH4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

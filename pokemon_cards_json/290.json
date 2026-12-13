@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 290,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/07CF015A745D4FA8B6DAAF2F167FA6B2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/07CF015A745D4FA8B6DAAF2F167FA6B2.png",
+        "evolveText": "2阶进化",
+        "cardName": "喷火龙GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "190/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "9",
+        "rarityText": "SSR",
+        "hp": 250,
+        "attribute": "2",
+        "yorenCode": "Y1",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "翅膀攻击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "红莲风暴",
+                "abilityText": "将附着于这只宝可梦身上的3个【火】能量，放于弃牌区。",
+                "abilityCost": "2,2,2,11,11",
+                "abilityDamage": "300"
+            },
+            {
+                "abilityName": "愤怒驱逐GX",
+                "abilityText": "将对手牌库上方的10张卡牌放于弃牌区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

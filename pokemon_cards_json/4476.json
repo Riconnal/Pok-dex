@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4476,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C7CFFA56872C4B06B9249005826FED69.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C7CFFA56872C4B06B9249005826FED69.png",
+        "evolveText": "1阶进化",
+        "cardName": "大朝北鼻",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "088/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "8",
+        "yorenCode": "P476",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "重力击落",
+                "abilityText": "追加造成对手战斗宝可梦的【撤退】所需能量数量×30点伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "8,8,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "罗盘宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "476",
+        "pokedexText": "使用３个小部件获取食物，或是和敌人战斗。本体基本上只负责下命令。",
+        "height": 1.4,
+        "weight": 340.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

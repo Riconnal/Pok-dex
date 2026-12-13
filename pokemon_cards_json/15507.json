@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15507,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1442C8C449FD4AD3A78976EB8C3BD17A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1442C8C449FD4AD3A78976EB8C3BD17A.png",
+        "evolveText": "基础",
+        "cardName": "雷吉艾勒奇V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "053/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 200,
+        "attribute": "4",
+        "yorenCode": "Y1121",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "交替伏特",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "雷电壁垒",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-100」。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

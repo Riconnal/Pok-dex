@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6590,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/424A543DFB024260B2E82E3310312D20.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/424A543DFB024260B2E82E3310312D20.png",
+        "evolveText": "基础",
+        "cardName": "石丸子",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "074/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "6",
+        "yorenCode": "P524",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "掷泥",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "地幔宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "524",
+        "pokedexText": "会对声音产生反应而动起来。在能量核心的影响下，它摸起来暖暖的。",
+        "height": 0.4,
+        "weight": 18.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

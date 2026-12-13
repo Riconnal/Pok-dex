@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12517,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2446ADA1FBD242C0A8154C99F75A0201.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2446ADA1FBD242C0A8154C99F75A0201.png",
+        "evolveText": "基础",
+        "cardName": "杰尼龟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "024/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/fpWWd886W295n4Xt9Bavz8NqVblXYwmE.png",
+        "commodityCode": "CSVE1C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P007",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "缩入壳中",
+                "abilityText": "抛掷1次硬币如果为正面，则在下一个对手的回合，这只宝可梦不受到招式的伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火箭头锤",
+                "abilityText": "none",
+                "abilityCost": "3,3",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "小龟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0007",
+        "pokedexText": "当它遇到危险的时候，会将四肢收回龟壳里保护自己，同时从嘴里喷出水来。",
+        "height": 0.5,
+        "weight": 9.0,
+        "illustratorName": [
+            "kantaro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            },
+            {
+                "commodityName": "对战派对 共梦 上",
+                "commodityCode": "CSVE1C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

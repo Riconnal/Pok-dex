@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2733,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/83C10BDF9A584BB8B28F35EF46E0F523.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/83C10BDF9A584BB8B28F35EF46E0F523.png",
+        "evolveText": "1阶进化",
+        "cardName": "摩鲁蛾",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "013/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P049",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "奇袭飞行",
+                "abilityText": "这个招式，如果对手的战斗宝可梦处于特殊状态，则可以使用。给对手的1只备战宝可梦，造成90点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "毒粉",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "毒蛾宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "049",
+        "pokedexText": "碰到它播撒的鳞粉后，身体的感觉就会失常，变得无法笔直站立。",
+        "height": 1.5,
+        "weight": 12.5,
+        "illustratorName": [
+            "Mina Nakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

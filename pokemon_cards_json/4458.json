@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4458,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1296B5A5DA144BAE87C331F31D299195.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1296B5A5DA144BAE87C331F31D299195.png",
+        "evolveText": "1阶进化",
+        "cardName": "灰尘山",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "070/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P569",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "毒液水塘",
+                "featureDesc": "如果场上有竞技场的话，则在自己的回合可以使用1次。使对手的战斗宝可梦陷入【中毒】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "污泥炸弹",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "垃圾场宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "569",
+        "pokedexText": "吃掉的垃圾会在体内转化为毒素。毒素的成分会随着吃掉的垃圾而不同。",
+        "height": 1.9,
+        "weight": 107.3,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

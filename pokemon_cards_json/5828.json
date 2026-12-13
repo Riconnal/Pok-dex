@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5828,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D6D1E9C1D6184BC19CA13B6D8FAD63F5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D6D1E9C1D6184BC19CA13B6D8FAD63F5.png",
+        "evolveText": "基础",
+        "cardName": "咬咬龟",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "017/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P833",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "紧咬不放",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "咬住宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "833",
+        "pokedexText": "有着不管看到什么都会咬上去的习性。这似乎是因为长门牙的时候会痒的缘故。",
+        "height": 0.3,
+        "weight": 8.5,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

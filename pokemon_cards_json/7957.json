@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7957,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AE16D91602124414A4F5101C15CC42F1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AE16D91602124414A4F5101C15CC42F1.png",
+        "evolveText": "V进化",
+        "cardName": "耿鬼VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "073/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/Q5dlnndBtwJFXBknHg1zJAGuMwMWp2Vu.png",
+        "commodityCode": "CS4bC",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 320,
+        "attribute": "7",
+        "yorenCode": "Y850",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "慌乱恐惧",
+                "abilityText": "造成对手场上「宝可梦V・GX」的数量×60点伤害。",
+                "abilityCost": "7,7",
+                "abilityDamage": "60×"
+            },
+            {
+                "abilityName": "超极巨完整吞下",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "7,7,7",
+                "abilityDamage": "250"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 源",
+                "commodityCode": "CS4bC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

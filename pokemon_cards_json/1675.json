@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1675,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/31482DCAF23349D8AC3C7BF74CA492A4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/31482DCAF23349D8AC3C7BF74CA492A4.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷伊布",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "090/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P135",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "电磁墙",
+                "featureDesc": "只要这只宝可梦在战斗场上，每次对手从手牌将能量附着于宝可梦身上时，给该宝可梦身上放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "十万伏特",
+                "abilityText": "将附着于这只宝可梦身上的能量，全部放于弃牌区。",
+                "abilityCost": "4,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "雷宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "135",
+        "pokedexText": "肺中有能产生电力的器官。从它的吐息中，能听到里面混杂着噼里啪啦的电流声。",
+        "height": 0.8,
+        "weight": 24.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

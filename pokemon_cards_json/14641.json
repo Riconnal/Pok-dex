@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14641,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EDBEA81A5514409AA7874797893C5E5F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EDBEA81A5514409AA7874797893C5E5F.png",
+        "evolveText": "基础",
+        "cardName": "角金鱼",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "065/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/bPde7s9bOyp2QYd94rfWXKEpoGoPDMJl.png",
+        "commodityCode": "PROMO21",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P118",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "三连突刺",
+                "abilityText": "抛掷3次硬币，造成正面次数×10伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "10×"
+            },
+            {
+                "abilityName": "射水",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "金鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0118",
+        "pokedexText": "背鳍和尾鳍像肌肉那样发达。能够以５节的速度在水中游泳。",
+        "height": 0.6,
+        "weight": 15.0,
+        "illustratorName": [
+            "SIE NANAHARA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡 朱&紫",
+                "commodityCode": "PROMO21"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

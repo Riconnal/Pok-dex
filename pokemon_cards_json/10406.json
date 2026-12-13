@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10406,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6A9B6F83AE294DB987E57C3500878B23.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6A9B6F83AE294DB987E57C3500878B23.png",
+        "evolveText": "1阶进化",
+        "cardName": "猾大狐",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "103/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P828",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "造势",
+                "featureDesc": "如果对手的剩余奖赏卡张数在2张以下（包含2张）的话则能生效。只要这只宝可梦在场上，自己备战区的所有「宝可梦【V】」，当对手从手牌使出支援者时，不受其效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "锐利之牙",
+                "abilityText": "none",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "828",
+        "pokedexText": "会偷偷在看中的猎物身上留下标记，追踪目标的气味，在对方放松警戒时偷盗。",
+        "height": 1.2,
+        "weight": 19.9,
+        "illustratorName": [
+            "KIYOTAKA OSHIYAMA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

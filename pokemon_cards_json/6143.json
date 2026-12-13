@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6143,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BA3C2A30793A4290B2E8A512B8109201.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BA3C2A30793A4290B2E8A512B8109201.png",
+        "evolveText": "基础",
+        "cardName": "齿轮儿",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "031/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "8",
+        "yorenCode": "P599",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "援军",
+                "abilityText": "选择自己牌库中1张【钢】宝可梦，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "599",
+        "pokedexText": "２个身体比双胞胎还要亲近。要是换成别的齿轮儿。就没有办法好好咬合。",
+        "height": 0.3,
+        "weight": 21.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

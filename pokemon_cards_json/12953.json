@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12953,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4E0D334D22EC47E79F761F7181E1CC55.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4E0D334D22EC47E79F761F7181E1CC55.png",
+        "evolveText": "基础",
+        "cardName": "花舞鸟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "018/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P741",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "激情舞蹈",
+                "featureDesc": "在自己的回合可以使用1次。回复自己战斗场上的进化宝可梦「20」HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "振翅",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0741",
+        "pokedexText": "热情的舞蹈与帕底亚人们的性情似乎很合得来，因此非常受欢迎。",
+        "height": 0.6,
+        "weight": 3.4,
+        "illustratorName": [
+            "Haru Akasaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16329,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5EB6E5C6904E40FD8C2F7E6040822768.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5EB6E5C6904E40FD8C2F7E6040822768.png",
+        "evolveText": "基础",
+        "cardName": "洛奇亚ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "163/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "11",
+        "yorenCode": "Y1400",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "破坏潮漩",
+                "abilityText": "抛掷硬币直到出现反面，选择对手战斗宝可梦身上附着的与出现正面次数相同数量的能量，放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

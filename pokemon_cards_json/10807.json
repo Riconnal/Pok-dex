@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10807,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/970AA5A620324BF593411066FBE52270.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/970AA5A620324BF593411066FBE52270.png",
+        "evolveText": "1阶进化",
+        "cardName": "勒克猫",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "062/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P404",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "短路电光",
+                "abilityText": "给身上放有「宝可梦道具」的对手的所有宝可梦，各造成90点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "电光宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "404",
+        "pokedexText": "当把尾巴和伙伴连接在一起时，可以分享到对方的电能，从而释放出更加强力的电击。",
+        "height": 0.9,
+        "weight": 30.5,
+        "illustratorName": [
+            "Eri Yamaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

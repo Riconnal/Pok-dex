@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2876,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DEC15EAB6AA3448A893D960E6DC19B2F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DEC15EAB6AA3448A893D960E6DC19B2F.png",
+        "evolveText": "基础",
+        "cardName": "木木枭&阿罗拉 椰蛋树GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "156/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 270,
+        "attribute": "1",
+        "yorenCode": "Y341",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "超级生长",
+                "abilityText": "从自己的牌库中，选择1张从自己场上的1只【草】宝可梦进化而来的卡牌，放于该宝可梦身上进行进化。如果进化后该宝可梦为【1阶进化】的话，则可以继续选择1张【2阶进化】使其进化。并重洗牌库。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "安抚飓风",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "150"
+            },
+            {
+                "abilityName": "热带时刻GX",
+                "abilityText": "如果追加附有3个能量的话，则将附着于对手场上宝可梦身上的能量，全部放回牌库并重洗牌库。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "1,1,1,12",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "pokemonType": "4|6",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

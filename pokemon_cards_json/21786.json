@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21786,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1122CCE0E05D45F2BF3AD7ADDF9C639A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1122CCE0E05D45F2BF3AD7ADDF9C639A.png",
+        "evolveText": "基础",
+        "cardName": "爆肌蚊GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "159/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "6",
+        "yorenCode": "Y131",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "喷射重拳",
+                "abilityText": "给对手的1只备战宝可梦，也造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "拳斗冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "160"
+            },
+            {
+                "abilityName": "膨胀GX",
+                "abilityText": "造成自己奖赏卡张数×40点伤害。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "40×"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

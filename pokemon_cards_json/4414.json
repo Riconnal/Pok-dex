@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4414,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F3968E7A5BD7498A8D9388D13BDC9BFB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F3968E7A5BD7498A8D9388D13BDC9BFB.png",
+        "evolveText": "1阶进化",
+        "cardName": "具甲武者",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "026/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P768",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆境劈砍",
+                "abilityText": "追加造成对手场上「宝可梦V・GX」数量×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "粉碎折返",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "装甲宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "768",
+        "pokedexText": "为了胜利会不择手段。看准敌人疏忽的时机，用前脚上的小爪子解决对方。",
+        "height": 2.0,
+        "weight": 108.0,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14877,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/183A31F68FAA48339ACDFEECBF3A8F11.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/183A31F68FAA48339ACDFEECBF3A8F11.png",
+        "evolveText": "基础",
+        "cardName": "朝北鼻",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "063/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P299",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "集铁",
+                "abilityText": "选择自己弃牌区中最多2张「基本【钢】能量」，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "罗盘宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0299",
+        "pokedexText": "它会一动不动地用强力的磁力将猎物吸过来狩猎。但有时也会吸到天敌。",
+        "height": 1.0,
+        "weight": 97.0,
+        "illustratorName": [
+            "Nobuhiro Imagawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13405,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/32EDFD4602114C709A95B59529787F3E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/32EDFD4602114C709A95B59529787F3E.png",
+        "evolveText": "基础",
+        "cardName": "铜镜怪",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "089/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "P436",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "镜像抽取",
+                "abilityText": "从自己牌库上方抽取卡牌，直到自己的手牌张数与对手的手牌张数相同为止。",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "高速飞行",
+                "abilityText": "none",
+                "abilityCost": "8,8",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "青铜宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "0436",
+        "pokedexText": "过去的人们相信，铜镜怪背上的花纹里蕴藏着神秘的力量。",
+        "height": 0.5,
+        "weight": 60.5,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20029,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/266D3B5C10F8489FB9178CD1A3E5CEC0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/266D3B5C10F8489FB9178CD1A3E5CEC0.png",
+        "evolveText": "基础",
+        "cardName": "奇树的光蚪仔",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "078/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "Y1579",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小型电击",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "电蝌蚪宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0938",
+        "pokedexText": "通过摇晃尾巴来发电。若感知到有危险，会闪烁头部来通知伙伴。",
+        "height": 0.3,
+        "weight": 0.4,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3376,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/174EF7FFEA4147FF937F6E158F7A026A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/174EF7FFEA4147FF937F6E158F7A026A.png",
+        "evolveText": "1阶进化",
+        "cardName": "叶伊布",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "021/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P470",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "全满香气",
+                "abilityText": "将自己的1只备战宝可梦的HP，全部回复。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "叶刃",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成40点伤害。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "新绿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "470",
+        "pokedexText": "本身并不好斗，但如果是为了保护伙伴，就会削尖尾巴上的叶片，变成刀刃来作战。",
+        "height": 1.0,
+        "weight": 25.5,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

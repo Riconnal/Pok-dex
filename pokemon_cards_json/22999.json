@@ -1,0 +1,62 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22999,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D0F3428AE8D14B8BBC903BAC78E3C4FB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D0F3428AE8D14B8BBC903BAC78E3C4FB.png",
+        "evolveText": "1阶进化",
+        "cardName": "哥德小童",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "039/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P575",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "幸运之眼",
+                "abilityText": "查看对手牌库上方5张卡牌后，以任意顺序重新排列，放回牌库上方。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神射击",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "操纵宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0575",
+        "pokedexText": "会用催眠术来操纵宝可梦和人类。各地都留有在睡梦中被哥德小童带走的民间故事。",
+        "height": 0.7,
+        "weight": 18.0,
+        "illustratorName": [
+            "Mousho"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "白焰迸涌硬币套装",
+                "commodityCode": "CSV10.6Coin"
+            },
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

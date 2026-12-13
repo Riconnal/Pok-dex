@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10979,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A1F0A78CBECC439585C17B6710BA889E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A1F0A78CBECC439585C17B6710BA889E.png",
+        "evolveText": "2阶进化",
+        "cardName": "齿轮怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "045/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "8",
+        "yorenCode": "P601",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "三重齿轮",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择自己牌库中最多3张基本能量，以任意方式附着于自己的宝可梦身上。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "力量光束",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "齿轮宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "601",
+        "pokedexText": "会从尖刺的前端发出强力电击。红色核心里填充着非常多的能量。",
+        "height": 0.6,
+        "weight": 81.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

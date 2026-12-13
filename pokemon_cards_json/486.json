@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 486,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0E3439C71D4B48C19E820645773796A5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0E3439C71D4B48C19E820645773796A5.png",
+        "evolveText": "2阶进化",
+        "cardName": "电龙GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "055/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 240,
+        "attribute": "4",
+        "yorenCode": "Y68",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力充能",
+                "abilityText": "将自己弃牌区中的所有「电气能量管」，在给对手看过之后，加入手牌。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "冲击伏特",
+                "abilityText": "将附着于这只宝可梦身上的【雷】能量，全部放于弃牌区。",
+                "abilityCost": "4,4",
+                "abilityDamage": "150"
+            },
+            {
+                "abilityName": "发电GX",
+                "abilityText": "将自己牌库中最多7张宝可梦，在给对手看过之后，加入手牌。并重洗牌库。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16995,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A85B1C23503547E1B77902497464BADE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A85B1C23503547E1B77902497464BADE.png",
+        "evolveText": "基础",
+        "cardName": "萨戮德",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "127/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/hxaNb6SBtkyB6PeWxN2k5d8IZGS7dhpd.png",
+        "commodityCode": "PROMOSVEVENT01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P893",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "摘取",
+                "abilityText": "选择自己牌库中最多3张「基本【草】能量」，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重锤鞭打",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "1,1,1",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "恶猿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0893",
+        "pokedexText": "成群结队地在密林中生活。攻击性很强，森林中栖息的宝可梦都很怕它。",
+        "height": 1.8,
+        "weight": 70.0,
+        "illustratorName": [
+            "Uninori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第一弹",
+                "commodityCode": "PROMOSVEVENT01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1210,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A55209D06FA24C9BB1F3FD7DC9A838C5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A55209D06FA24C9BB1F3FD7DC9A838C5.png",
+        "evolveText": "1阶进化",
+        "cardName": "豪力",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "123/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "6",
+        "yorenCode": "P067",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "顶天立地",
+                "featureDesc": "只要这只宝可梦在场上，自己的所有备战宝可梦，不会受到对手的招式的伤害，也不会因为对手的招式、特性的效果而被放置伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "十字劈",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "怪力宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "067",
+        "pokedexText": "不断锻炼的结果就是拥有了非常惊人的力量。灵活运用这力量帮助人类工作。",
+        "height": 1.5,
+        "weight": 70.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13455,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C9C274810A484995BF9C311DBBB63D5F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C9C274810A484995BF9C311DBBB63D5F.png",
+        "evolveText": "2阶进化",
+        "cardName": "甜冷美后",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "012/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "1",
+        "yorenCode": "P763",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "女王踵击",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法进化为从手牌使出的宝可梦。",
+                "abilityCost": "1",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "旋压踢",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "1,1",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0763",
+        "pokedexText": "虽然性情高傲且具有攻击性，但据说只要摸摸它果蒂的冠，它就会立刻变得很温顺。",
+        "height": 1.2,
+        "weight": 21.4,
+        "illustratorName": [
+            "Atsushi Furusawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

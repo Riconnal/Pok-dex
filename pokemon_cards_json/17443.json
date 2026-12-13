@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17443,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FF42A5932FA740FCBD8F44750487FBC0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FF42A5932FA740FCBD8F44750487FBC0.png",
+        "evolveText": "1阶进化",
+        "cardName": "浩大鲸",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "066/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 180,
+        "attribute": "3",
+        "yorenCode": "P0975",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "健壮之躯",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "危险巨口",
+                "abilityText": "none",
+                "abilityCost": "3,11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "陆鲸宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0975",
+        "pokedexText": "上颚的角集中了冰之能量，会使其变得超低温，以此来将自己的周围冻结。",
+        "height": 4.5,
+        "weight": 700.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

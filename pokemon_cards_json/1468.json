@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1468,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/400800D20DDD4DF49EC8CADEB75F918A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/400800D20DDD4DF49EC8CADEB75F918A.png",
+        "evolveText": "基础",
+        "cardName": "狃拉",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "025/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P215",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暗中破坏",
+                "abilityText": "这个招式，只有在后攻玩家的最初回合才可使用。将附着于对手场上宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "猛袭",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20点伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "钩爪宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "215",
+        "pokedexText": "用爪子在蛋上开个孔，吸食里面的美味。也会被培育家憎恶而遭到驱逐。",
+        "height": 0.9,
+        "weight": 28.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

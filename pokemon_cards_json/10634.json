@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10634,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A1074550C6124FB0914E64EF73B0A1BC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A1074550C6124FB0914E64EF73B0A1BC.png",
+        "evolveText": "基础",
+        "cardName": "波尔凯尼恩",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "049/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "Y415",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "水炮燃烧",
+                "abilityText": "如果这只宝可梦身上附有【水】能量的话，则追加造成80点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "蒸汽宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "721",
+        "pokedexText": "从背上的手臂里喷射出体内的水蒸气。有着把整座山一下子吹飞的威力。",
+        "height": 1.7,
+        "weight": 195.0,
+        "illustratorName": [
+            "Shiburingaru"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

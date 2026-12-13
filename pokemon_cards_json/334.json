@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 334,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DA528D9C9C354DEE82D4FA2BF0947884.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DA528D9C9C354DEE82D4FA2BF0947884.png",
+        "evolveText": "基础",
+        "cardName": "天然雀",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "032/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "5",
+        "yorenCode": "P177",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "放逐行军",
+                "abilityText": "造成自己放逐区中宝可梦（除◇（棱镜之星）外）的张数×20点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "小鸟宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "177",
+        "pokedexText": "虽然平时都在地上寻找食物，但极偶尔也会跳上树枝啄食树芽。",
+        "height": 0.2,
+        "weight": 2.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

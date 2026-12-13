@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6193,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/39C639E763F3445F8FE11AD31C9AADDC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/39C639E763F3445F8FE11AD31C9AADDC.png",
+        "evolveText": "1阶进化",
+        "cardName": "兰螳花",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "009/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P754",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "绿叶吸取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "日光利刃",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "花镰宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "754",
+        "pokedexText": "像跳舞一样将敌人劈开。因优雅的姿态理所当然地被称为最艳丽的草属性宝可梦。",
+        "height": 0.9,
+        "weight": 18.5,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12489,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7580C06AAAD04F68B1F8AA80F5007F9A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7580C06AAAD04F68B1F8AA80F5007F9A.png",
+        "evolveText": "2阶进化",
+        "cardName": "喷火龙ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "002/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/9Em2W0GYY0ktL3VMSsLxfhEG055tyJZ1.png",
+        "commodityCode": "CSVE1pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 330,
+        "attribute": "2",
+        "yorenCode": "Y1181",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "英勇之翼",
+                "abilityText": "如果这只宝可梦身上放置有伤害指示物的话，则追加造成100伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "爆炎漩涡",
+                "abilityText": "选择这只宝可梦身上附着的3个能量，放于弃牌区。",
+                "abilityCost": "2,2,2,2",
+                "abilityDamage": "330"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 上 奖赏包",
+                "commodityCode": "CSVE1pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18192,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6462AB467C0A4E39A4CC4213F49D7F12.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6462AB467C0A4E39A4CC4213F49D7F12.png",
+        "evolveText": "2阶进化",
+        "cardName": "狙射树枭",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "003/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/yqIIR4IwIhp5XCgiSLSbdwWehPkFCybD.png",
+        "commodityCode": "CSVH4C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P724",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "羽毛贮存",
+                "abilityText": "从牌库上方抽取卡牌，直到自己的手牌变为7张为止。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "强力射击",
+                "abilityText": "将自己手牌中的1张「基本【草】能量」放于弃牌区。如果无法将卡牌放于弃牌区的话，则这个招式失败。",
+                "abilityCost": "1",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "箭羽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0724",
+        "pokedexText": "会像射箭那样射出藏在自己翅膀里的箭羽。只要瞄准目标就绝不会射偏。",
+        "height": 1.6,
+        "weight": 36.6,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿",
+                "commodityCode": "CSVH4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

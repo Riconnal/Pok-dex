@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3318,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D34CD91E3DC442B4BE55E8CD8B9437FA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D34CD91E3DC442B4BE55E8CD8B9437FA.png",
+        "evolveText": "1阶进化",
+        "cardName": "芳香精",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "090/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "9",
+        "yorenCode": "P683",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强烈香气",
+                "abilityText": "抛掷2次硬币。只要出现1次正面，就查看对手手牌，将与出现正面次数相同数量的卡牌，放回对手的牌库并重洗牌库。",
+                "abilityCost": "9",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "奇迹香水",
+                "abilityText": "抛掷1次硬币如果为正面，则选择1种特殊状态，使对手的战斗宝可梦陷入该特殊状态中。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "芳香宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "683",
+        "pokedexText": "制作出各种各样的气味。发出对手讨厌的气味，让战斗朝对自己有利的方向推进。",
+        "height": 0.8,
+        "weight": 15.5,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

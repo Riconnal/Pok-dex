@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17774,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B4560623050D4248A2AE49CF3EE5F164.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B4560623050D4248A2AE49CF3EE5F164.png",
+        "evolveText": "1阶进化",
+        "cardName": "斧牙龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "152/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "10",
+        "yorenCode": "P611",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "紧张感",
+                "featureDesc": "这只宝可梦，当对手从手牌使出物品或者支援者时，不受其效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "龙之波动",
+                "abilityText": "将自己牌库上方1张卡牌放于弃牌区。",
+                "abilityCost": "6,8",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "颚斧宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0611",
+        "pokedexText": "会使用粗壮的牙齿利落地分解猎物，然后把当下要吃的份和存粮的份分开。",
+        "height": 1.0,
+        "weight": 36.0,
+        "illustratorName": [
+            "Uninori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

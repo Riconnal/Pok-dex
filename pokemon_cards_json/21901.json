@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21901,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AAD2AD1EC3474022A3F75F3F929117A5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AAD2AD1EC3474022A3F75F3F929117A5.png",
+        "evolveText": "1阶进化",
+        "cardName": "蓝鳄",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "383/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/5jzmpowgK8i3zXKwqvteHNnHizsrchhT.png",
+        "commodityCode": "PROMOSVEVENT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P159",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆向喷射",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "大颚宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0159",
+        "pokedexText": "即便牙齿掉了也会不断地重新长出来。嘴里总是长满着４８颗牙齿。",
+        "height": 1.1,
+        "weight": 25.0,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第五弹",
+                "commodityCode": "PROMOSVEVENT05"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

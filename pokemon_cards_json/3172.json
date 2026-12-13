@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3172,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C63C1D8092864AD4B6FDC5E723075484.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C63C1D8092864AD4B6FDC5E723075484.png",
+        "evolveText": "1阶进化",
+        "cardName": "银伴战兽",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "125/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P773",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "复仇之心",
+                "abilityText": "追加造成在上一个对手的回合，对手所拿取的奖赏卡张数×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "空气之刃",
+                "abilityText": "将附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "人工宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "773",
+        "pokedexText": "觉醒进化后的样子。从沉重的面罩里被解放出来，速度大幅提升。",
+        "height": 2.3,
+        "weight": 100.5,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

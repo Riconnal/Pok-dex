@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6234,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/64A92F3D3D784D38963D1A21EC40B543.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/64A92F3D3D784D38963D1A21EC40B543.png",
+        "evolveText": "1阶进化",
+        "cardName": "勒克猫",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "050/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P404",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "首发进场",
+                "featureDesc": "在自己的回合开始，从牌库上方抽取到这张卡牌时，如果自己的备战区有空位的话，在将卡牌加入手牌前可使用1次。将这张卡牌放于自己的备战区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "电气踢",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "电光宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "404",
+        "pokedexText": "在锐利的爪子尖端有强烈的电流流过，只要稍稍碰擦到，就能让对手晕厥。",
+        "height": 0.9,
+        "weight": 30.5,
+        "illustratorName": [
+            "ryoma uratsuka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1723,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7E288667A56F404C99AF48BAA074F410.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7E288667A56F404C99AF48BAA074F410.png",
+        "evolveText": "基础",
+        "cardName": "独角犀牛",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "138/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P111",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞倒",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "角钻",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "尖尖宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "111",
+        "pokedexText": "虽然头脑很差但力气很大，可以用撞击把高楼大厦撞得粉粹。",
+        "height": 1.0,
+        "weight": 115.0,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

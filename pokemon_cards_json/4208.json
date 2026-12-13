@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4208,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9E34D42E4F574D3AA1BCFD75168E6360.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9E34D42E4F574D3AA1BCFD75168E6360.png",
+        "evolveText": "基础",
+        "cardName": "大舌贝",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "042/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P090",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "水沫",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20点伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "双壳贝宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "090",
+        "pokedexText": "通过２片贝壳的不断开合来向后方游动。游动的速度相当快。",
+        "height": 0.3,
+        "weight": 4.0,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

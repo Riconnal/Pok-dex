@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21308,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/26ED3BC918864894AD98F4B3915F85E1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/26ED3BC918864894AD98F4B3915F85E1.png",
+        "evolveText": "1阶进化",
+        "cardName": "猫老大",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "02 03/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/08/05/10/2TV2sJoJXlT4HPDtgdqBuyQ0PQMet9FF.png",
+        "commodityCode": "CBB6C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "Y398",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱抓",
+                "abilityText": "抛掷3次硬币，造成正面次数×50伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "利爪挥砍",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "暹罗猫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0053",
+        "pokedexText": "性情凶暴，当它竖起尾巴时要多加小心。那是它要飞扑过来咬你的前兆。",
+        "height": 1.0,
+        "weight": 32.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.6",
+                "commodityCode": "CBB6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

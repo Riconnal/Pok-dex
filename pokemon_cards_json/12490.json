@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12490,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F8518CE86094EE18DF4EBB8A30B62E0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F8518CE86094EE18DF4EBB8A30B62E0.png",
+        "evolveText": "2阶进化",
+        "cardName": "水箭龟ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "003/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/02/26/10/9Em2W0GYY0ktL3VMSsLxfhEG055tyJZ1.png",
+        "commodityCode": "CSVE1pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 330,
+        "attribute": "3",
+        "yorenCode": "Y1182",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "坚硬甲壳",
+                "featureDesc": "这只宝可梦所受到的招式的伤害「-30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "双重加农炮",
+                "abilityText": "从自己手牌将最多2张「基本【水】能量」放于弃牌区，造成其张数×140伤害。",
+                "abilityCost": "3,3",
+                "abilityDamage": "140×"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "PLANETA Igarashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 上 奖赏包",
+                "commodityCode": "CSVE1pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

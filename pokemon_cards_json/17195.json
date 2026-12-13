@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17195,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9D53478F60644696BC0937F1CED178D1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9D53478F60644696BC0937F1CED178D1.png",
+        "evolveText": "1阶进化",
+        "cardName": "萌芽鹿",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "18 06/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "20",
+        "rarityText": "★★",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P586",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "四季更迭",
+                "featureDesc": "在自己的回合可以使用1次。选择自己牌库中的1张竞技场，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "怪力角击",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "季节宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0586",
+        "pokedexText": "秋天的样子的萌芽鹿以性情凶暴而闻名。雄性之间总是打架不断。",
+        "height": 1.9,
+        "weight": 92.5,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

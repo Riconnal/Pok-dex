@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8993,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B45ED56814DB4026B251B0D875A687F8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B45ED56814DB4026B251B0D875A687F8.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 闪电鸟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "006/011",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/16/10/ITeuo4G6c9olJohoT5nyC0434QGmAmBN.png",
+        "commodityCode": "CSJC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "Y846",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "健步充能",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。选择自己手牌中最多2张【斗】能量，附着于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "幻灭踢",
+                "abilityText": "若希望，可将附着于这只宝可梦身上的能量，全部放于弃牌区。在这种情况下，使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "健脚宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "145",
+        "pokedexText": "脚力强劲，仅凭一脚就能把翻斗车踢得粉碎。据说能以３００公里的时速在山中奔驰。",
+        "height": 1.6,
+        "weight": 58.2,
+        "illustratorName": [
+            "Rianti Hidayat"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球/高级球礼盒：宝可梦艺术插画庆典 景",
+                "commodityCode": "CSJC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

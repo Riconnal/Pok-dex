@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11996,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1B063422B371486CA9A8268273218314.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1B063422B371486CA9A8268273218314.png",
+        "evolveText": "基础",
+        "cardName": "赫拉克罗斯",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "002/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P214",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怪力投掷",
+                "abilityText": "追加造成对手战斗宝可梦【撤退】所需能量数量×30伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "角撞",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "独角宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0214",
+        "pokedexText": "有着十分惊人的怪力。即使是自己体重１００倍的重量也能轻松扔飞。",
+        "height": 1.5,
+        "weight": 54.0,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

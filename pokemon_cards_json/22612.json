@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22612,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/719FB28924764CF8B079461B0483E1CD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/719FB28924764CF8B079461B0483E1CD.png",
+        "evolveText": "基础",
+        "cardName": "泡沫栗鼠",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "157/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P572",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "扫尾拍打",
+                "abilityText": "抛掷2次硬币，造成正面次数×20伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "栗鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0572",
+        "pokedexText": "会用尾巴抚摸彼此的身体来打招呼。从不疏于打理，总会让尾巴保持清洁。",
+        "height": 0.4,
+        "weight": 5.8,
+        "illustratorName": [
+            "Natsumi Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

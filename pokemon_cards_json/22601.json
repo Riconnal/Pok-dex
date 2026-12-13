@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22601,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/99A72591CC294441A8C917FBE3D062E3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/99A72591CC294441A8C917FBE3D062E3.png",
+        "evolveText": "1阶进化",
+        "cardName": "骑士蜗牛",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "146/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P589",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "疯狂枪矛",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "8",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "骑兵宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0589",
+        "pokedexText": "会高速地来回移动，用尖锐的长矛突刺对手。即使在自己处于劣势时也会勇敢地对抗对手。",
+        "height": 1.0,
+        "weight": 33.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

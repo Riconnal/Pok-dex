@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 390,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0069AA78988B4B21A5EFE7CB0AF2DA03.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0069AA78988B4B21A5EFE7CB0AF2DA03.png",
+        "evolveText": "基础",
+        "cardName": "吉利蛋",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "107/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P113",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "疗伤",
+                "abilityText": "抛掷1次硬币如果为正面，则回复自己的1只宝可梦「30」点HP。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "113",
+        "pokedexText": "吉利蛋生下的蛋饱含丰富的营养。是许多宝可梦非常爱吃的东西。",
+        "height": 1.1,
+        "weight": 34.6,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

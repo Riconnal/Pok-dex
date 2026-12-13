@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2738,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/438615EFB3AA4AA28B2D28E0B617C30B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/438615EFB3AA4AA28B2D28E0B617C30B.png",
+        "evolveText": "1阶进化",
+        "cardName": "触手百合",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "018/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "1",
+        "yorenCode": "P345",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "奇异之光",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "种子炸弹",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "海百合宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "345",
+        "pokedexText": "曾生活在古代温暖的海里。伪装成海草，埋伏着等待猎物，等对方靠近的时候一口吞下。",
+        "height": 1.0,
+        "weight": 23.8,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

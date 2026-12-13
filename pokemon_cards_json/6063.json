@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6063,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/457AF5429EC54DFE8CA1985FA236EC9F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/457AF5429EC54DFE8CA1985FA236EC9F.png",
+        "evolveText": "2阶进化",
+        "cardName": "怪力",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "024/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 170,
+        "attribute": "6",
+        "yorenCode": "P068",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "肌肉复仇",
+                "abilityText": "造成自己弃牌区中【斗】宝可梦的张数×20点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "裂爆拳",
+                "abilityText": "给这只宝可梦也造成50点伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "pokemonCategory": "怪力宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "068",
+        "pokedexText": "能够迅速活动４只手臂，从各个角度毫不停歇地使出拳击或手刀。",
+        "height": 1.6,
+        "weight": 130.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

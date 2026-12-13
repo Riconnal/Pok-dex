@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21960,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DBAAB9A925B04173BD5DA47B17089A8B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DBAAB9A925B04173BD5DA47B17089A8B.png",
+        "evolveText": "基础",
+        "cardName": "超梦ex",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "128/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 230,
+        "attribute": "5",
+        "yorenCode": "Y1335",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "光子子弹",
+                "abilityText": "给对手所有「宝可梦【ex】」各造成50伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "5,5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "精神之力",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "230"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "Yano Keiji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

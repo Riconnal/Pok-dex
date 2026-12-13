@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19408,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0255AE1022C04848BE946A6DC793E406.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0255AE1022C04848BE946A6DC793E406.png",
+        "evolveText": "2阶进化",
+        "cardName": "黑夜魔灵",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "071/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "P477",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "咒怨炸弹",
+                "featureDesc": "在自己的回合可以使用1次，如果使用了，则令这只宝可梦【昏厥】。给对手的1只宝可梦身上，放置13个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "影子束缚",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "抓握宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "pokedexCode": "0477",
+        "pokedexText": "往来于这个世界与另一个世界。因据说会吸收并带走徘徊的灵魂而遭人畏惧。",
+        "height": 2.2,
+        "weight": 106.6,
+        "illustratorName": [
+            "danciao"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

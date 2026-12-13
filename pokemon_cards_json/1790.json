@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1790,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DBE2D7CDBF754E37819C947DCCB94818.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DBE2D7CDBF754E37819C947DCCB94818.png",
+        "evolveText": "基础",
+        "cardName": "老翁龙",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "205/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P780",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "龙之奥义",
+                "abilityText": "如果这只宝可梦身上附有2种以上（包含2种）属性的基本能量的话，则追加造成70点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "悠游宝可梦",
+        "weaknessType": "9",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "780",
+        "pokedexText": "如果和自己成为朋友的孩子被欺负，就会找到欺负他的那个孩子家，然后用火燃烧殆尽。",
+        "height": 3.0,
+        "weight": 185.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

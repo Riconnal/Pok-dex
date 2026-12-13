@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15741,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/47FB0AEB250C4BAA8F9CD056EA8BAF5B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/47FB0AEB250C4BAA8F9CD056EA8BAF5B.png",
+        "evolveText": "基础",
+        "cardName": "沙铁皮ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "154/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 220,
+        "attribute": "6",
+        "yorenCode": "Y1369",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "磁力吸收",
+                "featureDesc": "如果对手的剩余奖赏卡张数在4张及以下的话，则在自己的回合可以使用1次。选择自己弃牌区中的1张「基本【斗】能量」，附着于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "大地尖钉",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Toshinao Aoki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20701,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/67AD1872A77A4F7FA5ADBE3B30B7F3DE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/67AD1872A77A4F7FA5ADBE3B30B7F3DE.png",
+        "evolveText": "基础",
+        "cardName": "谢米",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "001/032",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/10/nRhmunKJaWBzjsom1jU2Y14lHJOkrHWZ.png",
+        "commodityCode": "CSVM2cC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P492",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "花之纱幔",
+                "featureDesc": "只要这只宝可梦在场上，自己所有备战宝可梦（除「拥有规则的宝可梦」外）不会受到对手招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "踢飞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "感谢宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0492",
+        "pokedexText": "据说，为了传递感谢之情，会在葛拉西蒂亚花开的季节飞上天空。",
+        "height": 0.2,
+        "weight": 2.1,
+        "illustratorName": [
+            "tono"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 赛富豪ex",
+                "commodityCode": "CSVM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3861,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EC443DC193594FF8AC91447E9B20376E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EC443DC193594FF8AC91447E9B20376E.png",
+        "evolveText": "1阶进化",
+        "cardName": "雷丘",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "002/021",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/wiajoAGIsC9FB8PZhtQGb69b1IMNtwfZ.png",
+        "commodityCode": "CSMPdC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P026",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蹭蹭脸颊",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "强力电光",
+                "abilityText": "造成自己场上宝可梦身上所附有的【雷】能量的数量×20点伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "026",
+        "pokedexText": "随着电力在体内的积聚，它会越发地具有攻击性。也有说法讲到其实电力就是它的压力。",
+        "height": 0.8,
+        "weight": 30.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 雷",
+                "commodityCode": "CSMPdC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

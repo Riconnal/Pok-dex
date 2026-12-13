@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21870,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A91771FC9D6B41069F1718435635F97A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A91771FC9D6B41069F1718435635F97A.png",
+        "evolveText": "基础",
+        "cardName": "阿响的凤王ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "381/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/14/5jzmpowgK8i3zXKwqvteHNnHizsrchhT.png",
+        "commodityCode": "PROMOSVEVENT05",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "2",
+        "yorenCode": "Y1574",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "金色火焰",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中最多2张「基本【火】能量」，附着于备战区中的1只「阿响的宝可梦」身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "闪耀之羽",
+                "abilityText": "回复自己所有宝可梦的HP各「50」。",
+                "abilityCost": "2,2,2,2",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0250",
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第五弹",
+                "commodityCode": "PROMOSVEVENT05"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8186,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F30A9B51D404AABA0CC5E8AA86F6F28.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F30A9B51D404AABA0CC5E8AA86F6F28.png",
+        "evolveText": "基础",
+        "cardName": "波加曼",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "126/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P393",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "顽强跳跃",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "企鹅宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "393",
+        "pokedexText": "自尊心很强，讨厌从人那里接受食物。长长的绒毛能抵御寒冷。",
+        "height": 0.4,
+        "weight": 5.2,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

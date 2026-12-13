@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11102,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D6794C10D14948388E6C2CF2852D00F1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D6794C10D14948388E6C2CF2852D00F1.png",
+        "evolveText": "基础",
+        "cardName": "蒂安希",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "015/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/15/09/8YtXN9qIqxbZKlInneidlD2RlyFhekFp.png",
+        "commodityCode": "CSZC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P719",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "公主纱幔",
+                "featureDesc": "只要这只宝可梦在战斗场上，自己备战区的所有【基础】宝可梦，当对手从手牌使出支援者时，不受其效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "决胜抽取",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "宝石宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "719",
+        "pokedexText": "将空气中的碳元素压缩在两手之间，一瞬间制造出许多的钻石。",
+        "height": 0.7,
+        "weight": 8.8,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收藏周边礼盒 百变宝盒",
+                "commodityCode": "CSZC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

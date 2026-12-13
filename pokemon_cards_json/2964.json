@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2964,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5074F758F42F4681AC4212D7B99D7122.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5074F758F42F4681AC4212D7B99D7122.png",
+        "evolveText": "1阶进化",
+        "cardName": "彷徨夜灵",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "060/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P356",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "定身法",
+                "abilityText": "选择1个对手战斗宝可梦所拥有的招式。在下一个对手的回合，受到这个招式影响的宝可梦，将无法使用被选择的招式。",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "招手宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "pokedexCode": "356",
+        "pokedexText": "一旦窥视到其体内燃烧着的灵火，自己的灵魂就会被其吸走。",
+        "height": 1.6,
+        "weight": 30.6,
+        "illustratorName": [
+            "Suwama Chiaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

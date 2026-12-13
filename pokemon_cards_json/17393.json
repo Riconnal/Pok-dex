@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17393,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D98B1984D6A847809E8E894A4BACAD75.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D98B1984D6A847809E8E894A4BACAD75.png",
+        "evolveText": "2阶进化",
+        "cardName": "狙射树枭",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "016/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "1",
+        "yorenCode": "P724",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "羽毛贮存",
+                "abilityText": "从牌库上方抽取卡牌，直到自己的手牌变为7张为止。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "强力射击",
+                "abilityText": "将自己手牌中的1张「基本【草】能量」放于弃牌区。如果无法将卡牌放于弃牌区的话，则这个招式失败。",
+                "abilityCost": "1",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "箭羽宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0724",
+        "pokedexText": "会像射箭那样射出藏在自己翅膀里的箭羽。只要瞄准目标就绝不会射偏。",
+        "height": 1.6,
+        "weight": 36.6,
+        "illustratorName": [
+            "DOM"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

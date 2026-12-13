@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 127,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/89505650158E494390CEE3D30DCC1B54.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/89505650158E494390CEE3D30DCC1B54.png",
+        "evolveText": "2阶进化",
+        "cardName": "妖火红狐",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "027/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "2",
+        "yorenCode": "P655",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "魔法火炬",
+                "featureDesc": "在自己的回合可以使用1次。使对手的战斗宝可梦陷入【灼伤】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火焰旋涡",
+                "abilityText": "将附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "2,2,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "655",
+        "pokedexText": "用超能力操纵摄氏３０００度的火焰旋涡。用旋涡包住敌人后烧得精光。",
+        "height": 1.5,
+        "weight": 39.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

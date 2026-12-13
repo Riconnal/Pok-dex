@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13191,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/56E282EA405E468E852A8CE741DE93E9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/56E282EA405E468E852A8CE741DE93E9.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈箭鹰",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "028/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "2",
+        "yorenCode": "P663",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "紧抓",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "2",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "烈火之风",
+                "abilityText": "如果这只宝可梦身上放置有伤害指示物的话，则追加造成90伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "烈火宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0663",
+        "pokedexText": "它的飞行能力数一数二。能够抓着１００公斤以上的猎物轻轻松松地飞来飞去。",
+        "height": 1.2,
+        "weight": 24.5,
+        "illustratorName": [
+            "Nisota Niso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

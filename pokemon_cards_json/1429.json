@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1429,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/84F49BF33C8C42A394335ADE817066BD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/84F49BF33C8C42A394335ADE817066BD.png",
+        "evolveText": "基础",
+        "cardName": "果然翁",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "006/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P202",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "阴影之尾",
+                "featureDesc": "只要这只宝可梦在备战区，双方场上的◇（棱镜之星）宝可梦，就无法使用招式，特性也全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "弹飞",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "忍耐宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "202",
+        "pokedexText": "为了隐藏漆黑的尾巴而悄悄地生活在黑暗之中。不会主动发起攻击。",
+        "height": 1.3,
+        "weight": 28.5,
+        "illustratorName": [
+            "Megumi Mizutani"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

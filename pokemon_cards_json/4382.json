@@ -1,0 +1,51 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4382,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2B55FD0F08F041C8B20780D1071A7A0C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2B55FD0F08F041C8B20780D1071A7A0C.png",
+        "evolveText": "基础",
+        "cardName": "狡小狐",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "216/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P827",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "挑唆",
+                "abilityText": "对手将其所有的手牌反面朝上重洗，放回对手的牌库下方。然后，对手从牌库上方抽取3张卡牌。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "827",
+        "pokedexText": "靠抢夺其他宝可梦找到的食物为生。脚上长着软乎乎的肉球，走路时不会发出丝毫声响。",
+        "height": 0.6,
+        "weight": 8.9,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8493,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/50797EC6E98E46E492ED8D32EC7836D6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/50797EC6E98E46E492ED8D32EC7836D6.png",
+        "evolveText": "基础",
+        "cardName": "闪焰王牌V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "073/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "2",
+        "yorenCode": "Y536",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰踢",
+                "abilityText": "选择附着于这只宝可梦身上的2个【火】能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "210"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9011,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0DE590FCA0694D01A0134CB63D2044A1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0DE590FCA0694D01A0134CB63D2044A1.png",
+        "evolveText": "基础",
+        "cardName": "饭匙蛇",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "170/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "7",
+        "yorenCode": "P336",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "突袭回转",
+                "abilityText": "将这只宝可梦与备战区中的【恶】宝可梦互换。",
+                "abilityCost": "7,7",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "牙蛇宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "336",
+        "pokedexText": "因为一直在用岩石打磨尾巴上的刀刃，所以异常锋利。和猫鼬斩是死对头。",
+        "height": 2.7,
+        "weight": 52.5,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

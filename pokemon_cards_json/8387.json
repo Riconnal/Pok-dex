@@ -1,0 +1,48 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8387,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3D62B6EBDA4E41BCADDFF7ADE7B5A81A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3D62B6EBDA4E41BCADDFF7ADE7B5A81A.png",
+        "evolveText": "V进化",
+        "cardName": "火伊布VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "002/009",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/28/09/FTVUIKme2lF9bdYfAXksozBSOkYnuRaB.png",
+        "commodityCode": "CSHC1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "2",
+        "yorenCode": "Y807",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "极巨爆裂",
+                "abilityText": "将自己牌库上方5张卡牌放于弃牌区，造成其中能量的张数×100点伤害。",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "100×"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "伊布进阶礼盒 火伊布",
+                "commodityCode": "CSHC1"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2842,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FA090FF9F7EE4A10B1F45D1F201209A3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FA090FF9F7EE4A10B1F45D1F201209A3.png",
+        "evolveText": "基础",
+        "cardName": "肯泰罗",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "122/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P128",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "愤怒群落",
+                "abilityText": "追加造成自己场上「肯泰罗（包含GX）」身上放置的伤害指示物数量×10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "暴牛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "128",
+        "pokedexText": "会组成一个群体生活。在群体中，谁的角最粗最长，并伤痕累累，谁就是老大。",
+        "height": 1.4,
+        "weight": 88.4,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

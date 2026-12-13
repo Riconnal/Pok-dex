@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6815,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4C5DE5E65F6D4286AE5E12C500223AB7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4C5DE5E65F6D4286AE5E12C500223AB7.png",
+        "evolveText": "2阶进化",
+        "cardName": "彩粉蝶",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "016/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P666",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "生机粉末",
+                "abilityText": "选择自己的2只备战宝可梦，回复其全部HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "起风",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "鳞粉宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "666",
+        "pokedexText": "根据所居住地区的气候和水土，翅膀花纹各不相同的宝可梦。会撒出色彩鲜艳的鳞粉。",
+        "height": 1.2,
+        "weight": 17.0,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

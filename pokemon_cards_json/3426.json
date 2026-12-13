@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3426,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/203CE5A09D3F4773A2F2584696B15381.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/203CE5A09D3F4773A2F2584696B15381.png",
+        "evolveText": "基础",
+        "cardName": "基拉祈GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "020/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 160,
+        "attribute": "5",
+        "yorenCode": "Y417",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "超能领域",
+                "featureDesc": "只要这只宝可梦在场上，当双方场上拥有【超】属性弱点的宝可梦，受到招式的伤害时，不计算弱点。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "寻星",
+                "abilityText": "将自己的牌库中1张能量，附着于自己的【超】宝可梦身上。并重洗牌库。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "星之盾GX",
+                "abilityText": "在下一个对手的回合，这只宝可梦不会受到招式的伤害和效果影响。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "100"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

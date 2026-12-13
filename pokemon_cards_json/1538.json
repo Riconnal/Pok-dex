@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1538,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4524D66DA59641CE89E5860056DE6C21.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4524D66DA59641CE89E5860056DE6C21.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 臭泥",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "011/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P088",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液气息",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "拍击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "污泥宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "088",
+        "pokedexText": "结晶是毒素块。如果从臭泥的身体落下，就会泄露出足以致死的毒素。",
+        "height": 0.7,
+        "weight": 42.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

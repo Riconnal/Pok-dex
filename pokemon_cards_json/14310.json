@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14310,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6CF4A750AA37435087C34A4CC5CFF5C3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6CF4A750AA37435087C34A4CC5CFF5C3.png",
+        "evolveText": "基础",
+        "cardName": "列阵兵",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "071/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P870",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "一同突击",
+                "abilityText": "如果自己的备战区有「列阵兵」的话，则追加造成90伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "70+"
+            }
+        ],
+        "pokemonCategory": "阵形宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0870",
+        "pokedexText": "站在最前方下达指令的头头是６只里边最强最聪明的。",
+        "height": 3.0,
+        "weight": 62.0,
+        "illustratorName": [
+            "kurumitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2767,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D35E284ADDEE4730B0B39B907A432600.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D35E284ADDEE4730B0B39B907A432600.png",
+        "evolveText": "2阶进化",
+        "cardName": "耿鬼",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "047/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P094",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "暗影伤痛",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。将6个伤害指示物，以任意方式放置于对手的「宝可梦GX・EX」身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "薄暮之毒",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】和【睡眠】状态。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "影子宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "094",
+        "pokedexText": "在世界各地都能听到耿鬼会去找坏孩子这样的传说。",
+        "height": 1.5,
+        "weight": 40.5,
+        "illustratorName": [
+            "so-taro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

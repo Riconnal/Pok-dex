@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10787,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5560D181DEAD412E9D02B026E70F41F2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5560D181DEAD412E9D02B026E70F41F2.png",
+        "evolveText": "基础",
+        "cardName": "比克提尼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "038/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P494",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "辅助火焰",
+                "abilityText": "选择自己弃牌区中最多2张【火】能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "火焰",
+                "abilityText": "none",
+                "abilityCost": "2,2",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "胜利宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "494",
+        "pokedexText": "如果获得了比克提尼所分享的无限生成的能量，就会全身充满力量。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16675,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F318B39963424240914B53D38FDE4BB2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F318B39963424240914B53D38FDE4BB2.png",
+        "evolveText": "基础",
+        "cardName": "莫鲁贝可",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "087/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P877",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "找点心",
+                "featureDesc": "在自己的回合可以使用1次。查看自己牌库上方1张卡牌，再放回原处。若希望，可将该卡牌放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "捡拾附着",
+                "abilityText": "选择自己弃牌区中最多2张基本能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "双面宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0877",
+        "pokedexText": "胃很小，所以不常吃袋子里的种子的话，肚子马上就会饿。",
+        "height": 0.3,
+        "weight": 3.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

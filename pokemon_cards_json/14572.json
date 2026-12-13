@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14572,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/179C5E0D27C74273AD9F0B287B04A81E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/179C5E0D27C74273AD9F0B287B04A81E.png",
+        "evolveText": "基础",
+        "cardName": "咚咚鼠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "057/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P702",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "小使者",
+                "abilityText": "选择自己牌库中最多2张基本能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "旋转折返",
+                "abilityText": "将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "5,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "天线宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0702",
+        "pokedexText": "由于体型娇小，发电器官尚未发达，因此会用尾巴吸取人类住宅的电力来充电。",
+        "height": 0.2,
+        "weight": 2.2,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

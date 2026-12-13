@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7666,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4DB6750537D74F25AA1C62AD257D8960.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4DB6750537D74F25AA1C62AD257D8960.png",
+        "evolveText": "2阶进化",
+        "cardName": "隆隆岩",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "077/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 180,
+        "attribute": "6",
+        "yorenCode": "Y401",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "绝望炸弹",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害而【昏厥】时，给使用了招式的宝可梦身上放置10个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "舍身冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "重量级宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "076",
+        "pokedexText": "它会让自己的身体爆炸，然后利用这爆炸的力量，快速登上陡峭的山路。",
+        "height": 1.4,
+        "weight": 300.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 678,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/26BB295B2E9E4C1284B808282BD05B5D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/26BB295B2E9E4C1284B808282BD05B5D.png",
+        "evolveText": "1阶进化",
+        "cardName": "茸茸羊",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "053/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "4",
+        "yorenCode": "P180",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "信号光束",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "4,4",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "绵毛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "8",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "180",
+        "pokedexText": "体毛中蓄满电力后，尾巴就会发光。会射出碰到就会被电麻的体毛。",
+        "height": 0.8,
+        "weight": 13.3,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

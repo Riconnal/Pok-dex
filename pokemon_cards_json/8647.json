@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8647,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F6AB5FAD109B41BD9F50211A1B154389.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F6AB5FAD109B41BD9F50211A1B154389.png",
+        "evolveText": "基础",
+        "cardName": "大颚蚁",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "222/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P328",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "上顶",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成10点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "蚁狮宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "328",
+        "pokedexText": "它在沙漠中建造的巢穴造型就像是研钵一样。一旦掉进去就再也逃不出来了。",
+        "height": 0.7,
+        "weight": 15.0,
+        "illustratorName": [
+            "zig"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

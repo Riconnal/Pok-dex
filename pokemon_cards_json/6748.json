@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6748,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BE7320528E364BEA82D72133855527C8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BE7320528E364BEA82D72133855527C8.png",
+        "evolveText": "基础",
+        "cardName": "天秤偶",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "063/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P343",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "玉石俱碎",
+                "abilityText": "给这只宝可梦也造成60点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "泥偶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "343",
+        "pokedexText": "在古代遗迹被发现。会一边旋转一边移动。晚上睡觉的时候也是单脚站着。",
+        "height": 0.5,
+        "weight": 21.5,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

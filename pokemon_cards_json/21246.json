@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21246,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CB9166A00F154D0893DC1BEC4E0ABC44.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CB9166A00F154D0893DC1BEC4E0ABC44.png",
+        "evolveText": "1阶进化",
+        "cardName": "呆呆王ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "002/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/Xdet9OtaXfVCvZ52tkVLRFqTPwdHZ1DC.png",
+        "commodityCode": "CSVH5pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 270,
+        "attribute": "5",
+        "yorenCode": "Y1308",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "博学",
+                "abilityText": "令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "智慧头击",
+                "abilityText": "若希望，可选择自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。",
+                "abilityCost": "5,5",
+                "abilityDamage": "130"
+            }
+        ],
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 奖赏包",
+                "commodityCode": "CSVH5pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

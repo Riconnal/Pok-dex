@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20508,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7B31CF462BCD419F8AB97FCBB04D1288.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7B31CF462BCD419F8AB97FCBB04D1288.png",
+        "evolveText": "1阶进化",
+        "cardName": "奇树的大电海燕",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "081/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "Y1582",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "闪光抽取",
+                "featureDesc": "在自己的回合，如果将这只宝可梦身上附着的1个「基本【雷】能量」放于弃牌区的话，则可以使用1次。从牌库上方抽取卡牌，直到自己的手牌变为6张为止。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "音速伏特",
+                "abilityText": "none",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "军舰鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0941",
+        "pokedexText": "通过膨胀喉囊来增强电力。乘着风可以在１天内就飞上７００公里。",
+        "height": 1.4,
+        "weight": 38.6,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

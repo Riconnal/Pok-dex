@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 526,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C983C74F6C7F4F638E5E45F291148BF9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C983C74F6C7F4F638E5E45F291148BF9.png",
+        "evolveText": "1阶进化",
+        "cardName": "双首暴龙",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "095/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P634",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "二连击",
+                "abilityText": "抛掷2次硬币，造成正面次数×60点伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "60×"
+            }
+        ],
+        "pokemonCategory": "粗暴宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "634",
+        "pokedexText": "２个头之间关系恶劣，都想比对方吃得更多来掌握主导权。",
+        "height": 1.4,
+        "weight": 50.0,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

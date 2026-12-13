@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4552,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D6F641D976FF48DFBB4DF4551DFEC654.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D6F641D976FF48DFBB4DF4551DFEC654.png",
+        "evolveText": "基础",
+        "cardName": "煤炭龟V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "164/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "2",
+        "yorenCode": "Y535",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰之柱",
+                "abilityText": "将自己牌库上方的1张卡牌放于弃牌区，如果该卡牌是【火】能量的话，则追加造成90点伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "90+"
+            },
+            {
+                "abilityName": "蒸汽粉碎",
+                "abilityText": "选择附着于对手战斗宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "Ayaka Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

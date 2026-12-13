@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17230,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3CE4AE0EB6C443A7A2255200FC7EAFE6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3CE4AE0EB6C443A7A2255200FC7EAFE6.png",
+        "evolveText": "1阶进化",
+        "cardName": "重泥挽马",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "23 06/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "20",
+        "rarityText": "★★",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P750",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "贮存泥巴",
+                "abilityText": "给自己所有的备战宝可梦，各附着1张弃牌区中的「基本【斗】能量」。",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "十万马力",
+                "abilityText": "给这只宝可梦也造成40伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "挽马宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0750",
+        "pokedexText": "不仅能胜任力气活，还能制造出陶器材料的优质泥土，因此一直以来都很受到重视。",
+        "height": 2.5,
+        "weight": 920.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

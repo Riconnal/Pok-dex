@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4273,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/77696B61B4674CD7AAF534CE5AF72C0B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/77696B61B4674CD7AAF534CE5AF72C0B.png",
+        "evolveText": "1阶进化",
+        "cardName": "龟足巨铠",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "107/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P689",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "岩石投射",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "手掌压制",
+                "abilityText": "如果自己的手牌张数，比对手的手牌张数多的话，则追加造成80点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "集合宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "689",
+        "pokedexText": "７只龟脚脚组成了１只龟足巨铠的身体。由头部对手脚发号施令。",
+        "height": 1.3,
+        "weight": 96.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

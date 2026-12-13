@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7133,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/58194F003C204B56948A4D56BA8883EB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/58194F003C204B56948A4D56BA8883EB.png",
+        "evolveText": "基础",
+        "cardName": "萨戮德",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "006/053",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/16/17/jq5CI4weRzGsQMFdkHM9pWbY3CDtLRZH.png",
+        "commodityCode": "CS2DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P893",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "暴乱之鞭",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成30点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "pokemonCategory": "恶猿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "893",
+        "pokedexText": "长在身上的藤蔓断掉之后会变成土壤的养分，帮助森林中的植物成长。",
+        "height": 1.8,
+        "weight": 70.0,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌 家庭组合",
+                "commodityCode": "CS2DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

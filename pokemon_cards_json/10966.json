@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10966,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3F3B05D3DA42417996035C72FCBFE9C3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3F3B05D3DA42417996035C72FCBFE9C3.png",
+        "evolveText": "基础",
+        "cardName": "勾魂眼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "032/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P302",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "放逐矿脉",
+                "abilityText": "这个招式，只有在自己的放逐区有10张以上（包含10张）卡牌时才可使用。将12个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "黑暗宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "302",
+        "pokedexText": "宝石的眼睛发出诡异光芒时，就会摄取人的魂魄。是令人恐惧的宝可梦。",
+        "height": 0.5,
+        "weight": 11.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

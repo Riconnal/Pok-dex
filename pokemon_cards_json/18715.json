@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18715,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E15B31A7C1D74D6DB0C1B54E2E6B6F8E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E15B31A7C1D74D6DB0C1B54E2E6B6F8E.png",
+        "evolveText": "基础",
+        "cardName": "帝牙卢卡",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "145/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "10",
+        "yorenCode": "P483",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "操控时间",
+                "abilityText": "选择自己牌库中任意2张卡牌。将剩余的牌库重洗，将选择的卡牌以任意顺序重新排列，放回牌库上方。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "爆破之尾",
+                "abilityText": "none",
+                "abilityCost": "5,8,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "时间宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0483",
+        "pokedexText": "由于帝牙卢卡的诞生，时间才开始流动。是有着这样传说的宝可梦。",
+        "height": 5.4,
+        "weight": 683.0,
+        "illustratorName": [
+            "Takumi Wada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

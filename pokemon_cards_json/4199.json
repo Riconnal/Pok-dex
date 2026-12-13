@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4199,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/686374C90C594BD9840E35C1D6B863E5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/686374C90C594BD9840E35C1D6B863E5.png",
+        "evolveText": "基础",
+        "cardName": "炽焰咆哮虎V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "033/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/yf7BuaDIAeeYB88g5H2TgoVLLACOupYd.png",
+        "commodityCode": "CS1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "2",
+        "yorenCode": "Y496",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "0",
+        "abilityItemList": [
+            {
+                "abilityName": "宏伟火焰",
+                "abilityText": "选择自己弃牌区中最多2张【火】能量，附着于1只备战宝可梦身上。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "闪焰驱动者",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "220"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexText": "",
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 极巨争锋V",
+                "commodityCode": "CS1DC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

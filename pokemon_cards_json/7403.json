@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7403,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/095F71151E214AC0BFB21C4D897D17B3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/095F71151E214AC0BFB21C4D897D17B3.png",
+        "evolveText": "基础",
+        "cardName": "玛纳霏",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "004/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/2jtcP6sVfCB0yMiVhZsawGhjHPcuAVAc.png",
+        "commodityCode": "CSMPlC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P490",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "深海之恩",
+                "featureDesc": "在自己的回合可以使用1次。回复自己的1只身上附着有【水】能量的宝可梦「20」点HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "回游宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "490",
+        "pokedexText": "如果使用与生俱来的神奇力量，就可以和任何宝可梦心意相通。",
+        "height": 0.3,
+        "weight": 1.4,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 水",
+                "commodityCode": "CSMPlC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

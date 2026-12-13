@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 639,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9084B6B863FB4A1FA2530C9A6642DA6E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9084B6B863FB4A1FA2530C9A6642DA6E.png",
+        "evolveText": "基础",
+        "cardName": "蛋蛋",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "004/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 40,
+        "attribute": "1",
+        "yorenCode": "P102",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "增多",
+                "abilityText": "将自己牌库中的1张「蛋蛋」，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "蛋宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "102",
+        "pokedexText": "６只成为１只完整的宝可梦。经常被好胜蟹袭击，但是会使用念力击退对方。",
+        "height": 0.4,
+        "weight": 2.5,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

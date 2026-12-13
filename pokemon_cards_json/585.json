@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 585,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5477959496C145649F573C95B8E4E396.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5477959496C145649F573C95B8E4E396.png",
+        "evolveText": "基础",
+        "cardName": "胆小虫",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "154/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P767",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "跃跃欲逃",
+                "featureDesc": "在自己最初的回合，这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "啃咬",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "疾行宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "767",
+        "pokedexText": "因为胆小，慌慌张张地挥动着许多脚，拼命逃跑。逃跑的痕迹会闪闪发光很漂亮。",
+        "height": 0.5,
+        "weight": 12.0,
+        "illustratorName": [
+            "SATOSHI NAKAI"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

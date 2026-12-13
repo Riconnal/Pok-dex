@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6765,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5F8713C973744A57A30BB393C3EA1CEB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5F8713C973744A57A30BB393C3EA1CEB.png",
+        "evolveText": "1阶进化",
+        "cardName": "沙螺蟒",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "081/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P844",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沙尘大炮",
+                "abilityText": "将自己牌库上方6张卡牌放于弃牌区，造成其中【斗】能量的张数×60点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "60×"
+            },
+            {
+                "abilityName": "火箭头锤",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "沙蛇宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "844",
+        "pokedexText": "它之所以会以独特的方式盘绕自己的身体，是为了能更高效地喷射砂囊中的沙子。",
+        "height": 3.8,
+        "weight": 65.5,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

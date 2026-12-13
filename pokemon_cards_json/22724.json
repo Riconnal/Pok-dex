@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22724,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7365CB1A7E7E41D89548851168DB93BD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7365CB1A7E7E41D89548851168DB93BD.png",
+        "evolveText": "1阶进化",
+        "cardName": "灯火幽灵",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "016/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P608",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大字爆炎",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "油灯宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0608",
+        "pokedexText": "被视为不吉的宝可梦而受到畏惧。会为了寻求死者的灵魂而在街上徘徊。",
+        "height": 0.6,
+        "weight": 13.0,
+        "illustratorName": [
+            "satoma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

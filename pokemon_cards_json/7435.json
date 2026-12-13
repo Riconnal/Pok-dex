@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7435,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/53A137F673F640CA97B1F972C3005561.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/53A137F673F640CA97B1F972C3005561.png",
+        "evolveText": "基础",
+        "cardName": "鳃鱼海兽V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "026/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/27/14/qMXJBMWID7p4rUxzkR8AJjGIToLpjkBA.png",
+        "commodityCode": "CS3.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "3",
+        "yorenCode": "Y782",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "原始冰冻",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的「宝可梦V・GX」，无法使用招式。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "终极冲击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用招式。",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "220"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 怒炎灼天",
+                "commodityCode": "CS3.5C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

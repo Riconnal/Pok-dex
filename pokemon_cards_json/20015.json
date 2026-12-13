@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20015,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6D1F64BEB1F142C38F2AA7A954409D28.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6D1F64BEB1F142C38F2AA7A954409D28.png",
+        "evolveText": "基础",
+        "cardName": "奇树的霹雳电球",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "064/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "4",
+        "yorenCode": "P0100",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连锁伏特",
+                "abilityText": "追加造成自己所有「奇树的宝可梦」身上附着的【雷】能量数量×20伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0100",
+        "pokedexText": "靠翻滚身体来移动，如果地面凹凸不平，就会受到冲击而爆炸。",
+        "height": 0.5,
+        "weight": 10.4,
+        "illustratorName": [
+            "Kazumasa Yasukuni"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

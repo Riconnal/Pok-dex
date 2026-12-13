@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17132,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B9F045847BE54B118136C24FDE73C5C0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B9F045847BE54B118136C24FDE73C5C0.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈焰猴",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "09 06/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "20",
+        "rarityText": "★★",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P392",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "火焰武斗",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中的「基本【火】能量」和「基本【斗】能量」各最多1张，以任意方式附着于自己宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "燃烧驱逐",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0392",
+        "pokedexText": "性格像头上燃烧的火焰一样激烈。在速度方面无可匹敌。",
+        "height": 1.2,
+        "weight": 55.0,
+        "illustratorName": [
+            "Takumi Wada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

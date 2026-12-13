@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6557,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/626C30B8674345BB8DF553D9295BB12F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/626C30B8674345BB8DF553D9295BB12F.png",
+        "evolveText": "基础",
+        "cardName": "轻飘飘",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "041/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P592",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "自我再生",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。将这只宝可梦的HP，全部回复。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "泼水",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "漂浮宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "592",
+        "pokedexText": "据流传至今的传说里所述，它是由沉没到海底的古代都市的居民变成的宝可梦。",
+        "height": 1.2,
+        "weight": 33.0,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

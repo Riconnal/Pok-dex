@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13131,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D6194B965F674895AF0AD8D0F8867A91.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D6194B965F674895AF0AD8D0F8867A91.png",
+        "evolveText": "基础",
+        "cardName": "拳海参",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "014/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/04/14/18/hcl9r879gdiTe98zNhbQSVAb7RuwApDo.png",
+        "commodityCode": "CSVE1pC2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P771",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "拳海参投掷",
+                "featureDesc": "如果这张卡牌在手牌中的话，则在自己的回合可以使用1次。将这张卡牌放回牌库下方。然后，从自己牌库上方抽取1张卡牌。在这个回合，如果已经使用了其他的「拳海参投掷」的话，则无法使用这个特性。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "握紧拳头",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "海参宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "771",
+        "pokedexText": "覆盖着皮肤的粘液具有出众的保湿效果，即使在陆地上待好几天也不会干掉。",
+        "height": 0.3,
+        "weight": 1.2,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下 奖赏包",
+                "commodityCode": "CSVE1pC2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

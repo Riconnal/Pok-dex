@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7330,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E3DB167413D04E79BC5642BBEECEC30E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E3DB167413D04E79BC5642BBEECEC30E.png",
+        "evolveText": "基础",
+        "cardName": "壶壶GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "001/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/bQdIPs3viMOqHytETHd1jQPEyyThPCLv.png",
+        "commodityCode": "CSMPjC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "1",
+        "yorenCode": "Y59",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "守护之壶",
+                "featureDesc": "这只宝可梦，不会受到身上附有的能量数量在2个以下（包含2个）的对手宝可梦的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "三倍毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。因这个【中毒】而放置的伤害指示物数量变为3个。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "紧束GX",
+                "abilityText": "使对手的战斗宝可梦陷入【麻痹】状态。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            }
+        ],
+        "ruleText": "当宝可梦【GX】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 草",
+                "commodityCode": "CSMPjC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

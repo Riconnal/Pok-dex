@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1426,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/67837CD34CCB42C3B4CA4B0670F52903.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/67837CD34CCB42C3B4CA4B0670F52903.png",
+        "evolveText": "基础",
+        "cardName": "阿罗拉 六尾",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "003/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P037",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "隐秘近道",
+                "featureDesc": "如果自己的场上有【妖】宝可梦的话，则这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "啃咬",
+                "abilityText": "如果自己的场上有【妖】宝可梦的话，则这只宝可梦【撤退】所需能量，全部消除。",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "狐狸宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "037",
+        "pokedexText": "在炎热的时候，用６根尾巴制作冰砾在周围挥洒，让身体冷却下来。",
+        "height": 0.6,
+        "weight": 9.9,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

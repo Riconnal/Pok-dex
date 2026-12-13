@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13179,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/282E81CD8D904B5E8DDBAA0EB126C72C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/282E81CD8D904B5E8DDBAA0EB126C72C.png",
+        "evolveText": "基础",
+        "cardName": "卡蒂狗",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "016/130",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/10/mMFMfQanPGKG6UKoL36nRugDIClO8pYz.png",
+        "commodityCode": "CSV3C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "2",
+        "yorenCode": "P058",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "燃起",
+                "abilityText": "选择自己牌库中最多2张「基本【火】能量」，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "火之爪",
+                "abilityText": "none",
+                "abilityCost": "2,2,2",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "小狗宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0058",
+        "pokedexText": "性格诚实，容易和人亲近。对于敌人，它会吼叫追咬，并试着把其赶跑。",
+        "height": 0.7,
+        "weight": 19.0,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 无畏太晶",
+                "commodityCode": "CSV3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

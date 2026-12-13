@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2793,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EB28BA3A252E4D4CA688B5FA3AF42D36.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EB28BA3A252E4D4CA688B5FA3AF42D36.png",
+        "evolveText": "基础",
+        "cardName": "独剑鞘",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "073/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "5",
+        "yorenCode": "P679",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "意外收获",
+                "abilityText": "将自己牌库中1张物品，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "突刺",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "刀剑宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "679",
+        "pokedexText": "好像是死者的灵魂寄宿在古剑上转生而成。会附在人类身上吸食生命。",
+        "height": 0.8,
+        "weight": 2.0,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

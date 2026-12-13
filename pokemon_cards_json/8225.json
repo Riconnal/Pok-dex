@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8225,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DC4291CBE01040C58A865FC2D79EB266.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DC4291CBE01040C58A865FC2D79EB266.png",
+        "evolveText": "基础",
+        "cardName": "伊布",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "007/008",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/21/18/jYWVmAaSzcPooNLO9Qj6SDftO2mSlRiN.png",
+        "commodityCode": "CSGC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P133",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "伊布搜索",
+                "abilityText": "选择自己牌库中最多3张「宝可梦V」，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "踩",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "进化宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "133",
+        "pokedexText": "由于不稳定的遗传基因，蕴含着各种各样进化可能性的特殊宝可梦。",
+        "height": 0.3,
+        "weight": 6.5,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦卡牌展示套礼盒",
+                "commodityCode": "CSGC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

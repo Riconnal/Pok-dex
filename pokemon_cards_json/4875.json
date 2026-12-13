@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4875,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7D5E497EB33D48719728962BF8E2D560.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7D5E497EB33D48719728962BF8E2D560.png",
+        "evolveText": "1阶进化",
+        "cardName": "八爪武师",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "172/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P853",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蛸固",
+                "abilityText": "受到这个招式影响的宝可梦，使用招式所需能量增加2个【无】能量，且无法撤退。这个效果，一直持续到这只「八爪武师」离开战斗场，且无法叠加。",
+                "abilityCost": "6,6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "沉重勾拳",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "柔术宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "853",
+        "pokedexText": "全身都是肌肉。会用触手施展绞技，威力无与伦比。",
+        "height": 1.6,
+        "weight": 39.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

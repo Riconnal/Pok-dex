@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 999,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5CECD18AC2BA4325A54F58E25C6D5EED.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5CECD18AC2BA4325A54F58E25C6D5EED.png",
+        "evolveText": "1阶进化",
+        "cardName": "头盖龙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "042/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P408",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "推打",
+                "abilityText": "none",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "头撞",
+                "abilityText": "none",
+                "abilityCost": "6,6",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "头锤宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "408",
+        "pokedexText": "在发现头盖龙化石的地层里也一并出土了被锤断了的树木的化石。",
+        "height": 0.9,
+        "weight": 31.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

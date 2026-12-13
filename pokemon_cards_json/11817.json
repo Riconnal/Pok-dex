@@ -1,0 +1,66 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11817,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6588FFEBBF744BB1851AA8EC3903EFDA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6588FFEBBF744BB1851AA8EC3903EFDA.png",
+        "evolveText": "1阶进化",
+        "cardName": "化石盔",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "140/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P1220",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重抓",
+                "abilityText": "抛掷2次硬币，造成正面次数×70伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "70×"
+            }
+        ],
+        "pokemonCategory": "甲壳宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0140",
+        "pokedexText": "虽然存在已经灭绝的说法，但据说在一部分地区还是经常能见到它的身影。",
+        "height": 0.5,
+        "weight": 11.5,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

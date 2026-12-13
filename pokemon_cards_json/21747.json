@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21747,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7D40553BCF3B4A6CB12C07E3005D6D70.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7D40553BCF3B4A6CB12C07E3005D6D70.png",
+        "evolveText": "基础",
+        "cardName": "滑滑小子",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "116/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 80,
+        "attribute": "7",
+        "yorenCode": "P559",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "挑毛病",
+                "abilityText": "对手将其手牌全部放回牌库并重洗牌库。然后，对手从牌库上方抽取4张卡牌。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "推打",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "蜕皮宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0559",
+        "pokedexText": "把皮拉到颈部，摆出防御的姿势。橡胶般有弹力的皮能减少伤害。",
+        "height": 0.6,
+        "weight": 11.8,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

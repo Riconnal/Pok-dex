@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10619,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EB3CBFD3CBD3428C849B302D2CBBD4E6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EB3CBFD3CBD3428C849B302D2CBBD4E6.png",
+        "evolveText": "1阶进化",
+        "cardName": "烈焰马",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "034/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 100,
+        "attribute": "2",
+        "yorenCode": "P078",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "高温突进",
+                "featureDesc": "在自己的回合，如果将自己手牌中的1张【火】能量放于弃牌区的话，则可使用1次。在这个回合，自己的【火】宝可梦所使用的招式，给对手战斗宝可梦造成的伤害「+30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火焰鬃毛",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "火马宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "078",
+        "pokedexText": "任由燃烧的鬃毛随风飘扬，以每小时２４０公里的速度在大草原自由地驰骋。",
+        "height": 1.7,
+        "weight": 95.0,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

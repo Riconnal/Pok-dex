@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 269,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/87EC51AD1EAD42C39B8A2A2F9E77E322.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/87EC51AD1EAD42C39B8A2A2F9E77E322.png",
+        "evolveText": "基础",
+        "cardName": "凤王GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "169/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 190,
+        "attribute": "2",
+        "yorenCode": "Y4",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "神圣之火",
+                "abilityText": "给对手的1只宝可梦，造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "凤凰烈焰",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「凤凰烈焰」。",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "180"
+            },
+            {
+                "abilityName": "永恒之火GX",
+                "abilityText": "将自己弃牌区中3张【火】属性的「宝可梦GX・EX」，放于备战区。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11802,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1D6EB78EB92449568E9A56FD79CD6A0D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1D6EB78EB92449568E9A56FD79CD6A0D.png",
+        "evolveText": "基础",
+        "cardName": "电击兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "125/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "4",
+        "yorenCode": "P125",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电气组合技",
+                "abilityText": "如果自己的备战区有「鸭嘴火兽」的话，则追加造成40伤害。",
+                "abilityCost": "4",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "殴打",
+                "abilityText": "none",
+                "abilityCost": "4,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "电击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0125",
+        "pokedexText": "暴风雨来临时，它们就会集结在高高的大树周围，耐心地等待落雷。",
+        "height": 1.1,
+        "weight": 30.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

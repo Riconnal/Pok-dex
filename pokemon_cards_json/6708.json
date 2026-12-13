@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6708,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F109C4144FC148A8AE3F587E8552BF4F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F109C4144FC148A8AE3F587E8552BF4F.png",
+        "evolveText": "基础",
+        "cardName": "卡璞・哞哞",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "013/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P787",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞飞",
+                "abilityText": "将对手的战斗宝可梦与备战宝可梦互换。[放于战斗场的宝可梦由对手选择。]",
+                "abilityCost": "1",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "自然制裁",
+                "abilityText": "若希望，可将附着于这只宝可梦身上的能量，全部放于弃牌区。在这种情况下，追加造成80点伤害。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "土地神宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "787",
+        "pokedexText": "被称为守护神，但拥有将视为敌人者彻底击溃的强悍。",
+        "height": 1.9,
+        "weight": 45.5,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

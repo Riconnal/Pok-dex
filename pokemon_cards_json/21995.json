@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21995,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/06FE928D92B44189A13DAA5FC6AB516A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/06FE928D92B44189A13DAA5FC6AB516A.png",
+        "evolveText": "基础",
+        "cardName": "小霞的鲤鱼王",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "012/054",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/sRMfzARySQ9SwEoCCrtzT2qzdHa0lazZ.png",
+        "commodityCode": "CSVH6C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 30,
+        "attribute": "3",
+        "yorenCode": "P0129",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "深度下潜",
+                "featureDesc": "只要这只宝可梦在备战区，就不会受到对手宝可梦的招式的伤害和效果影响。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "跃起",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0129",
+        "pokedexText": "没力量的可怜宝可梦。即使偶尔跳得比较高，也只能勉强超过2米。",
+        "height": 0.9,
+        "weight": 10.0,
+        "illustratorName": [
+            "Shimaris Yukichi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦",
+                "commodityCode": "CSVH6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

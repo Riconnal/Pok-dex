@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17781,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0B45C7C6229643E1BC7AF49B7072E216.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0B45C7C6229643E1BC7AF49B7072E216.png",
+        "evolveText": "基础",
+        "cardName": "米立龙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "160/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 70,
+        "attribute": "10",
+        "yorenCode": "P0978",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "揽客",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。查看自己牌库上方6张卡牌，选择其中1张支援者，在给对手看过之后，加入手牌。将剩余的卡牌放回牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "2,3",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "拟态宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "0978",
+        "pokedexText": "非常狡猾奸诈的宝可梦。会假装虚弱来吸引猎物接近，接着让自己同伙的宝可梦发动攻击。",
+        "height": 0.3,
+        "weight": 8.0,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

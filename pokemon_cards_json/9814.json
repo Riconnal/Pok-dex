@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9814,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3D3353B027E24E139FB52E5A0838B303.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3D3353B027E24E139FB52E5A0838B303.png",
+        "evolveText": "1阶进化",
+        "cardName": "皮可西",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "030/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P036",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "妖精守护",
+                "featureDesc": "只要这只宝可梦在场上，自己的所有宝可梦，受到对手【龙】宝可梦的招式的伤害「-30」。这个效果，无论拥有这个特性的宝可梦有多少只，都不会叠加。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "月亮冲击",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "妖精宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "036",
+        "pokedexText": "妖精的一种，极少出现在人前。察觉到有人存在后，好像就会立刻逃走。",
+        "height": 1.3,
+        "weight": 40.0,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

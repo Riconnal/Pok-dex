@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21760,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7911AB15592F496A9629391BAB96BCD1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7911AB15592F496A9629391BAB96BCD1.png",
+        "evolveText": "2阶进化",
+        "cardName": "暴飞龙ex",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "133/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 330,
+        "attribute": "10",
+        "yorenCode": "Y1599",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "轰鸣呼声",
+                "abilityText": "选择自己弃牌区中最多3张【龙】宝可梦，放于备战区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "龙之波动",
+                "abilityText": "将自己牌库上方2张卡牌放于弃牌区。",
+                "abilityCost": "2,3",
+                "abilityDamage": "240"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

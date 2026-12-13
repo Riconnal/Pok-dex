@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9667,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A73CC815A566408D8B7E95BD9ACC57D9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A73CC815A566408D8B7E95BD9ACC57D9.png",
+        "evolveText": "V进化",
+        "cardName": "路卡利欧VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "163/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 270,
+        "attribute": "6",
+        "yorenCode": "Y979",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "激战拳斗",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦V」的话，则追加造成120点伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "星耀波导",
+                "desc": "造成对手场上宝可梦身上附有的能量数量×70点伤害。[对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "6,11",
+                "damage": "70×"
+            }
+        ]
+    }
+}

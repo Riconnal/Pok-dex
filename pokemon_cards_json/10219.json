@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10219,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EF11959FF4024CBA96CB291ECFB52B4E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EF11959FF4024CBA96CB291ECFB52B4E.png",
+        "evolveText": "基础",
+        "cardName": "洗翠 顽皮雷弹V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "067/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 210,
+        "attribute": "1",
+        "yorenCode": "Y1062",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暴躁炸弹",
+                "abilityText": "造成这只宝可梦所处于的特殊状态数量×100点伤害。",
+                "abilityDamage": "100×"
+            },
+            {
+                "abilityName": "日光射击",
+                "abilityText": "将附着于这只宝可梦身上的能量，全部放于弃牌区。",
+                "abilityCost": "1,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "pokemonType": "1|10",
+        "collectionFlag": 0
+    }
+}

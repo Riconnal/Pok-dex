@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7090,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AADE73C010D44C609243927ED4CB0D18.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AADE73C010D44C609243927ED4CB0D18.png",
+        "evolveText": "基础",
+        "cardName": "卡璞・鸣鸣V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "001/019",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/16/17/ZW66ZU8S24u8vsbk9U3Y7ijIb9zNE0Od.png",
+        "commodityCode": "CSBC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "4",
+        "yorenCode": "Y500",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "电球",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "螺旋闪电",
+                "abilityText": "追加造成对手场上宝可梦身上附有的能量数量×40点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "卡组构筑礼盒 洪荒演武 茂",
+                "commodityCode": "CSBC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

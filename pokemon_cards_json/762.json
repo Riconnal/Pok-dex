@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 762,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/35FAB7D096D242C895A3E221C14C6E0D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/35FAB7D096D242C895A3E221C14C6E0D.png",
+        "evolveText": "1阶进化",
+        "cardName": "蚊香君",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "007/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P061",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连环巴掌",
+                "abilityText": "抛掷2次硬币，造成正面次数×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "蝌蚪宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "061",
+        "pokedexText": "在陆地上四处游走，搜寻猎物——虫宝可梦。回到安全的水中食用。",
+        "height": 1.0,
+        "weight": 20.0,
+        "illustratorName": [
+            "Atsuko Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

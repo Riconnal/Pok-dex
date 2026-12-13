@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10769,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3185E1E8B3444120BA0515FF344383A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3185E1E8B3444120BA0515FF344383A8.png",
+        "evolveText": "基础",
+        "cardName": "热带龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "016/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P357",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "治愈树荫",
+                "featureDesc": "只要这只宝可梦在场上，身上附有【草】能量的所有自己的宝可梦，不会陷入【混乱】状态，已经处于的【混乱】状态，也会全部恢复。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "薄片利刃",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "水果宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "357",
+        "pokedexText": "脖子上的那串水果很美味，很受欢迎。在温暖的地方，有许多培育热带龙的牧场。",
+        "height": 2.0,
+        "weight": 100.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

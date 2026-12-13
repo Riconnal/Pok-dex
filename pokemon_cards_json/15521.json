@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15521,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/ED3B080FC37E4814A174CCAE7BC0E38F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/ED3B080FC37E4814A174CCAE7BC0E38F.png",
+        "evolveText": "基础",
+        "cardName": "打击鬼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "080/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "6",
+        "yorenCode": "P539",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "扫堂腿",
+                "abilityText": "抛掷1次硬币如果为正面，则选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "空手道宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "539",
+        "pokedexText": "不断地寻求强大的实力。要是看到了在山上修行的打击鬼，就静静地离开吧。",
+        "height": 1.4,
+        "weight": 51.0,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11853,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F10B195E9C4E43CB8A0F5E1AA8B75BD0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F10B195E9C4E43CB8A0F5E1AA8B75BD0.png",
+        "evolveText": "2阶进化",
+        "cardName": "骨纹巨声鳄",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "026/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 180,
+        "attribute": "2",
+        "yorenCode": "P0911",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "热情歌唱",
+                "abilityText": "选择自己弃牌区中最多2张基本能量，以任意方式附着于自己的宝可梦身上。",
+                "abilityCost": "2",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "火焰高吼",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "190"
+            }
+        ],
+        "pokemonCategory": "歌手宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0911",
+        "pokedexText": "温柔的歌声能治愈听者的灵魂。会使用３０００度的火焰将敌人烧成灰烬。",
+        "height": 1.6,
+        "weight": 326.5,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

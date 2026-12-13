@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13019,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/902DF79FDAE945DAB1322D235277A14E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/902DF79FDAE945DAB1322D235277A14E.png",
+        "evolveText": "2阶进化",
+        "cardName": "三首恶龙",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "092/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "7",
+        "yorenCode": "P635",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "三重嗥鸣",
+                "featureDesc": "在自己的回合可以使用1次。查看自己牌库上方3张卡牌，选择其中任意数量的能量，以任意方式附着于自己的宝可梦身上。将剩余的卡牌放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗黑利刃",
+                "abilityText": "none",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "凶暴宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0635",
+        "pokedexText": "只有本体上的头才有大脑。虽然智力很高，但满脑子都只想着搞破坏。",
+        "height": 1.8,
+        "weight": 160.0,
+        "illustratorName": [
+            "Teeziro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

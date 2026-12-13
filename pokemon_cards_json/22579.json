@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22579,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/64CCC40C6DCE40BEAC45086A450E835C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/64CCC40C6DCE40BEAC45086A450E835C.png",
+        "evolveText": "1阶进化",
+        "cardName": "双卵细胞球",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "124/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P578",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "细胞进化",
+                "abilityText": "选择自己牌库中1张从自己场上的1只宝可梦进化而来的卡牌，放于那只宝可梦身上进行进化。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "汁液喷吐",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "分割宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0578",
+        "pokedexText": "因为有着一分为二的大脑，所以有时会突然采取不同的行动。",
+        "height": 0.6,
+        "weight": 8.0,
+        "illustratorName": [
+            "Kedamahadaitai Yawarakai"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21819,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/36DC89AE915C4E6BA2E4EB87F07548E5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/36DC89AE915C4E6BA2E4EB87F07548E5.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛力露丽",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "013/040",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/14/08/aI50fjjI2zH4y7b1LaBYuK0wow001OVK.png",
+        "commodityCode": "30thDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "5",
+        "yorenCode": "P184",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泰山压顶",
+                "abilityText": "抛掷1次硬币，如果为正面，则令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "5,5,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "水兔宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0184",
+        "pokedexText": "只要静静地聆听，就能分辨出湍急的河流中有些什么。",
+        "height": 0.8,
+        "weight": 28.5,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "30 周年庆典 豪华卡组套装",
+                "commodityCode": "30thDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 400,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/764D549B1F5F459896BD851D9B04D6A5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/764D549B1F5F459896BD851D9B04D6A5.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈箭鹰",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "117/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "11",
+        "yorenCode": "P663",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "蓄能焰袭",
+                "abilityText": "将自己牌库中的1张【火】能量，附着于这只宝可梦身上。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "气旋环",
+                "abilityText": "将附着于这只宝可梦身上的所有能量，放回手牌。",
+                "abilityCost": "11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "烈火宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "663",
+        "pokedexText": "喜欢吃的是长翅鸥和小笃儿。会施展猛烈的踢腿，用锐利的爪子牢牢抓住。",
+        "height": 1.2,
+        "weight": 24.5,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

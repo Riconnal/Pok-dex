@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1646,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/02A1E78728414738B9B61BA5D27E032A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/02A1E78728414738B9B61BA5D27E032A.png",
+        "evolveText": "1阶进化",
+        "cardName": "水伊布",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "061/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P134",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "泡沫吸取",
+                "abilityText": "回复这只宝可梦「30」点HP。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "吐泡宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "134",
+        "pokedexText": "美丽的水边是其主要的栖息地。如果感觉有外敌来袭，它就会跳入水中躲起来。",
+        "height": 1.0,
+        "weight": 29.0,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

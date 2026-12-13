@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5881,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B58992D0AAB84C11A9AFB60E5796E92D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B58992D0AAB84C11A9AFB60E5796E92D.png",
+        "evolveText": "2阶进化",
+        "cardName": "流氓鳄",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "082/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 150,
+        "attribute": "7",
+        "yorenCode": "P553",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱挖",
+                "abilityText": "将对手牌库上方的3张卡牌放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暴走",
+                "abilityText": "使这只宝可梦陷入【混乱】状态。",
+                "abilityCost": "7,11,11,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "威吓宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "553",
+        "pokedexText": "把身体藏在沙漠蜻蜓引起的沙暴中，静静地等待着猎物的到来。",
+        "height": 1.5,
+        "weight": 96.3,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

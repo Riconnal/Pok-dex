@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16933,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/93F7E6C926BC4171ACDA35B726434C9F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/93F7E6C926BC4171ACDA35B726434C9F.png",
+        "evolveText": "基础",
+        "cardName": "光辉喷火龙",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "003/033",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/9nshP6fahPwMwh2Yt3Sblou3m7Tm2pUu.png",
+        "commodityCode": "CSVM1aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "2",
+        "yorenCode": "Y1064",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "振奋之心",
+                "featureDesc": "这只宝可梦使用招式所需能量会减少与对手已经获得的奖赏卡张数相同数量的【无】能量。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "炎爆",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「炎爆」。",
+                "abilityCost": "2,11,11,11,11",
+                "abilityDamage": "250"
+            }
+        ],
+        "ruleText": "1副卡组中只能放入1张光辉宝可梦卡。",
+        "pokemonCategory": "火焰宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "006",
+        "pokedexText": "能够喷出猛烈的火焰，仿佛连岩石都能烤焦。有时会引发森林火灾。",
+        "height": 1.7,
+        "weight": 90.5,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 喷火龙ex",
+                "commodityCode": "CSVM1aC"
+            }
+        ],
+        "pokemonType": "7",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7845,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/472993E5A5AB4B8DBF1B614401A30CAE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/472993E5A5AB4B8DBF1B614401A30CAE.png",
+        "evolveText": "1阶进化",
+        "cardName": "秃鹰娜",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "091/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P630",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "封骨",
+                "abilityText": "在下一个对手的回合，无法从手牌使出宝可梦放于受到这个招式影响的宝可梦身上进行进化。",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "暗黑利刃",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "骨鹰宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "630",
+        "pokedexText": "把捡来的骨头装饰在身上。在骨头形状这方面似乎也是有流行趋势的。",
+        "height": 1.2,
+        "weight": 39.5,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

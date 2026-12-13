@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18008,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/83147365CFF5480FB7AF16FB06759DF6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/83147365CFF5480FB7AF16FB06759DF6.png",
+        "evolveText": "基础",
+        "cardName": "卡比兽ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "006/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/Dfsg0PshlXwbrZ1Ywi837AgBBn07nY1w.png",
+        "commodityCode": "CSVH4pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 260,
+        "attribute": "11",
+        "yorenCode": "Y1495",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怪力",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "翻身压制",
+                "abilityText": "抛掷3次硬币，造成正面次数×120伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "120×"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿 奖赏包",
+                "commodityCode": "CSVH4pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

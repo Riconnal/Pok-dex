@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15156,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8CDA1F98B1DF4E38B8853D4736CC6EF4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8CDA1F98B1DF4E38B8853D4736CC6EF4.png",
+        "evolveText": "基础",
+        "cardName": "克雷色利亚",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "015/064",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/q5utefB9qM85RM0OD1z4H0gvcTJ1JlML.png",
+        "commodityCode": "CSVH3C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P488",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "新月生长",
+                "abilityText": "选择自己牌库中的1张【超】能量，附着于自己的宝可梦身上。并重洗牌库。如果是后攻玩家的最初回合的话，则可附着的张数变为最多3张，附着于自己的1只宝可梦身上。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "光子镭射",
+                "abilityText": "如果自己场上有5个以上（包含5个）能量的话，则追加造成90点伤害。",
+                "abilityCost": "5,5",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "新月宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "488",
+        "pokedexText": "据说，如果拿着克雷色利亚的羽毛睡觉，就能做个美梦。被称为新月的化身。",
+        "height": 1.5,
+        "weight": 85.6,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠",
+                "commodityCode": "CSVH3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

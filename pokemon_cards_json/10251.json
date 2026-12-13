@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10251,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/21A788103677427D9AC5CDB1D54DEA60.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/21A788103677427D9AC5CDB1D54DEA60.png",
+        "evolveText": "1阶进化",
+        "cardName": "卡咪龟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "013/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 90,
+        "attribute": "3",
+        "yorenCode": "P008",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附有的【水】能量数量×10点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "龟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "008",
+        "pokedexText": "被视为长寿的象征。如果卡咪龟的壳上长着苔藓，代表它已经活了非常久了。",
+        "height": 1.0,
+        "weight": 22.5,
+        "illustratorName": [
+            "Sumiyoshi Kizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

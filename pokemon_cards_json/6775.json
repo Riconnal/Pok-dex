@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6775,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/480E81D7B32240F38B15F399CE356DA8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/480E81D7B32240F38B15F399CE356DA8.png",
+        "evolveText": "2阶进化",
+        "cardName": "多边兽乙型",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "097/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 140,
+        "attribute": "11",
+        "yorenCode": "P474",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "漏洞发送",
+                "featureDesc": "在自己的回合，每当从自己的手牌将能量附着于这只宝可梦身上时，可使用1次。使对手的战斗宝可梦陷入【混乱】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超级光束",
+                "abilityText": "选择附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "474",
+        "pokedexText": "追加的程序不太好。因为其怪异的举动很惹人注目，所以或许是实验失败了。",
+        "height": 0.9,
+        "weight": 34.0,
+        "illustratorName": [
+            "Tomokazu Komiya"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

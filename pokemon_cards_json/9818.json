@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9818,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CEA243D9485B48AC9B7B7398F61D1FC6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CEA243D9485B48AC9B7B7398F61D1FC6.png",
+        "evolveText": "V进化",
+        "cardName": "超梦VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "034/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 280,
+        "attribute": "5",
+        "yorenCode": "Y1004",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "精神净化",
+                "abilityText": "将附着于自己场上宝可梦身上最多3张【超】能量放于弃牌区，造成其张数×90点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "90×"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "星耀突袭",
+                "desc": "给对手的所有「宝可梦V」，各造成120点伤害。这个招式的伤害不计算弱点、抗性。[对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "5,11"
+            }
+        ]
+    }
+}

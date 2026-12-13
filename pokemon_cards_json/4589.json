@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4589,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/41088B9B2B794D6F858824CEBB687064.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/41088B9B2B794D6F858824CEBB687064.png",
+        "evolveText": "1阶进化",
+        "cardName": "铁甲蛹",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "002/136",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/zR4eyX11SHqESAJApqGrR8N28fyEePxh.png",
+        "commodityCode": "CS1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "1",
+        "yorenCode": "P011",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "适应进化",
+                "featureDesc": "这只宝可梦，即使是最初的自己的回合以及刚被放出的回合也可进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "蛹宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "011",
+        "pokedexText": "正处于等待进化的状态。除了变硬之外什么都做不了，只能动也不动以免引来袭击。",
+        "height": 0.7,
+        "weight": 9.9,
+        "illustratorName": [
+            "Asako Ito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 焰",
+                "commodityCode": "CS1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3934,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/28209715632345FEB98D2EBEDB31BAC3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/28209715632345FEB98D2EBEDB31BAC3.png",
+        "evolveText": "基础",
+        "cardName": "小火龙",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "002/025",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/TanBgv6ByNKZiYFeOlGPIs7NwtBB3fyK.png",
+        "commodityCode": "CSMPbC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "2",
+        "yorenCode": "P004",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "火之尾",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "蜥蜴宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "004",
+        "pokedexText": "尾巴上的火焰是小火龙生命力的象征。如果精神不错，火焰就会熊熊燃烧。",
+        "height": 0.6,
+        "weight": 8.5,
+        "illustratorName": [
+            "Masakazu Fukuda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 火",
+                "commodityCode": "CSMPbC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

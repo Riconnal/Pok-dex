@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6861,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DAD456538CBC43B1A1348FA7BDBF020A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DAD456538CBC43B1A1348FA7BDBF020A.png",
+        "evolveText": "2阶进化",
+        "cardName": "蟾蜍王",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "062/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 170,
+        "attribute": "6",
+        "yorenCode": "P537",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "晃荡波",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，使用招式所需能量和【撤退】所需能量，各增加1个【无】能量。",
+                "abilityCost": "6",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "巨声",
+                "abilityText": "none",
+                "abilityCost": "6,11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "pokemonCategory": "震动宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "537",
+        "pokedexText": "在老年人之间广受欢迎。因为他们觉得它身上的瘤发出的震动拿来按摩刚刚好。",
+        "height": 1.5,
+        "weight": 62.0,
+        "illustratorName": [
+            "Pani Kobayashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

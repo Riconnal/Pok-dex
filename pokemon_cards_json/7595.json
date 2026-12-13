@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7595,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B60E56B2C65440139BE640C78FA9A5C6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B60E56B2C65440139BE640C78FA9A5C6.png",
+        "evolveText": "1阶进化",
+        "cardName": "斗笠菇",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "006/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P286",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "头锤",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "冲击重拳",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「冲击重拳」。",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "286",
+        "pokedexText": "会撒出毒孢子，然后再让因吸入孢子而苦痛不堪的对手吃上一记重拳。",
+        "height": 1.2,
+        "weight": 39.2,
+        "illustratorName": [
+            "Yukiko Baba"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

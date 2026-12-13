@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1548,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/025E0F3CFA8B4144B504458210D6F894.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/025E0F3CFA8B4144B504458210D6F894.png",
+        "evolveText": "基础",
+        "cardName": "投掷猴",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "024/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P766",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "协作力量",
+                "featureDesc": "只要这只宝可梦在备战区，自己的「投掷猴」使用的招式，给对手战斗场上的进化宝可梦造成的伤害「+30」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "岩石投射",
+                "abilityText": "这个招式的伤害不计算抗性。",
+                "abilityCost": "6,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "配合宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "766",
+        "pokedexText": "使用坚硬的树果战斗。每一代的老大会把这个技术传承给团队的伙伴们。",
+        "height": 2.0,
+        "weight": 82.8,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

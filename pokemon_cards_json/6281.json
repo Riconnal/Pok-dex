@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6281,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BE442E76EAC240C0BEC8675EF6BC784F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BE442E76EAC240C0BEC8675EF6BC784F.png",
+        "evolveText": "1阶进化",
+        "cardName": "车轮球",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "097/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "7",
+        "yorenCode": "P544",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒针",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "7",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "茧蜈蚣宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "544",
+        "pokedexText": "平时一动不动，可一旦受袭就会高速旋转奔跑，并用撞击来反击。",
+        "height": 1.2,
+        "weight": 58.5,
+        "illustratorName": [
+            "hatachu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

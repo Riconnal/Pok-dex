@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3095,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2F60849E514F48B78CE2B019938A5EFA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2F60849E514F48B78CE2B019938A5EFA.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 臭臭泥",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "048/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "7",
+        "yorenCode": "P089",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恐慌毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】和【灼伤】和【混乱】状态。",
+                "abilityCost": "7,11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "污泥炸弹",
+                "abilityText": "none",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "污泥宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "089",
+        "pokedexText": "体内的毒素有１００种以上。毒素和毒素之间的化学反应是其生命之源。",
+        "height": 1.0,
+        "weight": 52.0,
+        "illustratorName": [
+            "MAHOU"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

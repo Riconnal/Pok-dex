@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 300,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4FE4ED5A5AEF49CBAFD025420C94B155.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4FE4ED5A5AEF49CBAFD025420C94B155.png",
+        "evolveText": "基础",
+        "cardName": "纸御剑GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "200/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "9",
+        "rarityText": "SSR",
+        "hp": 170,
+        "attribute": "8",
+        "yorenCode": "Y22",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "斩落",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。将附着于对手场上宝可梦身上的1个特殊能量，放于弃牌区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "疾风太刀",
+                "abilityText": "若希望，可将这只宝可梦，以及放于其身上的所有卡牌，放回自己的牌库并重洗牌库。",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "劈斩GX",
+                "abilityText": "拿取1张自己的奖赏卡。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "8",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "pokemonType": "4|5",
+        "collectionFlag": 0
+    }
+}

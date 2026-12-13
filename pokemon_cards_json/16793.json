@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16793,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/963B81466C5643A7AD9C9E8B3B0FD1B5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/963B81466C5643A7AD9C9E8B3B0FD1B5.png",
+        "evolveText": "基础",
+        "cardName": "布拨",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "022/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/14/lTMfCXKRQGIfinpbr2dqUdGrc8CtkbHb.png",
+        "commodityCode": "CSVSC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 40,
+        "attribute": "4",
+        "yorenCode": "P0921",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瞄准电光",
+                "abilityText": "给对手的1只宝可梦，造成20伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "4",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0921",
+        "pokedexText": "手部的肉球是放电器官。努力用后脚站立起来，然后从手掌释放出电击。",
+        "height": 0.3,
+        "weight": 2.5,
+        "illustratorName": [
+            "Natsumi Yoshida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战学院",
+                "commodityCode": "CSVSC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

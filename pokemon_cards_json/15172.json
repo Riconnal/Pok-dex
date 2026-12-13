@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15172,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8E14E95936A04D2C85E2A1DFD82B536C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8E14E95936A04D2C85E2A1DFD82B536C.png",
+        "evolveText": "基础",
+        "cardName": "爱管侍",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "031/064",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/q5utefB9qM85RM0OD1z4H0gvcTJ1JlML.png",
+        "commodityCode": "CSVH3C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P876",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "招来",
+                "abilityText": "从自己的牌库上方抽取2张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "妙手强念",
+                "abilityText": "造成自己手牌张数×10点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10×"
+            }
+        ],
+        "pokemonCategory": "感情宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "876",
+        "pokedexText": "能通过自己的角去感受附近生物的情感。正面情绪是它的能量之源。",
+        "height": 0.9,
+        "weight": 28.0,
+        "illustratorName": [
+            "Saya Tsuruta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 七夕青鸟&拉帝欧斯&烈焰猴&一家鼠",
+                "commodityCode": "CSVH3C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

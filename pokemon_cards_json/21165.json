@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21165,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/01C28F99E6214DCD993C9670C64E4CB2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/01C28F99E6214DCD993C9670C64E4CB2.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴雪王",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "019/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "3",
+        "yorenCode": "P460",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞倒",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "结冰木",
+                "abilityText": "如果这只宝可梦身上附着了2个及以上【草】能量的话，则追加造成120伤害。",
+                "abilityCost": "3,3,3,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "树冰宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0460",
+        "pokedexText": "静静地生活在万年积雪的山脉。会引发暴风雪来隐藏自己。",
+        "height": 2.2,
+        "weight": 135.5,
+        "illustratorName": [
+            "kamonabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

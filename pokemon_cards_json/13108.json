@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13108,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/11CA72D84FA34930949275B13546C3A0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/11CA72D84FA34930949275B13546C3A0.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 火焰鸟",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "080/177",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/04/14/18/vHG4ADpI1k4Ok2d68E5W0e9x23FtwPPy.png",
+        "commodityCode": "CSVE1C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "Y820",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "邪恶充能",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可使用1次。选择自己手牌中最多2张【恶】能量，附着于这只宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "怒火中烧",
+                "abilityText": "追加造成对手已经获得的奖赏卡张数×50点伤害。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "邪恶宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "146",
+        "pokedexText": "能像燃起烈火一般燃起邪恶的气场。因为这样的外表而被命名为火焰鸟。",
+        "height": 2.0,
+        "weight": 66.0,
+        "illustratorName": [
+            "KEIICHIRO ITO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 共梦 下",
+                "commodityCode": "CSVE1C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

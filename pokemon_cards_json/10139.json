@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10139,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/34FD4193D51546739D3FFCECFBF8B504.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/34FD4193D51546739D3FFCECFBF8B504.png",
+        "evolveText": "V进化",
+        "cardName": "黑马蕾冠王VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "020/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/08/14/M2Q429435mnyEhHYmS9nA8opMe7ANx9L.png",
+        "commodityCode": "CS5.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 320,
+        "attribute": "5",
+        "yorenCode": "Y732",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "冥界之门",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中的1张【超】能量，附着于自己备战区的【超】宝可梦身上。然后，从自己牌库上方抽取2张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "极巨灵魂",
+                "abilityText": "追加造成自己场上宝可梦身上附有的【超】能量数量×30点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第二弹",
+                "commodityCode": "CS5.1C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16938,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F71D6A4BDCC74CE6BB720EBFFFD2B131.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F71D6A4BDCC74CE6BB720EBFFFD2B131.png",
+        "evolveText": "基础",
+        "cardName": "波波",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "008/033",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/12/14/9nshP6fahPwMwh2Yt3Sblou3m7Tm2pUu.png",
+        "commodityCode": "CSVM1aC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P016",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中最多2张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "小鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0016",
+        "pokedexText": "虽然它性情温和不喜战斗，但要是随意对它出手的话，就会受到它强烈的反击。",
+        "height": 0.3,
+        "weight": 1.8,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "大师战略卡组构筑套装 喷火龙ex",
+                "commodityCode": "CSVM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

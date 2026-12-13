@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15959,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8AB04EC8E36C4B0983E8EEB1D0876A3A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8AB04EC8E36C4B0983E8EEB1D0876A3A.png",
+        "evolveText": "基础",
+        "cardName": "大奶罐",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "106/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P241",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "活泼冲撞",
+                "abilityText": "在这个回合，如果回复了这只宝可梦的HP的话，则追加造成90伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "奶牛宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0241",
+        "pokedexText": "如果不每天帮它挤鲜奶，它的身体就会不舒服。鲜奶的味道会随季节改变。",
+        "height": 1.2,
+        "weight": 75.5,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

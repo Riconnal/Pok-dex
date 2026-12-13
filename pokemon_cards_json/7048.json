@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7048,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/56F7E274FECF4FA78E77984318CC548F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/56F7E274FECF4FA78E77984318CC548F.png",
+        "evolveText": "1阶进化",
+        "cardName": "双弹瓦斯",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "077/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P110",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "掺入毒素",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。选择自己弃牌区中的1张【恶】能量，附着于这只宝可梦身上。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "浊雾爆破",
+                "abilityText": "追加造成自己场上宝可梦身上附有的【恶】能量数量×20点伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "毒气宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "110",
+        "pokedexText": "有时会因为非常罕见的突变，出现２个连接在一起的双胞胎小瓦斯弹。",
+        "height": 1.2,
+        "weight": 9.5,
+        "illustratorName": [
+            "Ryuta Fuse"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

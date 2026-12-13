@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14892,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/00C77A3B92D5452AA7A8F5190C41E570.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/00C77A3B92D5452AA7A8F5190C41E570.png",
+        "evolveText": "1阶进化",
+        "cardName": "黑鲁加",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "082/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/HJ30oYbMBhFIwKykgX76jhnxiapkjo0u.png",
+        "commodityCode": "CSV5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "P229",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "果敢进攻",
+                "abilityText": "如果对手的战斗宝可梦为进化宝可梦的话，则追加造成70伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "50+"
+            },
+            {
+                "abilityName": "暗影之刃",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "阴暗宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0229",
+        "pokedexText": "如果被它口中喷出的火焰所灼伤，那伤口无论过多久都会疼痛。",
+        "height": 1.4,
+        "weight": 35.0,
+        "illustratorName": [
+            "Haru Akasaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑晶炽诚",
+                "commodityCode": "CSV5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

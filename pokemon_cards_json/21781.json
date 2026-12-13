@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21781,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8A8FDE13FFE848699B4A3942819CA093.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8A8FDE13FFE848699B4A3942819CA093.png",
+        "evolveText": "基础",
+        "cardName": "烈空坐EX",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "154/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 170,
+        "attribute": "10",
+        "yorenCode": "Y1662",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "天之呐喊",
+                "abilityText": "将自己牌库上方3张卡牌放于弃牌区，将其中所有能量附着于这只宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "巨龙爆破",
+                "abilityText": "将这只宝可梦身上附着的所有【火】或者【雷】的基本能量放于弃牌区，造成放于弃牌区的能量张数×60伤害。",
+                "abilityCost": "2,4",
+                "abilityDamage": "60×"
+            }
+        ],
+        "ruleText": "当宝可梦EX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "10",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Eske Yoshinob"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 354,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/91D1F7654E764F11AC0A06ABF46466D9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/91D1F7654E764F11AC0A06ABF46466D9.png",
+        "evolveText": "1阶进化",
+        "cardName": "科斯莫姆",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "056/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P790",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "稍事休息",
+                "abilityText": "回复这只宝可梦「20」点HP。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "原始星宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "790",
+        "pokedexText": "在坚硬外壳内，有什么在源源不断地向黑色内核聚集着。据说是其他世界的宝可梦。",
+        "height": 0.1,
+        "weight": 999.9,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

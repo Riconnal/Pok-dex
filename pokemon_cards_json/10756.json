@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10756,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9B19668DAFB442189AB514D9A2810281.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9B19668DAFB442189AB514D9A2810281.png",
+        "evolveText": "1阶进化",
+        "cardName": "臭臭花",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "003/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P044",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "臭气熏天",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】和【混乱】状态。",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "杂草宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "044",
+        "pokedexText": "雌蕊会散发一种极其强烈的恶臭，能让２公里远的人昏倒。",
+        "height": 0.8,
+        "weight": 8.6,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

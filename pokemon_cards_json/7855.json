@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7855,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/71FFC3AC02624513A87E3E1FEEF1D326.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/71FFC3AC02624513A87E3E1FEEF1D326.png",
+        "evolveText": "1阶进化",
+        "cardName": "双首暴龙",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "101/132",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/02/20/17/0zPejkaEKAeQxfFIspBghsetaR7oHJfN.png",
+        "commodityCode": "CS4aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "10",
+        "yorenCode": "P634",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "5,7",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "龙之头击",
+                "abilityText": "none",
+                "abilityCost": "5,7,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "粗暴宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "634",
+        "pokedexText": "２个头会争抢同一个食物。明明没有去和别人战斗，却总是遍体鳞伤。",
+        "height": 1.4,
+        "weight": 50.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 九彩汇聚 朋",
+                "commodityCode": "CS4aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

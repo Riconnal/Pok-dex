@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 982,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7B3AB17F1CA54D2E90397346F71CE82A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7B3AB17F1CA54D2E90397346F71CE82A.png",
+        "evolveText": "1阶进化",
+        "cardName": "沼王",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "018/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P195",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "冲刷",
+                "featureDesc": "在自己的回合可以使用任意次。将附着于自己备战宝可梦身上的1个【水】能量，转附于自己战斗宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附有的【水】能量数量×20点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "水鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "195",
+        "pokedexText": "性格悠闲自得。随心所欲游动时，头总会撞到船底。",
+        "height": 1.4,
+        "weight": 75.0,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

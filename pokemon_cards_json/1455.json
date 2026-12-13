@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1455,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/447B56A3EA184E5FB6C38B4A1000745F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/447B56A3EA184E5FB6C38B4A1000745F.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 臭臭泥",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "012/060",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/12/09/18/T8mLbpzrIOhSh9hE3i9thjJFTTtjcjhw.png",
+        "commodityCode": "CSM1.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P089",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "化学之力",
+                "featureDesc": "只要这只宝可梦在场上，双方场上、手牌中、弃牌区中的【基础】宝可梦的特性，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "咬碎",
+                "abilityText": "抛掷1次硬币如果为正面，则将附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "5,5,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "污泥宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "089",
+        "pokedexText": "意外地沉稳友好，但如果一直不给它垃圾吃，就会开始破坏家具当食物吃。",
+        "height": 1.0,
+        "weight": 52.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 对战精英",
+                "commodityCode": "CSM1.5C"
+            }
+        ],
+        "pokemonType": "6",
+        "collectionFlag": 0
+    }
+}

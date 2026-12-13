@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17346,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A4337B4501B74F3FA84F34C6C8C072B4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A4337B4501B74F3FA84F34C6C8C072B4.png",
+        "evolveText": "1阶进化",
+        "cardName": "噬沙堡爷",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "189/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/ESJerGclBTXM0zOBwq76g9h8xBrDXJ83.png",
+        "commodityCode": "PROMOSVEVENT02",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "5",
+        "yorenCode": "P770",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "泼沙",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦在使用招式时，对手将抛掷1次硬币。如果为反面则那个招式失败。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "沙尘幽魂",
+                "abilityText": "none",
+                "abilityCost": "5,11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "沙堡宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "0770",
+        "pokedexText": "会把对手的生命能量吸个精光。然后从手臂的凹陷处把骸骨发射出去。",
+        "height": 1.3,
+        "weight": 250.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动特别包 第二弹",
+                "commodityCode": "PROMOSVEVENT02"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

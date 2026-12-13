@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 179,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F087F13B9DB24626A62A46CABFD0E884.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F087F13B9DB24626A62A46CABFD0E884.png",
+        "evolveText": "基础",
+        "cardName": "铜镜怪",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "079/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "8",
+        "yorenCode": "P436",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "抢先进化",
+                "featureDesc": "这只宝可梦，如果是后攻玩家的最初回合的话，哪怕刚刚出场也可进行进化。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "撞击",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "青铜宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "436",
+        "pokedexText": "从古墓里挖掘出了与铜镜怪一模一样的道具，但两者之间的关系还未知。",
+        "height": 0.5,
+        "weight": 60.5,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

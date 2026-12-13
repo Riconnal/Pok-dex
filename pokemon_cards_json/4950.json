@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4950,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5EB3885C97AA4F55B4CEFB8127705DEA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5EB3885C97AA4F55B4CEFB8127705DEA.png",
+        "evolveText": "2阶进化",
+        "cardName": "锹农炮虫",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "036/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "4",
+        "yorenCode": "P738",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力风暴",
+                "abilityText": "追加造成自己场上宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "60+"
+            },
+            {
+                "abilityName": "电击光束",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "4,11,11,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "pokemonCategory": "锹形虫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "738",
+        "pokedexText": "用腹部发电，并把电力集中至大大的颚部，释放出能量惊人的光束。",
+        "height": 1.5,
+        "weight": 45.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

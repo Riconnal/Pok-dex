@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22960,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/25990810128A4C009583E904182DB33F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/25990810128A4C009583E904182DB33F.png",
+        "evolveText": "2阶进化",
+        "cardName": "三首恶龙ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "171/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 330,
+        "attribute": "7",
+        "yorenCode": "Y1510",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "贪婪吞噬者",
+                "featureDesc": "如果对手的【基础】宝可梦受到这只宝可梦所使用的招式的伤害而【昏厥】的话，则多拿取1张奖赏卡。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗黑撕咬",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦无法撤退。",
+                "abilityCost": "7,7,7,11,11",
+                "abilityDamage": "200"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Takumi Wada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22472,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/45C206DFC0E14E7AAE9093922AB223C2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/45C206DFC0E14E7AAE9093922AB223C2.png",
+        "evolveText": "2阶进化",
+        "cardName": "水晶灯火灵",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "017/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 150,
+        "attribute": "2",
+        "yorenCode": "P609",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "溅射火柱",
+                "abilityText": "如果自己的弃牌区中有10张及以上「基本【火】能量」的话，则追加造成100伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "50+"
+            },
+            {
+                "abilityName": "烧尽",
+                "abilityText": "将这只宝可梦身上附着的能量全部放于弃牌区。",
+                "abilityCost": "2,2",
+                "abilityDamage": "180"
+            }
+        ],
+        "pokemonCategory": "引诱宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0609",
+        "pokedexText": "会吸取并燃烧灵魂。通过摇晃手臂的火焰来让对手陷入催眠状态。",
+        "height": 1.0,
+        "weight": 34.3,
+        "illustratorName": [
+            "satoma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

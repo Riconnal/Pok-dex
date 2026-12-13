@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1704,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E6851E72C03E4261899323F860E0DDE6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E6851E72C03E4261899323F860E0DDE6.png",
+        "evolveText": "基础",
+        "cardName": "小果然",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "119/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P360",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "精心之选",
+                "featureDesc": "在自己的回合可以使用1次，如果使用了，则自己的回合结束。抛掷1次硬币如果为正面，则在不看正面的前提下选择对手的1张手牌，在查看过那张卡牌的正面后，放回对手的牌库并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "none",
+                "abilityText": "none",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "开朗宝可梦",
+        "retreatCost": 0,
+        "pokedexCode": "360",
+        "pokedexText": "具有集体行动的习性。睡觉的时候会聚集在洞窟中，和伙伴们把身体挨在一起。",
+        "height": 0.6,
+        "weight": 14.0,
+        "illustratorName": [
+            "Kagemaru Himeno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

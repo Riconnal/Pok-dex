@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10323,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BAA25BF5850D4F4291873A31A9CCB866.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BAA25BF5850D4F4291873A31A9CCB866.png",
+        "evolveText": "1阶进化",
+        "cardName": "洗翠 幽尾玄鱼",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "020/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P902",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "怨恨俯冲",
+                "abilityText": "在上一个对手的回合，如果因为招式的伤害，而导致自己的宝可梦【昏厥】的话，则追加造成90点伤害，使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "3",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "喷射头击",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "大鱼宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "902",
+        "pokedexText": "在溯河而上的旅程中半途丧命的伙伴的灵魂缠绕其身。在流经洗翠地区的河川里可谓所向无敌。",
+        "height": 3.0,
+        "weight": 110.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

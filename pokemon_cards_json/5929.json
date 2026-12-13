@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5929,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E69F625D45AE40E88A2FB528579254F2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E69F625D45AE40E88A2FB528579254F2.png",
+        "evolveText": "基础",
+        "cardName": "炎兔儿",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "053/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "2",
+        "yorenCode": "P813",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "火焰灼烧",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "兔子宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "813",
+        "pokedexText": "不断奔跑使体温升高后，火之能量会在它身体循环，促使它发挥出真正的力量。",
+        "height": 0.3,
+        "weight": 4.5,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

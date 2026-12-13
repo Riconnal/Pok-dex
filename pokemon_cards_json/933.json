@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 933,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1EF9747647E34F349F4C04FAF0619433.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1EF9747647E34F349F4C04FAF0619433.png",
+        "evolveText": "2阶进化",
+        "cardName": "沙奈朵GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "178/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 230,
+        "attribute": "9",
+        "yorenCode": "Y133",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "秘密之泉",
+                "featureDesc": "在自己的回合可以使用1次。将自己手牌中的1张【妖】能量，附着于自己的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "无限之力",
+                "abilityText": "造成双方战斗宝可梦身上附有的能量数量×30点伤害。",
+                "abilityCost": "9",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "暮光GX",
+                "abilityText": "从自己弃牌区选择任意10张卡牌，在给对手看过之后，放回牌库并重洗牌库。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "9",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

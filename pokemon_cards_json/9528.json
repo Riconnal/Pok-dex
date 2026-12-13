@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9528,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/698912FFEDB942D586625967636E2BC7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/698912FFEDB942D586625967636E2BC7.png",
+        "evolveText": "2阶进化",
+        "cardName": "土台龟",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "024/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 190,
+        "attribute": "1",
+        "yorenCode": "P389",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "进化压制",
+                "abilityText": "造成自己场上进化宝可梦数量×50点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "50×"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "1,11,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "大陆宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "389",
+        "pokedexText": "有时候小小的宝可梦们会聚集起来，在一动不动的土台龟的背上建造巢穴。",
+        "height": 2.2,
+        "weight": 310.0,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

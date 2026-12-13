@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16381,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1DD09D327A9E4186BDFEBC87B2AD6B1D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1DD09D327A9E4186BDFEBC87B2AD6B1D.png",
+        "evolveText": "基础",
+        "cardName": "破空焰ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "215/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 230,
+        "attribute": "2",
+        "yorenCode": "Y1387",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高温爆破",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "烈火猛冲",
+                "abilityText": "如果使用了这个招式的话，则这只宝可梦，在离开战斗场之前无法使用「烈火猛冲」。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "260"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5879,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8DB0EC1924F74771B00E20C76B71F77D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8DB0EC1924F74771B00E20C76B71F77D.png",
+        "evolveText": "基础",
+        "cardName": "黑眼鳄",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "080/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P551",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "乱挖",
+                "abilityText": "将对手牌库上方的3张卡牌放于弃牌区。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "沙漠鳄鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "551",
+        "pokedexText": "因为还不太擅长狩猎，所以主要是吃倒毙在沙漠里的东西。被称为沙漠的清扫者。",
+        "height": 0.7,
+        "weight": 15.2,
+        "illustratorName": [
+            "Pani Kobayashi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

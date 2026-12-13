@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15591,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0A494BEC60A140939FFD70B21D6DA1A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0A494BEC60A140939FFD70B21D6DA1A8.png",
+        "evolveText": "基础",
+        "cardName": "花椰猴",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "004/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P511",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "呼朋引伴",
+                "abilityText": "选择自己牌库中的1张【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "寄生种子",
+                "abilityText": "回复这只宝可梦「10」HP。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "草猴宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0511",
+        "pokedexText": "擅长寻找树果，有着到处搜集树果分给伙伴的善心。",
+        "height": 0.6,
+        "weight": 10.5,
+        "illustratorName": [
+            "Jerky"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22339,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7F6823E7617E4B918606CC03B4D826F7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7F6823E7617E4B918606CC03B4D826F7.png",
+        "evolveText": "基础",
+        "cardName": "故勒顿ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "004/006",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/PPQ40prR8aj01A5J35teb3ByOAH5tg4s.png",
+        "commodityCode": "CSVH6pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "6",
+        "yorenCode": "Y1201",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "复仇爆发",
+                "abilityText": "如果自己的备战宝可梦身上放置有伤害指示物的话，则追加造成120伤害。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 奖赏包",
+                "commodityCode": "CSVH6pC"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

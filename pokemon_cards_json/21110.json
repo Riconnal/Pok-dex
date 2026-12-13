@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21110,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C3D3CD29F8704571B13F21E488CD6C5D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C3D3CD29F8704571B13F21E488CD6C5D.png",
+        "evolveText": "基础",
+        "cardName": "铁炮鱼",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "013/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/09/09/jsWaIsK1aECyugSjoJYjyUp8tk0CHabN.png",
+        "commodityCode": "CSVH5eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "3",
+        "yorenCode": "P223",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "抓狂",
+                "abilityText": "造成这只宝可梦身上放置的伤害指示物数量×10伤害。",
+                "abilityCost": "3",
+                "abilityDamage": "10×"
+            },
+            {
+                "abilityName": "泼水",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "喷射宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0223",
+        "pokedexText": "会用变成吸盘状的背鳍吸附在巨翅飞鱼身上，让它分一点吃剩的东西给自己吃。",
+        "height": 0.6,
+        "weight": 12.0,
+        "illustratorName": [
+            "Minahamu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "\t嗨皮组合 快龙&超梦&喷火驼&来悲粗茶 嗨皮包",
+                "commodityCode": "CSVH5eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

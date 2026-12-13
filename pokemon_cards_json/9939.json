@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9939,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5E30FEC5714041C299705101CC765AA3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5E30FEC5714041C299705101CC765AA3.png",
+        "evolveText": "基础",
+        "cardName": "洗翠 大剑鬼V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "155/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "15",
+        "rarityText": "SAR",
+        "hp": 220,
+        "attribute": "7",
+        "yorenCode": "Y930",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "深青坠击",
+                "abilityText": "选择放于对手场上宝可梦身上最多2张「宝可梦道具」，放于弃牌区。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暗影之刃",
+                "abilityText": "选择附着于这只宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "7,7,7",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "1|10",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

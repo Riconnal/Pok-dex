@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21775,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/78E3576D2A5E4DFE8B615C2F1475A0E1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/78E3576D2A5E4DFE8B615C2F1475A0E1.png",
+        "evolveText": "基础",
+        "cardName": "由克希",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "148/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P480",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "设置（宝可力量）",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出放于备战区时，可以使用1次。从牌库上方抽取卡牌，直到自己的手牌变为7张为止。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神还原",
+                "abilityText": "若希望，可以将这只宝可梦以及放于其身上的所有卡牌以任意顺序重新排列，放回自己的牌库下方。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "知识宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "+20",
+        "retreatCost": 1,
+        "pokedexCode": "0480",
+        "pokedexText": "",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16229,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/ED6618AEDBED47319C9104655902044E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/ED6618AEDBED47319C9104655902044E.png",
+        "evolveText": "基础",
+        "cardName": "凯路迪欧",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "063/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P647",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "快速抽取",
+                "abilityText": "从自己牌库上方抽取2张卡牌。",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "水流锋刃",
+                "abilityText": "none",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "幼马宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0647",
+        "pokedexText": "通过下定战斗的决心，让自己全身充满力量，并改变了自己的样子。",
+        "height": 1.4,
+        "weight": 48.5,
+        "illustratorName": [
+            "satoma"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

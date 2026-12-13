@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1191,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/94BDDD5133454ABBB4E3C78A3602E671.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/94BDDD5133454ABBB4E3C78A3602E671.png",
+        "evolveText": "1阶进化",
+        "cardName": "吞食兽",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "104/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "5",
+        "yorenCode": "P317",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "瞬间失忆",
+                "abilityText": "选择1个对手战斗宝可梦所拥有的招式。在下一个对手的回合，受到这个招式影响的宝可梦，将无法使用被选择的招式。",
+                "abilityCost": "11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "整个吞下",
+                "abilityText": "如果对手战斗宝可梦的剩余HP，比这只宝可梦的剩余HP少的话，则追加造成80点伤害。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "40+"
+            }
+        ],
+        "pokemonCategory": "毒袋宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "317",
+        "pokedexText": "只要是大小可以放进嘴里的东西，不管是什么都会整个吞下。能靠特殊的胃液消化任何东西。",
+        "height": 1.7,
+        "weight": 80.0,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

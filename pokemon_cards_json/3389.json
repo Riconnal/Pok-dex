@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3389,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9953CEB88DAE4430975B5333EF96D267.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9953CEB88DAE4430975B5333EF96D267.png",
+        "evolveText": "基础",
+        "cardName": "菊草叶",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "031/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P152",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "探寻",
+                "abilityText": "抛掷1次硬币如果为正面，则将自己牌库中的1张物品，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "飞叶快刀",
+                "abilityText": "none",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "叶子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "152",
+        "pokedexText": "从头上的叶子那里会飘散出淡淡的甜香。性情温和，非常喜欢沐浴阳光。",
+        "height": 0.9,
+        "weight": 6.4,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

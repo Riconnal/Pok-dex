@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2421,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4B9EE579F393483FAA05D125358D2AE9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4B9EE579F393483FAA05D125358D2AE9.png",
+        "evolveText": "1阶进化",
+        "cardName": "吼鲸王",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "029/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 200,
+        "attribute": "3",
+        "yorenCode": "P321",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "90"
+            },
+            {
+                "abilityName": "水炮飞溅",
+                "abilityText": "none",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "浮鲸宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "321",
+        "pokedexText": "因为会吃太多的鱼宝可梦，所以数量增加过多的话，会被渔夫们驱赶。",
+        "height": 14.5,
+        "weight": 398.0,
+        "illustratorName": [
+            "Kyoko Umemoto"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1260,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D0C79719AAD14967A280BD97BA712110.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D0C79719AAD14967A280BD97BA712110.png",
+        "evolveText": "1阶进化",
+        "cardName": "大朝北鼻",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "173/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "8",
+        "yorenCode": "P476",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量连结",
+                "abilityText": "将自己弃牌区中的1张能量，附着于这只宝可梦身上。",
+                "abilityCost": "8",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "力量宝石",
+                "abilityText": "none",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "罗盘宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 4,
+        "pokedexCode": "476",
+        "pokedexText": "因为会释放强大的磁力，所以导致附近的电器都变得无法使用。",
+        "height": 1.4,
+        "weight": 340.0,
+        "illustratorName": [
+            "Yoshinobu Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

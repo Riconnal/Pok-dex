@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10187,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A795E3FCF95045FCB9CCC41DA229A7C3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A795E3FCF95045FCB9CCC41DA229A7C3.png",
+        "evolveText": "基础",
+        "cardName": "风铃铃",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "035/066",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/25/09/2PVB4lAVkXZBwJmR0suNr9n2l5CmIdIa.png",
+        "commodityCode": "CS5.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P358",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "梦境音色",
+                "abilityText": "在下一个对手的回合，如果对手从手牌将能量附着于受到这个招式影响的宝可梦身上的话，则使那只宝可梦陷入【睡眠】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "垂吊",
+                "abilityText": "none",
+                "abilityCost": "5,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "风铃宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "358",
+        "pokedexText": "拥有超音波的叫声。轻飘飘地浮起来，乘着风去远方旅行。",
+        "height": 0.6,
+        "weight": 1.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 暗影夺辉",
+                "commodityCode": "CS5.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

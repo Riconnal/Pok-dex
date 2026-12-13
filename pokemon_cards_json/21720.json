@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21720,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/57325D70D07340E38EADCB2B1789458C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/57325D70D07340E38EADCB2B1789458C.png",
+        "evolveText": "基础",
+        "cardName": "心鳞宝",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "089/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "10",
+        "yorenCode": "P782",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "刺耳声",
+                "abilityText": "在下一个自己的回合，受到这个招式影响的宝可梦所受到的招式的伤害「+30」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "龙爪",
+                "abilityText": "none",
+                "abilityCost": "4,6",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "鳞片宝可梦",
+        "retreatCost": 1,
+        "pokedexCode": "0782",
+        "pokedexText": "通过敲击鳞片的声音来和伙伴交流。聚在一起时就会非常吵。",
+        "height": 0.6,
+        "weight": 29.7,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5689,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0E70EB7EE49E485FBE2AE0B37258A1CB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0E70EB7EE49E485FBE2AE0B37258A1CB.png",
+        "evolveText": "1阶进化",
+        "cardName": "暴噬龟",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "018/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P834",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "虎钳波",
+                "abilityText": "在这个回合，如果从手牌使出了「露璃娜」的话，则使对手的战斗宝可梦【麻痹】。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80"
+            },
+            {
+                "abilityName": "冲浪",
+                "abilityText": "none",
+                "abilityCost": "3,3,11,11",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "紧咬宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "834",
+        "pokedexText": "性格凶暴的宝可梦。会用能咬断铁棍的颚部大口咬住猎物。",
+        "height": 1.0,
+        "weight": 115.5,
+        "illustratorName": [
+            "Taira Akitsu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

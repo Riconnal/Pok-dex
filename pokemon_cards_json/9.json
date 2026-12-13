@@ -1,0 +1,33 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3FD82A878D4C45058E450FDB17C3D43C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3FD82A878D4C45058E450FDB17C3D43C.png",
+        "cardName": "基本妖能量",
+        "collectionNumber": "FAI",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "attribute": "9",
+        "yorenCode": "Y465",
+        "cardType": "3",
+        "cardTypeText": "能量",
+        "featureFlag": "2",
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            },
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "energyType": "1",
+        "energyTypeText": "基本能量",
+        "collectionFlag": 0
+    }
+}

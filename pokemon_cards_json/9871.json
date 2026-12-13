@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9871,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7853A85EFAF048ECAF11286AC8979013.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7853A85EFAF048ECAF11286AC8979013.png",
+        "evolveText": "基础",
+        "cardName": "沙漠蜻蜓V",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "087/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 220,
+        "attribute": "10",
+        "yorenCode": "Y1019",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "沙沫",
+                "abilityText": "none",
+                "abilityCost": "1,6",
+                "abilityDamage": "70"
+            },
+            {
+                "abilityName": "龙之脉冲",
+                "abilityText": "如果对手的战斗宝可梦是「宝可梦VMAX」的话，则追加造成160点伤害。在这种情况下，选择附着于这只宝可梦身上的3个能量，放于弃牌区。",
+                "abilityCost": "1,6,6,11",
+                "abilityDamage": "160+"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 2,
+        "pokedexText": "",
+        "illustratorName": [
+            "PLANETA Mochizuki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19330,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B1A4C8E2D945436D8CA389369804E416.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B1A4C8E2D945436D8CA389369804E416.png",
+        "evolveText": "1阶进化",
+        "cardName": "猫头夜鹰",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "291/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/11/09/xJoTFBNTIoQa5ANPMfL693s6PmqUzJ1R.png",
+        "commodityCode": "PROMOGIFT03",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P164",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "寻找宝石",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，如果自己场上有「太晶」宝可梦的话，则可以使用1次。选择自己牌库中最多2张训练家，在给对手看过之后，加入手牌。并重洗牌库。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "高速之翼",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "猫头鹰宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0164",
+        "pokedexText": "极为柔软的羽毛让它在飞行时不会发出声音，因此能够悄悄接近猎物。",
+        "height": 1.6,
+        "weight": 40.8,
+        "illustratorName": [
+            "matazo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动奖赏包 第三弹",
+                "commodityCode": "PROMOGIFT03"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

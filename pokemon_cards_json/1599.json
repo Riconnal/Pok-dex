@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1599,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AA6764CA1D29408AA0EC3F50214CDAC4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AA6764CA1D29408AA0EC3F50214CDAC4.png",
+        "evolveText": "2阶进化",
+        "cardName": "大食花",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "014/342",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/pR0jBAh1AEmjLH32FzFUcFehF9SbvCGz.png",
+        "commodityCode": "CSM2DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "1",
+        "yorenCode": "P071",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒液变幻",
+                "abilityText": "追加造成对手战斗宝可梦所处于的特殊状态数量×60点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "10+"
+            },
+            {
+                "abilityName": "胃液",
+                "abilityText": "在下一个自己的回合结束前，受到这个招式影响的宝可梦所拥有的特性消除。",
+                "abilityCost": "1,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "捕蝇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "071",
+        "pokedexText": "在丛林深处有一处遍地都是大食花的地带，进去后就再也出不来了。",
+        "height": 1.7,
+        "weight": 15.5,
+        "illustratorName": [
+            "Anesaki Dynamic"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 交相辉映GX",
+                "commodityCode": "CSM2DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

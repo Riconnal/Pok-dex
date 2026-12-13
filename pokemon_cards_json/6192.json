@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6192,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2D1715AF2A3E47B3B9BD619531471FF6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2D1715AF2A3E47B3B9BD619531471FF6.png",
+        "evolveText": "基础",
+        "cardName": "伪螳草",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "008/170",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/14/32TSXzao2rwdbcn2FrkgYnLOlCf6MHFt.png",
+        "commodityCode": "CS3DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "1",
+        "yorenCode": "P753",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续劈斩",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×20点伤害。",
+                "abilityCost": "1",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "镰草宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "753",
+        "pokedexText": "非常喜欢阳光。通过充分地沐浴阳光，颜色会长得很鲜艳。",
+        "height": 0.3,
+        "weight": 1.5,
+        "illustratorName": [
+            "Yukiko Baba"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 洪荒演武V",
+                "commodityCode": "CS3DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16468,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5F84AC8C4450436790206EA7FBC31C3F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5F84AC8C4450436790206EA7FBC31C3F.png",
+        "evolveText": "基础",
+        "cardName": "烧火蚣",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "048/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "2",
+        "yorenCode": "P850",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高温俯冲",
+                "abilityText": "给这只宝可梦也造成10伤害。",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "发热宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0850",
+        "pokedexText": "靠储存在体内的可燃气体来发热。热度最高的是腹部的黄色部分。",
+        "height": 0.7,
+        "weight": 1.0,
+        "illustratorName": [
+            "Yukiko Baba"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

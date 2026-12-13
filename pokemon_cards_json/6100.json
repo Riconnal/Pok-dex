@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6100,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FEEDB7C3CD8A493FA2B9D55F348F392E.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FEEDB7C3CD8A493FA2B9D55F348F392E.png",
+        "evolveText": "1阶进化",
+        "cardName": "大王铜象",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "061/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/09/19/15/Mk0U3em9VRTT3KIqSaGPEr0ylGeDk73W.png",
+        "commodityCode": "CS2.5C",
+        "rarity": "7",
+        "rarityText": "S",
+        "hp": 190,
+        "attribute": "8",
+        "yorenCode": "P879",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "抗菌皮肤",
+                "featureDesc": "这只宝可梦不会陷入特殊状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "复仇重压",
+                "abilityText": "如果自己的备战宝可梦身上放置有伤害指示物的话，则追加造成120点伤害。",
+                "abilityCost": "8,8,11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "像铜宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "pokedexCode": "879",
+        "pokedexText": "绿色的皮肤非常耐水。在很久以前从其他地区过来，之后便一直与人类一起工作。",
+        "height": 3.0,
+        "weight": 650.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 璀璨反击",
+                "commodityCode": "CS2.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

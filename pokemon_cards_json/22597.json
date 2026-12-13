@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22597,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2124FCB979904519A40DB559013FE59B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2124FCB979904519A40DB559013FE59B.png",
+        "evolveText": "1阶进化",
+        "cardName": "混混鳄",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "142/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P552",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "教训",
+                "abilityText": "对手选择对手自己的2张手牌，放于弃牌区。",
+                "abilityCost": "7,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "沙漠鳄鱼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0552",
+        "pokedexText": "数只集结成群。覆盖住眼球的膜可以保护眼睛不受沙暴伤害。",
+        "height": 1.0,
+        "weight": 33.4,
+        "illustratorName": [
+            "Tonji Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

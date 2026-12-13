@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2699,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FFB18CD6408A4925A8A06B32E28139C9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FFB18CD6408A4925A8A06B32E28139C9.png",
+        "evolveText": "基础",
+        "cardName": "智挥猩",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "128/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "11",
+        "yorenCode": "P765",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "贤者的提问",
+                "abilityText": "将自己手牌中的1张宝可梦，翻成反面放置。然后，由对手回答该宝可梦的属性。再将该卡牌翻成正面，如果正确的话，则对手从牌库上方抽取4张卡牌。如果不正确的话，则自己从牌库上方抽取4张卡牌。并将被放置的卡牌放回手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "重掴",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "pokemonCategory": "贤者宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "765",
+        "pokedexText": "平常就在树上冥想着度日。会随意投掷精灵球，命令宝可梦。",
+        "height": 1.5,
+        "weight": 76.0,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

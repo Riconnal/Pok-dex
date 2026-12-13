@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 790,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C75DC429F9894A8FA0FA0591491926CA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C75DC429F9894A8FA0FA0591491926CA.png",
+        "evolveText": "基础",
+        "cardName": "弱丁鱼GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "035/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "3",
+        "yorenCode": "Y126",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水枪",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "猛涛漩涡",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个特殊能量，放于弃牌区。",
+                "abilityCost": "3,3,3,11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "蔚蓝巨浪GX",
+                "abilityText": "将所有附着于这只宝可梦身上的能量，以任意方式转附于备战宝可梦身上。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "3,3,3,11,11",
+                "abilityDamage": "220"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5488,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CA15A0E0D42544DCAC586753031C994B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CA15A0E0D42544DCAC586753031C994B.png",
+        "evolveText": "基础",
+        "cardName": "泥驴仔",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "058/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "6",
+        "yorenCode": "P749",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "后踢",
+                "abilityText": "none",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "驴宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "749",
+        "pokedexText": "力气很大，能轻松搬运比自己重５０倍的货物。非常擅长使用泥巴。",
+        "height": 1.0,
+        "weight": 110.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10012,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/630D9BF6B855406ABF956E247C367E4B.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/630D9BF6B855406ABF956E247C367E4B.png",
+        "evolveText": "1阶进化",
+        "cardName": "臭臭泥",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "070/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "7",
+        "yorenCode": "Y540",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "污泥之路",
+                "featureDesc": "只要这只宝可梦在场上，对手处于【中毒】状态的宝可梦的【撤退】所需能量，就会增加1个。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "惊叫毒液",
+                "abilityText": "使对手的战斗宝可梦陷入【中毒】和【混乱】状态。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "污泥宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "089",
+        "pokedexText": "因为它会播撒病原菌，所以一直遭到人们的驱逐，结果它的数量也急剧减少了。",
+        "height": 1.2,
+        "weight": 30.0,
+        "illustratorName": [
+            "Scav"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

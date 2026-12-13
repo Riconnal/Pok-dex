@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22841,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2EAE3DE65A7B4221A2978B2E16767C5D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2EAE3DE65A7B4221A2978B2E16767C5D.png",
+        "evolveText": "基础",
+        "cardName": "扒手猫",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "052/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "7",
+        "yorenCode": "P509",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶之引诱",
+                "abilityText": "选择自己牌库中最多3张【恶】宝可梦，在给对手看过之后加入手牌。并重洗牌库。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "坏心眼宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0509",
+        "pokedexText": "出于好玩偷盗人的物品。被偷的人也因其逗人喜爱的动作而不自觉地原谅它。",
+        "height": 0.4,
+        "weight": 10.1,
+        "illustratorName": [
+            "Yuu Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

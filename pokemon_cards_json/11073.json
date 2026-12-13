@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11073,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6664E7C6B8D2446C8B21C15D85F666A5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6664E7C6B8D2446C8B21C15D85F666A5.png",
+        "evolveText": "1阶进化",
+        "cardName": "多边兽2型",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "058/072",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/06/09/I6WqkcEDo4T4hQDrbqehtnfsCvSHQKVb.png",
+        "commodityCode": "CS6.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P233",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "物尽其用",
+                "abilityText": "造成双方放逐区中的「宝可梦道具」张数×20点伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "20×"
+            }
+        ],
+        "pokemonCategory": "虚拟宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "233",
+        "pokedexText": "通过特别的数据使多边兽得以升级。能自己学会各种各样的事情实现成长。",
+        "height": 0.6,
+        "weight": 32.5,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 胜象星引",
+                "commodityCode": "CS6.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

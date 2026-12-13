@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5816,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5BAFCDF4EDA5479C9D73423F20599D81.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5BAFCDF4EDA5479C9D73423F20599D81.png",
+        "evolveText": "基础",
+        "cardName": "水君",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "002/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/x8keOANeC6ikjwJNSHOWRD3vid8alp9x.png",
+        "commodityCode": "CS2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P245",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞溅",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "极光环",
+                "abilityText": "选择附着于这只宝可梦身上的2个【水】能量，放回手牌。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "极光宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "245",
+        "pokedexText": "拥有瞬间净化肮脏浑水的力量。据说是北风的化身。",
+        "height": 2.0,
+        "weight": 187.0,
+        "illustratorName": [
+            "so-taro"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 靛",
+                "commodityCode": "CS2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

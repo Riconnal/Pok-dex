@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15274,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3690F78BC2734B81ADE627AAD3E00D7F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3690F78BC2734B81ADE627AAD3E00D7F.png",
+        "evolveText": "1阶进化",
+        "cardName": "天然鸟",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "078/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/09/05/13/jQP4ufxlT5nnL5rs6zTkGHvQrbCEMmfu.png",
+        "commodityCode": "MISSION04",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "5",
+        "yorenCode": "P178",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "以太感知",
+                "featureDesc": "在自己的回合可以使用1次。选择自己手牌中的1张「基本【超】能量」，附着于备战宝可梦身上。然后，从自己牌库上方抽取2张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超念力",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "80"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "神秘宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0178",
+        "pokedexText": "能够看穿过去和未来。日复一日注视着太阳动向的奇异宝可梦。",
+        "height": 1.5,
+        "weight": 15.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "任务奖赏包 第四弹",
+                "commodityCode": "MISSION04"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

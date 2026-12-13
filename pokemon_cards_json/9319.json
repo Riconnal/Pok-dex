@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9319,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/98EB505247E94A4DA71A3BDE04DA8097.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/98EB505247E94A4DA71A3BDE04DA8097.png",
+        "evolveText": "基础",
+        "cardName": "雷电云",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "044/153",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/e1PKkBNhBzwTS0WKAbVvSCsXck8htRFf.png",
+        "commodityCode": "CS5DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "4",
+        "yorenCode": "P642",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "辅助电光",
+                "abilityText": "若希望，可选择自己手牌中的1张【雷】能量，附着于备战宝可梦身上。",
+                "abilityCost": "4",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "打雷",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "4,4,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "雷击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "642",
+        "pokedexText": "一边在天空飞来飞去，一边到处打雷引发山火，因此被人嫌弃。",
+        "height": 1.5,
+        "weight": 61.0,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "勇魅群星 V起始卡组",
+                "commodityCode": "CS5DC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15832,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EE0AD805BC1D4025B5CC0CA18537711A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EE0AD805BC1D4025B5CC0CA18537711A.png",
+        "evolveText": "1阶进化",
+        "cardName": "酷豹",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "091/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "7",
+        "yorenCode": "P510",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "恶劣转移",
+                "abilityText": "选择自己的1只备战宝可梦，将所有被选择的宝可梦身上放置的伤害指示物，转放于对手的战斗宝可梦身上。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "冷酷宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0510",
+        "pokedexText": "和猾大狐争抢地盘。能够悄无声息地从背后偷偷靠近猎物。",
+        "height": 1.1,
+        "weight": 37.5,
+        "illustratorName": [
+            "Yoshioka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

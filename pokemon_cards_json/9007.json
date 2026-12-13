@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9007,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/181B25E828E84994B088C5D2F8601D1D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/181B25E828E84994B088C5D2F8601D1D.png",
+        "evolveText": "1阶进化",
+        "cardName": "冻原熊",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "166/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "3",
+        "yorenCode": "P614",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "绝对零度",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法使用招式。",
+                "abilityCost": "3,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "冻结宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "614",
+        "pokedexText": "吐出的气息冻结而成的冰牙比钢铁还硬。为了寻找食物，会在寒冷的海里游动徘徊。",
+        "height": 2.6,
+        "weight": 260.0,
+        "illustratorName": [
+            "Rianti Hidayat"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

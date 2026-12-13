@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5497,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2088C703C69B4872B6A2D8F1AF5D4DDF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2088C703C69B4872B6A2D8F1AF5D4DDF.png",
+        "evolveText": "1阶进化",
+        "cardName": "伽勒尔 喵头目",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "067/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "P863",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "掠夺爪",
+                "abilityText": "抛掷3次硬币。如果出现正面，则查看对手的手牌，选择其中与出现正面次数相同数量的训练家，放于弃牌区。",
+                "abilityCost": "8",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "利爪劈开",
+                "abilityText": "none",
+                "abilityCost": "8,11,11",
+                "abilityDamage": "90"
+            }
+        ],
+        "pokemonCategory": "维京宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 2,
+        "pokedexCode": "863",
+        "pokedexText": "有着十分好战的性格。头上像铁头盔一样的东西其实是它硬化后的体毛。",
+        "height": 0.8,
+        "weight": 28.0,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

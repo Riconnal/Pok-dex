@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18196,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A7D4BEC7299B4EEA83BF7AEB1E62E161.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A7D4BEC7299B4EEA83BF7AEB1E62E161.png",
+        "evolveText": "基础",
+        "cardName": "破空焰",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "005/059",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/04/07/10/yqIIR4IwIhp5XCgiSLSbdwWehPkFCybD.png",
+        "commodityCode": "CSVH4C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P1020",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞倒",
+                "abilityText": "none",
+                "abilityCost": "2",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "爆燃突击",
+                "abilityText": "如果对手的剩余奖赏卡张数在4张及以下的话，则追加造成70伤害。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "1020",
+        "pokedexText": "目击报告十分少。有把它喷出火柱大闹的样子拍摄下来的短片存在。",
+        "height": 3.5,
+        "weight": 590.0,
+        "illustratorName": [
+            "AKIRA EGAWA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 狙射树枭&美录梅塔&故勒顿&密勒顿",
+                "commodityCode": "CSVH4C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

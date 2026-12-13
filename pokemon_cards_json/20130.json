@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20130,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/92B2AD143C4846388AE1D1B150C31480.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/92B2AD143C4846388AE1D1B150C31480.png",
+        "evolveText": "1阶进化",
+        "cardName": "土龙节节ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "179/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 270,
+        "attribute": "11",
+        "yorenCode": "Y1603",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "逆境之尾",
+                "abilityText": "造成对手场上的「宝可梦【ex】」数量×60伤害。",
+                "abilityCost": "11",
+                "abilityDamage": "60×"
+            },
+            {
+                "abilityName": "破坏钻",
+                "abilityText": "这个招式的伤害不计算对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "150"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

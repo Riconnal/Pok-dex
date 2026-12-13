@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12037,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8C0DBF85184A480597723C2EA5A8C776.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8C0DBF85184A480597723C2EA5A8C776.png",
+        "evolveText": "基础",
+        "cardName": "雷电云",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "047/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "4",
+        "yorenCode": "P642",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "恶劣天气",
+                "featureDesc": "只要这只宝可梦在战斗场上，自己所有的备战宝可梦，不会受到对手招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "巨烈伏特",
+                "abilityText": "给这只宝可梦也造成90伤害。",
+                "abilityCost": "4,4",
+                "abilityDamage": "140"
+            }
+        ],
+        "pokemonCategory": "雷击宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0642",
+        "pokedexText": "一边在天空飞来飞去，一边到处打雷引发山火，因此被人嫌弃。",
+        "height": 1.5,
+        "weight": 61.0,
+        "illustratorName": [
+            "GOSSAN"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

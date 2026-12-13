@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 23147,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/8E25D66677D446B58C09D836FCBF5AEC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/8E25D66677D446B58C09D836FCBF5AEC.png",
+        "evolveText": "1阶进化",
+        "cardName": "烈焰马",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "04 03/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/13/h5zv6GN4IoK4FTLePtExYTbNW1I75Mei.png",
+        "commodityCode": "CBB7C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 110,
+        "attribute": "2",
+        "yorenCode": "P078",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "急步",
+                "featureDesc": "在自己的回合可以使用1次。从自己牌库上方抽取1张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "火焰鬃毛",
+                "abilityText": "none",
+                "abilityCost": "2,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "火马宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0078",
+        "pokedexText": "奔跑速度最快的烈焰马会成为首领，决定族群前往的地点和奔跑速度。",
+        "height": 1.7,
+        "weight": 95.0,
+        "illustratorName": [
+            "SIE NANAHARA"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.7",
+                "commodityCode": "CBB7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

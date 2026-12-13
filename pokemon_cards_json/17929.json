@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17929,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/34150843AFD74A2D964942FBA99AD183.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/34150843AFD74A2D964942FBA99AD183.png",
+        "evolveText": "基础",
+        "cardName": "土狼犬",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "125/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "7",
+        "yorenCode": "P261",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续舞步",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×10伤害。",
+                "abilityCost": "7",
+                "abilityDamage": "10×"
+            },
+            {
+                "abilityName": "暗之牙",
+                "abilityText": "none",
+                "abilityCost": "7,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "紧咬宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0261",
+        "pokedexText": "会成群地追捕猎物，趁目标筋疲力尽时干掉对方，但有时会因遭到反击而逃跑。",
+        "height": 0.5,
+        "weight": 13.6,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

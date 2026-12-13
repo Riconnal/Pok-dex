@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10141,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/30F406CDBC2F4E9AAFC9B5728D6BE4D9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/30F406CDBC2F4E9AAFC9B5728D6BE4D9.png",
+        "evolveText": "V进化",
+        "cardName": "连击武道熊师VMAX",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "022/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/08/14/M2Q429435mnyEhHYmS9nA8opMe7ANx9L.png",
+        "commodityCode": "CS5.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 330,
+        "attribute": "6",
+        "yorenCode": "Y714",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "疾风突刺",
+                "abilityText": "在这个回合，如果这只宝可梦从备战区被放于战斗场上的话，则追加造成120点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "超极巨流水连击",
+                "abilityText": "将附着于这只宝可梦身上的所有能量放于弃牌区，给对手的2只宝可梦，各造成120点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "PLANETA Tsuji"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第二弹",
+                "commodityCode": "CS5.1C"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "specialCard": "2"
+    }
+}

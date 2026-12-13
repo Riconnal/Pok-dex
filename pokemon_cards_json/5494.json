@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5494,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BC4F90C49C2E407AA140C0A147685C1F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BC4F90C49C2E407AA140C0A147685C1F.png",
+        "evolveText": "1阶进化",
+        "cardName": "八爪武师",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "064/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P853",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "锁头",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "6",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "触手冲击",
+                "abilityText": "在上一个自己的回合，如果这只宝可梦使用了「锁头」的话，则追加造成120点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "柔术宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "853",
+        "pokedexText": "全身都是肌肉。会用触手施展绞技，威力无与伦比。",
+        "height": 1.6,
+        "weight": 39.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

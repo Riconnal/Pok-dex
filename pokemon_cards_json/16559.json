@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16559,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/086AE0988C7C4A96BCDDDE4E41A445F1.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/086AE0988C7C4A96BCDDDE4E41A445F1.png",
+        "evolveText": "基础",
+        "cardName": "大舌头",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "155/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P108",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "舌头牵引",
+                "abilityText": "查看对手的手牌，选择其中最多2张【基础】宝可梦，放于对手的备战区。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "怪力",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "舔舔宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0108",
+        "pokedexText": "据说如果碰到了它黏糊糊的唾液却放任不管的话，就会变得奇痒无比，停不下来。",
+        "height": 1.2,
+        "weight": 65.5,
+        "illustratorName": [
+            "nisimono"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

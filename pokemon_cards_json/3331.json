@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3331,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FD9196CDE192433C83C12A9D97984341.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FD9196CDE192433C83C12A9D97984341.png",
+        "evolveText": "1阶进化",
+        "cardName": "大嘴雀",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "106/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P022",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "双重直冲钻",
+                "abilityText": "抛掷1次硬币如果为正面，则将附着于对手战斗宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "鸟嘴宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "022",
+        "pokedexText": "在大嘴雀的领地上拿着食物走动可是相当危险的。食物转眼间就会被抢走。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "kawayoo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

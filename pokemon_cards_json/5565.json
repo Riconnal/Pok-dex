@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 5565,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9E762052D6184E7F85738C6651EB8855.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9E762052D6184E7F85738C6651EB8855.png",
+        "evolveText": "V进化",
+        "cardName": "以欧路普VMAX",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "135/115",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/08/02/10/xhDOiVFvOwseWMCUEeG4IeHVy4A8yAb3.png",
+        "commodityCode": "CS2aC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 310,
+        "attribute": "1",
+        "yorenCode": "Y601",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "怪异光线",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。给对手的所有宝可梦身上，各放置1个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超极巨波澜壮阔",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×50点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 浓墨重彩 黎",
+                "commodityCode": "CS2aC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0
+    }
+}

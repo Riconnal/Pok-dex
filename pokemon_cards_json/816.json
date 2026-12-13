@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 816,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2BACF6FBC03D4F5585DF5222E36F86C6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2BACF6FBC03D4F5585DF5222E36F86C6.png",
+        "evolveText": "基础",
+        "cardName": "投掷猴",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "061/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P766",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "投掷",
+                "abilityText": "给对手的1只备战宝可梦，造成30点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "6",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "团体战",
+                "abilityText": "追加造成自己备战区中「投掷猴」数量×30点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "10+"
+            }
+        ],
+        "pokemonCategory": "配合宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "766",
+        "pokedexText": "会形成２０只左右的团队。这样团结在一起，会非常坚固，绝对不会舍弃伙伴。",
+        "height": 2.0,
+        "weight": 82.8,
+        "illustratorName": [
+            "Naoki Saito"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

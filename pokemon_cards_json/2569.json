@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2569,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/70DEAE332F2C481789A0E1C68E653F5D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/70DEAE332F2C481789A0E1C68E653F5D.png",
+        "evolveText": "基础",
+        "cardName": "伊布GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "177/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 160,
+        "attribute": "11",
+        "yorenCode": "Y266",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "觉醒因子",
+                "featureDesc": "这只宝可梦，在自己的回合，可以从手牌使出从「伊布」进化而来的卡牌，放于其身上进行进化（在自己最初的回合，以及这只宝可梦刚出场的回合除外）。在进化前，将这只宝可梦的HP，全部回复。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "突进冲刺",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            },
+            {
+                "abilityName": "幸福制造者GX",
+                "abilityText": "将自己弃牌区中的任意3张卡牌，在给对手看过之后，加入手牌。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

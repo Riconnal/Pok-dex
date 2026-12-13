@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10919,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A119846D706542F4B9D079F62AED2BEE.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A119846D706542F4B9D079F62AED2BEE.png",
+        "evolveText": "1阶进化",
+        "cardName": "派拉斯特",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "001/012",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/11/04/19/N2JrkhCWJKjaItWrk13bEbRdXbDfFy3h.png",
+        "commodityCode": "CSUC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P047",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "疲惫孢子",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。使双方的战斗宝可梦，各陷入【中毒】和【睡眠】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "十字剪",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成50点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "047",
+        "pokedexText": "森林中存在着背上蘑菇脱落后丝毫不动的个体，此样本足可用以证明大大的蘑菇才是真身的学说。",
+        "height": 1.0,
+        "weight": 29.5,
+        "illustratorName": [
+            "Oswaldo KATO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝可梦展示套礼盒",
+                "commodityCode": "CSUC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

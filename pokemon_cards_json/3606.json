@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3606,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3CE28942FC454D1CBCC1C327952647CA.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3CE28942FC454D1CBCC1C327952647CA.png",
+        "evolveText": "基础",
+        "cardName": "魔墙人偶GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "006/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/J7H7Zq2pvrcR0QfWheM5wzD2pSvIrAEg.png",
+        "commodityCode": "CSMPiC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "5",
+        "yorenCode": "Y455",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "偶数屏障",
+                "featureDesc": "这只宝可梦不会受到对手宝可梦的伤害为「20、40、60、80、100、120、140、160、180、200、220、240、260」的招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "分解",
+                "abilityText": "将与对手的手牌张数相同数量的伤害指示物，放置于对手的战斗宝可梦身上。",
+                "abilityCost": "5,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "生命戏法GX",
+                "abilityText": "将这只宝可梦的HP，全部回复。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手将拿取2张奖赏卡。",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 奖赏包",
+                "commodityCode": "CSMPiC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

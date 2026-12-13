@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 20382,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7BB6338519A442C7AE13F9922F60B961.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7BB6338519A442C7AE13F9922F60B961.png",
+        "evolveText": "基础",
+        "cardName": "N的莱希拉姆",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "166/222",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/07/06/09/MgccQzcSAPBhnxY5IF3u6vaRVLak9zc7.png",
+        "commodityCode": "CSV10C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "10",
+        "yorenCode": "P0643",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "力量愤怒",
+                "abilityText": "造成这只宝可梦身上放置的伤害指示物数量×20伤害。",
+                "abilityCost": "2,4",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "纯真火焰",
+                "abilityText": "none",
+                "abilityCost": "2,2,4,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "白阳宝可梦",
+        "retreatCost": 2,
+        "pokedexCode": "0643",
+        "pokedexText": "在神话的叙述里，如果人类蔑视真实、放纵欲望，它就会用火焰烧尽他们的王国。",
+        "height": 3.2,
+        "weight": 330.0,
+        "illustratorName": [
+            "rika"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 共逐荣光",
+                "commodityCode": "CSV10C"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

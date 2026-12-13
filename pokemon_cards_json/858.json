@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 858,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/59FB9B9A654548F6A46E1340665ED319.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/59FB9B9A654548F6A46E1340665ED319.png",
+        "evolveText": "基础",
+        "cardName": "咕妞妞",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "103/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P293",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "大声哭泣",
+                "abilityText": "这个招式，只有在后攻玩家的最初回合才可使用。在下一个对手的回合，对手无法从手牌使出训练家。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "拍击",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "细语宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "293",
+        "pokedexText": "察觉到危险时，会发出和喷气式飞机同等音量的叫声，让敌人畏缩。",
+        "height": 0.6,
+        "weight": 16.3,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

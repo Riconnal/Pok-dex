@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 438,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D6E840B14B394DD59159995DE41A5AC9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D6E840B14B394DD59159995DE41A5AC9.png",
+        "evolveText": "基础",
+        "cardName": "菊草叶",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "007/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/Jhe42nU7in53FuLVlpw7qyDXDKzmfPyy.jpg",
+        "commodityCode": "CSM1bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 70,
+        "attribute": "1",
+        "yorenCode": "P152",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "微微吸取",
+                "abilityText": "回复这只宝可梦「10」点HP。",
+                "abilityCost": "1",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "叶子宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "152",
+        "pokedexText": "会用头上的叶子来感知周围的温度和湿度。非常喜欢沐浴阳光。",
+        "height": 0.9,
+        "weight": 6.4,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 苍",
+                "commodityCode": "CSM1bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

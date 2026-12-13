@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4790,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4D3712CD33FA4698943F00EA3F6F9197.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4D3712CD33FA4698943F00EA3F6F9197.png",
+        "evolveText": "2阶进化",
+        "cardName": "班基拉斯",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "087/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 180,
+        "attribute": "6",
+        "yorenCode": "P248",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "岩盘崩裂",
+                "abilityText": "将场上的竞技场放于弃牌区。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "山岳挥打",
+                "abilityText": "将自己牌库上方5张卡牌放于弃牌区。",
+                "abilityCost": "6,6,11,11",
+                "abilityDamage": "250"
+            }
+        ],
+        "pokemonCategory": "铠甲宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "248",
+        "pokedexText": "拥有无论遭到任何攻击都能毫发无伤的身体，因此会不断向对手挑战。",
+        "height": 2.0,
+        "weight": 202.0,
+        "illustratorName": [
+            "nagimiso"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

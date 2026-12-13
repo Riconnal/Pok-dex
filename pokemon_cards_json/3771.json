@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3771,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AFB8F8C9A7FD48AC9ED935C8BEC4F7E2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AFB8F8C9A7FD48AC9ED935C8BEC4F7E2.png",
+        "evolveText": "2阶进化",
+        "cardName": "烈咬陆鲨",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "001/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/ch11iiC9f5PnQhu2PVngMiqQTes4hcn0.png",
+        "commodityCode": "CSMPfC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 150,
+        "attribute": "6",
+        "yorenCode": "P445",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "逆袭气场",
+                "featureDesc": "如果自己的剩余奖赏卡张数，比对手多的话，这只宝可梦使用的招式，给对手的战斗宝可梦造成的伤害「+80」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超频利刃",
+                "abilityText": "若希望，可将附着于这只宝可梦身上的1个能量，放于弃牌区。在这种情况下，追加造成40点伤害。",
+                "abilityCost": "6,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "音速宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "445",
+        "pokedexText": "以音速飞行，寻找猎物。围绕着食物的问题，和暴飞龙展开空中战。",
+        "height": 1.9,
+        "weight": 95.0,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 斗",
+                "commodityCode": "CSMPfC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

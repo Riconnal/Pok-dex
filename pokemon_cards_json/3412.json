@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3412,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/657361F5CCA747B6ACCACFE0D1BA3237.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/657361F5CCA747B6ACCACFE0D1BA3237.png",
+        "evolveText": "基础",
+        "cardName": "喷火龙&长尾火狐GX",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "006/061",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/03/14/09/gy6JlivSNNxvlwsQ9lEL8qNvEvura942.png",
+        "commodityCode": "CSM2.5C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 270,
+        "attribute": "2",
+        "yorenCode": "Y414",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "夺目闪焰",
+                "abilityText": "若希望，可将自己牌库中任意卡牌最多3张，加入手牌。并重洗牌库。",
+                "abilityCost": "2,2,2,11",
+                "abilityDamage": "180"
+            },
+            {
+                "abilityName": "红莲火柱GX",
+                "abilityText": "将自己弃牌区中的5张基本能量，以任意方式附着于自己的宝可梦身上。如果追加附有1个能量的话，则使对手的战斗宝可梦陷入【灼伤】和【混乱】状态。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "2,12",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当TAG TEAM【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 炫奇争胜",
+                "commodityCode": "CSM2.5C"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0,
+        "specialCard": "5"
+    }
+}

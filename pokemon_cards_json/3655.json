@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3655,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/9709AF3A02DF4882946F8FF87CD7DBFD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/9709AF3A02DF4882946F8FF87CD7DBFD.png",
+        "evolveText": "基础",
+        "cardName": "大舌头",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "007/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/hPHjqyyHFsKURpyqNHFQmkk1EkL59E42.png",
+        "commodityCode": "CSMPhC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 100,
+        "attribute": "11",
+        "yorenCode": "P108",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "强力抽取",
+                "abilityText": "从自己的牌库上方抽取与自己场上【撤退】所需能量为4个的宝可梦数量相同张数的卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "舌头拍击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "舔舔宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "108",
+        "pokedexText": "不管是什么，都会用长舌头去舔舔看。被舔到的部位如果放着不管就会红肿发炎。",
+        "height": 1.2,
+        "weight": 65.5,
+        "illustratorName": [
+            "tetsuya koizumi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 钢",
+                "commodityCode": "CSMPhC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

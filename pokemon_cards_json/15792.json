@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15792,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B3F006B6A68D40CB9E3D2192B6DD4C9C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B3F006B6A68D40CB9E3D2192B6DD4C9C.png",
+        "evolveText": "基础",
+        "cardName": "斑斑马",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "046/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "4",
+        "yorenCode": "P522",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "后踢",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "疯狂伏特",
+                "abilityText": "给这只宝可梦也造成20伤害。",
+                "abilityCost": "4,11,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "带电宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0522",
+        "pokedexText": "如果放电，鬃毛就会发光。通过鬃毛闪耀的次数和节奏与伙伴对话。",
+        "height": 0.8,
+        "weight": 29.8,
+        "illustratorName": [
+            "Shinji Kanda"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

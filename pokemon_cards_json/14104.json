@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14104,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1CC484C7559A4E52A52C731B0310B3C7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1CC484C7559A4E52A52C731B0310B3C7.png",
+        "evolveText": "基础",
+        "cardName": "贪心栗鼠",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "007/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/ExSkUJoB55DcqwAYlktlzdSiM7Ed31GD.png",
+        "commodityCode": "CSVE2pC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "11",
+        "yorenCode": "P819",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "巢穴藏身",
+                "featureDesc": "在自己的回合可以使用1次。将自己所有的手牌翻到反面重洗，放回牌库下方。然后，从牌库上方抽取1张卡牌。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "11,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "贪吃宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0819",
+        "pokedexText": "不管吃得再怎么饱都还是会担心肚子饿，因此会往脸颊和尾巴里储存树果。",
+        "height": 0.3,
+        "weight": 2.5,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 上 奖赏包",
+                "commodityCode": "CSVE2pC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

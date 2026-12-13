@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3673,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/CC22F8E02AB64D63AAFA66B6915DDA45.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/CC22F8E02AB64D63AAFA66B6915DDA45.png",
+        "evolveText": "基础",
+        "cardName": "大岩蛇",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "001/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/04/14/11/hPHjqyyHFsKURpyqNHFQmkk1EkL59E42.png",
+        "commodityCode": "CSMPhC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P095",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "挖出",
+                "abilityText": "将自己弃牌区中的1张能量，在给对手看过之后，加入手牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "长尾粉碎",
+                "abilityText": "抛掷1次硬币如果为反面，则这个招式失败。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "100"
+            }
+        ],
+        "pokemonCategory": "岩蛇宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "095",
+        "pokedexText": "以惊人之势钻地觅食。在它通过之后形成的洞穴会被地鼠们当作自己的住处。",
+        "height": 8.8,
+        "weight": 210.0,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对组合 钢",
+                "commodityCode": "CSMPhC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

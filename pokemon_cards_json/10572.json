@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10572,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/20F7CCF2A7F94FF2864F1C54E25E8618.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/20F7CCF2A7F94FF2864F1C54E25E8618.png",
+        "evolveText": "1阶进化",
+        "cardName": "奇诺栗鼠",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "118/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "11",
+        "yorenCode": "P573",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "巴掌",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "三旋击",
+                "abilityText": "抛掷3次硬币，造成正面次数×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "50×"
+            }
+        ],
+        "pokemonCategory": "围巾宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "573",
+        "pokedexText": "洁癖使它连一丝灰尘都无法容忍，会把自己身上渗出的油涂在巢上保持清洁。",
+        "height": 0.5,
+        "weight": 7.5,
+        "illustratorName": [
+            "Atsuko Nishida"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

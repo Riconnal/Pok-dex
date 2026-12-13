@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6583,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0E17782E2A5042B7A04E58CA6A98C02F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0E17782E2A5042B7A04E58CA6A98C02F.png",
+        "evolveText": "2阶进化",
+        "cardName": "以欧路普",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "067/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P826",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "进化掌控",
+                "abilityText": "选择自己牌库中最多与附着于这只宝可梦身上的能量数量相同数量的【2阶进化】宝可梦（除「以欧路普」外），放于备战区。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "意念头锤",
+                "abilityText": "none",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "七星宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "826",
+        "pokedexText": "释放出精神力量来调查周围的情况。它的侦测范围甚至可以达到方圆１０公里。",
+        "height": 0.4,
+        "weight": 40.8,
+        "illustratorName": [
+            "Mizue"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

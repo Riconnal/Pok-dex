@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22735,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C4749FC6486B4C78A8167A5679DC1549.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C4749FC6486B4C78A8167A5679DC1549.png",
+        "evolveText": "基础",
+        "cardName": "保姆曼波",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "027/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "3",
+        "yorenCode": "P0594",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "温和之鳍",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。选择自己弃牌区中的1张HP在「70」及以下的【基础】宝可梦，放于备战区。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "攀瀑",
+                "abilityText": "none",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "看护宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0594",
+        "pokedexText": "包裹着保姆曼波身体的特殊粘膜有疗伤的效果。",
+        "height": 1.2,
+        "weight": 31.6,
+        "illustratorName": [
+            "Tika Matsuno"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15516,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/3DA57CEE76B34559B9674BA19D5021A8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/3DA57CEE76B34559B9674BA19D5021A8.png",
+        "evolveText": "基础",
+        "cardName": "小仙奶",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "069/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/10/15/13/xa8ytjV8iGnrtXSVNQGhkYnd31z1elkv.png",
+        "commodityCode": "CSVE2C2",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "5",
+        "yorenCode": "P868",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "引导",
+                "abilityText": "选择自己牌库中的1张支援者，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "冲撞",
+                "abilityText": "none",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "鲜奶油宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "868",
+        "pokedexText": "据说有小仙奶现身过的蛋糕店保证能生意兴隆。",
+        "height": 0.2,
+        "weight": 0.3,
+        "illustratorName": [
+            "Misa Tsutsui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

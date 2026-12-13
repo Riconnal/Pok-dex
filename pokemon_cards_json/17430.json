@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17430,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/EA1BCE3D4E78491EAEE75418193BD390.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/EA1BCE3D4E78491EAEE75418193BD390.png",
+        "evolveText": "1阶进化",
+        "cardName": "玛狃拉",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "053/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/03/02/15/gngJ6t6DagRGajciY3jOdtT9bjOpCwg2.png",
+        "commodityCode": "CSV8C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 100,
+        "attribute": "3",
+        "yorenCode": "P461",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "劈开",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "冰雹利爪",
+                "abilityText": "将这只宝可梦身上附着的所有能量放于弃牌区，令对手的战斗宝可梦陷入【麻痹】状态。",
+                "abilityCost": "3,3",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "钩爪宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0461",
+        "pokedexText": "４～５只一组进行行动。在岩石和树木上留下记号，以团队合作捕杀猎物。",
+        "height": 1.1,
+        "weight": 34.0,
+        "illustratorName": [
+            "aspara"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 璀璨诡幻",
+                "commodityCode": "CSV8C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

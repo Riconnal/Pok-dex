@@ -1,0 +1,60 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21772,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E4D6EFC066464C2D9BC4436620CB832D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E4D6EFC066464C2D9BC4436620CB832D.png",
+        "evolveText": "1阶进化",
+        "cardName": "巨钳螳螂ex",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "145/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "8",
+        "yorenCode": "Y1398",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "警戒色（宝可体质）",
+                "featureDesc": "如果这只宝可梦的剩余HP在「60」及以下的话，则这只宝可梦所使用的招式给战斗宝可梦造成的伤害「+40」。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "钢翼",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-20」。",
+                "abilityCost": "8,11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "挥落",
+                "abilityText": "如果对手的战斗宝可梦为「进化宝可梦」的话，则追加造成30伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "50+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "1",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

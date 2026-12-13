@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1241,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/80CCF5F7F2A342FBA4A6B73393705F78.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/80CCF5F7F2A342FBA4A6B73393705F78.png",
+        "evolveText": "基础",
+        "cardName": "达克莱伊",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "154/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P491",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "催眠波动",
+                "abilityText": "对手的战斗宝可梦陷入【睡眠】状态。",
+                "abilityCost": "7,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "黑暗突袭",
+                "abilityText": "如果对手已经使用了GX招式的话，则追加造成80点伤害。",
+                "abilityCost": "7,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "暗黑宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 2,
+        "pokedexCode": "491",
+        "pokedexText": "用能引诱对方进入深度睡眠的力量，让人和宝可梦做恶梦，并将其驱逐出自己的领地。",
+        "height": 1.5,
+        "weight": 50.5,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

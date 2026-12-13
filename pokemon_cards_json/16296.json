@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16296,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/36A3AE6CF5D6458DA05B47A6A38A7FC4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/36A3AE6CF5D6458DA05B47A6A38A7FC4.png",
+        "evolveText": "基础",
+        "cardName": "雄伟牙",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "130/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 140,
+        "attribute": "6",
+        "yorenCode": "P0984",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撞倒",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "愤怒突击",
+                "abilityText": "如果自己的备战宝可梦身上放置有伤害指示物的话，则追加造成80伤害。",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "悖谬宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0984",
+        "pokedexText": "近年有人目击到它。雄伟牙这个名字来自于某本书里记载的生物。",
+        "height": 2.2,
+        "weight": 320.0,
+        "illustratorName": [
+            "Mitsuhiro Arita"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "7"
+    }
+}

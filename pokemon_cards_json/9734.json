@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9734,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4577BB4E60DF4778BD36ED4B1D9B4EDB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4577BB4E60DF4778BD36ED4B1D9B4EDB.png",
+        "evolveText": "基础",
+        "cardName": "树才怪",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "064/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "P185",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "走为上策",
+                "featureDesc": "如果这只宝可梦身上放置有伤害指示物的话，则这只宝可梦【撤退】所需能量，全部消除。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "舍身冲撞",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "90"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "模仿宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "185",
+        "pokedexText": "伪装成树木，却连幼童也难以骗过。体表并非树皮，触感仿若岩石。值得一提的是，此宝可梦极其怕水。",
+        "height": 1.2,
+        "weight": 38.0,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

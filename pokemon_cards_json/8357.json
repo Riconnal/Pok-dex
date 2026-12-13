@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8357,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/863D0F01B0B34AA1BE5130FF7963ACF2.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/863D0F01B0B34AA1BE5130FF7963ACF2.png",
+        "evolveText": "基础",
+        "cardName": "土地云",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "031/063",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/03/25/09/r2VYkeXDcx3NjQHl4WJuYV2f0JXhD1IE.png",
+        "commodityCode": "CS4.5C",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 120,
+        "attribute": "6",
+        "yorenCode": "P645",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "折返瞬击",
+                "abilityText": "若希望，可将这只宝可梦与备战宝可梦互换。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "大地轰鸣",
+                "abilityText": "将所有附着于这只宝可梦身上的能量，以任意方式转附于备战宝可梦身上。",
+                "abilityCost": "6,6,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "丰饶宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "645",
+        "pokedexText": "吸收风和雷后变成能量，会给予土壤营养，令大地丰饶。",
+        "height": 1.5,
+        "weight": 68.0,
+        "illustratorName": [
+            "NC Empire"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "强化包 终末炎舞",
+                "commodityCode": "CS4.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

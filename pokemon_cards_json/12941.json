@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12941,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/537E82F8626A4DBB9F7E6CB6E5F3CB28.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/537E82F8626A4DBB9F7E6CB6E5F3CB28.png",
+        "evolveText": "基础",
+        "cardName": "哎呀球菇",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "005/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 50,
+        "attribute": "1",
+        "yorenCode": "P590",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "花纹引诱",
+                "abilityText": "选择自己牌库中的1张【草】属性的【基础】宝可梦，放于备战区。并重洗牌库。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "1,11",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "蘑菇宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0590",
+        "pokedexText": "据说开发精灵球的人很喜欢哎呀球菇，但不知此说法的真伪。",
+        "height": 0.2,
+        "weight": 1.0,
+        "illustratorName": [
+            "You Iribi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

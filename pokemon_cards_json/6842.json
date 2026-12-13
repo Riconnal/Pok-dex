@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6842,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/55E41A37CAB8419083ED4C593B5F5D65.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/55E41A37CAB8419083ED4C593B5F5D65.png",
+        "evolveText": "1阶进化",
+        "cardName": "诅咒娃娃",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "043/125",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/SdILZDzzultS4JuPaChSZD4wg9wTfwrP.png",
+        "commodityCode": "CS3aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P354",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "觉悟怨恨",
+                "abilityText": "给这只宝可梦身上放置最多7个伤害指示物，造成放置的伤害指示物数量×20点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "20×"
+            },
+            {
+                "abilityName": "不祥之光",
+                "abilityText": "使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5,11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "布偶宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "354",
+        "pokedexText": "因被丢弃的怨念而诞生。听说，如果满足它受重视的需求，就会变回原来的玩偶。",
+        "height": 1.1,
+        "weight": 12.5,
+        "illustratorName": [
+            "Megumi Higuchi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 茂",
+                "commodityCode": "CS3aC"
+            }
+        ],
+        "collectionFlag": 0,
+        "specialCard": "1"
+    }
+}

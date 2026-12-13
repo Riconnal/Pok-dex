@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11165,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/102BD97E1FFA4F5E9F61BE0A52EB3DFC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/102BD97E1FFA4F5E9F61BE0A52EB3DFC.png",
+        "evolveText": "基础",
+        "cardName": "夜巡灵",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "003/011",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/12/05/11/gPqAIEdHJTm5EeIKzu819LL5LCbP4gXx.png",
+        "commodityCode": "CSYC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P355",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "迷惑",
+                "abilityText": "抛掷1次硬币如果为正面，则使对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "5",
+                "abilityDamage": "10"
+            }
+        ],
+        "pokemonCategory": "渡魂宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "355",
+        "pokedexText": "据说，一旦发现不听话的孩子，就会在深夜将其带去某个地方。",
+        "height": 0.8,
+        "weight": 15.0,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球/等级球礼盒：宝可梦艺术插画庆典 聚",
+                "commodityCode": "CSYC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

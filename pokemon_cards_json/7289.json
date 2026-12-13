@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7289,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0C13E79AE5A248F6ABBC5844D05BFEEC.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0C13E79AE5A248F6ABBC5844D05BFEEC.png",
+        "evolveText": "基础",
+        "cardName": "伽勒尔 魔墙人偶",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "096/S-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/19/15/yeILSZDv6TbgELxpCXJpmxQ8GrencnAW.png",
+        "commodityCode": "PROMO3",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "Y552",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "拍击",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "探寻",
+                "abilityText": "选择自己牌库中的1张物品，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "舞蹈宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "122",
+        "pokedexText": "会从脚底释放出冷气。一整天都会在自己冻住的地板上努力练习踢踏舞。",
+        "height": 1.4,
+        "weight": 56.8,
+        "illustratorName": [
+            "Shigenori Negishi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·剑&盾",
+                "commodityCode": "PROMO3"
+            }
+        ],
+        "pokemonType": "9",
+        "collectionFlag": 0
+    }
+}

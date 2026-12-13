@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9715,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/697CAA33922E4924893D17AFC2952760.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/697CAA33922E4924893D17AFC2952760.png",
+        "evolveText": "2阶进化",
+        "cardName": "以欧路普",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "038/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 110,
+        "attribute": "1",
+        "yorenCode": "P826",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "干扰附着",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。选择对手弃牌区中最多3张能量，以任意方式附着于对手的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "神秘波",
+                "abilityText": "追加造成对手战斗宝可梦身上附有的能量数量×50点伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "七星宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "826",
+        "pokedexText": "以头脑聪慧而闻名。大大的脑子是它拥有出众精神力量的证明。",
+        "height": 0.4,
+        "weight": 40.8,
+        "illustratorName": [
+            "yuu"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

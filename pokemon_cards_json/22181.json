@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22181,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E2AAC6B48A7A405C9C7C9CA4F8F14FB7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E2AAC6B48A7A405C9C7C9CA4F8F14FB7.png",
+        "evolveText": "1阶进化",
+        "cardName": "达摩狒狒",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "011/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 140,
+        "attribute": "2",
+        "yorenCode": "P555",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "滚动冲撞",
+                "abilityText": "none",
+                "abilityCost": "2,2",
+                "abilityDamage": "60"
+            },
+            {
+                "abilityName": "猛火猛撞",
+                "abilityText": "给这只宝可梦也造成70伤害。",
+                "abilityCost": "2,2,2",
+                "abilityDamage": "210"
+            }
+        ],
+        "pokemonCategory": "爆燃宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0555",
+        "pokedexText": "总是热血沸腾的宝可梦。它厚重的手臂使出的拳击甚至能把翻斗车打得粉碎。",
+        "height": 1.3,
+        "weight": 92.9,
+        "illustratorName": [
+            "OKUBO"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

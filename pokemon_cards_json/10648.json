@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10648,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6D359E52AEC646B3A630CA7922BFE79D.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6D359E52AEC646B3A630CA7922BFE79D.png",
+        "evolveText": "2阶进化",
+        "cardName": "伦琴猫",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "063/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "4",
+        "yorenCode": "P405",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "爆发力",
+                "featureDesc": "在对战准备中要将宝可梦放于战斗场时，如果这张卡牌在手牌中的话，则可反面朝上放于战斗场上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "探寻獠牙",
+                "abilityText": "选择自己牌库中最多2张训练家，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "50"
+            }
+        ],
+        "pokemonCategory": "目光宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "405",
+        "pokedexText": "拥有透视能力的宝可梦。能够立刻发现身处于厚厚墙壁另一侧的猎物。",
+        "height": 1.4,
+        "weight": 42.0,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

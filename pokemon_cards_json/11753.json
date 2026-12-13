@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11753,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/61052ECA5777430CB2535B31120DDC2F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/61052ECA5777430CB2535B31120DDC2F.png",
+        "evolveText": "1阶进化",
+        "cardName": "毒刺水母",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "073/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P073",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "毒鞭",
+                "abilityText": "令对手的战斗宝可梦陷入【中毒】状态。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "恐慌触手",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×90伤害。如果最初抛掷的硬币为反面的话，则令对手的战斗宝可梦陷入【混乱】状态。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "90×"
+            }
+        ],
+        "pokemonCategory": "水母宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0073",
+        "pokedexText": "８０根触手伸缩自如。会像撒网那样伸开触手抓住猎物并刺入毒针。",
+        "height": 1.6,
+        "weight": 55.0,
+        "illustratorName": [
+            "miki kudo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

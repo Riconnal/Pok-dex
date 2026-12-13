@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15625,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/17DCFBC14D354F069F237C6A2D3969D9.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/17DCFBC14D354F069F237C6A2D3969D9.png",
+        "evolveText": "2阶进化",
+        "cardName": "甜冷美后ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "038/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 310,
+        "attribute": "3",
+        "yorenCode": "Y1364",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰锥踹",
+                "abilityText": "在对手的1只宝可梦身上放置伤害指示物，直到其剩余HP变为「30」为止。",
+                "abilityCost": "1",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "热带踢",
+                "abilityText": "回复这只宝可梦「30」HP，并恢复其所有特殊状态。",
+                "abilityCost": "1,1",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

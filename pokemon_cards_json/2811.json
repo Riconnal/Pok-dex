@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2811,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/604DE73D3BB24843A9FD57EF2D061D79.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/604DE73D3BB24843A9FD57EF2D061D79.png",
+        "evolveText": "2阶进化",
+        "cardName": "多刺菊石兽",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "091/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 130,
+        "attribute": "6",
+        "yorenCode": "P139",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "化石栅栏",
+                "featureDesc": "只要这只宝可梦在场上，如果自己场上的宝可梦数量，少于对手的话，则对手无法从手牌使出物品。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "咬住",
+                "abilityText": "none",
+                "abilityCost": "6,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "漩涡宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "139",
+        "pokedexText": "被认为是由于身上沉重的壳而灭绝的古代宝可梦。好像是章鱼桶的远祖。",
+        "height": 1.0,
+        "weight": 35.0,
+        "illustratorName": [
+            "kirisAki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

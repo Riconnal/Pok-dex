@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15717,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/01C88A986EB8415097DA5C365E4840E8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/01C88A986EB8415097DA5C365E4840E8.png",
+        "evolveText": "基础",
+        "cardName": "轻身鳕",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "130/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "14",
+        "rarityText": "AR",
+        "hp": 120,
+        "attribute": "3",
+        "yorenCode": "P0976",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "切身感受",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害而【昏厥】时，选择这只宝可梦身上附着的最多2张【水】能量，转附于自己的1只备战宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水炮",
+                "abilityText": "追加造成这只宝可梦身上附着的【水】能量数量×20伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "60+"
+            }
+        ],
+        "pokemonCategory": "卸除宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0976",
+        "pokedexText": "舍弃不必要的肉，能让心灵得以磨砺，精神力量得以提升。赘肉口味清淡，却十分美味。",
+        "height": 2.5,
+        "weight": 90.0,
+        "illustratorName": [
+            "Shibuzoh."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14297,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C975E010085E4AB597A82941466391E6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C975E010085E4AB597A82941466391E6.png",
+        "evolveText": "基础",
+        "cardName": "咚咚鼠ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "058/129",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/bPrs46ke6LDOyvX63upnE5RWjMrewLBx.png",
+        "commodityCode": "CSV4C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 170,
+        "attribute": "5",
+        "yorenCode": "Y1309",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "长尾互换",
+                "abilityText": "选择自己的1只备战宝可梦，将被选择的宝可梦身上放置的所有伤害指示物，转放于对手的战斗宝可梦身上。",
+                "abilityCost": "5,5",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "奇迹射击",
+                "abilityText": "选择这只宝可梦身上附着的1个能量，放于弃牌区。",
+                "abilityCost": "5,5,5",
+                "abilityDamage": "170"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "aky CG Works"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 嘉奖回合",
+                "commodityCode": "CSV4C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

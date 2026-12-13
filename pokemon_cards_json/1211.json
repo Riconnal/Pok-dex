@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 1211,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/21EA3C78B67A4B3195907D7B33B1BE56.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/21EA3C78B67A4B3195907D7B33B1BE56.png",
+        "evolveText": "2阶进化",
+        "cardName": "怪力",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "124/324",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/pWxOy62lpaKPUS4rAdZcdu263CtN9ffT.jpg",
+        "commodityCode": "CSM1DC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 160,
+        "attribute": "6",
+        "yorenCode": "P068",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "算账",
+                "abilityText": "追加造成在上一个对手的回合，对手拿取的奖赏卡张数×80点伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "20+"
+            },
+            {
+                "abilityName": "深渊翻滚",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "6,6,6",
+                "abilityDamage": "150"
+            }
+        ],
+        "pokemonCategory": "怪力宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "068",
+        "pokedexText": "使出百万吨级的拳击，将阻挡的敌人击飞到地平线的另一端。",
+        "height": 1.6,
+        "weight": 130.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组 横空出世GX",
+                "commodityCode": "CSM1DC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

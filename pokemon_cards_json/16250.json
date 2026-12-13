@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 16250,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B36918F2E0DB4189B0F1325348BF5ADF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B36918F2E0DB4189B0F1325348BF5ADF.png",
+        "evolveText": "2阶进化",
+        "cardName": "锹农炮虫",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "084/204",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/09/13/BLLtGrWmmwDxCHKWRc9QxHxrvv8g2wgD.png",
+        "commodityCode": "CSV7C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "4",
+        "yorenCode": "P738",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "音速伏特",
+                "abilityText": "none",
+                "abilityCost": "4",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "串联加农炮",
+                "abilityText": "追加造成自己备战区中「虫电宝」数量×80伤害。",
+                "abilityCost": "4,4",
+                "abilityDamage": "120+"
+            }
+        ],
+        "pokemonCategory": "锹形虫宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0738",
+        "pokedexText": "用腹部发电，并把电力集中至大大的颚部，释放出能量惊人的光束。",
+        "height": 1.5,
+        "weight": 45.0,
+        "illustratorName": [
+            "Hitoshi Ariga"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 利刃猛醒",
+                "commodityCode": "CSV7C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 13829,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D863E7CD48294FA5B33B880CA45BB4F6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D863E7CD48294FA5B33B880CA45BB4F6.png",
+        "evolveText": "1阶进化",
+        "cardName": "太阳伊布",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "05 05/14",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/08/09/mf87r3dhJuXKiyGGiM6kuKveiNBYoNnZ.png",
+        "commodityCode": "CBB2C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P196",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "吸引",
+                "abilityText": "从自己的牌库上方抽取3张卡牌。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "能量粉碎",
+                "abilityText": "追加造成对手场上宝可梦身上附有的能量数量×20点伤害。",
+                "abilityCost": "5",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "太阳宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "196",
+        "pokedexText": "从额头的珠子放射出精神力量进行战斗。当力量用尽时，珠子的颜色也会褪去。",
+        "height": 0.9,
+        "weight": 26.5,
+        "illustratorName": [
+            "Ryota Murayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.2",
+                "commodityCode": "CBB2C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

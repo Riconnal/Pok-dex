@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4144,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/2B2C307F811C4E7CB7B5F38DC481C341.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/2B2C307F811C4E7CB7B5F38DC481C341.png",
+        "evolveText": "基础",
+        "cardName": "焚焰蚣V",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "002/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/U1RAtshfrDQXUPeEfxBnJyRlsHsMU1zV.png",
+        "commodityCode": "CSAC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 210,
+        "attribute": "2",
+        "yorenCode": "Y471",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "高热放射",
+                "abilityText": "若希望，可选择附着于这只宝可梦身上的1个能量，放于弃牌区。在这种情况下，选择附着于对手战斗宝可梦身上的1个能量，放于弃牌区。",
+                "abilityCost": "2",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "燃烧列车",
+                "abilityText": "none",
+                "abilityCost": "2,2,2,2",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "极巨争锋 卡组构筑礼盒",
+                "commodityCode": "CSAC"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21691,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/1FBC3E83B8294BB78A96B7F0D269D8E6.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/1FBC3E83B8294BB78A96B7F0D269D8E6.png",
+        "evolveText": "基础",
+        "cardName": "未知图腾",
+        "regulationMark": "10",
+        "regulationMarkText": "J",
+        "collectionNumber": "060/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "5",
+        "yorenCode": "P201",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "神秘信号",
+                "abilityText": "如果对手的宝可梦受到这个招式的伤害而【昏厥】的话，则多拿取1张奖赏卡。",
+                "abilityCost": "5,5",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "象征宝可梦",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0201",
+        "pokedexText": "身体很薄，会一直贴在墙上。它的外形好像有着某种含义。",
+        "height": 0.5,
+        "weight": 5.0,
+        "illustratorName": [
+            "mingo"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

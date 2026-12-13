@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7309,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/892BEE77EAB74A3DAF748F563D6C0AA8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/892BEE77EAB74A3DAF748F563D6C0AA8.png",
+        "evolveText": "基础",
+        "cardName": "帕路奇亚",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "008/024",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/01/VJctCMg0WkL1IBxIhmMayx3AxGZO3nAL.png",
+        "commodityCode": "CSDC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 130,
+        "attribute": "3",
+        "yorenCode": "P484",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "绝对空间",
+                "featureDesc": "只要这只宝可梦在战斗场上，对手就无法从手牌使出竞技场。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "超频粉碎",
+                "abilityText": "在下一个自己的回合，这只宝可梦的「超频粉碎」的伤害「+80」。",
+                "abilityCost": "3,11,11",
+                "abilityDamage": "80+"
+            }
+        ],
+        "pokemonCategory": "空间宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "484",
+        "pokedexText": "拥有扭曲空间的能力，在神奥地区的神话里被描述成神。",
+        "height": 4.2,
+        "weight": 336.0,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "精灵球礼盒/超级球礼盒：皮卡丘传奇庆典",
+                "commodityCode": "CSDC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

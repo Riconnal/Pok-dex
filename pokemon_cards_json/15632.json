@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 15632,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/4FA798E402D5488885AC67A074FBFBAF.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/4FA798E402D5488885AC67A074FBFBAF.png",
+        "evolveText": "2阶进化",
+        "cardName": "班基拉斯ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "045/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/11/04/18/BVy84yJ64BsrcMtW80CBEcotdkJFJPkp.png",
+        "commodityCode": "CSV6C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 340,
+        "attribute": "4",
+        "yorenCode": "Y1365",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "山迸",
+                "abilityText": "将自己牌库上方2张卡牌放于弃牌区。",
+                "abilityCost": "6",
+                "abilityDamage": "120"
+            },
+            {
+                "abilityName": "暴跳如雷",
+                "abilityText": "如果自己的备战宝可梦身上放置有伤害指示物的话，则追加造成100伤害。",
+                "abilityCost": "6,6",
+                "abilityDamage": "150+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 真实玄虚",
+                "commodityCode": "CSV6C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

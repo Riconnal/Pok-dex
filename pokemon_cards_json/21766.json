@@ -1,0 +1,57 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 21766,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/7337DCC6D1E3474B96B67477BB8AF91A.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/7337DCC6D1E3474B96B67477BB8AF91A.png",
+        "evolveText": "基础",
+        "cardName": "莉佳的胖丁",
+        "regulationMark": "99",
+        "regulationMarkText": "无标记",
+        "collectionNumber": "139/103",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/09/09/08/VnAeiEcZ6c7sSQz6JSPHImhOgwtO8OF7.png",
+        "commodityCode": "30thC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 50,
+        "attribute": "11",
+        "yorenCode": "P0039",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "一同回复",
+                "abilityText": "从双方场上所有宝可梦身上各移除1个伤害指示物。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "温和之拳",
+                "abilityText": "如果对手的战斗宝可梦身上放置有伤害指示物的话，这个招式的伤害「-30」。",
+                "abilityCost": "11,11",
+                "abilityDamage": "40-"
+            }
+        ],
+        "pokemonCategory": "气球宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0039",
+        "height": 0.5,
+        "weight": 5.5,
+        "illustratorName": [
+            "Ken Sugimori"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 30周年庆典",
+                "commodityCode": "30thC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

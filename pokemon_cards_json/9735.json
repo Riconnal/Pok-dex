@@ -1,0 +1,52 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9735,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/C0D30C615B084034B5C59A2BF78AB990.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/C0D30C615B084034B5C59A2BF78AB990.png",
+        "evolveText": "基础",
+        "cardName": "天蝎",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "065/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/39Un1mPlDrsTi5c78rBwLzgv25UMDfbb.png",
+        "commodityCode": "CS5bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 60,
+        "attribute": "6",
+        "yorenCode": "P207",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "旋风钳",
+                "abilityText": "抛掷4次硬币，造成正面次数×10点伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "10×"
+            }
+        ],
+        "ruleText": "",
+        "pokemonCategory": "飞蝎宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "207",
+        "pokedexText": "会迎面飞来，然后趁着被缠上的猎物惊慌失措时刺入毒针。",
+        "height": 1.1,
+        "weight": 64.8,
+        "illustratorName": [
+            "Miki Tanaka"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 勇",
+                "commodityCode": "CS5bC"
+            }
+        ],
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

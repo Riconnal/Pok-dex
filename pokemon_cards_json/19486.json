@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 19486,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DE4B319908F34A7CB78CBAB0627E15D5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DE4B319908F34A7CB78CBAB0627E15D5.png",
+        "evolveText": "基础",
+        "cardName": "雷吉奇卡斯",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "149/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/29/14/e4asKi3L0mHJwufk2iE258ftCTkLkge2.png",
+        "commodityCode": "CSV9.5C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 160,
+        "attribute": "11",
+        "yorenCode": "P486",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "珠宝破坏",
+                "abilityText": "如果对手的战斗宝可梦是「太晶」宝可梦的话，则追加造成230伤害。",
+                "abilityCost": "11,11,11,11",
+                "abilityDamage": "100+"
+            }
+        ],
+        "pokemonCategory": "巨大宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexCode": "0486",
+        "pokedexText": "据说用特殊的冰山、岩石和熔岩制作出了形似自己的宝可梦。",
+        "height": 3.7,
+        "weight": 420.0,
+        "illustratorName": [
+            "chibi"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 太晶盛聚",
+                "commodityCode": "CSV9.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 833,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/155DDEA5BA0A43538D5A978DF6C5EEF5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/155DDEA5BA0A43538D5A978DF6C5EEF5.png",
+        "evolveText": "1阶进化",
+        "cardName": "风妖精",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "078/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 80,
+        "attribute": "9",
+        "yorenCode": "P547",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "多余棉絮",
+                "abilityText": "在下一个自己的回合，受到这个招式影响的宝可梦【昏厥】时，多拿取2张奖赏卡。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "妖精之风",
+                "abilityText": "none",
+                "abilityCost": "9",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "风隐宝可梦",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "resistanceType": "7",
+        "resistanceFormula": "-20",
+        "retreatCost": 0,
+        "pokedexCode": "547",
+        "pokedexText": "乘着风侵入民居。把房间里弄得满是棉花后，咯咯咯地笑着离去。",
+        "height": 0.7,
+        "weight": 6.6,
+        "illustratorName": [
+            "Kouki Saitou"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

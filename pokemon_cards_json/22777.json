@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22777,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/F6D041C6BC03414785F4E9C014174DCB.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/F6D041C6BC03414785F4E9C014174DCB.png",
+        "evolveText": "1阶进化",
+        "cardName": "咕咕鸽",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "074/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/MC0zUc6OD0XDbYKOAdIcDeEmH1xHEoGG.png",
+        "commodityCode": "CSV10.5C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "11",
+        "yorenCode": "P520",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "飞翔",
+                "abilityText": "抛掷1次硬币，如果为反面，则这个招式失败。如果为正面，则在下一个对手的回合，这只宝可梦不会受到招式的伤害和效果影响。",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            }
+        ],
+        "pokemonCategory": "野鸽宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 0,
+        "pokedexCode": "0520",
+        "pokedexText": "不管去到多远的地方，都一定能够返回训练家的身边。",
+        "height": 0.6,
+        "weight": 15.0,
+        "illustratorName": [
+            "Tomomi Ozaki"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "黑雷奔流硬币套装",
+                "commodityCode": "CSV10.5Coin"
+            },
+            {
+                "commodityName": "补充包 黑雷奔流",
+                "commodityCode": "CSV10.5C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

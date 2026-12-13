@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11917,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5C02D277D1BD4C6A86115033D34C7663.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5C02D277D1BD4C6A86115033D34C7663.png",
+        "evolveText": "1阶进化",
+        "cardName": "劈斩司令",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "090/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/xnx9xczbx2jA7hSRgaxULA8l1OOmbpsl.png",
+        "commodityCode": "CSV1C",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 120,
+        "attribute": "7",
+        "yorenCode": "P625",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "暗黑利刃",
+                "abilityText": "none",
+                "abilityCost": "7",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "双刃斩",
+                "abilityText": "给这只宝可梦也造成30伤害。",
+                "abilityCost": "7,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "刀刃宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0625",
+        "pokedexText": "率领着驹刀小兵成群结队。在地盘之争中落败的群体，会一个接一个地被吸收。",
+        "height": 1.6,
+        "weight": 70.0,
+        "illustratorName": [
+            "Hideki Ishikawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 亘古开来",
+                "commodityCode": "CSV1C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

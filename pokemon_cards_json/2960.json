@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2960,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AE57709D4BF94A118EAB2381B185D27C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AE57709D4BF94A118EAB2381B185D27C.png",
+        "evolveText": "基础",
+        "cardName": "梦幻",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "056/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/fPhQ1JXEd6PbR79t4Y9UwH5FTIzcNiZM.png",
+        "commodityCode": "CSM2bC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 60,
+        "attribute": "5",
+        "yorenCode": "P151",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "备战屏障",
+                "featureDesc": "只要这只宝可梦在场上，自己所有的备战宝可梦，不会受到对手招式的伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神力量",
+                "abilityText": "将3个伤害指示物，以任意方式放置于对手的宝可梦身上。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "新种宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "151",
+        "pokedexText": "因为能使用所有的招式，所以有很多学者认为它是宝可梦的祖先。",
+        "height": 0.4,
+        "weight": 4.0,
+        "illustratorName": [
+            "sui"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 魁",
+                "commodityCode": "CSM2bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

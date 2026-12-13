@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3263,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/49E4BCAA26C649B6AE665E47829C86D3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/49E4BCAA26C649B6AE665E47829C86D3.png",
+        "evolveText": "1阶进化",
+        "cardName": "达摩狒狒",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "027/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/L0HIS8M7YzgwiSv0jp4SED8wdd6pN9mG.png",
+        "commodityCode": "CSM2cC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 130,
+        "attribute": "2",
+        "yorenCode": "P555",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "磷火搜寻",
+                "abilityText": "将自己牌库中最多3张【火】能量，在给对手看过之后，加入手牌。并重洗牌库。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "闪焰冲锋",
+                "abilityText": "将附着于这只宝可梦身上的【火】能量，全部放于弃牌区。",
+                "abilityCost": "2,2",
+                "abilityDamage": "110"
+            }
+        ],
+        "pokemonCategory": "爆燃宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "555",
+        "pokedexText": "如果在激烈的战斗中受伤，就会像岩石一样一动不动，沉思着磨炼自己的心智。",
+        "height": 1.3,
+        "weight": 92.9,
+        "illustratorName": [
+            "Midori Harada"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 唤",
+                "commodityCode": "CSM2cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

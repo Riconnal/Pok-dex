@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 760,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/BB63AB280D5242F8B4C4A39DD4BD15D8.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/BB63AB280D5242F8B4C4A39DD4BD15D8.png",
+        "evolveText": "1阶进化",
+        "cardName": "阿罗拉 九尾GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "005/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 210,
+        "attribute": "3",
+        "yorenCode": "Y119",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "冰之刃",
+                "abilityText": "给对手的1只宝可梦，造成50点伤害。[备战宝可梦不计算弱点、抗性。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "暴雪利刃",
+                "abilityText": "将附着于这只宝可梦身上的2个能量，放于弃牌区。",
+                "abilityCost": "3,3,11",
+                "abilityDamage": "160"
+            },
+            {
+                "abilityName": "恒净之门GX",
+                "abilityText": "将这只宝可梦身上放置的全部伤害指示物，转放于对手的战斗宝可梦身上。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦GX【昏厥】时，对手可拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "pokemonType": "4|6",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22256,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6868317BC6224886AC1F6ECB527C7585.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6868317BC6224886AC1F6ECB527C7585.png",
+        "evolveText": "基础",
+        "cardName": "盔甲鸟",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "037/049",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/14/09/CLNy0xvfDcH1uGYZcO3eZeMrqfhls7wH.png",
+        "commodityCode": "CSVH6eC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "8",
+        "yorenCode": "P227",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "羽栖",
+                "abilityText": "回复这只宝可梦「50」HP。在下一个自己的回合，这只宝可梦无法撤退。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "金属爪",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "钢甲鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "0227",
+        "pokedexText": "铁的身体看上去既结实又沉重，但其实又薄又轻，所以能以时速３００公里的速度飞行。",
+        "height": 1.7,
+        "weight": 50.5,
+        "illustratorName": [
+            "Shin Nagasawa"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "嗨皮组合 训练家的宝可梦 嗨皮包",
+                "commodityCode": "CSVH6eC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

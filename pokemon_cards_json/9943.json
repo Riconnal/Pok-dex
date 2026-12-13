@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 9943,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/455C29473905418A8F3D35D6748C3A87.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/455C29473905418A8F3D35D6748C3A87.png",
+        "evolveText": "V进化",
+        "cardName": "席多蓝恩VMAX",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "159/127",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/06/11/11/FAZTJjnkMMIWHce6BjLiT0ZLlDALvYXV.png",
+        "commodityCode": "CS5aC",
+        "rarity": "98",
+        "rarityText": "HR",
+        "hp": 330,
+        "attribute": "2",
+        "yorenCode": "Y999",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "熔岩增辉",
+                "featureDesc": "如果场上有自己的竞技场的话，则在自己的回合可以使用1次。回复这只宝可梦「50」点HP。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "极巨爆热",
+                "abilityText": "使对手的战斗宝可梦陷入【灼伤】状态。",
+                "abilityCost": "2,2,11",
+                "abilityDamage": "180"
+            }
+        ],
+        "ruleText": "当宝可梦VMAX【昏厥】时，对手将拿取3张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 4,
+        "pokedexText": "",
+        "illustratorName": [
+            "N-DESIGN Inc."
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 勇魅群星 魅",
+                "commodityCode": "CS5aC"
+            }
+        ],
+        "pokemonType": "1|2",
+        "collectionFlag": 0,
+        "skills": []
+    }
+}

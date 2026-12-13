@@ -1,0 +1,61 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7364,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/009D035BB3874113A0DE8EB7DE020CDD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/009D035BB3874113A0DE8EB7DE020CDD.png",
+        "evolveText": "基础",
+        "cardName": "胡帕GX",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "005/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/t4K4l1w4dvmKGKE5AVCJZcgcD7enIZfG.png",
+        "commodityCode": "CSMPpC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 190,
+        "attribute": "7",
+        "yorenCode": "Y78",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "狂徒之环",
+                "abilityText": "将自己牌库中任意卡牌最多2张，加入手牌。并重洗牌库。",
+                "abilityCost": "7",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "黑暗打击",
+                "abilityText": "在下一个自己的回合，这只宝可梦无法使用「黑暗打击」。",
+                "abilityCost": "7,7,7",
+                "abilityDamage": "160"
+            },
+            {
+                "abilityName": "魔神之手GX",
+                "abilityText": "选择6次对手的「宝可梦GX・EX」，给被选择的所有宝可梦，在不计算弱点、抗性的前提下，造成被选择次数×30点伤害。（同1只宝可梦可以选择多次。）[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "7,7,7",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦【GX】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 恶",
+                "commodityCode": "CSMPpC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10136,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/94632EA1A650453D97A2B1D7EC6DBDF5.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/94632EA1A650453D97A2B1D7EC6DBDF5.png",
+        "evolveText": "基础",
+        "cardName": "胡帕V",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "017/004",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/07/08/14/M2Q429435mnyEhHYmS9nA8opMe7ANx9L.png",
+        "commodityCode": "CS5.1C",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 220,
+        "attribute": "7",
+        "yorenCode": "Y851",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "双面",
+                "featureDesc": "只要这只宝可梦在场上，属性变为【超】和【恶】2种。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "暗影冲击",
+                "abilityText": "给自己的1只宝可梦身上，放置3个伤害指示物。",
+                "abilityCost": "7,7,11",
+                "abilityDamage": "170"
+            }
+        ],
+        "ruleText": "当宝可梦V【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "OKACHEKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "专题包 辉耀能量 第二弹",
+                "commodityCode": "CS5.1C"
+            }
+        ],
+        "pokemonType": "1",
+        "collectionFlag": 0,
+        "specialCard": "3"
+    }
+}

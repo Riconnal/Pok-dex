@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22450,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/74E0AB5F98BD4600B22D9BA1FAE802E4.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/74E0AB5F98BD4600B22D9BA1FAE802E4.png",
+        "evolveText": "基础",
+        "cardName": "火箭队的袋兽ex",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "482/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/IcmGAb1TFDzQ1IdLhGup0i5w0sHdhliR.png",
+        "commodityCode": "PROMOGIFT06",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 230,
+        "attribute": "11",
+        "yorenCode": "P0115",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续拳",
+                "abilityText": "抛掷4次硬币，造成正面次数×30伤害。",
+                "abilityCost": "11,11",
+                "abilityDamage": "30×"
+            },
+            {
+                "abilityName": "狂徒冲击",
+                "abilityText": "在这个回合，如果从手牌使出了名字中带有「火箭队」的支援者的话，则追加造成100伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "120+"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "0115",
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "活动奖赏包 第六弹",
+                "commodityCode": "PROMOGIFT06"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

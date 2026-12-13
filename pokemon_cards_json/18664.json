@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 18664,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B48B97FECD3342B29688F7A8DCD8FB29.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B48B97FECD3342B29688F7A8DCD8FB29.png",
+        "evolveText": "1阶进化",
+        "cardName": "噬沙堡爷ex",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "094/208",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/05/08/12/Bto8tXFPw952m0q5tVAJixEOr46HRGuu.png",
+        "commodityCode": "CSV9C",
+        "rarity": "5",
+        "rarityText": "RR",
+        "hp": 280,
+        "attribute": "5",
+        "yorenCode": "Y1508",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "流沙深渊",
+                "abilityText": "在下一个对手的回合，受到这个招式影响的宝可梦，无法撤退。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "160"
+            },
+            {
+                "abilityName": "重晶石牢笼",
+                "abilityText": "给对手所有的备战宝可梦身上放置伤害指示物，直到其剩余HP均变为「100」为止。",
+                "abilityCost": "3,5,6",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "7",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 4,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 星彩晶璃",
+                "commodityCode": "CSV9C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0,
+        "specialCard": "6"
+    }
+}

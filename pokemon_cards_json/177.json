@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 177,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/E50526E24CD74B1FA8C845E9D4203FC7.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/E50526E24CD74B1FA8C845E9D4203FC7.png",
+        "evolveText": "基础",
+        "cardName": "基拉祈",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "077/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/keVTX4g0TIkIFsThSfdMeWP9a6QNb0Sa.jpg",
+        "commodityCode": "CSM1aC",
+        "rarity": "3",
+        "rarityText": "R",
+        "hp": 70,
+        "attribute": "8",
+        "yorenCode": "P385",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "许愿星",
+                "featureDesc": "如果这只宝可梦在战斗场上的话，则在自己的回合可以使用1次。\\n查看自己牌库上方5张卡牌。将其中1张训练家，在给对手看过之后，加入手牌。将剩余的卡牌放回牌库并重洗牌库。然后，使这只宝可梦陷入【睡眠】状态。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "巴掌",
+                "abilityText": "none",
+                "abilityCost": "8,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "祈愿宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "resistanceType": "5",
+        "resistanceFormula": "-20",
+        "retreatCost": 1,
+        "pokedexCode": "385",
+        "pokedexText": "据说它在１０００年之中醒来的时间只有７天，醒来后可使用能实现任何愿望的力量。",
+        "height": 0.3,
+        "weight": 1.1,
+        "illustratorName": [
+            "HYOGONOSUKE"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 赫",
+                "commodityCode": "CSM1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

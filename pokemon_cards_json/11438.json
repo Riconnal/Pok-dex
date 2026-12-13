@@ -1,0 +1,72 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 11438,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/FC9DE847A26041F0A8602A4420618FC0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/FC9DE847A26041F0A8602A4420618FC0.png",
+        "evolveText": "1阶进化",
+        "cardName": "隆隆石",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "075/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/01/08/19/U3F2ABzDMwxM8mLw30VSy6J0RbYVPRFn.png",
+        "commodityCode": "151C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "6",
+        "yorenCode": "Y400",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "连续岩石抛掷",
+                "abilityText": "抛掷硬币直到出现反面，造成正面次数×40伤害。",
+                "abilityCost": "6",
+                "abilityDamage": "40×"
+            },
+            {
+                "abilityName": "重磅冲击",
+                "abilityText": "none",
+                "abilityCost": "6,11,11",
+                "abilityDamage": "60"
+            }
+        ],
+        "pokemonCategory": "岩石宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "0075",
+        "pokedexText": "会从悬崖上滚下来移动。如果不慎落入河里，就会来个大爆炸以作最后挣扎。",
+        "height": 1.0,
+        "weight": 105.0,
+        "illustratorName": [
+            "Uta"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "收集啦151 聚",
+                "commodityCode": "151C4"
+            },
+            {
+                "commodityName": "收集啦151 惊",
+                "commodityCode": "151C3"
+            },
+            {
+                "commodityName": "收集啦151 望",
+                "commodityCode": "151C2"
+            },
+            {
+                "commodityName": "收集啦151 旅",
+                "commodityCode": "151C1"
+            },
+            {
+                "commodityName": "收集啦151 活动包",
+                "commodityCode": "151C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

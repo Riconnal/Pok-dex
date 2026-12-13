@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 8923,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/6674F5223CC549098FAF3FB9C9F588A0.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/6674F5223CC549098FAF3FB9C9F588A0.png",
+        "evolveText": "1阶进化",
+        "cardName": "远古巨蜓",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "006/414",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/05/07/10/Nz7eDXN1BYralLAPWwsso4UZrwY0tspT.png",
+        "commodityCode": "CS4DaC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 120,
+        "attribute": "1",
+        "yorenCode": "P469",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "虫咬",
+                "abilityText": "none",
+                "abilityCost": "1",
+                "abilityDamage": "30"
+            },
+            {
+                "abilityName": "俯冲",
+                "abilityText": "给这只宝可梦也造成30点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "120"
+            }
+        ],
+        "pokemonCategory": "勾蜓宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 0,
+        "pokedexCode": "469",
+        "pokedexText": "可以用６条腿抱住成年人，轻轻松松地飞行。用尾翅保持平衡。",
+        "height": 1.9,
+        "weight": 51.5,
+        "illustratorName": [
+            "Souichirou Gunjima"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "起始卡组100",
+                "commodityCode": "CS4DaC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

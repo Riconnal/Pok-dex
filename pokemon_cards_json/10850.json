@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10850,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/19C371EDB540489C89285E9400926402.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/19C371EDB540489C89285E9400926402.png",
+        "evolveText": "基础",
+        "cardName": "智挥猩",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "119/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/AROTPor19yhnP4ZUKbTJy4h0iZDiiihw.png",
+        "commodityCode": "CS6aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 110,
+        "attribute": "11",
+        "yorenCode": "P765",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "猴戏",
+                "abilityText": "选择对手弃牌区中的1张支援者，将该支援者的效果，作为这个招式的效果使用。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "70"
+            }
+        ],
+        "pokemonCategory": "贤者宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "pokedexCode": "765",
+        "pokedexText": "智挥猩能够通过挥动由树叶和体毛所制成的扇子，随心所欲地指挥宝可梦。",
+        "height": 1.5,
+        "weight": 76.0,
+        "illustratorName": [
+            "Sekio"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 啸",
+                "commodityCode": "CS6aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

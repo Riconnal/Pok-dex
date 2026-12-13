@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 6523,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/5DBCD9F11832478E8AA921914722AC65.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/5DBCD9F11832478E8AA921914722AC65.png",
+        "evolveText": "1阶进化",
+        "cardName": "岩殿居蟹",
+        "regulationMark": "5",
+        "regulationMarkText": "E",
+        "collectionNumber": "007/122",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/11/07/15/TZpvJDVEcAOGHsXum1XBVov8mTFkULLV.png",
+        "commodityCode": "CS3bC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 130,
+        "attribute": "1",
+        "yorenCode": "P558",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "十字剪",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成60点伤害。",
+                "abilityCost": "1,11",
+                "abilityDamage": "30+"
+            },
+            {
+                "abilityName": "头突",
+                "abilityText": "none",
+                "abilityCost": "1,1,11",
+                "abilityDamage": "130"
+            }
+        ],
+        "pokemonCategory": "岩居宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "558",
+        "pokedexText": "厚实的钳子是它最大的武器。硬度高到甚至能让超甲狂犀的护具裂开。",
+        "height": 1.4,
+        "weight": 200.0,
+        "illustratorName": [
+            "sowsow"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 洪荒演武 激",
+                "commodityCode": "CS3bC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

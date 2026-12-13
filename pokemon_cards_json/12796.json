@@ -1,0 +1,53 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 12796,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/0245C6F4AF734236BFDB9CC84325F2F3.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/0245C6F4AF734236BFDB9CC84325F2F3.png",
+        "evolveText": "2阶进化",
+        "cardName": "骨纹巨声鳄ex",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "138/128",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/03/13/10/LDcSyLFigHHNnHvHGNh5voHADz2Uj5Uv.png",
+        "commodityCode": "CSV2C",
+        "rarity": "8",
+        "rarityText": "SR",
+        "hp": 340,
+        "attribute": "2",
+        "yorenCode": "Y1246",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "活力之歌",
+                "abilityText": "将自己所有宝可梦的HP，各回复「30」。",
+                "abilityCost": "2",
+                "abilityDamage": "50"
+            },
+            {
+                "abilityName": "燃烧之声",
+                "abilityText": "这个招式的伤害，会被减少相当于这只宝可梦身上放置的伤害指示物数量×10的数值。",
+                "abilityCost": "2,2",
+                "abilityDamage": "270-"
+            }
+        ],
+        "ruleText": "当宝可梦ex【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 奇迹启程",
+                "commodityCode": "CSV2C"
+            }
+        ],
+        "pokemonType": "11",
+        "collectionFlag": 0
+    }
+}

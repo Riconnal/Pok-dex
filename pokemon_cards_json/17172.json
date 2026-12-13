@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17172,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D3D1FA762B464ADEAF3F545BDB72ED1F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D3D1FA762B464ADEAF3F545BDB72ED1F.png",
+        "evolveText": "基础",
+        "cardName": "泡沫栗鼠",
+        "regulationMark": "8",
+        "regulationMarkText": "H",
+        "collectionNumber": "15 04/07",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/29/13/s2ZAVn6tqYEH7QaMbB2Mgnow1GRFMJLe.png",
+        "commodityCode": "CBB4C",
+        "rarity": "18",
+        "rarityText": "◆",
+        "hp": 70,
+        "attribute": "11",
+        "yorenCode": "P572",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "敲打",
+                "abilityText": "none",
+                "abilityCost": "11",
+                "abilityDamage": "10"
+            },
+            {
+                "abilityName": "扫除",
+                "abilityText": "选择放于对手场上宝可梦身上最多2张「宝可梦道具」，放于弃牌区。",
+                "abilityCost": "11,11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "栗鼠宝可梦",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0572",
+        "pokedexText": "用尾巴来清扫灰尘。虽说能帮忙打扫是件好事，它的洁癖也会让人感到棘手。",
+        "height": 0.4,
+        "weight": 5.8,
+        "illustratorName": [
+            "Yuka Morii"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包 VOL.4",
+                "commodityCode": "CBB4C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 22858,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/D688BF79C7994FA48BC8E21273B56E81.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/D688BF79C7994FA48BC8E21273B56E81.png",
+        "evolveText": "基础",
+        "cardName": "赤面龙",
+        "regulationMark": "9",
+        "regulationMarkText": "I",
+        "collectionNumber": "069/086",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/10/29/10/KyekOzTaC2b25Gd1pYTKXhvzFXRX3H4P.png",
+        "commodityCode": "CSV10.6C",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 120,
+        "attribute": "10",
+        "yorenCode": "P621",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "撕裂",
+                "abilityText": "这个招式的伤害不计算对手战斗宝可梦身上所附加的效果。",
+                "abilityCost": "11",
+                "abilityDamage": "40"
+            },
+            {
+                "abilityName": "猛袭",
+                "abilityText": "抛掷1次硬币，如果为正面，则追加造成60伤害。",
+                "abilityCost": "2,3,11",
+                "abilityDamage": "90+"
+            }
+        ],
+        "pokemonCategory": "洞穴宝可梦",
+        "weaknessType": "10",
+        "retreatCost": 2,
+        "pokedexCode": "0621",
+        "pokedexText": "用翅膀接收阳光，温暖身体。如果体温下降就会变得无法动弹。",
+        "height": 1.6,
+        "weight": 139.0,
+        "illustratorName": [
+            "Nurikabe"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 白焰迸涌",
+                "commodityCode": "CSV10.6C"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

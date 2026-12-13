@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 2475,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DF1CE6CD0BD14714B356C767975E7F13.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DF1CE6CD0BD14714B356C767975E7F13.png",
+        "evolveText": "1阶进化",
+        "cardName": "科斯莫姆",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "083/150",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/01/13/19/dhMNg19C6JpIIrMeNqjbSuvme83yhgoj.png",
+        "commodityCode": "CSM2aC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 90,
+        "attribute": "5",
+        "yorenCode": "P790",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "凝固",
+                "abilityText": "在下一个对手的回合，这只宝可梦所受到的招式的伤害「-40」。",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "pokemonCategory": "原始星宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 3,
+        "pokedexCode": "790",
+        "pokedexText": "太古时代支配着阿罗拉的国王，称之为星之茧，因为崇拜它而建造了祭坛。",
+        "height": 0.1,
+        "weight": 999.9,
+        "illustratorName": [
+            "Aya Kusube"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 交相辉映 沐",
+                "commodityCode": "CSM2aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

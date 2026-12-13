@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 10345,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DA9DD6B4C9824AEBA8DB6874A8C0D72F.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DA9DD6B4C9824AEBA8DB6874A8C0D72F.png",
+        "evolveText": "V进化",
+        "cardName": "风妖精VSTAR",
+        "regulationMark": "6",
+        "regulationMarkText": "F",
+        "collectionNumber": "042/131",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2024/09/03/10/oSKBBtsOzEFcRHLkPsKRPvB3iDRMfSQS.png",
+        "commodityCode": "CS6bC",
+        "rarity": "6",
+        "rarityText": "RRR",
+        "hp": 250,
+        "attribute": "5",
+        "yorenCode": "Y1090",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "戏法之风",
+                "abilityText": "在下一个对手的回合，对手无法从手牌使出并附着「宝可梦道具」「特殊能量」。",
+                "abilityCost": "5,11,11",
+                "abilityDamage": "160"
+            }
+        ],
+        "ruleText": "当宝可梦VSTAR【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "8",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 碧海暗影 逐",
+                "commodityCode": "CS6bC"
+            }
+        ],
+        "pokemonType": "1|3",
+        "collectionFlag": 0,
+        "skills": [
+            {
+                "related": "vstar",
+                "type": "ability",
+                "name": "星耀棉球",
+                "desc": "给对手的1只宝可梦，造成这只宝可梦身上附有的能量数量×60点伤害。[备战宝可梦不计算弱点、抗性。][对战中，己方的VSTAR力量只能使用1次。]",
+                "cost": "5"
+            }
+        ]
+    }
+}

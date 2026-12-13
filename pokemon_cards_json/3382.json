@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 3382,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DCE856E321A64F449F9172D1AD924036.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DCE856E321A64F449F9172D1AD924036.png",
+        "evolveText": "基础",
+        "cardName": "由克希",
+        "regulationMark": "3",
+        "regulationMarkText": "C",
+        "collectionNumber": "027/SM-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/05/29/15/M6oB0zF2rP8hGRakYZlyTQDSYwK1pAbi.png",
+        "commodityCode": "PROMO",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "5",
+        "yorenCode": "P480",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "秘密领地",
+                "featureDesc": "如果自己场上有「艾姆利多」「亚克诺姆」的话，则双方所有宝可梦的弱点，均以「×4」计算伤害。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神射击",
+                "abilityText": "none",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "30"
+            }
+        ],
+        "pokemonCategory": "知识宝可梦",
+        "weaknessType": "5",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "480",
+        "pokedexText": "被称为知识之神。据说拥有消除与之目光交汇者的记忆的力量。",
+        "height": 0.3,
+        "weight": 0.3,
+        "illustratorName": [
+            "kodama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "特典卡·太阳&月亮",
+                "commodityCode": "PROMO"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

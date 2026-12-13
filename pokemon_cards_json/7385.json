@@ -1,0 +1,59 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 7385,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/B443011FC5E94611A9362A66338D0317.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/B443011FC5E94611A9362A66338D0317.png",
+        "evolveText": "基础",
+        "cardName": "老翁龙GX",
+        "regulationMark": "1",
+        "regulationMarkText": "A",
+        "collectionNumber": "006/010",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/12/07/00/a6Sb3mRsM2WpvUhn4O2OqASvugUS21yQ.png",
+        "commodityCode": "CSMPkC",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 180,
+        "attribute": "11",
+        "yorenCode": "Y83",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "神圣利刃",
+                "abilityText": "将附着于对手战斗宝可梦身上的1个特殊能量，放于弃牌区。",
+                "abilityCost": "11",
+                "abilityDamage": "20"
+            },
+            {
+                "abilityName": "怒火冲天",
+                "abilityText": "如果自己的备战宝可梦身上放置有伤害指示物的话，则追加造成70点伤害。",
+                "abilityCost": "11,11,11",
+                "abilityDamage": "80+"
+            },
+            {
+                "abilityName": "大车轮GX",
+                "abilityText": "将自己的手牌全部放回牌库并重洗牌库。然后，从牌库上方抽取10张卡牌。[对战中，己方的GX招式只能使用1次。]",
+                "abilityCost": "11",
+                "abilityDamage": "none"
+            }
+        ],
+        "ruleText": "当宝可梦【GX】【昏厥】时，对手将拿取2张奖赏卡。",
+        "weaknessType": "6",
+        "weaknessFormula": "×2",
+        "retreatCost": 2,
+        "illustratorName": [
+            "5ban Graphics"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "改造包 对战派对组合 火",
+                "commodityCode": "CSMPkC"
+            }
+        ],
+        "pokemonType": "4",
+        "collectionFlag": 0
+    }
+}

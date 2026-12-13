@@ -1,0 +1,58 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 4969,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/AC7DEE72529A4B088709F2983A56636C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/AC7DEE72529A4B088709F2983A56636C.png",
+        "evolveText": "基础",
+        "cardName": "象征鸟",
+        "regulationMark": "4",
+        "regulationMarkText": "D",
+        "collectionNumber": "064/135",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2023/05/15/15/FKyrx4fa7aJpE7FG7tgNFsxNG2l8DlkK.png",
+        "commodityCode": "CS1aC",
+        "rarity": "2",
+        "rarityText": "U",
+        "hp": 110,
+        "attribute": "5",
+        "yorenCode": "P561",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "反击",
+                "featureDesc": "当这只宝可梦，在战斗场上受到对手宝可梦的招式的伤害时，将3个伤害指示物放置于使用了招式的宝可梦身上。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "精神伤害",
+                "abilityText": "追加造成对手战斗宝可梦身上放置的伤害指示物数量×10点伤害。",
+                "abilityCost": "5,11",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "似鸟宝可梦",
+        "weaknessType": "4",
+        "weaknessFormula": "×2",
+        "resistanceType": "6",
+        "resistanceFormula": "-30",
+        "retreatCost": 1,
+        "pokedexCode": "561",
+        "pokedexText": "利用精神力量在空中飞翔，被称为古代都市的守护神。也有人认为它是守护神的使者。",
+        "height": 1.4,
+        "weight": 14.0,
+        "illustratorName": [
+            "Naoyo Kimura"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 极巨争锋 雷",
+                "commodityCode": "CS1aC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

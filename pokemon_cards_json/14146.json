@@ -1,0 +1,54 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 14146,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/817DA36029E24A68B57B73F789811F03.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/817DA36029E24A68B57B73F789811F03.png",
+        "evolveText": "基础",
+        "cardName": "熔蚁兽",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "021/207",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2025/07/11/10/5xIQVZqN2UioPdSyMWswA1X1rxePW3eG.png",
+        "commodityCode": "CSVE2C1",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 110,
+        "attribute": "2",
+        "yorenCode": "P631",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "能量燃烧",
+                "abilityText": "追加造成对手战斗宝可梦身上附着的能量数量×30伤害。",
+                "abilityCost": "2,2",
+                "abilityDamage": "30+"
+            }
+        ],
+        "pokemonCategory": "食蚁兽宝可梦",
+        "weaknessType": "3",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0631",
+        "pokedexText": "将火焰当成舌头来使用。会一点一点地熔化铁蚁坚硬的外骨骼，然后把它吃掉。",
+        "height": 1.4,
+        "weight": 58.0,
+        "illustratorName": [
+            "otumami"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "对战派对 耀梦 下",
+                "commodityCode": "CSVE2C2"
+            },
+            {
+                "commodityName": "对战派对 耀梦 上",
+                "commodityCode": "CSVE2C1"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

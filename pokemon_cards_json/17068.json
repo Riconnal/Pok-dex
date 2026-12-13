@@ -1,0 +1,50 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 17068,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/DFE02EDAF18B47CEA48BB709B23F9B4C.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/DFE02EDAF18B47CEA48BB709B23F9B4C.png",
+        "evolveText": "基础",
+        "cardName": "润水鸭",
+        "regulationMark": "7",
+        "regulationMarkText": "G",
+        "collectionNumber": "120/SV-P",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2026/01/15/16/pVjvcjeNCFhCZEfT0NrqLm74DpUvGIXO.png",
+        "commodityCode": "PROMOCBB01",
+        "rarity": "10",
+        "rarityText": "无标记",
+        "hp": 70,
+        "attribute": "3",
+        "yorenCode": "P0912",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "2",
+        "abilityItemList": [
+            {
+                "abilityName": "水沫",
+                "abilityText": "抛掷1次硬币如果为正面，则追加造成20伤害。",
+                "abilityCost": "3,11",
+                "abilityDamage": "20+"
+            }
+        ],
+        "pokemonCategory": "小鸭宝可梦",
+        "weaknessType": "2",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "0912",
+        "pokedexText": "很久以前从远方的土地来到这里栖息。羽毛分泌出的凝胶有防水和防污的效果。",
+        "height": 0.5,
+        "weight": 6.1,
+        "illustratorName": [
+            "Narumi Sato"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "宝石包徽章套装",
+                "commodityCode": "PROMOCBB01"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}

@@ -1,0 +1,56 @@
+{
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+        "id": 992,
+        "imgUrl": "https://pokemon-release-card.oss-cn-shanghai.aliyuncs.com/cards/A27D3FB0D1294CD3B09B1BBC64E223FD.png",
+        "cdnImgUrl": "https://cdn.pokemon-tcg.cn/cards/A27D3FB0D1294CD3B09B1BBC64E223FD.png",
+        "evolveText": "1阶进化",
+        "cardName": "呱头蛙",
+        "regulationMark": "2",
+        "regulationMarkText": "B",
+        "collectionNumber": "031/151",
+        "commodityCodeImgUrl": "https://pokemon-release.oss-cn-shanghai.aliyuncs.com/image/2022/09/28/18/5XY2HsAUaYAOX5aRgwY1j4HYyT0DUXGO.jpg",
+        "commodityCode": "CSM1cC",
+        "rarity": "1",
+        "rarityText": "C",
+        "hp": 80,
+        "attribute": "3",
+        "yorenCode": "P657",
+        "cardType": "1",
+        "cardTypeText": "宝可梦",
+        "featureFlag": "1",
+        "cardFeatureItemList": [
+            {
+                "featureName": "疾风手里剑",
+                "featureDesc": "在自己的回合，当将这张卡牌从手牌使出并进行进化时，可使用1次。给对手的1只宝可梦身上，放置2个伤害指示物。"
+            }
+        ],
+        "abilityItemList": [
+            {
+                "abilityName": "水漂",
+                "abilityText": "none",
+                "abilityCost": "3",
+                "abilityDamage": "20"
+            }
+        ],
+        "pokemonCategory": "泡蛙宝可梦",
+        "weaknessType": "1",
+        "weaknessFormula": "×2",
+        "retreatCost": 1,
+        "pokedexCode": "657",
+        "pokedexText": "灵巧的身体不输给任何人。只需１分钟就能登上超过６００米高的塔顶。",
+        "height": 0.6,
+        "weight": 10.9,
+        "illustratorName": [
+            "Akira Komayama"
+        ],
+        "commodityList": [
+            {
+                "commodityName": "补充包 横空出世 泽",
+                "commodityCode": "CSM1cC"
+            }
+        ],
+        "collectionFlag": 0
+    }
+}
